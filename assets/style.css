@@ -27,7 +27,7 @@ html[data-lang=en] [lang-en]{display:revert}
 .logo svg{height:30px;width:auto}
 .hdr.solid .logo{color:var(--cipresso)}
 .nav{display:flex;gap:4px;margin-left:auto}
-.nav a{white-space:nowrap;color:var(--avorio);text-decoration:none;font-size:16px;padding:12px 12px;min-height:44px;display:inline-flex;align-items:center;border-radius:8px}
+.nav a{white-space:nowrap;color:var(--avorio);text-decoration:none;font-size:16px;padding:12px 9px;min-height:44px;display:inline-flex;align-items:center;border-radius:8px}
 .hdr.solid .nav a{color:var(--cipresso)}
 .nav a:hover{background:rgba(201,166,107,.18)}
 .lang{flex:none;display:flex;border:1px solid rgba(246,239,228,.5);border-radius:999px;overflow:hidden}
@@ -214,7 +214,7 @@ footer .links{display:flex;flex-wrap:wrap;gap:4px 22px}
 .srcl a{word-break:break-word}
 @media (max-width:1100px){.areas{grid-template-columns:repeat(2,1fr)}}
 @media (max-width:1020px){.tiers{grid-template-columns:repeat(2,1fr)}.tier:last-child{grid-column:1/-1}.pillars{grid-template-columns:1fr 1fr}.flow{grid-template-columns:1fr 1fr}}
-@media (max-width:1240px){.nav{display:none}.menu-t{display:inline-flex}.lang{margin-left:auto}
+@media (max-width:1400px){.nav{display:none}.menu-t{display:inline-flex}.lang{margin-left:auto}
  .nav.open{display:flex;position:fixed;top:68px;left:0;right:0;flex-direction:column;background:var(--avorio);padding:10px 16px 20px;box-shadow:0 20px 40px -20px rgba(0,0,0,.3)}
  .nav.open a{color:var(--cipresso)!important;font-size:18px;min-height:52px;border-bottom:1px solid var(--line);border-radius:0}}
 @media (max-width:760px){.areas{grid-template-columns:1fr}.hdr .btn{display:none}body{font-size:17px}.wrap{padding:0 20px}.nums .grid{grid-template-columns:1fr 1fr;gap:22px}.pcard{grid-template-columns:1fr}.phases{grid-template-columns:repeat(3,1fr)}.phase-btn .pt{font-size:23px}.mapgrid{grid-template-columns:1fr}.map svg{max-height:420px}.tiers{grid-template-columns:1fr}.pillars,.flow,.duo,.dodont{grid-template-columns:1fr}.cgrid{grid-template-columns:1fr}.cf .row{grid-template-columns:1fr}.srcl{columns:1}
