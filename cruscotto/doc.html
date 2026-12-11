@@ -1,0 +1,8 @@
+<!doctype html><html lang="it"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow,noarchive"><meta name="referrer" content="no-referrer">
+<title>Area riservata · Nostos</title><style>body{margin:0;background:#F6EFE4;color:#2F3B2F;font:17px/1.6 Inter,system-ui,sans-serif;display:flex;min-height:100vh;align-items:center;justify-content:center;text-align:center;padding:20px}a{color:#8F4029;display:inline-flex;min-height:44px;align-items:center}</style></head>
+<body><p id="m">Apertura del documento cifrato…</p>
+<script src="c.js"></script>
+<script>(function(){var d=(/[?&]d=([a-z]+)/.exec(location.search)||[])[1];var k=NX.saved();
+if(!d){location.replace("./");return;}
+if(!k){location.replace("./?r="+d+location.hash);return;}
+NX.dec(k,d).then(function(h){document.open();document.write(h);document.close();}).catch(function(){NX.forget();location.replace("./?r="+d);});})();</script></body></html>

@@ -1,0 +1,97 @@
+<!doctype html><html lang="it"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex,nofollow,noarchive"><meta name="googlebot" content="noindex,nofollow"><meta name="referrer" content="no-referrer">
+<title>Area riservata · Nostos</title><meta name="theme-color" content="#2F3B2F"><link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;1,500&family=Inter:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{--av:#F6EFE4;--av2:#EFE6D6;--ci:#2F3B2F;--ci2:#243024;--co:#8F4029;--oro:#C9A66B;--line:#DCD0BC;--mute:#4F5A4F}
+*{box-sizing:border-box}body{margin:0;background:var(--av);color:var(--ci);font-family:Inter,system-ui,sans-serif;font-size:17px;line-height:1.6;-webkit-font-smoothing:antialiased}
+h1,h2,.serif{font-family:"Cormorant Garamond",Georgia,serif;font-weight:500;margin:0;line-height:1.1}
+a{color:var(--co)}:focus-visible{outline:3px solid #B5573A;outline-offset:3px;border-radius:4px}
+.lock{min-height:100svh;display:flex;align-items:center;justify-content:center;background:var(--ci);color:var(--av);padding:24px}
+.lock form{width:100%;max-width:420px;text-align:center}
+.lock .mono{width:64px;margin:0 auto 18px;color:var(--oro)}
+.lock h1{font-size:44px}.lock p{color:#DCD3C3;font-size:16px}
+.lock input[type=password]{width:100%;font:inherit;font-size:18px;min-height:54px;padding:10px 16px;border-radius:12px;border:1px solid rgba(246,239,228,.35);background:rgba(246,239,228,.08);color:var(--av);margin:18px 0 12px}
+.lock label.rm{display:flex;gap:10px;align-items:center;justify-content:center;font-size:16px;min-height:44px;color:#DCD3C3}
+.lock label.rm input{width:22px;height:22px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:50px;padding:10px 24px;border-radius:999px;border:0;background:var(--co);color:var(--av);font:600 16px Inter,sans-serif;cursor:pointer;text-decoration:none}
+.btn.w{width:100%}.btn.sm{min-height:44px;padding:8px 16px}.btn.gh{background:transparent;color:var(--ci);border:1px solid var(--ci)}
+.err{color:#FFD9C9;min-height:26px;font-size:16px}
+.hdr{position:sticky;top:0;z-index:20;background:rgba(246,239,228,.95);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.hdr .in{max-width:1160px;margin:0 auto;padding:8px 18px;display:flex;align-items:center;gap:12px}
+.hdr b{font-family:"Cormorant Garamond",serif;font-size:26px;font-weight:500}
+.hdr .sp{margin-left:auto;display:flex;gap:8px}
+.cats{max-width:1160px;margin:0 auto;padding:4px 18px 10px;display:flex;gap:8px;overflow-x:auto;scrollbar-width:none}
+.cats::-webkit-scrollbar{display:none}
+.cats button{flex:none;font:600 16px Inter,sans-serif;min-height:44px;padding:0 16px;border-radius:999px;border:1px solid var(--line);background:#FBF7F0;color:var(--ci);cursor:pointer}
+.cats button[aria-pressed=true]{background:var(--ci);color:var(--av);border-color:var(--ci)}
+main{max-width:1160px;margin:0 auto;padding:28px 18px 90px}
+.hero{display:grid;grid-template-columns:1.2fr 1fr;gap:28px;align-items:end;margin:10px 0 30px}
+.hero h1{font-size:clamp(36px,6vw,58px)}
+.hero p{color:var(--mute);margin:10px 0 0}
+.kpis{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.kpi{border-top:1px solid var(--oro);padding-top:10px}.kpi b{display:block;font-family:"Cormorant Garamond",serif;font-size:50px;font-weight:500;line-height:1;color:var(--co)}.kpi span{font-size:16px;color:var(--mute)}
+.feat{display:grid;grid-template-columns:repeat(5,1fr);gap:12px;margin:8px 0 36px}
+.fc{background:var(--ci);color:var(--av);border-radius:14px;padding:18px;text-decoration:none;display:flex;flex-direction:column;min-height:150px;transition:transform .3s}
+.fc:hover{transform:translateY(-3px)}.fc small{font-size:16px;color:var(--oro);text-transform:uppercase;letter-spacing:.12em}.fc b{font-family:"Cormorant Garamond",serif;font-size:25px;font-weight:500;line-height:1.15;margin-top:8px}.fc span{margin-top:auto;font-size:16px;color:#DCD3C3}
+.search{width:100%;font:inherit;font-size:17px;min-height:50px;padding:10px 16px;border-radius:12px;border:1px solid #BFB29C;background:#fff;margin-bottom:18px}
+h2{font-size:34px;margin:34px 0 12px;display:flex;align-items:baseline;gap:12px}h2 small{font-family:Inter;font-size:16px;color:var(--mute)}
+.list{display:grid;grid-template-columns:repeat(auto-fill,minmax(320px,1fr));gap:12px}
+.card{background:#FBF7F0;border:1px solid var(--line);border-radius:14px;padding:18px;display:flex;flex-direction:column;gap:8px}
+.card h3{margin:0;font-size:17px;font-weight:600;line-height:1.35;word-break:break-word}
+.meta{display:flex;flex-wrap:wrap;gap:6px}.pill{font-size:16px;padding:1px 10px;border-radius:999px;background:var(--av2)}.pill.s{background:#F3E2D9;color:var(--co)}
+.card .nt{font-size:16px;color:var(--mute);margin:0;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+.acts{display:flex;flex-wrap:wrap;gap:8px;margin-top:auto;padding-top:6px}
+details.raw{margin-top:14px}details.raw summary{cursor:pointer;min-height:48px;display:flex;align-items:center;font-weight:600;color:var(--co)}
+.empty{color:var(--mute)}
+@media(max-width:760px){.hero{grid-template-columns:1fr}.feat{grid-template-columns:1fr 1fr}.list{grid-template-columns:1fr}.hdr .lbl{display:none}.kpi b{font-size:42px}}
+</style></head><body>
+<div id="lock" class="lock"><form id="f" autocomplete="on">
+<div class="mono"><svg viewBox="112 88 236 316" aria-hidden="true"><path fill="currentColor" d="M137.00,390.00 L137.00,183.00 A93.00,93.00 0 0 1 323.00,183.00 L323.00,390.00 L309.05,390.00 L309.05,183.00 A79.05,84.63 0 0 0 150.95,183.00 L150.95,390.00 Z M114.68,394.60 L345.32,394.60 L345.32,402.28 L114.68,402.28 Z"/></svg></div>
+<h1>Area riservata</h1><p>Cruscotto operativo Nostos. Contenuto cifrato: si apre solo con la password.</p>
+<input type="text" name="username" value="nostos-cruscotto" autocomplete="username" hidden>
+<input id="pw" type="password" name="password" autocomplete="current-password" placeholder="Password" aria-label="Password" required>
+<label class="rm"><input id="rm" type="checkbox" checked> Ricorda su questo dispositivo</label>
+<div class="err" id="err" role="alert"></div>
+<button class="btn w" id="go" type="submit">Entra</button>
+<p style="margin-top:22px"><a href="../" style="color:#E9DFC9;display:inline-flex;min-height:44px;align-items:center">← Torna al sito</a></p></form></div>
+<div id="app" hidden></div>
+<script src="c.js"></script>
+<script>
+(function(){
+var M=null,cat="tutti",q="";
+function e(s){return String(s||"").replace(/[&<>"]/g,function(c){return{"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]})}
+function kind(u){return /spreadsheets/.test(u)?"Foglio":/document/.test(u)?"Doc":/\.pdf/i.test(u)?"PDF":"File"}
+function card(d){var acts='';if(d.i)acts+='<a class="btn sm" href="doc.html?d='+d.i+'">Apri interattivo</a>';acts+='<a class="btn sm gh" href="'+e(d.u)+'" target="_blank" rel="noopener noreferrer">Apri su Drive ↗</a>';
+ return '<article class="card"><h3>'+e(d.t)+'</h3><div class="meta"><span class="pill">'+kind(d.t+" "+d.u)+'</span>'+(d.v?'<span class="pill">'+e(d.v)+'</span>':'')+'<span class="pill s">'+e(d.s||"")+'</span></div>'+(d.n?'<p class="nt">'+e(d.n)+'</p>':'')+'<p class="nt" style="-webkit-line-clamp:1">'+e(d.d)+'</p><div class="acts">'+acts+'</div></article>'}
+function render(){
+ var A=document.getElementById("app");
+ var docs=M.docs.filter(function(d){return(cat==="tutti"?d.c!=="archivio":d.c===cat)&&(!q||(d.t+" "+d.n+" "+d.v).toLowerCase().indexOf(q)>=0)});
+ var main='';
+ M.cats.forEach(function(c){var ds=docs.filter(function(d){return d.c===c.id});if(!ds.length)return;var top=ds.filter(function(d){return!d.raw}),raw=ds.filter(function(d){return d.raw});
+  main+='<section id="c-'+c.id+'"><h2>'+e(c.n)+' <small>'+ds.length+' documenti</small></h2><div class="list">'+top.map(card).join("")+'</div>'+(raw.length?'<details class="raw"><summary>Fonti grezze e dati di lavoro ('+raw.length+')</summary><div class="list">'+raw.map(card).join("")+'</div></details>':'')+'</section>'});
+ document.getElementById("main").innerHTML=main||'<p class="empty">Nessun documento trovato.</p>';
+ document.querySelectorAll(".cats button").forEach(function(b){b.setAttribute("aria-pressed",b.dataset.c===cat)});
+}
+function shell(){
+ var A=document.getElementById("app");var n=M.docs.filter(function(d){return d.c!=="archivio"}).length;
+ var cats='<button data-c="tutti">Tutti</button>'+M.cats.map(function(c){return'<button data-c="'+c.id+'">'+e(c.n)+'</button>'}).join("");
+ var feat=Object.keys(M.inter).map(function(k){var lab={bench:"Benchmark",cat:"Prodotti",roi:"Regia",exit:"Exit",faq:"Knowledge"}[k];return'<a class="fc" href="doc.html?d='+k+'"><small>'+lab+'</small><b>'+e(M.inter[k])+'</b><span>Apri la versione interattiva →</span></a>'}).join("");
+ A.innerHTML='<header class="hdr"><div class="in"><b>nostos</b><span class="lbl" style="color:#4F5A4F;font-size:16px">Cruscotto operativo</span><div class="sp"><a class="btn sm gh" href="'+e(M.site)+'" >Sito</a><button class="btn sm" id="out">Esci</button></div></div><nav class="cats" aria-label="Categorie">'+cats+'</nav></header>'+
+ '<main><div class="hero"><div><p style="font-size:16px;letter-spacing:.16em;text-transform:uppercase;color:#8F4029;font-weight:600;margin:0">Area riservata · aggiornato al '+e(M.updated)+'</p><h1>Tutti gli studi e i documenti Nostos, in un posto.</h1><p>Versioni complete, con prezzi e numeri reali. Ogni documento ha il link a Drive e, quando esiste, alla versione interattiva.</p></div>'+
+ '<div class="kpis"><div class="kpi"><b>'+n+'</b><span>documenti attivi</span></div><div class="kpi"><b>'+Object.keys(M.inter).length+'</b><span>versioni interattive</span></div><div class="kpi"><b>'+(M.cats.length-1)+'</b><span>categorie</span></div></div></div>'+
+ '<div class="feat">'+feat+'</div><input class="search" id="q" type="search" placeholder="Cerca un documento…" aria-label="Cerca"><div id="main"></div>'+
+ '<p style="font-size:16px;color:#4F5A4F;margin-top:40px">I link Drive si aprono solo per chi ha accesso ai file. Le versioni interattive sono cifrate in questo sito.</p></main>';
+ A.hidden=false;document.getElementById("lock").hidden=true;
+ A.addEventListener("click",function(ev){var b=ev.target.closest(".cats button");if(b){cat=b.dataset.c;render();window.scrollTo({top:document.getElementById("q").offsetTop-130,behavior:"smooth"})}});
+ document.getElementById("q").addEventListener("input",function(ev){q=ev.target.value.toLowerCase();render()});
+ document.getElementById("out").onclick=function(){NX.forget();location.reload()};
+ render();
+}
+function open(raw,remember){return NX.dec(raw,"manifest").then(function(t){M=JSON.parse(t);NX.save(raw,remember);var ret=/[?&]r=([a-z]+)/.exec(location.search);if(ret){location.replace("doc.html?d="+ret[1]+location.hash);return;}shell();});}
+var k=NX.saved();if(k){open(k,true).catch(function(){NX.forget()})}
+document.getElementById("f").addEventListener("submit",function(ev){ev.preventDefault();var err=document.getElementById("err"),go=document.getElementById("go");err.textContent="";go.disabled=true;go.textContent="Verifica…";
+ NX.derive(document.getElementById("pw").value).then(function(raw){return open(raw,document.getElementById("rm").checked)}).catch(function(){err.textContent="Password non corretta.";go.disabled=false;go.textContent="Entra"});});
+})();
+</script></body></html>
