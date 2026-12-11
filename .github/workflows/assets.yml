@@ -2,7 +2,7 @@ name: Decodifica immagini
 on:
   push:
     branches: [gh-pages]
-    paths: ["**.b64"]
+    paths: ["**.b64", ".github/workflows/assets.yml"]
   workflow_dispatch:
 permissions:
   contents: write
@@ -11,6 +11,9 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: gh-pages
+          fetch-depth: 0
       - name: Decodifica i file .b64 in binari
         run: |
           shopt -s globstar nullglob
@@ -19,4 +22,4 @@ jobs:
         run: |
           git config user.name "nostos-demo-bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git diff --cached --quiet || (git commit -m "immagini: decodifica automatica" && git push)
+          git diff --cached --quiet || (git commit -m "immagini: decodifica automatica" && for i in 1 2 3; do git pull --rebase origin gh-pages && git push && break; sleep 5; done)
