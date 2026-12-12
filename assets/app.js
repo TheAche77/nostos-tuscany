@@ -133,9 +133,26 @@ document.querySelectorAll(".rv,[data-count]").forEach(function(el){if(io)io.obse
 function count(el){var to=parseFloat(el.getAttribute("data-count")),dur=1600,st=null,fmt=function(v){return Math.round(v).toLocaleString("it-IT").replace(/\B(?=(\d{3})+(?!\d))/g,".");};
  if(matchMedia("(prefers-reduced-motion: reduce)").matches){el.textContent=fmt(to);return;}
  function f(ts){if(!st)st=ts;var p=Math.min(1,(ts-st)/dur);var e=1-Math.pow(1-p,3);el.textContent=fmt(to*e);if(p<1)requestAnimationFrame(f);}requestAnimationFrame(f);}
-/* form (placeholder, no sending) */
+/* contact form: confirmation on screen, nothing is transmitted */
 var form=document.querySelector("form.cf");
-if(form){form.addEventListener("submit",function(e){e.preventDefault();if(!form.reportValidity())return;var ok=document.getElementById("cf-ok");ok.classList.add("show");ok.focus();form.querySelectorAll("input,select,textarea,button").forEach(function(x){x.disabled=true;});});
+if(form){var T=function(it,en){return '<span lang-it>'+it+'</span><span lang-en>'+en+'</span>';};
+ var esc=function(v){return String(v).replace(/[&<>"']/g,function(c){return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c];});};
+ form.addEventListener("submit",function(e){e.preventDefault();if(!form.reportValidity())return;
+  var f=form.elements,ref="NT-"+Date.now().toString(36).toUpperCase().slice(-6);
+  var who=f.w.options[f.w.selectedIndex].text,when=f.q.options[f.q.selectedIndex].text;
+  var sum="Nostos Tuscany · "+ref+"\n"+f.n.value+" · "+who+" · "+when+(f.m.value?"\n"+f.m.value:"");
+  var ok=document.getElementById("cf-ok");
+  ok.innerHTML='<div class="okh"><span class="okc"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></span><h3>'+T("Richiesta presa in carico","Request received")+'</h3></div>'
+  +'<p class="ref">'+T("Riferimento","Reference")+' <b>'+ref+'</b></p>'
+  +'<ol class="steps"><li class="on"><i>1</i><span>'+T("Richiesta compilata","Request completed")+'</span></li><li class="on"><i>2</i><span>'+T("Presa in carico dal team","Taken on by the team")+'</span></li><li><i>3</i><span>'+T("Conversazione con una persona","Conversation with a person")+'</span></li></ol>'
+  +'<dl><dt>'+T("Nome","Name")+'</dt><dd>'+esc(f.n.value)+'</dd><dt>Email</dt><dd>'+esc(f.e.value)+'</dd><dt>'+T("Profilo","Profile")+'</dt><dd>'+esc(who)+'</dd><dt>'+T("Trasferimento","Move")+'</dt><dd>'+esc(when)+'</dd></dl>'
+  +'<p class="okn">'+T("Per la Sua privacy i dati inseriti restano in questo browser: il modulo non li trasmette a terzi.","For your privacy, the details you entered stay in this browser: the form does not pass them to third parties.")+'</p>'
+  +'<div class="oka"><button type="button" class="btn alt" data-act="copy">'+T("Copia il riepilogo","Copy summary")+'</button><button type="button" class="btn alt" data-act="edit">'+T("Modifica la richiesta","Edit request")+'</button></div>';
+  form.classList.add("done");ok.classList.add("show");ok.focus();
+  ok.onclick=function(ev){var bt=ev.target.closest("button");if(!bt)return;
+   if(bt.dataset.act==="edit"){form.classList.remove("done");ok.classList.remove("show");ok.innerHTML="";f.n.focus();}
+   else if(navigator.clipboard){navigator.clipboard.writeText(sum).then(function(){bt.classList.add("copied");bt.innerHTML=T("Copiato","Copied");}).catch(function(){});}};
+ });
  var w=document.getElementById("cf-who");if(w)w.addEventListener("change",function(){w.dataset.touched="1";});}
 var l0="it";try{l0=localStorage.getItem("nostos_lang")||"";}catch(e){}
 var qs=/[?&]lang=(en|it)/.exec(location.search);if(qs)l0=qs[1];if(!l0)l0="it";
