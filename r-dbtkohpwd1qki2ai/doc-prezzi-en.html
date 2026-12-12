@@ -1,0 +1,561 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta name="robots" content="noindex,nofollow,noarchive"><link rel="icon" href="../assets/favicon.svg" type="image/svg+xml"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<title>Nostos · Price and package analysis · v1</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>:root{--paper:#FAF6EE;--paper2:#F3ECDD;--ink:#2B1D16;--terra:#B5543C;--cotto:#8F4029;--gold:#C9A227;--gold2:#E9D58A;--sage:#6E8B74;--line:#E2D6BF;--mute:#6B5648}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:64px}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:Inter,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;font-size:17px;line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+h1,h2,h3,.serif{font-feature-settings:"lnum" 1;font-family:"Cormorant Garamond",Georgia,"Times New Roman",serif;font-weight:600;letter-spacing:-.01em;line-height:1.1;margin:0}
+a{color:var(--cotto)}
+button{font:inherit;color:inherit}
+:focus-visible{outline:3px solid var(--gold);outline-offset:2px;border-radius:4px}
+.wrap{max-width:1080px;margin:0 auto;padding:0 20px}
+.progress{position:fixed;left:0;top:0;height:3px;background:var(--terra);z-index:60;width:0}
+/* barra superiore */
+.bar0{position:sticky;top:0;z-index:50;background:#2B1D16;color:#FAF6EE}
+.bar0 .in{display:flex;align-items:center;gap:6px;padding:6px 14px;overflow-x:auto;white-space:nowrap;scrollbar-width:none}
+.bar0 .in::-webkit-scrollbar{display:none}
+.bar0 b{font-family:"Cormorant Garamond",Georgia,serif;font-size:22px;color:#E8C9A8;margin-right:6px}
+.bar0 a,.bar0 summary{color:#FAF6EE;text-decoration:none;font-size:16px;padding:8px 12px;border-radius:99px;min-height:44px;display:inline-flex;align-items:center;cursor:pointer;list-style:none}
+.bar0 a:hover,.bar0 summary:hover,.bar0 a.on{background:rgba(255,255,255,.14)}
+.bar0 summary::-webkit-details-marker{display:none}
+.docs{position:absolute;left:0;right:0;top:100%;background:#2B1D16;padding:10px 14px 16px;border-top:1px solid rgba(255,255,255,.15);max-height:70vh;overflow:auto}
+.docs a{display:block;padding:10px 8px;border-radius:8px;white-space:normal}
+.docs h4{margin:10px 0 4px;font-size:16px;color:#E8C9A8;font-weight:600}
+/* testo */
+.eyebrow{font-size:16px;text-transform:uppercase;letter-spacing:.12em;color:var(--cotto);font-weight:600;margin:0 0 10px}
+.h2{font-size:clamp(34px,7.4vw,56px);margin:0 0 12px;max-width:900px}
+.lede{font-size:19px;color:var(--mute);max-width:720px;margin:0 0 18px}
+.muted{color:var(--mute);font-size:16px}
+.big{font-feature-settings:"lnum" 1;font-family:"Cormorant Garamond",Georgia,serif;font-weight:600;color:var(--terra);line-height:.95;font-size:clamp(84px,24vw,168px);margin:6px 0 4px;white-space:nowrap}
+.big.s{font-size:clamp(56px,16vw,104px)}
+.cap{font-size:18px;max-width:560px}
+.src{font-size:16px;color:var(--cotto)}
+.src a{color:var(--cotto)}
+.tag{display:inline-block;font-size:16px;font-weight:600;color:#fff;background:var(--terra);border-radius:99px;padding:1px 12px;white-space:normal;max-width:100%;line-height:1.35;border-radius:14px}
+.tag.gold{background:var(--gold);color:#2B1D16}
+.tag.line{background:transparent;color:var(--cotto);border:1px solid var(--cotto)}
+.tag.sage{background:var(--sage)}
+/* scene */
+.scene{padding:64px 0 36px;border-bottom:1px solid var(--line)}
+.scene:last-of-type{border-bottom:0}
+.reveal{opacity:0;transform:translateY(22px);transition:opacity .8s ease,transform .8s ease}
+.reveal.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none;transition:none}*{animation:none!important;transition:none!important}}
+/* hero */
+.hero{padding:44px 0 36px;background:linear-gradient(180deg,#F3ECDD 0,#FAF6EE 100%);border-bottom:1px solid var(--line);overflow:hidden}
+.hero h1{font-size:clamp(40px,10.5vw,82px);max-width:880px;margin:0 0 16px}
+.hero h1 em{color:var(--terra);font-style:italic}
+.stairs{display:flex;align-items:flex-end;gap:8px;height:150px;margin:18px 0 6px;max-width:420px}
+.stairs i{flex:1;background:linear-gradient(180deg,var(--gold),#B8921C);border-radius:8px 8px 0 0;height:0;animation:rise 1.1s cubic-bezier(.2,.8,.2,1) forwards}
+.stairs i:nth-child(1){--h:30%;animation-delay:.1s}.stairs i:nth-child(2){--h:52%;animation-delay:.3s}.stairs i:nth-child(3){--h:76%;animation-delay:.5s}.stairs i:nth-child(4){--h:100%;animation-delay:.7s;background:linear-gradient(180deg,var(--terra),var(--cotto))}
+@keyframes rise{to{height:var(--h)}}
+.mets{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin:22px 0 8px}
+@media(max-width:560px){.mets{grid-template-columns:1fr}}
+.met{background:#fff;border:1px solid var(--line);border-radius:16px;padding:14px 16px}
+.met b{display:block;font-family:"Cormorant Garamond",Georgia,serif;font-feature-settings:"lnum" 1;font-size:44px;line-height:1;color:var(--terra);font-weight:600}
+.met span{display:block;font-size:16px;margin-top:6px}
+.btn{display:inline-flex;align-items:center;gap:8px;min-height:48px;padding:10px 22px;border-radius:99px;border:0;background:var(--terra);color:#fff;font-weight:600;font-size:16px;cursor:pointer;text-decoration:none}
+.btn.gh{background:transparent;color:var(--cotto);border:1px solid var(--cotto)}
+/* controlli */
+.seg{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0}
+.seg button{font-size:16px;border:1px solid var(--line);background:#fff;padding:8px 16px;min-height:44px;border-radius:99px;cursor:pointer}
+.seg button.on{background:var(--terra);border-color:var(--terra);color:#fff}
+.seg button:hover{border-color:var(--terra)}
+.switch{display:inline-flex;background:#fff;border:1px solid var(--line);border-radius:99px;padding:4px;margin:8px 0}
+.switch button{border:0;background:transparent;padding:8px 18px;min-height:44px;border-radius:99px;font-size:16px;font-weight:600;cursor:pointer;color:var(--mute)}
+.switch button.on{background:var(--ink);color:#fff}
+.card{background:#fff;border:1px solid var(--line);border-radius:18px;padding:20px}
+/* scala */
+.rungs{display:grid;gap:6px;margin:14px 0}
+.rung{display:block;width:100%;text-align:left;border:1px solid transparent;background:#fff;border-radius:12px;padding:8px 12px 10px;cursor:pointer;border-color:var(--line)}
+.rung:hover{border-color:var(--terra)}
+.rung.nos{background:#FFF8DF;border-color:var(--gold)}
+.rung .top{display:flex;justify-content:space-between;gap:10px;align-items:baseline;font-size:16px}
+.rung .nm{font-weight:600}
+.rung .vl{font-weight:600;white-space:nowrap;color:var(--cotto)}
+.rung .tr{height:14px;background:var(--paper2);border-radius:99px;margin-top:6px;overflow:hidden}
+.rung .fl{height:100%;width:0;border-radius:99px;background:#A8A08F;transition:width .9s cubic-bezier(.2,.7,.2,1)}
+.rung.nos .fl{background:linear-gradient(90deg,var(--gold),var(--terra))}
+.rdet{display:none;font-size:16px;margin-top:8px;color:var(--mute)}
+.rung.open .rdet{display:block}
+.gapnote{border-left:4px dashed var(--terra);padding:8px 14px;margin:10px 0;background:rgba(181,84,60,.06);border-radius:0 12px 12px 0;font-size:16px}
+/* profili */
+.prof{display:grid;gap:8px;margin:14px 0}
+.pr{font-size:16px}
+.pr .l{display:flex;justify-content:space-between;gap:10px}
+.pr .t{height:16px;background:var(--paper2);border-radius:99px;overflow:hidden;margin-top:4px}
+.pr .f{height:100%;min-width:4px;border-radius:99px;background:#A8A08F;width:0;transition:width .9s cubic-bezier(.2,.7,.2,1)}
+.pr.nos .f{background:linear-gradient(90deg,var(--gold),var(--terra))}
+.pr.nos{font-weight:600}
+/* pacchetti */
+.tiers{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:16px;margin:16px 0}
+.tier{position:relative;background:#fff;border:1px solid var(--line);border-radius:20px;padding:22px 20px;display:flex;flex-direction:column;gap:6px}
+.tier.rec{border:2px solid var(--gold);box-shadow:0 12px 34px rgba(201,162,39,.2)}
+.tier h3{font-size:36px}
+.tier .who{font-size:16px;color:var(--mute);min-height:48px}
+.tier .pz{font-family:"Cormorant Garamond",Georgia,serif;font-feature-settings:"lnum" 1;font-weight:600;font-size:60px;line-height:1;color:var(--terra);white-space:nowrap}
+.tier .pz small{font-size:22px;color:var(--mute);font-weight:500}
+.tier ul{margin:8px 0;padding-left:20px;font-size:16px}
+.tier ul li{margin:4px 0}
+.tier .was{font-size:16px;color:var(--mute)}
+.tier .was s{color:var(--cotto)}
+.free{display:flex;flex-wrap:wrap;gap:8px 16px;align-items:center;border:1px dashed var(--sage);background:#fff;border-radius:16px;padding:12px 16px;margin:10px 0 0;font-size:16px}
+/* margini */
+.stk{display:flex;height:44px;border-radius:12px;overflow:hidden;margin:8px 0;background:var(--paper2)}
+.stk div{height:100%;transition:width .8s cubic-bezier(.2,.7,.2,1);min-width:0}
+.leg{display:flex;flex-wrap:wrap;gap:6px 16px;font-size:16px;margin:6px 0}
+.leg i{display:inline-block;width:12px;height:12px;border-radius:50%;margin-right:6px}
+.kv{display:grid;grid-template-columns:1fr auto;gap:4px 12px;font-size:16px;margin:10px 0}
+.kv b{text-align:right}
+/* simulatore */
+.sim{background:#fff;border:1px solid var(--line);border-radius:22px;padding:18px}
+input[type=range]{width:100%;height:44px;accent-color:var(--terra)}
+.dual{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:12px 0}
+.dual .col{background:var(--paper2);border-radius:16px;padding:12px 14px}
+.dual .col.p{background:#FFF8DF;border:1px solid var(--gold)}
+.dual .col b{display:block;font-family:"Cormorant Garamond",Georgia,serif;font-feature-settings:"lnum" 1;font-size:38px;line-height:1.05;color:var(--terra);white-space:nowrap}
+.dual .col span{font-size:16px}
+.gauge{height:22px;background:var(--paper2);border-radius:99px;overflow:hidden;margin:6px 0}
+.gauge div{height:100%;background:linear-gradient(90deg,var(--sage),var(--gold));transition:width .5s}
+.delta{font-size:19px;font-weight:600;color:var(--cotto)}
+.sfield{margin:12px 0}
+.sfield label{font-weight:600;font-size:16px;display:flex;justify-content:space-between;gap:10px}
+/* partenza */
+.cards2{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:14px;margin:14px 0}
+.mini{background:#fff;border:1px solid var(--line);border-radius:18px;padding:18px}
+.mini h3{font-size:28px;margin-bottom:4px}
+.mini .pz{font-family:"Cormorant Garamond",Georgia,serif;font-feature-settings:"lnum" 1;font-size:44px;color:var(--terra);font-weight:600;line-height:1}
+.mini .pz s{font-size:24px;color:var(--mute);font-weight:500;margin-right:8px}
+.mini p{margin:6px 0;font-size:16px}
+.mini.fond{border:2px solid var(--terra)}
+/* pannelli */
+details.panel{background:#fff;border:1px solid var(--line);border-radius:14px;overflow:hidden;margin-top:12px}
+details.panel>summary{cursor:pointer;list-style:none;padding:14px 18px;display:flex;gap:10px;align-items:center;font-family:"Cormorant Garamond",Georgia,serif;font-size:26px;font-weight:600;line-height:1.2;min-height:56px}
+details.panel>summary::-webkit-details-marker{display:none}
+details.panel>summary:hover{background:var(--paper2)}
+.chev{color:var(--terra);font-size:28px;transition:transform .25s}
+details[open]>summary .chev{transform:rotate(90deg)}
+.pb{padding:6px 18px 18px;border-top:1px solid var(--line);font-size:16px}
+.pb p{margin:8px 0}
+.tw{overflow-x:auto;margin:10px 0;border:1px solid var(--line);border-radius:12px;background:#fff}
+table{border-collapse:collapse;width:100%;font-size:16px;line-height:1.4;min-width:560px}
+th,td{padding:9px 11px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+th{background:var(--paper2);color:var(--cotto);font-weight:600}
+td.n,th.n{text-align:right;white-space:nowrap}
+tr:last-child td{border-bottom:0}
+.ok{color:#3F6B4A;font-weight:600}
+.psy{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:14px;margin:14px 0}
+.psy .card h3{font-size:28px;margin:4px 0 6px}
+.psy .n{font-family:"Cormorant Garamond",Georgia,serif;font-feature-settings:"lnum" 1;font-size:56px;line-height:1;color:var(--terra);font-weight:600}
+.flist{padding-left:20px;margin:6px 0;font-size:16px}
+.flist li{margin:6px 0;word-break:break-word}
+.flist small{display:block;color:var(--mute);font-size:16px}
+footer{padding:34px 0 60px;text-align:center;font-size:16px;color:var(--cotto)}
+@media print{.bar0,.progress{display:none}.reveal{opacity:1;transform:none}details.panel .pb{display:block}}
+</style><style>.bar0 .lsw{display:inline-flex;flex:none;align-items:stretch;border:1px solid rgba(250,246,238,.6);border-radius:999px;overflow:hidden;margin-right:8px;vertical-align:middle}.bar0 .lsw a,.bar0 .lsw span{display:inline-flex;align-items:center;justify-content:center;min-height:40px;min-width:44px;padding:0 10px;border-radius:0;font-weight:600;font-size:16px;color:#FAF6EE;text-decoration:none;background:none}.bar0 .lsw>*+*{border-left:1px solid rgba(250,246,238,.6)}.bar0 .lsw a:hover{background:rgba(255,255,255,.12);text-decoration:none}.bar0 .lsw [aria-current="true"]{background:#FAF6EE;color:#2B1D16}</style></head><body>
+<div class="progress" id="prog"></div>
+<nav class="bar0"><div class="in">
+<b>Nostos</b><span class="lsw" role="group" aria-label="Language"><a href="doc-prezzi.html" hreflang="it" lang="it" title="Versione italiana">IT</a><span aria-current="true" lang="en">EN</span></span>
+<a href="#scala">Ladder</a><a href="#chi-paga">Who pays</a><a href="#pacchetti">Packages</a><a href="#margini">Margins</a><a href="#simulatore">Simulator</a><a href="#partenza">Start</a><a href="#fonti">Sources</a>
+<details id="docmenu"><summary>Documents ▾</summary><div class="docs" id="docs"></div></details>
+</div></nav>
+
+<header class="hero" id="top"><div class="wrap">
+<p class="eyebrow">Nostos · Products · v1 · 11 Dec 2026 · all prices: proposal to be discussed</p>
+<h1>A declared price, in a market that <em>does not say it.</em></h1>
+<div class="big" id="hb">0</div>
+<p class="cap"><b>5 operators out of 40</b> publish a price valid for Italy. Nostos declares it: four tiers, a clear ladder. <span class="src">Source: <a href="https://drive.google.com/file/d/13LXAijTfpUzJkLKK89TIAVpwkNwiq2BX/view" target="_blank" rel="noopener">benchmark v3, Exhibit 5B</a></span></p>
+<div class="stairs" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+<div class="mets">
+ <div class="met"><b id="m1">–</b><span>more MRR than catalogue v3, with 190 members, prudent assumption</span></div>
+ <div class="met"><b id="m2">–</b><span>Dimora members are enough to cover the €600/month AI stack</span></div>
+ <div class="met"><b id="m3">–</b><span>margin per month per entry-level member, €10 today</span></div>
+</div>
+<p><a class="btn" href="#scala">Scroll the price ladder ↓</a></p>
+<p class="muted">Designed for phones. Details and sources are in the «Dig deeper» panels and in the «Sources and studies» appendix.</p>
+</div></header>
+
+<main class="wrap">
+
+<section class="scene reveal" id="scala">
+<p class="eyebrow">1 · The price ladder</p>
+<h2 class="h2">Dimora, at €1,700 per year, fills the gap between a community at about €550 and a generic concierge from €2,400 up.</h2>
+<p class="lede">Tap a bar to see the source. Logarithmic scale: each step is worth about double.</p>
+<div class="seg" id="tabs"><button data-t="abb" class="on">Subscriptions (€ per year)</button><button data-t="uno">One-off packages (€)</button></div>
+<div id="swrap"><div class="switch" id="sw1" role="group" aria-label="Fatturazione"><button data-m="m">Monthly</button><button data-m="a" class="on">Annual</button></div></div>
+<div class="rungs" id="rungs"></div>
+<div class="gapnote" id="gapnote"></div>
+<details class="panel"><summary><span class="chev">›</span>Dig deeper: how to read the ladder</summary><div class="pb" id="p-scala"></div></details>
+</section>
+
+<section class="scene reveal" id="chi-paga">
+<p class="eyebrow">2 · Who pays, and how much</p>
+<h2 class="h2">For each profile our price is a fraction of what they already spend.</h2>
+<div class="seg" id="profs"></div>
+<div class="card">
+ <div class="big s" id="pbig">–</div>
+ <p class="cap" id="pcap"></p>
+ <div class="prof" id="pbars"></div>
+ <p><span class="tag gold" id="ptier"></span></p>
+</div>
+<p class="muted">These are proxies, not measures of willingness to pay: there is no survey of Nostos clients yet (not verified). The pilot will measure it.</p>
+<details class="panel"><summary><span class="chev">›</span>Dig deeper: the proxies and their limits</summary><div class="pb" id="p-prof"></div></details>
+</section>
+
+<section class="scene reveal" id="pacchetti">
+<p class="eyebrow">3 · The packages</p>
+<h2 class="h2">Four tiers for four lives: Residente, Dimora, Famiglia, Tenuta.</h2>
+<p class="lede">Dimora is the recommended tier. Tenuta is the anchor at the top: a real product, by interview.</p>
+<div class="switch" id="sw2" role="group" aria-label="Fatturazione"><button data-m="m">Monthly</button><button data-m="a" class="on">Annual, 2 months free</button></div>
+<div class="tiers" id="tiers"></div>
+<div class="free"><span class="tag sage">Ospite · free</span><span>Entry door: AI assistant with limited use, calculators, guides, newsletter. It replaces Digital at €19. The usage limit is still to be defined (not verified).</span></div>
+<details class="panel"><summary><span class="chev">›</span>Dig deeper: what changes compared with catalogue v3</summary><div class="pb" id="p-cambia"></div></details>
+<details class="panel"><summary><span class="chev">›</span>Dig deeper: add-ons, renewal and withdrawal</summary><div class="pb" id="p-addon"></div></details>
+</section>
+
+<section class="scene reveal" id="margini">
+<p class="eyebrow">4 · Margins by tier</p>
+<h2 class="h2">Every tier makes money: the entry tier goes from €10 to €35 of margin per month.</h2>
+<div class="seg" id="mset"><button data-s="p" class="on">Proposal</button><button data-s="c">Catalogo v3</button></div>
+<div class="seg" id="mtier"></div>
+<div class="card">
+ <div class="big s" id="mbig">–</div>
+ <p class="cap" id="mcap"></p>
+ <div class="stk" id="mstk"></div>
+ <div class="leg"><span><i style="background:#8F4029"></i>AI cost</span><span><i style="background:#A8A08F"></i>Human hours</span><span><i style="background:var(--gold)"></i>Margin</span></div>
+ <div class="kv" id="mkv"></div>
+</div>
+<p class="muted">Assumptions as in ROI estimate v1: 50% of members pay annually, €6.93 of AI and channels per member per month, €25.9 per hour for human work. These are assumptions, not measurements.</p>
+<details class="panel"><summary><span class="chev">›</span>Dig deeper: table of margins and one-off packages</summary><div class="pb" id="p-marg"></div></details>
+</section>
+
+<section class="scene reveal" id="simulatore">
+<p class="eyebrow">5 · The simulator</p>
+<h2 class="h2" id="shead">–</h2>
+<div class="sim">
+ <div class="seg" id="scen"></div>
+ <div class="sfield"><label><span>People who would join catalogue v3</span><span id="nout">190</span></label><input type="range" id="nsl" min="1" max="600" value="190" aria-label="Number of members"></div>
+ <div class="dual">
+  <div class="col"><span>Catalogue v3, MRR per month</span><b id="mc">–</b><span id="mcn"></span></div>
+  <div class="col p"><span>Proposal, MRR per month</span><b id="mp">–</b><span id="mpn"></span></div>
+ </div>
+ <p class="delta" id="delta"></p>
+ <div class="dual">
+  <div class="col"><span>Break-even v3 (members)</span><b id="bc">–</b></div>
+  <div class="col p"><span>Break-even proposal (members)</span><b id="bp">–</b></div>
+ </div>
+ <div class="gauge" aria-hidden="true"><div id="gg" style="width:0"></div></div>
+ <p id="gtxt" class="muted"></p>
+ <div class="seg" id="fx"><button data-f="600" class="on">AI stack only: €600/month</button><button data-f="1994">Full fixed costs: €1,994/month</button></div>
+ <div class="sfield"><label><span>Share paying annually</span><span id="aout">50%</span></label><input type="range" id="asl" min="0" max="100" value="50" aria-label="Annual share"></div>
+ <p class="muted" style="margin:6px 0">Volume prudence: how many give up at the higher price</p>
+ <div class="seg" id="loss"><button data-l="nessuna">No loss</button><button data-l="moderata">Moderate</button><button data-l="forte" class="on">Forte</button></div>
+ <p class="muted" id="lossn"></p>
+ <p id="thr" class="muted"></p>
+</div>
+<details class="panel"><summary><span class="chev">›</span>Dig deeper: how it is calculated</summary><div class="pb" id="p-sim"></div></details>
+</section>
+
+<section class="scene reveal" id="partenza">
+<p class="eyebrow">6 · How it starts</p>
+<h2 class="h2">You come in with a package and stay with the subscription: the First Year is worth €3,900.</h2>
+<div class="cards2" id="oneoff"></div>
+<div class="card"><h3 class="serif" style="font-size:30px">Founding Members offer</h3>
+<div class="big s" id="fbig">–</div>
+<p class="cap" id="fcap"></p></div>
+<details class="panel"><summary><span class="chev">›</span>Dig deeper: terms of the founders' offer</summary><div class="pb" id="p-fond"></div></details>
+</section>
+
+<section class="scene reveal" id="psicologia">
+<p class="eyebrow">7 · Price psychology</p>
+<h2 class="h2">Four levers, used without tricks.</h2>
+<div class="psy" id="psy"></div>
+<details class="panel"><summary><span class="chev">›</span>Dig deeper: what the studies say and their limits</summary><div class="pb" id="p-psy"></div></details>
+</section>
+
+<section class="scene reveal" id="regole">
+<p class="eyebrow">8 · Rules and unknowns</p>
+<h2 class="h2">Compliance respected, unknowns declared.</h2>
+<details class="panel" open><summary><span class="chev">›</span>Compliance decisions respected</summary><div class="pb" id="p-comp"></div></details>
+<details class="panel"><summary><span class="chev">›</span>Not verified</summary><div class="pb" id="p-nv"></div></details>
+</section>
+
+<section class="scene" id="fonti">
+<p class="eyebrow">Appendix</p>
+<h2 class="h2">Sources and studies</h2>
+<p class="lede">Every external number links to its source. Readings of 11 Dec 2026, unless stated otherwise.</p>
+<div id="fonti-l"></div>
+</section>
+</main>
+<footer><div class="wrap">NOSTOS_PRODOTTI_Analisi-prezzi-e-pacchetti_v1 · working draft · all Nostos prices are «proposal to be discussed» · not legal or financial advice</div></footer>
+
+<noscript>This interactive document requires JavaScript.</noscript>
+<script>(function(){
+"use strict";
+var $=function(s){return document.querySelector(s)};
+var fmt=function(n,d){d=d||0;var s=Math.abs(n).toFixed(d);var p=s.split(".");p[0]=p[0].replace(/\B(?=(\d{3})+(?!\d))/g,",");return (n<0?"−":"")+p.join(".")};
+var eur=function(n,d){return (n<0?"−":"")+"€"+fmt(Math.abs(n),d)};
+var G="https://drive.google.com/file/d/",D="https://docs.google.com/document/d/",SH="https://docs.google.com/spreadsheets/d/";
+/* ---------- FONTI ---------- */
+var S={
+ bench:["Nostos Benchmark v3 (PDF), Exhibit 5B and Appendix B",G+"13LXAijTfpUzJkLKK89TIAVpwkNwiq2BX/view","11/12/2026","internal"],
+ cat:["Product catalogue v3 (Sheet): tiers, packages, scenarios, sources F01–F28",SH+"12F-MZH0K7ToM_LNMf-Wa3DvuAxIMvTvvsI0bxUCI3X0/edit","11/12/2026","internal"],
+ roi:["ROI estimate and forecast v1 (Doc): margins, break-even, scenarios, assumptions",D+"1WcZMgP9iKyy6DAQnas32hbleAE3dDN75x7xJBgViFTI/edit","11/12/2026","internal"],
+ exit:["Exit scenario v1 (Doc)",D+"1Fye6sjiJZ-J5IgwbmakU7q7un1_UGw_YR1UUOqlZWU8/edit","11/12/2026","internal"],
+ reg:["Single register, DECISIONI tab D-028…D-035",SH+"1v9eexRhs2dxcKrTPUO8-bhdttaCJaOkrIoXwPVh_zBg/edit","11/12/2026","internal"],
+ prev:["Start-up quote (Sheet): variable costs per client, source S15 LLM prices",SH+"1J3xaQh2Y-kSfys0AtLay_E6dohMNZaHsuWgLcZ_IID4/edit","11/12/2026","internal"],
+ smi_yt:["Smart Move Italy, official YouTube post: «A New Life in Italy» membership $597, $497 on promotion, 12 months of support","https://www.youtube.com/shorts/T-FR4ucOAMQ","18/09/2026","verified (official channel)"],
+ smi_mem:["Smart Move Italy, membership page (7-day guarantee, one subscription valid for the couple; the price does not appear in the text read)","https://smartmoveitaly.com/anewlifeinitaly","11/12/2026","verified (site)"],
+ smi_erv:["Smart Move Italy, elective visa: Starter from €2,500; Premium and Concierge without a price on the page; minimum income about €32,000 net","https://smartmoveitaly.com/ervassistance","11/12/2026","verified (site)"],
+ smi_con:["Smart Move Italy, consultations: €59, €95 (30'), €495 (60' with the founder), tax adviser €95","https://smartmoveitaly.com/workwithsam","11/12/2026","verified (site)"],
+ smi_abt:["Smart Move Italy, about us: consultations from €59, Residency & Arrival from €800, tax code from €150","https://smartmoveitaly.com/about","11/12/2026","verified (site)"],
+ inter:["InterNations, subscription: $17.99 per month, $79.99–129.99 per year (US App Store, 16 Oct 2026, via Airbridge)","https://www.airbridge.io/en/app-revenue/internations","19/10/2026","secondary source"],
+ inter2:["InterNations on the App Store: Premium plans $59.99 (3 months) and $129.99 (12 months)","https://apps.apple.com/ar/app/internations/id1059342646?l=en-GB","11/12/2026","verified (app listing)"],
+ quint:["Stirling Access: Quintessentially Devoted about £2,000–3,000, Classic £6,000–10,000, Elite £15,000–25,000+ per year (third-party estimates, August 2026)","https://stirlingaccess.com/compare/quintessentially/membership","08/2026","third-party estimate"],
+ quint2:["Quintessentially, official FAQ: «the price is tailored», no published price list","https://quintessentially.com/faqs","11/12/2026","verified (site)"],
+ bc:["Billionaire Concierge: cost guide, with $25,000 per year (the operator's own price list, 23 Sep 2026)","https://billionaireconcierge.com/how-much-does-a-luxury-concierge-service-cost/","23/09/2026","interested source, not independently verified"],
+ kc:["Everything Luxury: Knightsbridge Circle from $55,000 per year plus a $25,000 joining fee (30 Oct 2026)","https://everythingluxury.com/concierge/luxury-lifestyle-concierge-services/","30/10/2026","secondary source"],
+ sem:["Italy Semplice: €1,950 base, €2,950 family, Elite €4,500 (formerly €5,500), €500 per child","https://www.italysemplice.com/italy-family-eu-relocation-pathways","11/12/2026","verified (site)"],
+ wwi:["Why Wait Italy: assessment $80, elective residency $3,200, investors from $12,500","https://www.whywaititaly.com/pricing","11/12/2026","verified (site)"],
+ aller:["Aller en Italie, corporate flat fees per employee, excluding VAT: Arrival €4,220, Settle €5,320, Assignment €6,120; with family €7,230 / €8,330 / €9,290; impatriate regime: 50% exemption (60% with a minor child)","https://www.allerenitalie.com/entreprises","11/12/2026","verified (site)"],
+ dib:["Direction Italy Bureau, Florence: residency €180 + VAT, Questura accompaniment €250 + VAT; permits on quotation","https://www.dibureau.com/pricing","11/12/2026","verified (site)"],
+ lex:["Lexidy, Italy elective visa: minimum passive income €31,000 per year; fixed-price packages only for Spain","https://www.lexidy.com/services/italy/immigration/elective-visa/","11/12/2026","verified (site)"],
+ lex2:["Lexidy, Spain packages: Silver €1,050, Gold €1,450, Platinum €2,550 (via catalogue v3, F08)","https://www.lexidy.com/services/spain/immigration/digital-nomad/","11/12/2026","valid for Spain"],
+ isf:["International School of Florence: 2027-28 fees, standard and corporate; entry fee €2,100–7,800","https://www.isfitaly.org/apply/tuition-fees","11/12/2026","verified (site)"],
+ ssn:["Money.it: voluntary SSN registration, minimum €2,000, maximum €2,788.87","https://en.money.it/italy-health-service-ssn-foreigners-2000-minimum-enroll","02/12/2026","secondary source"],
+ rf:["RetireFinder: private insurance €100–400 per month depending on age and cover","https://retirefinder.com/countries/italy/healthcare/","22/11/2026","secondary source"],
+ ft:["2026 Budget Law: flat tax for new residents at €300,000 (summary by a professional firm)","https://www.mariograndinetti.it/2026/02/27/manovra-2026-flat-tax-neo-residenti-300mila/","27/02/2026","secondary source"],
+ prop:["Properties searched by foreigners in Tuscany: average €491,461, 8.19% above €1 million (Gate-away, via Versiliatoday)","https://www.versiliatoday.it/2026/11/17/stranieri-a-caccia-di-case-in-toscana-boom-di-richieste-in-lunigiana-e-garfagnana-versilia-regina-dei-prezzi/","17/11/2026","secondary source"],
+ fx:["Exchange rates used: €1 = $1.0807 and £0.8339 (open.er-api.com, updated 11 Dec 2026 00:02 UTC)","https://open.er-api.com/v6/latest/EUR","11/12/2026","verified"],
+ psy:["Science-Based Software: anchoring (Northcraft and Neale 1987), compromise effect (Simonson and Tversky 1992), fragile decoy (Frederick, Lee and Baskin 2014), 60 SaaS pricing pages","https://sciencebasedsoftware.com/topics/pricing/","11/12/2026","synthesis of academic studies"],
+ psy2:["Primo Interactive: anchoring, decoy, centre-stage effect (Huber, Payne and Puto 1982; Rodway et al. 2012)","https://www.primointeractive.com/blog/price-anchoring-decoy-effect-pricing-pages","13/08/2026","synthesis of academic studies"],
+ ann:["Suff Digital: average annual discount 27%, median 25%, across 16 SaaS pages with a declared discount (September 2026)","https://www.suffdigital.com/resources/data-studies/saas-annual-billing-discount","24/09/2026","campione piccolo"],
+ ann2:["Subscription Playbook: annual discounts 15–25%, «two months free» = 16.7%; break-even of a 15% discount with 3% churn, 23% with 5% churn","https://www.subscriptionplaybook.com/pricing/annual-vs-monthly/","27/10/2026","industry source"],
+ ann3:["ChurnTools: annual customers churn 3–7 times less than monthly ones (industry estimate)","https://churntools.com/blog/annual-vs-monthly-billing-churn-data","22/03/2026","industry source, not primary"]
+};
+function L(k,t){var s=S[k];return '<a href="'+s[1]+'" target="_blank" rel="noopener">'+(t||s[0].split(":")[0])+'</a>'}
+/* ---------- MODELLO (come stima ROI v1) ---------- */
+var VAR=6.93,HR=25.9;
+var CAT=[["Digital",19,0],["Essential",49,.5],["Plus",149,.5+4/12],["Famiglia",290,.5+8/12],["Private",750,.5+20/12+2]];
+var PROP=[["Residente",60,.5],["Dimora",170,.5+4/12],["Famiglia",330,.5+8/12],["Tenuta",800,.5+20/12+2]];
+var MIX={pess:[.78,.15,.05,.015,.005],prud:[.698,.186,.07,.037,.009],ott:[.62,.22,.09,.05,.02]};
+var LOSS={nessuna:[0,0],moderata:[.30,.05],forte:[.50,.10]};
+var eff=function(sh){return sh*10/12+(1-sh)};
+function unit(p,h,sh){var r=p*eff(sh);return{rev:r,ai:VAR,hu:h*HR,mar:r-VAR-h*HR}}
+function run(n,mix,sh,loss,fixed){
+ var f=eff(sh),lo=typeof loss==="string"?LOSS[loss]:loss,cc=mix.map(function(m){return n*m});
+ var mc=0,mac=0;CAT.forEach(function(t,i){mc+=cc[i]*t[1]*f;mac+=cc[i]*unit(t[1],t[2],sh).mar});
+ var pc=[cc[0]*(1-lo[0])+cc[1]*(1-lo[1]),cc[2]*(1-lo[1]),cc[3]*(1-lo[1]),cc[4]*(1-lo[1])];
+ var mp=0,map_=0;PROP.forEach(function(t,i){mp+=pc[i]*t[1]*f;map_+=pc[i]*unit(t[1],t[2],sh).mar});
+ var nc=cc.reduce(function(a,b){return a+b},0),np=pc.reduce(function(a,b){return a+b},0);
+ return{mc:mc,mp:mp,mac:mac,map:map_,nc:nc,np:np,bc:fixed/(mac/nc),bp:fixed/(map_/np),pc:pc,cc:cc};
+}
+/* ---------- DATI SCALA ---------- */
+var R_ABB=[
+ {n:"Knightsbridge Circle",w:"from $55,000 + $25,000 joining fee",v:50892,l:"from €50,900",s:["kc"],nt:"By invitation. Third-party costs invoiced separately. Secondary source."},
+ {n:"Billionaire Concierge",w:"$25,000 per year",v:23134,l:"23.100 €",s:["bc"],nt:"Price published by the operator on its own blog: interested source, not independently verified."},
+ {n:"Quintessentially Elite",w:"15.000–25.000+ £",v:17987,l:"from €18,000",s:["quint","quint2"],nt:"Third-party site estimate: Quintessentially does not publish its price list (official FAQ). Not verified."},
+ {n:"Quintessentially Classic",w:"6.000–10.000 £",v:7195,l:"from €7,200",s:["quint","quint2"],nt:"Third-party estimate, not verified. Includes events, travel, shopping; property and relocation only from Elite, according to the same source."},
+ {n:"Quintessentially Devoted",w:"2.000–3.000 £",v:2398,l:"from €2,400",s:["quint","quint2"],nt:"Third-party estimate: shared manager, reply within hours or the next day; restaurants and basic travel. Not verified."},
+ {n:"Smart Move Italy · membership",w:"$597 ($497 on promotion)",v:552,l:"€552 (€460 promo)",s:["smi_yt","smi_mem"],nt:"Community, 6-week course, Q&A sessions and 12 months of support. No care manager. List price $597 with a $100 discount for a few days."},
+ {n:"InterNations",w:"$79.99–129.99 per year",v:120,l:"74–120 €",s:["inter","inter2"],nt:"Community and events only, no services. $17.99 per month; the annual plan is worth 37–60% of twelve monthly payments."}
+];
+var NOS_ABB=[["Tenuta",8000,800,"Nostos Tenuta"],["Famiglia",3300,330,"Nostos Famiglia"],["Dimora",1700,170,"Nostos Dimora"],["Residente",600,60,"Nostos Residente"]];
+var R_UNO=[
+ {n:"Why Wait Italy · investor visa",w:"from $12,500",v:11566,l:"from €11,600",s:["wwi"],nt:"Visa package, not day-to-day relocation."},
+ {n:"Aller en Italie · Assignment with family",w:"€9,290 + VAT, per employee",v:9290,l:"9.290 €",s:["aller"],nt:"B2B corporate flat fee; plus €1,120 if a residence permit is needed."},
+ {n:"Smart Move Italy · Concierge ERV",w:"up to €8,000 (benchmark)",v:8000,l:"up to €8,000",s:["bench","smi_erv"],nt:"Benchmark v3 reports €4,000–8,000 for Premium and Concierge; today the page no longer shows those prices: to be re-checked (not verified)."},
+ {n:"Aller en Italie · Arrival with family",w:"€7,230 + VAT",v:7230,l:"7.230 €",s:["aller"],nt:"Spouse and one child; per employee."},
+ {n:"Italy Semplice · Elite",w:"€4,500 (formerly €5,500)",v:4500,l:"4.500 €",s:["sem"],nt:"Struck-through price on the site: the same anchoring technique we use for the Founders."},
+ {n:"Aller en Italie · Arrival",w:"€4,220 + VAT",v:4220,l:"4.220 €",s:["aller"],nt:"EU employee with a local contract."},
+ {n:"Why Wait Italy · elective residence",w:"3.200 $",v:2961,l:"2.960 €",s:["wwi"],nt:"Includes sessions with an accountant and a lawyer."},
+ {n:"Italy Semplice · family",w:"2.950 €",v:2950,l:"2.950 €",s:["sem"],nt:"Plus €500 per child."},
+ {n:"Lexidy · Platinum (Spain)",w:"2.550 €",v:2550,l:"2.550 €",s:["lex2"],nt:"Price valid for Spain, not for Italy: useful only as a structure (Silver, Gold, Platinum)."},
+ {n:"Smart Move Italy · ERV Starter",w:"from €2,500",v:2500,l:"from €2,500",s:["smi_erv"],nt:"Elective visa preparation only."},
+ {n:"Italy Semplice · base",w:"1.950 €",v:1950,l:"1.950 €",s:["sem"],nt:"Couples who have already found a home."},
+ {n:"Smart Move Italy · Residency & Arrival",w:"from €800",v:800,l:"from €800",s:["smi_abt"],nt:"Plus tax code from €150 and rental search from €500 (catalogue v3, F03)."},
+ {n:"Smart Move Italy · session with the founder",w:"€495 per hour",v:495,l:"495 €",s:["smi_con"],nt:"60-minute strategy consultation."},
+ {n:"Direction Italy Bureau · Questura",w:"€250 + VAT",v:250,l:"250 €",s:["dib"],nt:"Questura accompaniment. Residency €180 + VAT."},
+ {n:"Smart Move Italy · consulenza 30'",w:"95 €",v:95,l:"95 €",s:["smi_con"],nt:"The tax session is also €95."},
+ {n:"Smart Move Italy · Quick Clarity",w:"59 €",v:59,l:"59 €",s:["smi_con"],nt:"20 minutes, credited against services of €500 or more within 30 days."}
+];
+var NOS_UNO=[["Family First Year",6600,"Family Arrival + 12 months of Famiglia + renewals"],["Family Arrival",3400,"3 months of Famiglia included"],["First Year",3900,"Arrival + 12 months of Dimora + renewals"],["Single Arrival",1900,"3 months of Residente included"],["Founders · Arrival",990,"15–20 places, 60 days"],["Explore",390,"Strategy video call and dossier"],["Primo passo",59,"30', credited against the package"]];
+/* ---------- PROFILI ---------- */
+var PROF=[
+ {k:"Famiglia",tier:"Nostos Famiglia · €3,300 per year",big:"12–17%",cap:"of a single annual international school fee in Florence (€19,600–27,300 per child, 2027-28).",bars:[["ISF fee, IB Diploma",27300,"isf"],["ISF fee, primary school",19600,"isf"],["Aller en Italie, Assignment family (one-off)",9290,"aller"],["Aller en Italie, Arrival family (one-off)",7230,"aller"],["Italy Semplice family (one-off)",2950,"sem"],["Nostos Famiglia, annual",3300,null,1]],note:"Companies pay higher fees: €22,500 vs €19,600 for primary at ISF, +15% (same source)."},
+ {k:"Retiree",tier:"Nostos Dimora · €1,700 per year",big:"5%",cap:"of the minimum passive income for the elective visa (about €32,000 net per year for a single person).",bars:[["Minimum passive income, single",32000,"smi_erv"],["Private insurance, €100–400 per month (maximum)",4800,"rf"],["Voluntary SSN, cap €2,788.87 (minimum €2,000)",2789,"ssn"],["Why Wait Italy, elective residency (one-off)",2961,"wwi"],["Smart Move Italy, ERV Starter from (one-off)",2500,"smi_erv"],["Nostos Dimora, annual",1700,null,1]],note:"A retiree already spends €2,000–2,789 per year on the SSN alone: Dimora costs less than that mandatory item. Lexidy indicates €31,000 as the minimum threshold."},
+ {k:"Professional",tier:"Nostos Dimora · €1,700 per year",big:"28–40%",cap:"of the flat fee a company pays for a single employee (€4,220–6,120, excluding VAT).",bars:[["Aller en Italie, Assignment (one-off)",6120,"aller"],["Aller en Italie, Arrival (one-off)",4220,"aller"],["4 sessions of 60' with the founder, Smart Move Italy",1980,"smi_con"],["Nostos Dimora, annual",1700,null,1],["4 consultations of 30', Smart Move Italy",380,"smi_con"],["Direction Italy Bureau, Questura (+ VAT)",250,"dib"]],note:"By the hour, consultations cost less than Dimora: Dimora wins on continuity, the deadline planner and a dedicated care manager. The impatriate regime (50% exemption, 60% with a minor child) is a valuable topic for this profile."},
+ {k:"Investor",tier:"Nostos Tenuta · €8,000 per year",big:"2,7%",cap:"of the €300,000 annual flat tax for new residents: the cost of a tailored service is a rounding error.",bars:[["New-resident flat tax, every year",300000,"ft"],["Knightsbridge Circle, from (every year)",50892,"kc"],["Quintessentially Elite, from (third-party estimate)",17987,"quint"],["Why Wait Italy, investor visa, from (one-off)",11566,"wwi"],["Quintessentially Classic, from (third-party estimate)",7195,"quint"],["Nostos Tenuta, annual",8000,null,1]],note:"A property searched by foreigners in Tuscany costs €491,461 on average, and 8.19% exceed €1 million: Tenuta is worth 1.6% of that average price. None of the 40 benchmark operators positions itself for this audience."}
+];
+/* ---------- STATO ---------- */
+var st={tab:"abb",bill:"a",prof:0,msrc:"p",mt:1,scen:"prud",loss:"forte",fixed:600,sh:50,n:190};
+function el(h){var d=document.createElement("div");d.innerHTML=h;return d.firstChild}
+/* ---------- SCALA ---------- */
+var MIN=Math.log10(50),MAX=Math.log10(60000);
+function pct(v){return Math.max(2,(Math.log10(v)-MIN)/(MAX-MIN)*100)}
+function renderRungs(){
+ var rows=[];
+ if(st.tab==="abb"){
+  R_ABB.forEach(function(r){rows.push(r)});
+  NOS_ABB.forEach(function(t){var v=st.bill==="a"?t[1]:t[2]*12;rows.push({n:t[3],w:st.bill==="a"?"annual: "+fmt(t[1])+" € ("+fmt(t[1]/12,0)+" € per month)":"monthly: "+fmt(t[2])+" € per month, "+fmt(t[2]*12)+" € per year",v:v,l:fmt(v)+" €",nos:1,nt:"Proposal to be discussed. "+(t[0]==="Tenuta"?"By interview.":t[0]==="Dimora"?"Recommended tier.":"")})});
+ }else{
+  R_UNO.forEach(function(r){rows.push(r)});
+  NOS_UNO.forEach(function(t){rows.push({n:"Nostos · "+t[0],w:t[2],v:t[1],l:fmt(t[1])+" €",nos:1,nt:"Proposal to be discussed."})});
+ }
+ rows.sort(function(a,b){return b.v-a.v});
+ var h="";
+ rows.forEach(function(r,i){
+  var srcs=(r.s||[]).map(function(k){return '<a href="'+S[k][1]+'" target="_blank" rel="noopener">'+S[k][0].split(":")[0]+'</a> ('+S[k][2]+', '+S[k][3]+')'}).join(" · ");
+  h+='<button class="rung'+(r.nos?" nos":"")+'" data-i="'+i+'"><div class="top"><span class="nm">'+(r.nos?"★ ":"")+r.n+'</span><span class="vl">'+r.l+'</span></div><div class="top muted"><span>'+r.w+'</span></div><div class="tr"><div class="fl" data-w="'+pct(r.v).toFixed(1)+'"></div></div><div class="rdet">'+r.nt+(srcs?'<br>Source: '+srcs:'<br>Source: <a href="'+S.cat[1]+'" target="_blank" rel="noopener">catalogue v3</a> and this proposal.')+'</div></button>';
+ });
+ $("#rungs").innerHTML=h;
+ requestAnimationFrame(function(){requestAnimationFrame(function(){document.querySelectorAll(".rung .fl").forEach(function(f){f.style.width=f.getAttribute("data-w")+"%"})})});
+ document.querySelectorAll(".rung").forEach(function(b){b.onclick=function(){b.classList.toggle("open")}});
+ $("#swrap").style.display=st.tab==="abb"?"block":"none";
+ $("#gapnote").innerHTML=st.tab==="abb"?"<b>The gap.</b> Between the community at €552 (no person) and the generic concierge from €2,400 up (third-party estimate) there is no published subscription with a care manager and specialists. Of the 5 operators with a price valid for Italy, only one sells a subscription. "+L("bench","Benchmark v3"):"<b>Reading.</b> Competitors' one-off packages range from €59 to over €9,000, almost all with no support after arrival. The Nostos First Year costs less than the sum of its parts and includes 12 months of subscription.";
+}
+/* ---------- PROFILI ---------- */
+function renderProf(){
+ var p=PROF[st.prof];
+ $("#profs").innerHTML=PROF.map(function(x,i){return '<button data-i="'+i+'" class="'+(i===st.prof?"on":"")+'">'+x.k+'</button>'}).join("");
+ $("#profs").querySelectorAll("button").forEach(function(b){b.onclick=function(){st.prof=+b.dataset.i;renderProf()}});
+ $("#pbig").textContent=p.big;$("#pcap").textContent=p.cap;$("#ptier").textContent=p.tier+" · proposal to be discussed";
+ var mx=Math.max.apply(null,p.bars.map(function(b){return b[1]}));
+ $("#pbars").innerHTML=p.bars.map(function(b){var link=b[2]?' <a href="'+S[b[2]][1]+'" target="_blank" rel="noopener" aria-label="source">source ↗</a>':"";return '<div class="pr'+(b[3]?" nos":"")+'"><div class="l"><span>'+b[0]+link+'</span><b>'+fmt(b[1])+' €</b></div><div class="t"><div class="f" data-w="'+Math.max(1.2,b[1]/mx*100).toFixed(1)+'"></div></div></div>'}).join("")+'<p class="muted">'+p.note+'</p>';
+ requestAnimationFrame(function(){requestAnimationFrame(function(){document.querySelectorAll(".pr .f").forEach(function(f){f.style.width=f.dataset.w+"%"})})});
+}
+/* ---------- TIERS ---------- */
+var TIERS=[
+ {k:"Residente",m:60,old:"Digital €19 + Essential €49",who:"Those who have just arrived or are arriving: singles, couples, retirees in their first year.",inc:["24/7 AI assistant in 8 languages and knowledge base with sources and dates","Shared human care manager, reply within 24 working hours","Full deadline planner with reminders and encrypted document archive","1 video call of 30' per quarter, 2 counter-office proxies per year","10% discount on Nostos coordination"]},
+ {k:"Dimora",m:170,rec:1,old:"Plus 149 €",who:"Professionals, managers, affluent retirees who want a dedicated person.",inc:["All of Residente, with a dedicated care manager (reply within 4 working hours)","4 hours per year of coordination with specialists","1 coordinated prevention check-up per year (tests extra)","183-day tracker, unlimited proxies, Club Nostos events","15% discount on Nostos coordination"]},
+ {k:"Famiglia",m:330,old:"Family €290",who:"Families with children: up to 2 adults and 3 children.",inc:["All of Dimora for the whole family, 8 hours of coordination per year","English-speaking school and paediatrician desk, family calendar","24/7 emergency line with an interpreter companion","Children's integration and programme for the partner","15% discount on Nostos coordination"]},
+ {k:"Tenuta",m:800,old:"Private €750",who:"Affluent families and villa owners. By interview.",tag:"By interview",inc:["All of Famiglia with a personal manager and few clients","20 hours per year of coordination with specialists","24/7 direct line, reply within 1 hour","Daily-life concierge, coordination of home and staff","Culture, collections and private events; annual review with Luciano","20% discount on Nostos coordination"]}
+];
+function renderTiers(){
+ $("#tiers").innerHTML=TIERS.map(function(t){
+  var a=st.bill==="a",pz=a?t.m*10:t.m;
+  return '<article class="tier'+(t.rec?" rec":"")+'"><div>'+(t.rec?'<span class="tag gold">Recommended</span> ':'')+(t.tag?'<span class="tag line">'+t.tag+'</span> ':'')+'<span class="tag line">proposal to be discussed</span></div><h3>'+t.k+'</h3><div class="who">'+t.who+'</div><div class="pz">'+fmt(pz)+' €<small> '+(a?"per year":"per month")+'</small></div><div class="was">'+(a?fmt(t.m*10/12,0).replace(/^/,"equal to ")+" € per month · "+fmt(t.m*2)+" € saved":"o "+fmt(t.m*10)+" € per year with 2 months free")+'<br>Catalogo v3: <s>'+t.old+'</s></div><details><summary style="cursor:pointer;min-height:44px;display:flex;align-items:center;font-weight:600;color:var(--cotto)">What it includes</summary><ul>'+t.inc.map(function(i){return "<li>"+i+"</li>"}).join("")+'</ul></details></article>'}).join("");
+}
+/* ---------- MARGINI ---------- */
+function renderMarg(){
+ var arr=st.msrc==="p"?PROP:CAT;if(st.mt>=arr.length)st.mt=arr.length-1;
+ $("#mset").querySelectorAll("button").forEach(function(b){b.classList.toggle("on",b.dataset.s===st.msrc)});
+ $("#mtier").innerHTML=arr.map(function(t,i){return '<button data-i="'+i+'" class="'+(i===st.mt?"on":"")+'">'+t[0]+'</button>'}).join("");
+ $("#mtier").querySelectorAll("button").forEach(function(b){b.onclick=function(){st.mt=+b.dataset.i;renderMarg()}});
+ var t=arr[st.mt],u=unit(t[1],t[2],.5);
+ $("#mbig").textContent=eur(u.mar);
+ $("#mcap").textContent="of margin per month for each member "+t[0]+" ("+Math.round(u.mar/u.rev*100)+"% of revenue). Price "+fmt(t[1])+" € per month, average revenue "+fmt(u.rev,2)+" € with 50% annual plans.";
+ $("#mstk").innerHTML='<div style="width:'+(u.ai/u.rev*100)+'%;background:#8F4029"></div><div style="width:'+(u.hu/u.rev*100)+'%;background:#A8A08F"></div><div style="width:'+(u.mar/u.rev*100)+'%;background:var(--gold)"></div>';
+ $("#mkv").innerHTML='<span>Average revenue per month</span><b>'+fmt(u.rev,2)+' €</b><span>AI and channel cost</span><b>− '+fmt(u.ai,2)+' €</b><span>Human hours ('+fmt(t[2],2)+' h × 25,9 €)</span><b>− '+fmt(u.hu,2)+' €</b><span>Margin</span><b>'+fmt(u.mar,2)+' €</b><span>Members to cover €600 per month</span><b>'+Math.ceil(600/u.mar)+'</b>';
+}
+/* ---------- SIMULATORE ---------- */
+var SCEN=[["Pilot 15","prud",15],["Pessimist 48","pess",48],["Prudent 190","prud",190],["Optimist 322","ott",322]];
+function renderSim(){
+ var r=run(st.n,MIX[st.scen],st.sh/100,st.loss,st.fixed);
+ $("#nout").textContent=st.n;$("#aout").textContent=st.sh+"%";
+ $("#mc").textContent=eur(r.mc);$("#mp").textContent=eur(r.mp);
+ $("#mcn").textContent=" · "+Math.round(r.nc)+" members";$("#mpn").textContent=" · "+Math.round(r.np)+" members";
+ var d=(r.mp/r.mc-1)*100,dm=(r.map/r.mac-1)*100;
+ $("#delta").textContent=(d>=0?"+":"−")+fmt(Math.abs(d),0)+"% of MRR, "+(dm>=0?"+":"−")+fmt(Math.abs(dm),0)+"% of margin, with "+fmt(Math.abs(r.np-r.nc)/r.nc*100,0)+"% "+(r.np<r.nc?"fewer members":"more members");
+ $("#bc").textContent=Math.ceil(r.bc);$("#bp").textContent=Math.ceil(r.bp);
+ var g=Math.min(100,r.np/Math.ceil(r.bp)*100);$("#gg").style.width=g+"%";
+ $("#gtxt").textContent=r.np>=r.bp?"With "+Math.round(r.np)+" members the proposal exceeds the break-even of "+fmt(st.fixed)+" € per month of "+(r.np/r.bp).toFixed(1)+" times.":"With "+Math.round(r.np)+" members the proposal covers "+Math.round(r.np/r.bp*100)+"% of the fixed costs of "+fmt(st.fixed)+" € per month.";
+ $("#shead").textContent="With "+st.n+" people: "+eur(r.mp)+" of MRR vs "+eur(r.mc)+", and break-even comes with "+Math.ceil(r.bp)+" members instead of "+Math.ceil(r.bc)+".";
+ var lo=LOSS[st.loss];$("#lossn").textContent=st.loss==="none"?"Optimistic assumption: nobody gives up at the higher price.":"Assumption: "+Math.round(lo[0]*100)+"% of those who would have paid €19 do not pay €60, and "+Math.round(lo[1]*100)+"% of the other tiers give up at the higher price. No data confirms this (not verified).";
+ var rl=run(st.n,MIX[st.scen],st.sh/100,[0,lo[1]],st.fixed),rh=run(st.n,MIX[st.scen],st.sh/100,[1,lo[1]],st.fixed);
+ var thr=(rl.mp-rl.mc)/(rl.mp-rh.mp);
+ $("#thr").innerHTML="Break-even threshold vs the catalogue: the proposal earns more as long as fewer than <b>"+Math.round(Math.min(1,Math.max(0,thr))*100)+"%</b> of those who would pay €19 give up at €60, keeping the loss on the other tiers you chose.";
+}
+/* ---------- ONE-OFF ---------- */
+function oneoff(){
+ var h="";
+ var cards=[
+  ["Primo passo","59 €","30 minutes with an expert, credited against the package within 30 days. On par with Smart Move Italy (€59, credited above €500)."],
+  ["Explore","390 €","60' strategy video call, personal dossier, comparison of 3 areas, 1 month of Residente. Margin about €282."],
+  ["Single Arrival","1.900 €","Tax code, permit and Questura, registry, health card, bank account, utilities, SIM; 3 months of Residente. Margin about €1,387."],
+  ["Family Arrival","3.400 €","Like Arrival, plus school, paediatrician and children's integration; 3 months of Famiglia."]
+ ];
+ cards.forEach(function(c){h+='<div class="mini"><span class="tag line">proposal to be discussed</span><h3>'+c[0]+'</h3><div class="pz">'+c[1]+'</div><p>'+c[2]+'</p></div>'});
+ h+='<div class="mini" style="border:2px solid var(--gold)"><span class="tag gold">New</span> <span class="tag line">proposal to be discussed</span><h3>First Year</h3><div class="pz"><s>€4,290</s>€3,900</div><p>Single Arrival + 12 months of Dimora + renewals and deadlines. In catalogue v3 it cost €4,900, <b>more</b> than the sum of its parts (€4,080–4,378): we correct it.</p></div>';
+ h+='<div class="mini" style="border:2px solid var(--gold)"><span class="tag gold">New</span> <span class="tag line">proposal to be discussed</span><h3>Family First Year</h3><div class="pz"><s>€7,390</s>€6,600</div><p>Family Arrival + 12 months of Famiglia + renewals. Less than Aller en Italie\'s Arrival with family flat fee alone (€7,230 + VAT, with no subscription).</p></div>';
+ $("#oneoff").innerHTML=h;
+}
+/* ---------- PANNELLI ---------- */
+function fixedPanels(){
+ $("#p-scala").innerHTML='<p>Each bar is a published or estimated price, converted to euros at the exchange rates of 11 Dec 2026 ('+L("fx","open.er-api.com")+'). Third-party estimates are marked as such. Quintessentially does not publish its price list: the figures come from a third-party site and are an order of magnitude. A page dated 2016 indicated «from 4,000 euros per year» for the base tier ('+L("cat","catalogo v3, F13")+'): it may not be current.</p><p>Subscriptions are compared in euros per year, one-off packages in euros. The Monthly/Annual switch only changes the Nostos bars: paying month by month Dimora costs €2,040 per year, with the annual plan €1,700.</p><p>Structural anchors: Smart Move Italy has a full ladder from free to packages worth thousands of euros; Lexidy has three fixed-price packages (Silver, Gold, Platinum). They are the basis of our catalogue: Nostos adds the subscription with a dedicated person.</p>';
+ var pr="";PROF.forEach(function(p){pr+='<p><b>'+p.k+'.</b> '+p.note+'</p>'});
+ $("#p-prof").innerHTML=pr+'<p>Exchange rates used: '+L("fx","open.er-api.com")+'. «One-off» and «every year» are not homogeneous: they give the order of magnitude, not something to add up. ISF fees are those for 2027-28 read on 11 Dec 2026.</p><p><b>Main limitation:</b> none of these figures measures how much a Nostos client would pay. Saying a price is «5% of» something does not prove the client will pay it. The pilot with 15–20 expats is there to measure it.</p>';
+ $("#p-cambia").innerHTML='<div class="tw"><table><thead><tr><th>Catalogue v3</th><th class="n">€/month</th><th>Proposal</th><th class="n">€/month</th><th>Why</th></tr></thead><tbody>'+
+ '<tr><td>Digital + Essential</td><td class="n">19 + 49</td><td>Residente (+ free Ospite)</td><td class="n">60</td><td>AI is the engine, not the product: what we sell is the person. An AI concierge is already free elsewhere (Stirling Access). Digital at €10 of margin does not pay for the €600 stack.</td></tr>'+
+ '<tr><td>Plus</td><td class="n">149</td><td>Dimora</td><td class="n">170</td><td>+14%: the residence tracker alone is worth €348 per year as an add-on, 4 hours are worth €480 at €120/hour, still well below Quintessentially Devoted.</td></tr>'+
+ '<tr><td>Famiglia</td><td class="n">290</td><td>Famiglia</td><td class="n">330</td><td>+14%: equal to 12–17% of an ISF fee; Family First Year costs less than an Arrival with family flat fee.</td></tr>'+
+ '<tr><td>Private</td><td class="n">750</td><td>Tenuta</td><td class="n">800</td><td>+7%: a prestigious round number (brand assumption, untested), by interview, below the Quintessentially Classic estimate.</td></tr>'+
+ '<tr><td>First year €4,900</td><td class="n">one-off</td><td>First Year €3,900</td><td class="n">one-off</td><td>The v3 package cost more than its parts: a price-list error.</td></tr></tbody></table></div><p><b>Prudent variant:</b> keep Digital at €19 as a fifth tier. No loss of entries, but €10 of margin per member, more support friction and a product competitors give away.</p><p>Round prices (60, 170, 330, 800): a brand choice for «old money» positioning, to be tested. Annual = 10 monthly payments, i.e. 2 months free, as in catalogue v3.</p>';
+ $("#p-addon").innerHTML='<div class="tw"><table><thead><tr><th>Add-ons (unchanged from v3)</th><th class="n">Price</th><th>Note</th></tr></thead><tbody><tr><td>Hour of coordination with the specialist</td><td class="n">€120 · 5 hours €550</td><td>Nostos invoices coordination only; the client pays the specialist\'s fee directly (D-029, D-035)</td></tr><tr><td>Additional family member</td><td class="n">€9 / €15 / €39 per month</td><td>For Ospite-Digital, Residente, Dimora: to be realigned to Residente €15 and Dimora €39</td></tr><tr><td>Same-day urgency</td><td class="n">€90</td><td>On request</td></tr><tr><td>24/7 emergency line</td><td class="n">€29 per month</td><td>Included in Famiglia and Tenuta</td></tr><tr><td>Residence and day tracker</td><td class="n">€29 per month</td><td>Included in Dimora</td></tr><tr><td>Family cybersecurity</td><td class="n">€19 per month</td><td>Technical partner</td></tr></tbody></table></div><p>No add-on has a verified market anchor: all «not verified» as in catalogue v3.</p><p><b>Renewal and withdrawal (D-032):</b> the monthly plan has no lock-in, cancellable with one click at any time. The annual plan has a 30-day notice, specific approval of the clause and an online withdrawal button. No tacit renewal during the pilot.</p>';
+ /* tabella margini */
+ var t='<div class="tw"><table><thead><tr><th>Tier</th><th class="n">€/month</th><th class="n">Revenue</th><th class="n">AI</th><th class="n">Hours</th><th class="n">Margin</th><th class="n">Break-even €600</th></tr></thead><tbody>';
+ CAT.forEach(function(x){var u=unit(x[1],x[2],.5);t+='<tr><td>v3 · '+x[0]+'</td><td class="n">'+x[1]+'</td><td class="n">'+fmt(u.rev,2)+'</td><td class="n">'+fmt(u.ai,2)+'</td><td class="n">'+fmt(u.hu,2)+'</td><td class="n">'+fmt(u.mar,2)+'</td><td class="n">'+Math.ceil(600/u.mar)+(Math.ceil(600/u.mar)===1?' member':' members')+'</td></tr>'});
+ PROP.forEach(function(x){var u=unit(x[1],x[2],.5);t+='<tr><td><b>Proposal · '+x[0]+'</b></td><td class="n">'+x[1]+'</td><td class="n">'+fmt(u.rev,2)+'</td><td class="n">'+fmt(u.ai,2)+'</td><td class="n">'+fmt(u.hu,2)+'</td><td class="n"><b>'+fmt(u.mar,2)+'</b></td><td class="n">'+Math.ceil(600/u.mar)+(Math.ceil(600/u.mar)===1?' member':' members')+'</td></tr>'});
+ t+='</tbody></table></div><p>With 6 Plus or 3 Family, catalogue v3 broke even on the €600; the proposal does it with 5 Dimora or 3 Famiglia ('+L("roi","ROI estimate v1")+').</p>';
+ var o=[["Explore",390,1,1],["Single Arrival",1900,3,1],["Family Arrival",3400,3,1],["Founders · Arrival",990,3,1]];
+ t+='<div class="tw"><table><thead><tr><th>One-off package</th><th class="n">Price</th><th class="n">Hours (1 per €100)</th><th class="n">AI (months included)</th><th class="n">Margin</th></tr></thead><tbody>';
+ o.forEach(function(x){var h=x[1]/100,c=h*HR,a=x[2]*VAR;if(x[0]==="Explore"){a=VAR}t+='<tr><td>'+x[0]+'</td><td class="n">'+fmt(x[1])+' €</td><td class="n">'+fmt(h,1)+' h = '+fmt(c,0)+' €</td><td class="n">'+fmt(a,2)+' €</td><td class="n">'+fmt(x[1]-c-a,0)+' €</td></tr>'});
+ // primo anno
+ var pa=3900-(19+6.9)*HR-12*VAR-12*(.5+4/12)*HR,pf=6600-(34+6.9)*HR-12*VAR-12*(.5+8/12)*HR;
+ t+='<tr><td>First Year</td><td class="n">€3,900</td><td class="n">25.9 h + 10 h membership</td><td class="n">€83.16</td><td class="n">'+fmt(pa,0)+' €</td></tr><tr><td>Family First Year</td><td class="n">€6,600</td><td class="n">40.9 h + 14 h membership</td><td class="n">€83.16</td><td class="n">'+fmt(pf,0)+' €</td></tr></tbody></table></div><p>Assumptions as in ROI estimate v1: 1 human hour per €100 of one-off revenue at €25.9; the AI for the included membership months at €6.93 (v1 did not count it, which is why the margins here are €20 lower). Coordination hour at €120: cost €25.9, margin about €94 (assumption: with a more senior expert the cost rises).</p>';
+ $("#p-marg").innerHTML=t;
+ $("#p-sim").innerHTML='<p><b>Catalogue v3:</b> people split across the 5 tiers with the mix of the ROI-estimate scenarios ('+L("roi","ROI v1")+'): pessimist 78/15/5/1.5/0.5%; prudent 69.8/18.6/7/3.7/0.9%; optimist 62/22/9/5/2%.</p><p><b>Proposal:</b> Digital and Essential become Residente; Plus, Family and Private become Dimora, Famiglia and Tenuta. The higher price makes a share give up, which you choose with «prudence». The default is «Strong»: half of those who would have paid €19 give up at €60, and 10% of the other tiers give up the increase.</p><p><b>MRR</b> = members × price × (annual share × 10/12 + monthly share). <b>Margin</b> = revenue − €6.93 − human hours × €25.9; hours are 0.5 per month for non-Digital members, plus coordination hours divided by 12, plus 2 hours for Tenuta. <b>Break-even</b> = fixed costs ÷ average margin per member: €600 is the AI stack indicated by Alin (composition not verified); €1,994 adds the operating stack (€394) and privacy and legal (€1,000, partly a placeholder) from ROI estimate v1.</p><p>The pilot with 15 places at €990 collects €14,850: 24.75 months of the €600 stack.</p>';
+ $("#p-fond").innerHTML='<p>Places genuinely limited: 15–20, for 60 days, as in the approved pilot. The €990 price (−48% on €1,900) is in exchange for structured feedback, a case study and a verified review, declared next to every review (catalogue v3, F25 R20).</p><p><b>Founding Dimora (proposal):</b> at the end of the pilot, only with specific consent, €1,360 per year (−20% on €1,700) locked for 24 months. No tacit renewal during the pilot. Margin of a founding Dimora: about €85 per month, still positive.</p><p>Margin of the founding Arrival: about €713. Across 15 places: €14,850 of revenue and about €10,700 of margin. Similar practices on the market: Smart Move Italy discounts $100 for a few days; Italy Semplice strikes through €5,500 and offers €4,500 ('+L("smi_yt","source")+', '+L("sem","source")+').</p>';
+ $("#fbig").textContent="990 €";
+ $("#fcap").innerHTML='Single Arrival, <s>€1,900</s>, for the first 15–20 members. 15 members = <b>€14,850</b> = almost 25 months of the €600 AI stack. Then Dimora at a price locked for 24 months, only with their consent. Proposal to be discussed.';
+ $("#psy").innerHTML=[
+  ["Anchoring",'8.000 €',"Tenuta at the top of the ladder makes Dimora look measured. It works on experts too: real-estate agents' appraisals shifted by $7,379 by a fake list price."],
+  ["Compromise",'57%',"Adding a premium model shifts choices to the middle: from 50% to 57% in the camera study. That is why Dimora is in the centre and carries «Recommended»."],
+  ["Annual in the foreground",'−17%',"Two months free, the typical value (15–25%). The annual button is already selected, as on the best SaaS pages. The monthly plan remains, with one-click cancellation."],
+  ["Founding members",'15–20',"Real scarcity, price locked for 24 months, an honest struck-through list price: €1,900 remains the price after the pilot."]
+ ].map(function(x){return '<div class="card"><div class="n">'+x[1]+'</div><h3>'+x[0]+'</h3><p style="font-size:16px;margin:0">'+x[2]+'</p></div>'}).join("");
+ $("#p-psy").innerHTML='<p><b>Anchoring.</b> Northcraft and Neale (1987) and the Many Labs replication (36 samples, 6,344 people) show that an initial number shifts even experts\' judgements ('+L("psy","Science-Based Software")+').</p><p><b>Decoy vs compromise.</b> The famous The Economist example ($59 / $125 / $125) was a survey of 100 MBA students. With real products the decoy effect did not emerge in 27 attempts (Frederick, Lee and Baskin 2014). The compromise effect, on the other hand, holds (Simonson and Tversky 1992; 142 observations in a meta-analysis). That is why <b>we do not build a fake decoy</b>: Tenuta is a real service, and it does its job as an anchor. A transparent decoy also erodes trust ('+L("psy2","Primo Interactive")+').</p><p><b>Annual.</b> Average discounts 27%, median 25% across 16 pages ('+L("ann","Suff Digital")+'); 15–25%, «two months free» is 16.7% ('+L("ann2","Subscription Playbook")+'). The discount pays for itself in the first year only if monthly churn exceeds about 3% (15% threshold); with the 2.5% of our prudent case the threshold is 12.7%, so 16.7% costs about 4 points in the first year. It is justified by the lower churn of annual plans, 3–7 times according to a non-primary industry source ('+L("ann3","ChurnTools")+'). No data of our own: to be measured in the pilot.</p><p><b>Founders.</b> A practice observed on the market, with no academic study cited.</p>';
+ $("#p-comp").innerHTML='<ul class="flist"><li><b class="ok">✓</b> Nostos never collects money on the client\'s behalf (D-029): add-ons and packages price coordination only; specialists and fees are paid by the client. '+L("reg","Register")+'</li><li><b class="ok">✓</b> NCC and private aviation only with authorised operators that invoice directly (D-028): no Nostos price for those services.</li><li><b class="ok">✓</b> No staff recruitment commission (D-030): no item in the price list.</li><li><b class="ok">✓</b> Explore+ and weekend: the price covers accompaniment and organisation only, accommodation and transport are paid by the client (D-031).</li><li><b class="ok">✓</b> Monthly with one-click cancellation; annual with 30-day notice and specific approval (D-032). No tacit renewal during the pilot.</li><li><b class="ok">✓</b> Home: «orientation» only, no specific agency or property (D-033); brokerage risk still to be checked with the lawyer.</li><li><b class="ok">✓</b> Sponsors from clinics, banks and insurers suspended, out of the numbers (D-034).</li><li><b class="ok">✓</b> Legal services: the opinion is given and invoiced by the professional; Nostos invoices the coordination (D-035).</li><li><b class="ok">✓</b> Every Nostos price is «proposal to be discussed». The proposal awaits the lawyer\'s opinion, like catalogue v3.</li></ul>';
+ $("#p-nv").innerHTML='<ol class="flist"><li><b>Willingness to pay of Nostos clients:</b> no survey; proxies only. The «moderate» and «strong» volume losses are also assumptions.</li><li><b>Costs:</b> €600/month stack (composition not verified), €6.93 per member, 0.5 hours per month per member, €25.9 per hour: ROI estimate v1 assumptions. AI cost of a free Ospite user: not calculated.</li><li><b>Quintessentially:</b> the price list is not public; the figures are estimates from a third-party site. The 2016 page («from 4,000 euros») may not be current.</li><li><b>Smart Move Italy:</b> the Premium and Concierge elective-visa prices (€4,000–8,000 in the benchmark) no longer appear; the previous /fullervservice page returns 404. The membership price is read from the official post of 18 Sep 2026, not from the page text.</li><li><b>Direction Italy Bureau:</b> the benchmark\'s €1,800 and €2,200 + VAT were not found again on 11 Dec 2026: the page lists €180 and €250 + VAT and the rest on quotation.</li><li><b>Lexidy:</b> Italy prices not published; the Silver, Gold and Platinum packages apply to Spain.</li><li><b>Interested sources:</b> Billionaire Concierge publishes its own price list; Knightsbridge Circle and InterNations (via Airbridge) are secondary sources.</li><li><b>Add-ons:</b> no verified market anchor.</li><li><b>50% annual share</b> and tier mix: ROI estimate v1 assumptions.</li><li><b>Prestigious round prices:</b> untested brand assumption. The decoy effect is fragile (see above).</li><li><b>None of the 40 operators positions itself as UHNW:</b> that this audience will buy a Tenuta at €8,000 is not proven.</li><li><b>Legal aspects of prices and consumer subscriptions:</b> not assessed, awaiting the lawyer.</li><li><b>Usage limit of the free Ospite:</b> to be defined.</li></ol>';
+ /* fonti */
+ var grp=[["Competitor prices (readings of 11 Dec 2026)",["smi_yt","smi_mem","smi_erv","smi_con","smi_abt","inter","inter2","quint","quint2","bc","kc","sem","wwi","aller","dib","lex","lex2"]],["Proxies for willingness to pay",["isf","ssn","rf","ft","prop","smi_erv","lex"]],["Price psychology and subscriptions",["psy","psy2","ann","ann2","ann3"]],["Exchange rates",["fx"]],["Nostos documents",["bench","cat","roi","exit","reg","prev"]]];
+ $("#fonti-l").innerHTML=grp.map(function(g){return '<details class="panel"'+(g[0].indexOf("Prices")===0?" open":"")+'><summary><span class="chev">›</span>'+g[0]+'</summary><div class="pb"><ul class="flist">'+g[1].map(function(k){var s=S[k];return '<li><a href="'+s[1]+'" target="_blank" rel="noopener">'+s[0]+'</a><small>'+s[2]+' · '+s[3]+'</small></li>'}).join("")+'</ul></div></details>'}).join("");
+}
+/* ---------- MENU DOCUMENTI ---------- */
+var DOCS=[["This document",[["Price and package analysis (Doc)","https://docs.google.com/document/d/1ybmYSVaVkGeq3zzzITEsMEJL7YkpdnJkQZk2_ox4WUA/edit"]]],["Interactive",[["Competitor benchmark v3",G+"1TeBQ1NtKbeUrInWI3ImuD8je23PsCIR4/view"],["Catalogo v3",G+"1RAvfOZhlJP5KnHKiad4Gazc1igrOSMmI/view"],["ROI estimate and forecast",G+"1Y1iA0uqXJenTklSWXO78anXUz5WTqsRq/view"],["Exit scenario v1",G+"1Zx10iaCtiV0OnQY1F3ZiSDBqbizzGf2K/view"]]],["Sheets and documents",[["Catalogue v3 (sheet)",S.cat[1]],["ROI (Doc)",S.roi[1]],["Exit scenario (Doc)",S.exit[1]],["Single register",S.reg[1]],["Brand book v1",D+"1lcNMFCm61XaA2WGazB4CiT_7E_7vzA9zL6TVmDLbHB4/edit"],["100 FAQ cards",SH+"1_tjH32ExF9ZmL2Uzr-pZDTDI3rgupPK_aQMeAxQhfXI/edit"],["Catalogue legal risks",D+"12n8y8scf-ZpXNK7VRK0kejbhE-3xlWhrYR3eYOIN2sU/edit"],["Index and company database",D+"1a3AhZJpVv1LCFj-bWClKPVqCe7cBjWUxcD7k6A5G2fk/edit"]]]];
+function menu(){$("#docs").innerHTML=DOCS.map(function(g){return "<h4>"+g[0]+"</h4>"+g[1].map(function(d){return '<a href="'+d[1]+'" target="_blank" rel="noopener">'+d[0]+' ↗</a>'}).join("")}).join("")}
+/* ---------- COUNT UP ---------- */
+function countTo(elm,to,fmtf,dur){var t0=performance.now();var red=window.matchMedia&&matchMedia("(prefers-reduced-motion: reduce)").matches;if(red){elm.textContent=fmtf(to);return}
+ function step(t){var k=Math.min(1,(t-t0)/(dur||1100));k=1-Math.pow(1-k,3);elm.textContent=fmtf(to*k);if(k<1)requestAnimationFrame(step)}requestAnimationFrame(step)}
+function hero(){
+ var r=run(190,MIX.prud,.5,"forte",600);var d=(r.mp/r.mc-1)*100;
+ countTo($("#hb"),5,function(x){return Math.round(x)+" of 40"});
+ countTo($("#m1"),d,function(x){return "+"+Math.round(x)+"%"});
+ countTo($("#m2"),Math.ceil(600/unit(170,.5+4/12,.5).mar),function(x){return Math.round(x)+""});
+ countTo($("#m3"),unit(60,.5,.5).mar,function(x){return Math.round(x)+" €"});
+}
+/* ---------- INIT ---------- */
+function bind(){
+ $("#tabs").querySelectorAll("button").forEach(function(b){b.onclick=function(){st.tab=b.dataset.t;$("#tabs").querySelectorAll("button").forEach(function(x){x.classList.toggle("on",x===b)});renderRungs()}});
+ function bill(id){$(id).querySelectorAll("button").forEach(function(b){b.onclick=function(){st.bill=b.dataset.m;["#sw1","#sw2"].forEach(function(i){$(i).querySelectorAll("button").forEach(function(x){x.classList.toggle("on",x.dataset.m===st.bill)})});renderRungs();renderTiers()}})}
+ bill("#sw1");bill("#sw2");
+ $("#mset").querySelectorAll("button").forEach(function(b){b.onclick=function(){st.msrc=b.dataset.s;renderMarg()}});
+ $("#scen").innerHTML=SCEN.map(function(s,i){return '<button data-i="'+i+'" class="'+(i===2?"on":"")+'">'+s[0]+'</button>'}).join("");
+ $("#scen").querySelectorAll("button").forEach(function(b){b.onclick=function(){var s=SCEN[+b.dataset.i];st.scen=s[1];st.n=s[2];$("#nsl").value=s[2];$("#scen").querySelectorAll("button").forEach(function(x){x.classList.toggle("on",x===b)});renderSim()}});
+ $("#nsl").oninput=function(){st.n=+this.value;renderSim()};
+ $("#asl").oninput=function(){st.sh=+this.value;renderSim()};
+ $("#fx").querySelectorAll("button").forEach(function(b){b.onclick=function(){st.fixed=+b.dataset.f;$("#fx").querySelectorAll("button").forEach(function(x){x.classList.toggle("on",x===b)});renderSim()}});
+ $("#loss").querySelectorAll("button").forEach(function(b){b.onclick=function(){st.loss=b.dataset.l;$("#loss").querySelectorAll("button").forEach(function(x){x.classList.toggle("on",x===b)});renderSim()}});
+ var io="IntersectionObserver" in window?new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add("in");io.unobserve(e.target)}})},{threshold:.08}):null;
+ document.querySelectorAll(".reveal").forEach(function(s){io?io.observe(s):s.classList.add("in")});
+ var links=document.querySelectorAll(".bar0 .in>a");
+ addEventListener("scroll",function(){var h=document.documentElement;$("#prog").style.width=(h.scrollTop/(h.scrollHeight-h.clientHeight)*100)+"%"},{passive:true});
+}
+document.addEventListener("DOMContentLoaded",function(){menu();fixedPanels();renderRungs();renderProf();renderTiers();renderMarg();renderSim();oneoff();bind();hero()});
+})();
+</script>
+<script>(function(){var R=[[/(\d[\d,.]*)\s?k €/g,"€$1k"],[/(\d[\d,.]*)\s?mila €/g,"€$1k"],[/(\d[\d.,]*)\s?–\s?(\d[\d.,]*) €/g,"€$1–$2"],[/(\d[\d.,]*) €(?![a-z])/g,"€$1"]];function fx(t){var v=t.nodeValue,o=v;for(var i=0;i<R.length;i++)v=v.replace(R[i][0],R[i][1]);if(v!==o)t.nodeValue=v}function walk(n){if(n.nodeType===3){fx(n);return}if(n.nodeType!==1||/^(SCRIPT|STYLE)$/.test(n.nodeName))return;var w=document.createTreeWalker(n,4,null),t;while(t=w.nextNode()){if(!/^(SCRIPT|STYLE)$/.test(t.parentNode.nodeName))fx(t)}}function go(){walk(document.body);new MutationObserver(function(ms){ms.forEach(function(m){if(m.type==="characterData")fx(m.target);else m.addedNodes.forEach(walk)})}).observe(document.body,{childList:true,subtree:true,characterData:true})}if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",go);else go()})();</script></body></html>
