@@ -248,3 +248,4 @@ footer .links{display:flex;flex-wrap:wrap;gap:4px 22px}
 .ok .oka{display:flex;flex-wrap:wrap;gap:10px}
 .ok .oka .btn.alt{background:transparent;color:var(--cipresso);border:1px solid var(--cipresso)}
 @media (prefers-reduced-motion:reduce){.ok .okc svg{animation:none;stroke-dashoffset:0}}
+@media (max-width:760px){.nums .grid{grid-template-columns:repeat(2,minmax(0,1fr))}.num,.num b,.num span{min-width:0;overflow-wrap:anywhere}}
