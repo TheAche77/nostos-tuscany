@@ -45,6 +45,9 @@ h2{font-size:34px;margin:34px 0 12px;display:flex;align-items:baseline;gap:12px}
 .acts{display:flex;flex-wrap:wrap;gap:8px;margin-top:auto;padding-top:6px}
 details.raw{margin-top:14px}details.raw summary{cursor:pointer;min-height:48px;display:flex;align-items:center;font-weight:600;color:var(--co)}
 .empty{color:var(--mute)}
+.lang{display:inline-flex;align-items:stretch;border:1px solid var(--ci);border-radius:999px;overflow:hidden;font-size:16px;font-weight:600}
+.lang a,.lang span{display:inline-flex;align-items:center;justify-content:center;min-height:44px;min-width:44px;padding:0 9px;color:var(--ci);text-decoration:none}
+.lang>*+*{border-left:1px solid var(--ci)}.lang a:hover{background:var(--av2)}.lang [aria-current="true"]{background:var(--ci);color:var(--av)}
 @media(max-width:760px){.hero{grid-template-columns:1fr}.feat{grid-template-columns:1fr 1fr}.list{grid-template-columns:minmax(0,1fr)}.hdr .lbl{display:none}.kpi b{font-size:42px}}
 </style></head><body>
 <div id="app"></div>
@@ -53,7 +56,7 @@ details.raw{margin-top:14px}details.raw summary{cursor:pointer;min-height:48px;d
 var M=null,cat="tutti",q="";
 function e(s){return String(s||"").replace(/[&<>"]/g,function(c){return{"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]})}
 function kind(u){return /spreadsheets/.test(u)?"Foglio":/document/.test(u)?"Doc":/\.pdf/i.test(u)?"PDF":"File"}
-function card(d){var acts='';if(d.h)acts+='<a class="btn sm" href="'+e(d.h)+'">Apri interattivo</a>';else if(d.i)acts+='<a class="btn sm" href="doc-'+d.i+'.html">Apri interattivo</a>';acts+='<a class="btn sm gh" href="'+e(d.u)+'" target="_blank" rel="noopener noreferrer">Apri su Drive ↗</a>';
+function card(d){var acts='';if(d.h)acts+='<a class="btn sm" href="'+e(d.h)+'">'+e(d.btn||"Apri interattivo")+'</a>';else if(d.i)acts+='<a class="btn sm" href="doc-'+d.i+'.html">Apri interattivo</a>';acts+='<a class="btn sm gh" href="'+e(d.u)+'" target="_blank" rel="noopener noreferrer">Apri su Drive ↗</a>';
  return '<article class="card"><h3>'+e(d.t)+'</h3><div class="meta"><span class="pill">'+kind(d.t+" "+d.u)+'</span>'+(d.v?'<span class="pill">'+e(d.v)+'</span>':'')+'<span class="pill s">'+e(d.s||"")+'</span></div>'+(d.n?'<p class="nt">'+e(d.n)+'</p>':'')+'<p class="nt" style="-webkit-line-clamp:1">'+e(d.d)+'</p><div class="acts">'+acts+'</div></article>'}
 function render(){
  var A=document.getElementById("app");
@@ -67,8 +70,8 @@ function render(){
 function shell(){
  var A=document.getElementById("app");var n=M.docs.filter(function(d){return d.c!=="archivio"}).length;
  var cats='<button data-c="tutti">Tutti</button>'+M.cats.map(function(c){return'<button data-c="'+c.id+'">'+e(c.n)+'</button>'}).join("");
- var feat=Object.keys(M.inter).map(function(k){var lab={bench:"Benchmark",cat:"Prodotti",roi:"Regia",exit:"Exit",faq:"Knowledge",prezzi:"Prodotti",deck:"Pitch",deck_en:"Pitch EN"}[k]||"Interattivo";return'<a class="fc" href="'+e((M.href&&M.href[k])||('doc-'+k+'.html'))+'"><small>'+lab+'</small><b>'+e(M.inter[k])+'</b><span>Apri la versione interattiva →</span></a>'}).join("");
- A.innerHTML='<header class="hdr"><div class="in"><b>nostos</b><span class="lbl" style="color:#4F5A4F;font-size:16px">Cruscotto operativo</span><div class="sp"><a class="btn sm gh" href="'+e(M.site)+'" >Sito</a></div></div><nav class="cats" aria-label="Categorie">'+cats+'</nav></header>'+
+ var feat=Object.keys(M.inter).map(function(k){var lab={bench:"Benchmark",cat:"Prodotti",roi:"Regia",exit:"Exit",faq:"Knowledge",prezzi:"Prodotti",deck:"Pitch",deck_en:"Pitch EN",pilot:"Pilota"}[k]||"Interattivo";return'<a class="fc" href="'+e((M.href&&M.href[k])||('doc-'+k+'.html'))+'"><small>'+lab+'</small><b>'+e(M.inter[k])+'</b><span>Apri la versione interattiva →</span></a>'}).join("");
+ A.innerHTML='<header class="hdr"><div class="in"><b>nostos</b><span class="lbl" style="color:#4F5A4F;font-size:16px">Cruscotto operativo</span><div class="sp"><nav class="lang" aria-label="Lingua"><span aria-current="true" lang="it">IT</span><a href="index-en.html" hreflang="en" lang="en" title="English version">EN</a></nav><a class="btn sm gh" href="'+e(M.site)+'" >Sito</a></div></div><nav class="cats" aria-label="Categorie">'+cats+'</nav></header>'+
  '<main><div class="hero"><div><p style="font-size:16px;letter-spacing:.16em;text-transform:uppercase;color:#8F4029;font-weight:600;margin:0">Area riservata · aggiornato al '+e(M.updated)+'</p><h1>Tutti gli studi e i documenti Nostos, in un posto.</h1><p>Versioni complete, con prezzi e numeri reali. Ogni documento ha il link a Drive e, quando esiste, alla versione interattiva.</p></div>'+
  '<div class="kpis"><div class="kpi"><b>'+n+'</b><span>documenti attivi</span></div><div class="kpi"><b>'+Object.keys(M.inter).length+'</b><span>versioni interattive</span></div><div class="kpi"><b>'+(M.cats.length-1)+'</b><span>categorie</span></div></div></div>'+
  '<div class="feat">'+feat+'</div><input class="search" id="q" type="search" placeholder="Cerca un documento…" aria-label="Cerca"><div id="main"></div>'+

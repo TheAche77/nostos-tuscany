@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="it"><head><meta name="robots" content="noindex,nofollow,noarchive"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<html lang="it"><head><meta name="robots" content="noindex,nofollow,noarchive"><meta charset="utf-8"><link rel="icon" href="../assets/favicon.svg" type="image/svg+xml"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Benchmark concorrenza · Nostos (v3, interattivo)</title>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
@@ -404,6 +404,7 @@ Error generating stack: `+a.message+`
     var b = document.createElement("b"); b.textContent = "Documenti Nostos"; bar.appendChild(b);
     NOSTOS.forEach(function (d) { var a = mk(d.u, d.t); if ((DOC === "bench" && d.k === "bench") || (DOC === "cat" && d.k === "cat") || (DOC === "roi" && d.k === "roi")) { a.className += " cur"; a.removeAttribute("target"); a.href = "#"; a.onclick = function (e) { e.preventDefault(); scrollTo({ top: 0, behavior: "smooth" }); }; } bar.appendChild(a); });
     var nt = document.createElement("span"); nt.className = "dmnote"; nt.textContent = "I link Drive si aprono solo per chi ha accesso."; bar.appendChild(nt);
+    var lsw = document.createElement("span"); lsw.className = "lsw"; lsw.setAttribute("role", "group"); lsw.setAttribute("aria-label", "Lingua"); lsw.innerHTML = "<span aria-current=\"true\" lang=\"it\">IT</span><a href=\"doc-bench-en.html\" hreflang=\"en\" lang=\"en\" title=\"English version\">EN</a>"; bar.insertBefore(lsw, bar.firstChild);
     document.body.insertBefore(bar, document.body.firstChild);
   }
 
@@ -456,4 +457,4 @@ Error generating stack: `+a.message+`
 })();
 </script>
 <script>addEventListener("scroll",function(){var h=document.documentElement;var p=document.getElementById("prog");if(p)p.style.width=(h.scrollTop/(h.scrollHeight-h.clientHeight)*100)+"%"});</script>
-<style>.nx-back{position:fixed;left:12px;bottom:12px;z-index:2147483000;display:inline-flex;align-items:center;gap:8px;min-height:48px;padding:0 18px;border-radius:999px;background:#2F3B2F;color:#F6EFE4!important;font:600 16px Inter,system-ui,sans-serif;text-decoration:none;box-shadow:0 10px 26px -10px rgba(0,0,0,.5)}</style><a class="nx-back" href="./">← Cruscotto</a></body></html>
+<style>.nx-back{position:fixed;left:12px;bottom:12px;z-index:2147483000;display:inline-flex;align-items:center;gap:8px;min-height:48px;padding:0 18px;border-radius:999px;background:#2F3B2F;color:#F6EFE4!important;font:600 16px Inter,system-ui,sans-serif;text-decoration:none;box-shadow:0 10px 26px -10px rgba(0,0,0,.5)}</style><style>.docmenu .lsw{display:inline-flex;flex:none;align-items:stretch;border:1px solid rgba(250,246,238,.6);border-radius:999px;overflow:hidden;margin-right:10px}.docmenu .lsw a,.docmenu .lsw span{display:inline-flex;align-items:center;justify-content:center;min-height:40px;min-width:44px;padding:0 10px;border-radius:0;font-weight:600;font-size:16px;color:#FAF6EE;text-decoration:none}.docmenu .lsw>*+*{border-left:1px solid rgba(250,246,238,.6)}.docmenu .lsw a:hover{background:rgba(255,255,255,.12);text-decoration:none}.docmenu .lsw [aria-current="true"]{background:#FAF6EE;color:#2B1D16}</style><a class="nx-back" href="./">← Cruscotto</a></body></html>

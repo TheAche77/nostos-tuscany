@@ -1,0 +1,489 @@
+<!doctype html>
+<html lang="it" data-lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex,nofollow,noarchive">
+<meta name="theme-color" content="#2F3B2F">
+<title>Nostos Tuscany · Candidatura Pilota 20 expat (preview offline)</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%232F3B2F'/%3E%3Cpath fill='%23C9A66B' d='M9 26V13a7 7 0 0 1 14 0v13h-1.4V13a5.6 5.9 0 0 0-11.2 0v13z'/%3E%3Crect x='7' y='26.4' width='18' height='1' fill='%23C9A66B'/%3E%3C/svg%3E">
+<style>
+:root{--avorio:#F6EFE4;--avorio2:#EFE6D6;--cipresso:#2F3B2F;--cipresso2:#243024;--terra:#B5573A;--cotto:#8F4029;--oro:#C9A66B;--ink:#1E1E1E;--mute:#4F5A4F;--line:#DCD0BC;--r:14px;--ease:cubic-bezier(.22,.61,.36,1)}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--avorio);color:var(--cipresso);font-family:Inter,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;font-size:17px;line-height:1.65;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+a{color:var(--cotto);text-underline-offset:3px}
+:focus-visible{outline:3px solid var(--terra);outline-offset:3px;border-radius:4px}
+h1,h2,h3,.serif{font-family:"Cormorant Garamond",Georgia,"Times New Roman",serif;font-weight:500;line-height:1.1;margin:0}
+[lang-it],[lang-en]{display:none}
+html[data-lang=it] [lang-it]{display:revert}
+html[data-lang=en] [lang-en]{display:revert}
+.skip{position:absolute;left:-9999px;top:8px;background:var(--cipresso);color:var(--avorio);padding:12px 16px;z-index:100;border-radius:8px}
+.skip:focus{left:8px}
+.wrap{max-width:1080px;margin:0 auto;padding:0 22px}
+/* banner preview */
+.preview{background:var(--cipresso2);color:#E9DFC9;border-bottom:1px solid rgba(201,166,107,.45);font-size:16px}
+.preview .wrap{display:flex;gap:12px;align-items:center;padding-top:8px;padding-bottom:8px;flex-wrap:wrap}
+.preview .pv-t{flex:1 1 260px;min-width:0}
+.preview .pv-back{margin-left:auto;color:var(--oro);text-decoration:none;font-weight:600;min-height:44px;display:inline-flex;align-items:center;white-space:nowrap}
+.preview .pv-back:hover{text-decoration:underline}
+.preview .dot{flex:none;width:12px;height:12px;border-radius:50%;background:var(--oro);box-shadow:0 0 0 4px rgba(201,166,107,.25)}
+.preview strong{letter-spacing:.04em}
+/* header */
+.hdr{background:var(--cipresso);color:var(--avorio)}
+.hdr .in{display:flex;align-items:center;gap:16px;min-height:68px}
+.logo{display:flex;align-items:center;color:var(--avorio);min-height:44px}
+.logo svg{height:30px;width:auto}
+.hdr .sub{margin-left:auto;font-size:16px;color:#E9DFC9;letter-spacing:.12em;text-transform:uppercase}
+.lang{flex:none;display:flex;border:1px solid rgba(246,239,228,.5);border-radius:999px;overflow:hidden}
+.lang button{all:unset;cursor:pointer;min-width:46px;min-height:42px;display:flex;align-items:center;justify-content:center;font-size:16px;font-weight:600;color:var(--avorio)}
+.lang button[aria-pressed=true]{background:var(--avorio);color:var(--cipresso)}
+/* hero */
+.intro{background:var(--cipresso);color:var(--avorio);padding:28px 0 56px}
+.eyebrow{font-size:16px;letter-spacing:.18em;text-transform:uppercase;color:var(--oro);font-weight:600;margin:0 0 12px}
+.intro h1{font-size:clamp(40px,6.4vw,68px);max-width:820px}
+.intro h1 em{font-style:italic;color:var(--oro)}
+.intro p.lede{font-size:clamp(18px,2.2vw,21px);color:#E9E1D2;max-width:680px;margin:18px 0 0}
+.facts{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin-top:34px}
+.fact{border-top:1px solid rgba(201,166,107,.45);padding-top:14px}
+.fact b{display:block;font-family:"Cormorant Garamond",Georgia,serif;font-weight:500;font-size:clamp(40px,5vw,58px);line-height:1;color:var(--oro)}
+.fact span{display:block;margin-top:8px;font-size:16px;color:#E9E1D2}
+/* layout */
+main{padding:clamp(36px,6vw,64px) 0}
+.grid{display:grid;grid-template-columns:minmax(0,1.55fr) minmax(0,1fr);gap:clamp(22px,4vw,44px);align-items:start}
+.card{background:#FBF7F0;border:1px solid var(--line);border-radius:var(--r);padding:clamp(20px,3.5vw,38px)}
+form{display:grid;gap:22px}
+fieldset{border:0;margin:0;padding:0;min-width:0}
+legend{font-family:"Cormorant Garamond",Georgia,serif;font-size:28px;padding:0;margin:0 0 14px;display:flex;align-items:baseline;gap:12px}
+legend .n{font-family:Inter,sans-serif;font-size:16px;font-weight:600;color:var(--avorio);background:var(--cipresso);border-radius:50%;width:30px;height:30px;display:inline-grid;place-items:center;flex:none}
+.row{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.f{display:grid;gap:6px;font-size:16px;font-weight:600;min-width:0}
+.f .hint,.hint{font-weight:400;font-size:16px;color:var(--mute)}
+.req{color:var(--cotto)}
+input[type=text],input[type=email],select,textarea{font:inherit;font-size:17px;font-weight:400;min-height:50px;padding:10px 14px;border:1px solid #BFB29C;border-radius:10px;background:#fff;color:var(--ink);width:100%;max-width:100%}
+textarea{min-height:96px;resize:vertical}
+.opts{display:flex;flex-wrap:wrap;gap:10px}
+.opt{position:relative;display:inline-flex;align-items:center;gap:10px;min-height:48px;padding:8px 16px;border:1px solid var(--line);border-radius:999px;background:#fff;font-size:16px;cursor:pointer;max-width:100%}
+.opt input{width:20px;height:20px;margin:0;accent-color:var(--cotto);flex:none}
+.opt:has(input:checked){background:var(--cipresso);color:var(--avorio);border-color:var(--cipresso)}
+.opt:has(input:focus-visible){outline:3px solid var(--terra);outline-offset:2px}
+.grp{display:grid;gap:8px}
+.grp>.gl{font-size:16px;font-weight:600}
+.ai{display:flex;gap:14px;align-items:flex-start;background:var(--avorio2);border-left:3px solid var(--oro);border-radius:8px;padding:16px 18px;font-size:16px}
+.ai svg{flex:none;width:28px;height:28px;color:var(--cotto);margin-top:2px}
+.ai p{margin:0}
+.cons{display:grid;gap:12px}
+.chk{display:flex;gap:14px;align-items:flex-start;font-size:16px;padding:14px 16px;border:1px solid var(--line);border-radius:12px;background:#fff}
+.chk input{width:26px;height:26px;min-height:26px;margin:2px 0 0;flex:none;accent-color:var(--cotto)}
+.chk .tag{display:inline-block;font-size:16px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:var(--cotto);margin-right:6px}
+.chk small{display:block;color:var(--mute);font-size:16px;margin-top:4px}
+.hp{position:absolute!important;left:-10000px!important;width:1px;height:1px;overflow:hidden}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:52px;padding:12px 26px;border-radius:999px;background:var(--cotto);color:var(--avorio);font:inherit;font-weight:600;font-size:17px;border:0;cursor:pointer;transition:background .3s}
+.btn:hover{background:var(--cipresso)}
+.btn.ghost{background:transparent;color:var(--cipresso);border:1px solid var(--cipresso)}
+.err{display:none;background:#FBEAE3;border-left:3px solid var(--cotto);padding:12px 16px;border-radius:8px;font-size:16px;color:var(--cotto)}
+.err.show{display:block}
+.err ul{margin:6px 0 0;padding-left:20px}
+[aria-invalid=true]{border-color:var(--cotto)!important;box-shadow:0 0 0 2px rgba(143,64,41,.2)}
+/* result */
+.result{display:none;margin-top:26px}
+.result.show{display:block}
+.result .rh{display:flex;gap:14px;align-items:center}
+.result .ic{flex:none;width:48px;height:48px;border-radius:50%;background:var(--cipresso);color:var(--oro);display:grid;place-items:center;font-size:24px}
+.result h2{font-size:32px}
+.result p{font-size:16px}
+pre{margin:14px 0 0;background:var(--cipresso2);color:#F1E9DB;border-radius:10px;padding:16px;font-size:16px;line-height:1.5;white-space:pre-wrap;overflow-wrap:anywhere;max-height:520px;overflow:auto}
+.acts{display:flex;flex-wrap:wrap;gap:10px;margin-top:14px}
+/* side */
+.side{display:grid;gap:18px}
+.side h3{font-size:26px;margin-bottom:8px}
+.side ol{margin:0;padding-left:22px;font-size:16px}
+.side li{margin:6px 0}
+.side p{font-size:16px;color:var(--mute);margin:0}
+.side .state{display:inline-flex;align-items:center;gap:8px;font-size:16px;font-weight:600;padding:6px 14px;border-radius:999px;background:#3B2A12;color:#FBEFD8;margin-bottom:10px}
+footer{background:var(--cipresso2);color:#CFC6B5;padding:36px 0 44px;font-size:16px}
+footer p{margin:6px 0}
+@media (max-width:860px){.grid{grid-template-columns:1fr}}
+@media (max-width:600px){.wrap{padding:0 18px}.row{grid-template-columns:1fr}.facts{grid-template-columns:1fr 1fr;gap:16px}.hdr .sub{display:none}.lang{margin-left:auto}.facts .fact:last-child{grid-column:1/-1}}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body>
+<a class="skip" href="#modulo"><span lang-it>Vai al modulo</span><span lang-en>Skip to the form</span></a>
+
+<!-- BANNER ANTEPRIMA RISERVATA (area privata GB-77): rimuovere al go-live -->
+<div class="preview" id="preview-banner" role="status">
+  <div class="wrap"><span class="dot" aria-hidden="true"></span><span class="pv-t">
+    <span lang-it><strong>Anteprima riservata</strong> · Invio disattivato fino a validazione privacy</span>
+    <span lang-en><strong>Private preview</strong> · Submission disabled until privacy clearance</span>
+  </span><a class="pv-back" href="index.html" data-back-it="index.html" data-back-en="index-en.html"><span lang-it>← Cruscotto privato</span><span lang-en>← Private dashboard</span></a></div>
+</div>
+<!-- /BANNER PREVIEW OFFLINE -->
+
+<header class="hdr"><div class="wrap in">
+  <span class="logo"><svg viewBox="79 83 397 79" aria-hidden="true" focusable="false"><path fill="currentColor"  d="M126.51294128417967 155.0Q126.06294128417966 155.0 126.06294128417966 154.1Q126.06294128417966 153.2 126.51294128417967 153.2Q131.9879229736328 153.2 133.72042114257812 151.14874725341798Q135.45291931152343 149.09749450683594 135.45291931152343 142.85V119.35254211425782Q135.45291931152343 110.67505493164063 132.23917572021483 106.61005859375001Q129.02543212890623 102.54506225585938 122.14794494628904 102.54506225585938Q116.98795959472653 102.54506225585938 111.60297424316404 105.6200439453125Q106.21798889160155 108.69502563476563 102.54300720214842 114.07999267578126L101.87550537109374 112.27999267578124Q108.11548339843748 103.7900146484375 114.63298522949216 99.5037582397461Q121.15048706054685 95.21750183105469 128.29050170898435 95.21750183105469Q136.60800354003905 95.21750183105469 141.1417544555664 100.01376190185547Q145.67550537109372 104.81002197265624 145.67550537109372 113.63750915527345V142.85Q145.67550537109372 149.09749450683594 147.40050537109371 151.14874725341798Q149.1255053710937 153.2 154.68298522949215 153.2Q155.13298522949216 153.2 155.13298522949216 154.1Q155.13298522949216 155.0 154.68298522949215 155.0Q151.9304797363281 155.0 148.27797424316404 154.85Q144.62546874999998 154.7 140.60546142578124 154.7Q136.65295593261717 154.7 132.95920135498045 154.85Q129.26544677734373 155.0 126.51294128417967 155.0ZM86.16294128417967 155.0Q85.71294128417966 155.0 85.71294128417966 154.1Q85.71294128417966 153.2 86.16294128417967 153.2Q91.6379229736328 153.2 93.37042114257811 151.14874725341798Q95.10291931152342 149.09749450683594 95.10291931152342 142.85V113.66002197265625Q95.10291931152342 108.76252746582031 93.97042114257812 106.505029296875Q92.8379229736328 104.24753112792969 90.04042846679685 104.24753112792969Q88.60793029785154 104.24753112792969 86.64293395996091 104.81378021240235Q84.67793762207029 105.380029296875 82.18044311523435 106.430029296875Q81.58044311523436 106.64753112792968 81.2391940307617 105.830029296875Q80.89794494628904 105.01252746582031 81.36294128417967 104.780029296875L99.90299255371092 95.9Q100.47299987792967 95.68249816894532 100.7879962158203 95.68249816894532Q102.10800354003905 95.68249816894532 103.71675445556639 98.99375457763672Q105.32550537109373 102.30501098632813 105.32550537109373 108.56002197265624V142.85Q105.32550537109373 149.09749450683594 107.05050537109372 151.14874725341798Q108.77550537109373 153.2 114.33298522949217 153.2Q114.78298522949217 153.2 114.78298522949217 154.1Q114.78298522949217 155.0 114.33298522949217 155.0Q111.5804797363281 155.0 107.92797424316404 154.85Q104.27546874999999 154.7 100.25546142578123 154.7Q96.30295593261717 154.7 92.60920135498046 154.85Q88.91544677734373 155.0 86.16294128417967 155.0Z M168.20,155.00 L168.20,115.33 A30.97,30.97 0 0 1 230.13,115.33 L230.13,155.00 L220.84,155.00 L220.84,115.33 A21.68,25.86 0 0 0 177.49,115.33 L177.49,155.00 Z M162.00,156.67 L236.33,156.67 L236.33,159.46 L162.00,159.46 Z M256.4204943847656 105.619970703125Q256.4204943847656 109.26495971679688 258.31049072265625 111.9049560546875Q260.2004870605469 114.54495239257812 263.1892306518555 116.48745422363281Q266.17797424316404 118.4299560546875 269.4929705810547 120.29745788574219Q273.32546874999997 122.23246154785156 276.84297058105466 124.47496337890624Q280.36047241210935 126.71746520996093 282.67797424316404 129.85246887207032Q284.99547607421874 132.9874725341797 284.99547607421874 137.98997802734374Q284.99547607421874 142.78997802734375 282.5617251586914 147.07623443603515Q280.12797424316403 151.36249084472655 275.301721496582 154.0062454223633Q270.47546875 156.65 263.38795959472657 156.65Q259.72045776367185 156.65 256.13545410156246 155.7425018310547Q252.55045043945313 154.8350036621094 248.61294128417967 152.27000732421874Q248.3129412841797 151.97000732421876 248.0129412841797 151.52000732421874Q247.7129412841797 151.07000732421875 247.7129412841797 150.47000732421876L247.41294128417968 137.8474578857422Q247.41294128417968 137.3974578857422 248.23794128417967 137.3224578857422Q249.0629412841797 137.2474578857422 249.2129412841797 137.6299560546875Q251.0279376220703 142.59495239257814 253.821692199707 146.22496337890624Q256.6154467773437 149.85497436523437 260.15170318603515 151.79373626708986Q263.6879595947266 153.7324981689453 267.6704577636719 153.7324981689453Q271.9079302978516 153.7324981689453 274.3116702270508 151.52750549316406Q276.71541015625 149.3225128173828 276.55041381835935 144.84502563476562Q276.46791564941407 140.56252746582032 274.4691683959961 137.82877655029296Q272.4704211425781 135.09502563476562 269.4554248046875 133.1937728881836Q266.44042846679685 131.29252014160156 263.19293395996095 129.64252014160155Q259.5779376220703 127.77501831054687 256.169186706543 125.71626739501953Q252.76043579101562 123.65751647949219 250.55168487548826 120.47376556396485Q248.34293395996093 117.2900146484375 248.34293395996093 112.20501098632812Q248.34293395996093 106.23500366210938 251.41043579101563 102.52625274658203Q254.4779376220703 98.8175018310547 259.25544311523436 97.08500366210939Q264.03294860839844 95.35250549316407 269.18545410156247 95.35250549316407Q272.15546142578125 95.35250549316407 274.8892123413086 95.84375457763673Q277.62296325683593 96.33500366210939 280.6454760742187 97.60250549316407Q281.99547607421874 98.13500366210937 281.99547607421874 99.25250549316407Q281.99547607421874 101.8400146484375 281.8454760742187 104.69377288818359Q281.69547607421873 107.54753112792969 281.69547607421873 110.95254211425782Q281.69547607421873 111.3200439453125 280.79547607421875 111.3200439453125Q279.8954760742187 111.3200439453125 279.8954760742187 110.95254211425782Q279.8954760742187 107.77254943847657 277.4879779052734 104.88504028320312Q275.08047973632813 101.99753112792969 271.4542269897461 100.14126739501953Q267.8279742431641 98.28500366210938 263.97296325683595 98.28500366210938Q260.80048706054686 98.28500366210938 258.6104907226562 99.91249084472656Q256.4204943847656 101.53997802734375 256.4204943847656 105.619970703125Z M324.49794494628907 156.8Q320.89794494628904 156.8 317.470439453125 155.64124908447266Q314.0429339599609 154.4824981689453 311.8566775512695 151.6887435913086Q309.6704211425781 148.89498901367188 309.6704211425781 143.98997802734374V109.37000732421876Q309.6704211425781 105.8900146484375 309.0854174804687 104.13126373291016Q308.50041381835933 102.37251281738281 306.85041381835936 101.74626007080079Q305.2004138183594 101.12000732421876 301.9379229736328 101.12000732421876Q301.4204211425781 101.12000732421876 301.4204211425781 100.01750183105469Q301.4204211425781 98.91499633789063 301.9379229736328 98.91499633789063Q308.51544677734375 98.77999267578124 312.6142123413086 95.66374359130859Q316.7129779052734 92.54749450683593 317.79300720214843 87.20747985839844Q317.92801086425777 86.68997802734376 318.98550903320313 86.68997802734376Q320.04300720214843 86.68997802734376 320.04300720214843 87.20747985839844V138.95747985839844Q320.04300720214843 145.12247619628906 323.1180072021484 147.96121978759766Q326.1930072021484 150.79996337890626 331.51798889160153 150.79996337890626Q335.2979815673828 150.79996337890626 338.3729815673828 149.45746154785155Q341.4479815673828 148.11495971679688 343.46548339843747 146.54745788574218Q343.9979815673828 146.1799560546875 344.5492343139648 146.85495605468748Q345.10048706054687 147.5299560546875 344.50048706054685 147.9799560546875Q338.95048706054683 152.62247619628906 334.3117251586914 154.71123809814452Q329.67296325683594 156.8 324.49794494628907 156.8ZM339.93298522949215 104.50250549316407Q333.9479815673828 103.07000732421875 328.42047607421875 102.62750549316407Q322.89297058105467 102.18500366210938 316.69046508789063 102.18500366210938V98.69749450683594Q322.67546875 98.69749450683594 328.35297424316406 98.24749450683593Q334.0304797363281 97.79749450683593 340.45048706054683 97.19749450683594Q340.8329852294922 97.19749450683594 341.1667361450195 98.23999633789063Q341.50048706054685 99.28249816894532 341.50048706054685 100.71499633789062Q341.50048706054685 101.96750183105469 341.01673614501954 103.31000366210938Q340.53298522949217 104.65250549316406 339.93298522949215 104.50250549316407Z M387.4079669189453 156.95Q378.28795959472654 156.95 371.59420501708985 152.6Q364.9004504394531 148.25 361.2741976928711 140.975Q357.64794494628904 133.7 357.64794494628904 125.3Q357.64794494628904 117.5 360.5654467773437 111.8Q363.48294860839843 106.1 368.3092013549805 102.425Q373.13545410156246 98.75 378.8204577636718 96.95Q384.5054614257812 95.15 390.0404650878906 95.15Q399.31047241210933 95.15 405.92922698974604 99.65Q412.54798156738275 104.15 416.06548339843744 111.2Q419.5829852294921 118.25 419.5829852294921 126.11750183105468Q419.5829852294921 135.51499633789064 415.13173248291014 142.448747253418Q410.6804797363281 149.38249816894532 403.3867251586914 153.16624908447267Q396.09297058105466 156.95 387.4079669189453 156.95ZM391.74297058105464 154.04749450683593Q399.06294128417966 154.04749450683593 403.21791564941407 148.32124176025388Q407.3728900146484 142.59498901367186 407.3728900146484 130.62501831054686Q407.3728900146484 120.66499633789063 404.39164459228516 113.39749450683594Q401.41039916992185 106.12999267578125 396.3591647338867 102.13249816894532Q391.30793029785156 98.13500366210937 385.0229632568359 98.13500366210937Q377.6879962158203 98.13500366210937 373.6642672729492 103.75624542236328Q369.6405383300781 109.37748718261719 369.6405383300781 120.40998535156251Q369.6405383300781 129.86750183105468 372.4792819213867 137.551252746582Q375.31802551269527 145.23500366210936 380.32801086425775 149.64124908447263Q385.3379962158203 154.04749450683593 391.74297058105464 154.04749450683593Z M445.8704943847656 105.619970703125Q445.8704943847656 109.26495971679688 447.76049072265624 111.9049560546875Q449.6504870605469 114.54495239257812 452.6392306518554 116.48745422363281Q455.62797424316403 118.4299560546875 458.9429705810547 120.29745788574219Q462.77546874999996 122.23246154785156 466.29297058105465 124.47496337890624Q469.81047241210933 126.71746520996093 472.12797424316403 129.85246887207032Q474.44547607421873 132.9874725341797 474.44547607421873 137.98997802734374Q474.44547607421873 142.78997802734375 472.0117251586914 147.07623443603515Q469.577974243164 151.36249084472655 464.75172149658204 154.0062454223633Q459.92546875 156.65 452.83795959472656 156.65Q449.17045776367183 156.65 445.5854541015625 155.7425018310547Q442.0004504394531 154.8350036621094 438.06294128417966 152.27000732421874Q437.76294128417965 151.97000732421876 437.4629412841797 151.52000732421874Q437.1629412841797 151.07000732421875 437.1629412841797 150.47000732421876L436.86294128417967 137.8474578857422Q436.86294128417967 137.3974578857422 437.68794128417966 137.3224578857422Q438.51294128417965 137.2474578857422 438.6629412841797 137.6299560546875Q440.47793762207027 142.59495239257814 443.271692199707 146.22496337890624Q446.0654467773437 149.85497436523437 449.60170318603514 151.79373626708986Q453.13795959472657 153.7324981689453 457.1204577636719 153.7324981689453Q461.35793029785157 153.7324981689453 463.7616702270508 151.52750549316406Q466.16541015625 149.3225128173828 466.00041381835933 144.84502563476562Q465.91791564941406 140.56252746582032 463.91916839599605 137.82877655029296Q461.9204211425781 135.09502563476562 458.90542480468747 133.1937728881836Q455.89042846679683 131.29252014160156 452.64293395996094 129.64252014160155Q449.0279376220703 127.77501831054687 445.6191867065429 125.71626739501953Q442.2104357910156 123.65751647949219 440.00168487548825 120.47376556396485Q437.7929339599609 117.2900146484375 437.7929339599609 112.20501098632812Q437.7929339599609 106.23500366210938 440.8604357910156 102.52625274658203Q443.9279376220703 98.8175018310547 448.7054431152344 97.08500366210939Q453.48294860839843 95.35250549316407 458.63545410156246 95.35250549316407Q461.60546142578124 95.35250549316407 464.33921234130855 95.84375457763673Q467.0729632568359 96.33500366210939 470.0954760742187 97.60250549316407Q471.44547607421873 98.13500366210937 471.44547607421873 99.25250549316407Q471.44547607421873 101.8400146484375 471.29547607421875 104.69377288818359Q471.1454760742187 107.54753112792969 471.1454760742187 110.95254211425782Q471.1454760742187 111.3200439453125 470.2454760742187 111.3200439453125Q469.3454760742187 111.3200439453125 469.3454760742187 110.95254211425782Q469.3454760742187 107.77254943847657 466.93797790527344 104.88504028320312Q464.5304797363281 101.99753112792969 460.9042269897461 100.14126739501953Q457.27797424316407 98.28500366210938 453.42296325683594 98.28500366210938Q450.25048706054685 98.28500366210938 448.06049072265625 99.91249084472656Q445.8704943847656 101.53997802734375 445.8704943847656 105.619970703125Z"/></svg></span>
+  <span class="sub"><span lang-it>Tuscany · Pilota</span><span lang-en>Tuscany · Pilot</span></span>
+  <div class="lang" role="group" aria-label="Lingua / Language">
+    <button type="button" data-set-lang="it" aria-pressed="true" lang="it" aria-label="Italiano">IT</button>
+    <button type="button" data-set-lang="en" aria-pressed="false" lang="en" aria-label="English">EN</button>
+  </div>
+</div></header>
+
+<section class="intro"><div class="wrap">
+  <p class="eyebrow"><span lang-it>Circolo dei Fondatori</span><span lang-en>Founders' Circle</span></p>
+  <h1><span lang-it>Candidatura al <em>Pilota</em> Nostos Tuscany</span><span lang-en>Apply to the Nostos Tuscany <em>Pilot</em></span></h1>
+  <p class="lede"><span lang-it>Un piccolo gruppo di persone arrivate dall'estero prova il servizio per quattro settimane e ci aiuta a dargli forma. Ci racconti chi è Lei e di che cosa ha bisogno: bastano pochi minuti.</span><span lang-en>A small group of people who have moved from abroad tries the service for four weeks and helps us shape it. Tell us who you are and what you need: it only takes a few minutes.</span></p>
+  <div class="facts">
+    <div class="fact"><b>20</b><span><span lang-it>posti nel pilota</span><span lang-en>places in the pilot</span></span></div>
+    <div class="fact"><b>4</b><span><span lang-it>settimane di servizio</span><span lang-en>weeks of service</span></span></div>
+    <div class="fact"><b><span lang-it>Gratuito</span><span lang-en>Free</span></b><span><span lang-it>in cambio del Suo feedback</span><span lang-en>in exchange for your feedback</span></span></div>
+  </div>
+</div></section>
+
+<main id="modulo"><div class="wrap grid">
+<form id="apply" class="card" novalidate autocomplete="on">
+  <fieldset>
+    <legend><span class="n">1</span><span lang-it>Chi è Lei</span><span lang-en>About you</span></legend>
+    <div class="row">
+      <label class="f"><span><span lang-it>Nome</span><span lang-en>First name</span> <span class="req" aria-hidden="true">*</span></span>
+        <input type="text" name="first_name" id="first_name" autocomplete="given-name" required maxlength="80"></label>
+      <label class="f"><span><span lang-it>Cognome</span><span lang-en>Last name</span> <span class="req" aria-hidden="true">*</span></span>
+        <input type="text" name="last_name" id="last_name" autocomplete="family-name" required maxlength="80"></label>
+    </div>
+    <div class="row" style="margin-top:14px">
+      <label class="f"><span>Email <span class="req" aria-hidden="true">*</span></span>
+        <input type="email" name="email" id="email" autocomplete="email" inputmode="email" required maxlength="160"></label>
+      <label class="f"><span><span lang-it>Paese di origine</span><span lang-en>Country of origin</span> <span class="req" aria-hidden="true">*</span></span>
+        <input type="text" name="country_of_origin" id="country_of_origin" autocomplete="country-name" required maxlength="80" list="paesi">
+        <datalist id="paesi"><option value="United Kingdom"><option value="United States"><option value="Deutschland"><option value="France"><option value="Nederland"><option value="Italia"><option value="Schweiz"><option value="Canada"><option value="Australia"></datalist></label>
+    </div>
+  </fieldset>
+
+  <fieldset>
+    <legend><span class="n">2</span><span lang-it>Come preferisce essere seguito</span><span lang-en>How you prefer to be supported</span></legend>
+    <div class="grp" role="radiogroup" aria-labelledby="lbl-lang">
+      <span class="gl" id="lbl-lang"><span lang-it>Lingua preferita</span><span lang-en>Preferred language</span> <span class="req" aria-hidden="true">*</span></span>
+      <div class="opts" id="pref_language">
+        <label class="opt"><input type="radio" name="preferred_language" value="it" required><span lang-it>Italiano</span><span lang-en>Italian</span></label>
+        <label class="opt"><input type="radio" name="preferred_language" value="en"><span lang-it>Inglese</span><span lang-en>English</span></label>
+        <label class="opt"><input type="radio" name="preferred_language" value="de"><span lang-it>Tedesco</span><span lang-en>German</span></label>
+        <label class="opt"><input type="radio" name="preferred_language" value="fr"><span lang-it>Francese</span><span lang-en>French</span></label>
+        <label class="opt"><input type="radio" name="preferred_language" value="nl"><span lang-it>Olandese</span><span lang-en>Dutch</span></label>
+        <label class="opt"><input type="radio" name="preferred_language" value="other"><span lang-it>Altra</span><span lang-en>Other</span></label>
+      </div>
+    </div>
+    <div class="grp" role="radiogroup" aria-labelledby="lbl-chan" style="margin-top:16px">
+      <span class="gl" id="lbl-chan"><span lang-it>Canale preferito</span><span lang-en>Preferred channel</span> <span class="req" aria-hidden="true">*</span></span>
+      <div class="opts">
+        <label class="opt"><input type="radio" name="preferred_channel" value="email" required><span>Email</span></label>
+        <label class="opt"><input type="radio" name="preferred_channel" value="whatsapp"><span>WhatsApp</span></label>
+      </div>
+      <span class="hint"><span lang-it>Se sceglie WhatsApp, Le chiederemo il numero solo dopo il via libera privacy e con un consenso dedicato.</span><span lang-en>If you choose WhatsApp, we will ask for your number only after the privacy clearance and with a dedicated consent.</span></span>
+    </div>
+  </fieldset>
+
+  <fieldset>
+    <legend><span class="n">3</span><span lang-it>La Sua vita in Toscana</span><span lang-en>Your life in Tuscany</span></legend>
+    <label class="f"><span><span lang-it>Zona della Toscana</span><span lang-en>Area of Tuscany</span> <span class="req" aria-hidden="true">*</span></span>
+      <select name="tuscany_area" id="tuscany_area" required>
+        <option value="" data-it="Selezioni una zona" data-en="Select an area">Selezioni una zona</option>
+        <option value="firenze" data-it="Firenze, Prato e Pistoia" data-en="Florence, Prato and Pistoia">Firenze, Prato e Pistoia</option>
+        <option value="lucca_versilia" data-it="Lucca e Versilia" data-en="Lucca and Versilia">Lucca e Versilia</option>
+        <option value="pisa_costa" data-it="Pisa e costa" data-en="Pisa and coast">Pisa e costa</option>
+        <option value="siena_chianti" data-it="Siena e Chianti" data-en="Siena and Chianti">Siena e Chianti</option>
+        <option value="arezzo" data-it="Arezzo" data-en="Arezzo">Arezzo</option>
+        <option value="maremma" data-it="Maremma e Grosseto" data-en="Maremma and Grosseto">Maremma e Grosseto</option>
+        <option value="undecided" data-it="Non ho ancora scelto" data-en="Not decided yet">Non ho ancora scelto</option>
+      </select></label>
+    <div class="grp" role="radiogroup" aria-labelledby="lbl-fam" style="margin-top:16px">
+      <span class="gl" id="lbl-fam"><span lang-it>Situazione familiare</span><span lang-en>Household situation</span> <span class="req" aria-hidden="true">*</span></span>
+      <div class="opts">
+        <label class="opt"><input type="radio" name="family_situation" value="solo" required><span lang-it>Da solo/a</span><span lang-en>On my own</span></label>
+        <label class="opt"><input type="radio" name="family_situation" value="couple"><span lang-it>In coppia</span><span lang-en>As a couple</span></label>
+        <label class="opt"><input type="radio" name="family_situation" value="family_children"><span lang-it>Famiglia con figli</span><span lang-en>Family with children</span></label>
+        <label class="opt"><input type="radio" name="family_situation" value="retired_couple_or_solo"><span lang-it>In pensione</span><span lang-en>Retired</span></label>
+        <label class="opt"><input type="radio" name="family_situation" value="other"><span lang-it>Altro</span><span lang-en>Other</span></label>
+      </div>
+      <span class="hint"><span lang-it>Non chiediamo nomi, età o dati dei figli.</span><span lang-en>We do not ask for children's names, ages or details.</span></span>
+    </div>
+    <div class="grp" role="group" aria-labelledby="lbl-needs" style="margin-top:16px">
+      <span class="gl" id="lbl-needs"><span lang-it>Bisogni prioritari</span><span lang-en>Priority needs</span> <span class="req" aria-hidden="true">*</span> <span class="hint"><span lang-it>(ne scelga almeno uno)</span><span lang-en>(choose at least one)</span></span></span>
+      <div class="opts" id="needs">
+        <label class="opt"><input type="checkbox" name="priority_needs" value="relocation_documents"><span lang-it>Trasferimento e documenti</span><span lang-en>Relocation and documents</span></label>
+        <label class="opt"><input type="checkbox" name="priority_needs" value="visas_residence"><span lang-it>Visti e residenza</span><span lang-en>Visas and residence</span></label>
+        <label class="opt"><input type="checkbox" name="priority_needs" value="home_area"><span lang-it>Casa e zona dove vivere</span><span lang-en>Home and area to live in</span></label>
+        <label class="opt"><input type="checkbox" name="priority_needs" value="schools"><span lang-it>Scuole</span><span lang-en>Schools</span></label>
+        <label class="opt"><input type="checkbox" name="priority_needs" value="health"><span lang-it>Salute e medico</span><span lang-en>Health and doctors</span></label>
+        <label class="opt"><input type="checkbox" name="priority_needs" value="tax_banking"><span lang-it>Fisco e banca</span><span lang-en>Tax and banking</span></label>
+        <label class="opt"><input type="checkbox" name="priority_needs" value="daily_life"><span lang-it>Vita quotidiana e concierge</span><span lang-en>Daily life and concierge</span></label>
+        <label class="opt"><input type="checkbox" name="priority_needs" value="community"><span lang-it>Comunità e vita sociale</span><span lang-en>Community and social life</span></label>
+        <label class="opt"><input type="checkbox" name="priority_needs" value="art_culture"><span lang-it>Arte e cultura</span><span lang-en>Art and culture</span></label>
+      </div>
+      <span class="hint"><span lang-it>Indichi solo l'area del bisogno: non scriva informazioni sulla salute, documenti o altri dati sensibili.</span><span lang-en>Please indicate only the area of need: do not write health information, documents or other sensitive data.</span></span>
+    </div>
+  </fieldset>
+
+  <fieldset>
+    <legend><span class="n">4</span><span lang-it>Trasparenza e consensi</span><span lang-en>Transparency and consent</span></legend>
+    <div class="ai">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 11v5M12 8h.01"/></svg>
+      <p><span lang-it><strong>Avviso sull'intelligenza artificiale.</strong> Il servizio affianca assistenti IA e specialisti umani: le prime risposte possono arrivare da un assistente IA, e Lei può chiedere in ogni momento di parlare con una persona del team Nostos. Gli assistenti IA non danno pareri legali, medici o fiscali e non prendono decisioni che La riguardano senza l'intervento di una persona.</span><span lang-en><strong>Artificial intelligence notice.</strong> The service combines AI assistants and human specialists: first replies may come from an AI assistant, and you can ask to speak with a member of the Nostos team at any time. AI assistants do not give legal, medical or tax advice and do not make decisions about you without human involvement.</span></p>
+    </div>
+    <div class="cons" style="margin-top:16px">
+      <label class="chk"><input type="checkbox" name="consent_privacy_notice" id="consent_privacy_notice" required>
+        <span><span class="tag"><span lang-it>Obbligatoria</span><span lang-en>Required</span></span><span lang-it>Dichiaro di aver letto l'<a href="#informativa-privacy-pilota" id="privacy-link">informativa privacy del pilota</a> (testo definitivo in preparazione con l'avvocato/DPO).</span><span lang-en>I confirm that I have read the <a href="#informativa-privacy-pilota">pilot privacy notice</a> (final text being prepared with the lawyer/DPO).</span>
+        <small><span lang-it>Senza questa presa visione non possiamo gestire la Sua candidatura.</span><span lang-en>Without this acknowledgement we cannot process your application.</span></small></span></label>
+      <label class="chk"><input type="checkbox" name="consent_health_minimal" id="consent_health_minimal">
+        <span><span class="tag"><span lang-it>Facoltativa</span><span lang-en>Optional</span></span><span lang-it>Acconsento esplicitamente al trattamento, da parte di Nostos, del minimo di informazioni sulla mia salute necessario solo per prenotare visite (per esempio «visita cardiologica»), per indirizzarmi al medico o alla struttura adatta. Non invierò referti e so che Nostos non li archivia.</span><span lang-en>I explicitly consent to Nostos processing the minimum health information needed only to book appointments (for example “cardiology visit”), in order to refer me to the right doctor or facility. I will not send medical reports and I understand that Nostos does not store them.</span>
+        <small><span lang-it>Consenso esplicito e separato (art. 9 GDPR), revocabile in ogni momento. Se non lo dà, il servizio non cambia.</span><span lang-en>Explicit, separate consent (Art. 9 GDPR), withdrawable at any time. If you do not give it, the service does not change.</span></small></span></label>
+      <label class="chk"><input type="checkbox" name="consent_super_partes" id="consent_super_partes">
+        <span><span class="tag"><span lang-it>Facoltativa</span><span lang-en>Optional</span></span><span lang-it>Acconsento a un'eventuale presentazione a Super Partes MFO, società separata da Nostos, che mi contatterebbe solo per proporre i propri servizi.</span><span lang-en>I consent to a possible introduction to Super Partes MFO, a company separate from Nostos, which would contact me only to offer its own services.</span>
+        <small><span lang-it>Consenso separato e facoltativo, revocabile in ogni momento. Nessun passaggio automatico dei Suoi dati.</span><span lang-en>Separate, optional consent, withdrawable at any time. No automatic transfer of your data.</span></small></span></label>
+    </div>
+    <p class="hint" id="informativa-privacy-pilota" style="margin:14px 0 0"><span lang-it>Informativa privacy del pilota: [SEGNAPOSTO — testo definitivo dell'avvocato/DPO, versione e data da inserire prima del go-live]. Titolare del trattamento durante il pilota: [TITOLARE DEL TRATTAMENTO DURANTE IL PILOTA].</span><span lang-en>Pilot privacy notice: [PLACEHOLDER — final text from the lawyer/DPO, version and date to be added before go-live]. Controller during the pilot: [TITOLARE DEL TRATTAMENTO DURANTE IL PILOTA].</span></p>
+  </fieldset>
+
+  <div class="hp" aria-hidden="true"><label>Website<input type="text" name="website" tabindex="-1" autocomplete="off"></label></div>
+
+  <div class="err" id="err" role="alert" tabindex="-1"></div>
+  <div><button class="btn" type="submit" id="submit"><span lang-it>Invia la candidatura</span><span lang-en>Submit application</span></button>
+  <p class="hint" id="mode-note" style="margin:10px 0 0"></p></div>
+</form>
+
+<aside class="side">
+  <div class="card">
+    <span class="state" id="state-badge"></span>
+    <h3><span lang-it>Come funziona</span><span lang-en>How it works</span></h3>
+    <ol>
+      <li><span lang-it>Compila la candidatura (pochi minuti).</span><span lang-en>Fill in the application (a few minutes).</span></li>
+      <li><span lang-it>Una persona del team Nostos La contatta per un colloquio riservato di 20–30 minuti.</span><span lang-en>A member of the Nostos team contacts you for a confidential 20–30 minute conversation.</span></li>
+      <li><span lang-it>Se entra nel Circolo dei Fondatori, prova il servizio per 4 settimane e ci dà il Suo feedback.</span><span lang-en>If you join the Founders' Circle, you try the service for 4 weeks and share your feedback.</span></li>
+    </ol>
+  </div>
+  <div class="card">
+    <h3><span lang-it>I Suoi dati</span><span lang-en>Your data</span></h3>
+    <p><span lang-it>Raccogliamo solo i dati di questa pagina. Può chiedere accesso, rettifica o cancellazione e revocare ogni consenso in qualsiasi momento. I dati non vengono venduti né ceduti per pubblicità.</span><span lang-en>We only collect the data on this page. You can request access, correction or deletion and withdraw any consent at any time. Data is never sold or shared for advertising.</span></p>
+  </div>
+</aside>
+</div>
+
+<div class="wrap"><section class="card result" id="result" aria-live="polite" tabindex="-1">
+  <div class="rh"><span class="ic" aria-hidden="true">✓</span><h2 id="result-title"></h2></div>
+  <p id="result-text"></p>
+  <pre id="payload" aria-label="Payload JSON"></pre>
+  <div class="acts"><button type="button" class="btn ghost" id="copy"><span lang-it>Copia il JSON</span><span lang-en>Copy JSON</span></button>
+  <button type="button" class="btn ghost" id="again"><span lang-it>Nuova prova</span><span lang-en>New test</span></button></div>
+</section></div>
+</main>
+
+<footer><div class="wrap">
+  <p>Nostos Tuscany · <span lang-it>nome di lavoro, marchio in verifica</span><span lang-en>working name, trade mark under review</span></p>
+  <p><span lang-it>Pagina di candidatura al pilota, versione offline di prova. Nessun dato viene trasmesso.</span><span lang-en>Pilot application page, offline preview version. No data is transmitted.</span></p>
+</div></footer>
+
+<script>
+/* =====================================================================
+   CONFIGURAZIONE — da toccare SOLO dopo il via libera privacy avvocato/DPO
+   (vedi README-ATTIVAZIONE.md). Finché ATTIO_ENABLED = false la pagina
+   non effettua alcuna richiesta di rete: mostra solo il payload.
+   ===================================================================== */
+window.NOSTOS_PILOT_CONFIG = {
+  ATTIO_ENABLED: false,          // true solo al go-live
+  ATTIO_ENDPOINT: "",            // URL dell'endpoint serverless/webhook che scrive su Attio (mai la chiave API nel browser)
+  FORM_VERSION: "pilot-apply-v1",
+  PRIVACY_NOTICE_VERSION: "[VERSIONE INFORMATIVA DEFINITIVA]",
+  REMOVE_PREVIEW_BANNER: false   // true al go-live per nascondere il banner
+};
+
+/* Mappatura campo modulo → attributo Attio (oggetto People).
+   Gli slug degli attributi personalizzati NON sono stati verificati da questa
+   pagina: vanno confrontati con il workspace Attio «Nostos Tuscany» prima del go-live
+   (GET /v2/objects/people/attributes). I titoli delle opzioni qui sotto sono
+   quelli proposti: devono coincidere con le opzioni configurate in Attio. */
+window.NOSTOS_ATTIO_MAP = {
+  first_name:         { slug: "name",              type: "personal-name", part: "first_name", verified: true },
+  last_name:          { slug: "name",              type: "personal-name", part: "last_name",  verified: true },
+  email:              { slug: "email_addresses",   type: "email-address", verified: true },
+  preferred_language: { slug: "lingua_preferita",  type: "select", verified: false,
+                        options: { it: "Italiano", en: "Inglese", de: "Tedesco", fr: "Francese", nl: "Olandese", other: "Altra" } },
+  country_of_origin:  { slug: "paese_di_origine",  type: "text",   verified: false },
+  tuscany_area:       { slug: "zona_toscana",      type: "select", verified: false,
+                        options: { firenze: "Firenze, Prato e Pistoia", lucca_versilia: "Lucca e Versilia", pisa_costa: "Pisa e costa", siena_chianti: "Siena e Chianti", arezzo: "Arezzo", maremma: "Maremma e Grosseto", undecided: "Non ho ancora scelto" } },
+  family_situation:   { slug: "situazione_familiare", type: "select", verified: false,
+                        options: { solo: "Da solo/a", couple: "In coppia", family_children: "Famiglia con figli", retired_couple_or_solo: "In pensione", other: "Altro" } },
+  priority_needs:     { slug: "bisogni_prioritari", type: "select", multiselect: true, verified: false,
+                        options: { relocation_documents: "Trasferimento e documenti", visas_residence: "Visti e residenza", home_area: "Casa e zona dove vivere", schools: "Scuole", health: "Salute e medico", tax_banking: "Fisco e banca", daily_life: "Vita quotidiana e concierge", community: "Comunità e vita sociale", art_culture: "Arte e cultura" } },
+  preferred_channel:  { slug: "canale_preferito",  type: "select", verified: false,
+                        options: { email: "Email", whatsapp: "WhatsApp" } },
+  consent_privacy_notice: { slug: "consenso_privacy_informativa", type: "checkbox", verified: false },
+  consent_health_minimal: { slug: "consenso_dati_sanitari_minimi", type: "checkbox", verified: false },
+  consent_super_partes:   { slug: "consenso_super_partes",        type: "checkbox", verified: false }
+};
+
+(function(){
+"use strict";
+var CFG = window.NOSTOS_PILOT_CONFIG, MAP = window.NOSTOS_ATTIO_MAP;
+var H = document.documentElement;
+var T = {
+  offlineNote:{it:"Modalità offline: premendo il pulsante viene mostrato solo il payload JSON preparato per Attio. Nessun dato viene inviato.",en:"Offline mode: pressing the button only shows the JSON payload prepared for Attio. No data is sent."},
+  liveNote:{it:"I dati saranno inviati in modo sicuro al sistema di gestione candidature di Nostos.",en:"Your data will be sent securely to the Nostos application management system."},
+  badgeOff:{it:"● Invio disattivato",en:"● Submission disabled"},
+  badgeOn:{it:"● Invio attivo",en:"● Submission enabled"},
+  titleOff:{it:"Anteprima offline: nessun dato inviato",en:"Offline preview: no data sent"},
+  titleOn:{it:"Candidatura inviata",en:"Application sent"},
+  titleErr:{it:"Invio non riuscito",en:"Submission failed"},
+  textOff:{it:"Questo è il payload strutturato che, al go-live, l'endpoint sicuro inoltrerà ad Attio. In questa modalità resta solo nel browser.",en:"This is the structured payload that, at go-live, the secure endpoint will forward to Attio. In this mode it stays in the browser only."},
+  textOn:{it:"Grazie. Una persona del team Nostos La contatterà per il colloquio riservato.",en:"Thank you. A member of the Nostos team will contact you for the confidential conversation."},
+  textErr:{it:"Non è stato possibile inviare la candidatura. Riprovi più tardi o ci scriva via email.",en:"The application could not be sent. Please try again later or contact us by email."},
+  errHead:{it:"Controlli questi campi:",en:"Please check these fields:"},
+  e_first_name:{it:"Nome",en:"First name"}, e_last_name:{it:"Cognome",en:"Last name"},
+  e_email:{it:"Email valida",en:"Valid email"}, e_country_of_origin:{it:"Paese di origine",en:"Country of origin"},
+  e_preferred_language:{it:"Lingua preferita",en:"Preferred language"}, e_preferred_channel:{it:"Canale preferito",en:"Preferred channel"},
+  e_tuscany_area:{it:"Zona della Toscana",en:"Area of Tuscany"}, e_family_situation:{it:"Situazione familiare",en:"Household situation"},
+  e_priority_needs:{it:"Almeno un bisogno prioritario",en:"At least one priority need"},
+  e_consent_privacy_notice:{it:"Presa visione dell'informativa privacy",en:"Acknowledgement of the privacy notice"},
+  copied:{it:"JSON copiato",en:"JSON copied"}
+};
+function L(){ return H.getAttribute("data-lang")==="en" ? "en" : "it"; }
+function t(k){ return T[k][L()]; }
+
+function setLang(l){
+  l = l==="en" ? "en" : "it";
+  H.setAttribute("data-lang", l); H.setAttribute("lang", l);
+  document.querySelectorAll("[data-set-lang]").forEach(function(b){ b.setAttribute("aria-pressed", String(b.getAttribute("data-set-lang")===l)); });
+  document.querySelectorAll("option[data-it]").forEach(function(o){ o.textContent = o.getAttribute("data-"+l); });
+  document.title = l==="en" ? "Nostos Tuscany · Pilot 20 expats application (offline preview)" : "Nostos Tuscany · Candidatura Pilota 20 expat (preview offline)";
+  refreshDynamic();
+  var bk=document.querySelector(".pv-back"); if(bk) bk.setAttribute("href", bk.getAttribute("data-back-"+l));
+  try{ history.replaceState(null,"", location.pathname + (l==="en" ? "?lang=en" : "")); }catch(e){}
+}
+document.querySelectorAll("[data-set-lang]").forEach(function(b){ b.addEventListener("click", function(){ setLang(b.getAttribute("data-set-lang")); }); });
+
+var lastResult = null;
+function refreshDynamic(){
+  var live = CFG.ATTIO_ENABLED === true && !!CFG.ATTIO_ENDPOINT;
+  document.getElementById("mode-note").textContent = live ? t("liveNote") : t("offlineNote");
+  document.getElementById("state-badge").textContent = live ? t("badgeOn") : t("badgeOff");
+  var banner = document.getElementById("preview-banner");
+  if (banner) banner.hidden = !!CFG.REMOVE_PREVIEW_BANNER || live;
+  if (lastResult) renderResult(lastResult);
+}
+
+var form = document.getElementById("apply");
+function val(n){ var el = form.elements[n]; return el ? String(el.value||"").trim() : ""; }
+function radio(n){ var el = form.querySelector('input[name="'+n+'"]:checked'); return el ? el.value : ""; }
+function checks(n){ return Array.prototype.map.call(form.querySelectorAll('input[name="'+n+'"]:checked'), function(i){ return i.value; }); }
+
+function validate(){
+  var errs = [], bad = [];
+  function need(key, ok, focusEl){ if(!ok){ errs.push(key); if(focusEl) bad.push(focusEl); } }
+  ["first_name","last_name","country_of_origin"].forEach(function(n){ var el=form.elements[n]; el.removeAttribute("aria-invalid"); need(n, !!val(n), el); });
+  var em = form.elements.email; em.removeAttribute("aria-invalid");
+  need("email", /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(val("email")), em);
+  ["preferred_language","preferred_channel","family_situation"].forEach(function(n){ need(n, !!radio(n), form.querySelector('input[name="'+n+'"]')); });
+  var z = form.elements.tuscany_area; z.removeAttribute("aria-invalid"); need("tuscany_area", !!z.value, z);
+  need("priority_needs", checks("priority_needs").length>0, form.querySelector('input[name="priority_needs"]'));
+  var cp = form.elements.consent_privacy_notice; need("consent_privacy_notice", cp.checked, cp);
+  bad.forEach(function(el){ el.setAttribute("aria-invalid","true"); });
+  var box = document.getElementById("err");
+  if (errs.length){
+    box.innerHTML = ""; var s=document.createElement("strong"); s.textContent=t("errHead"); box.appendChild(s);
+    var ul=document.createElement("ul"); errs.forEach(function(k){ var li=document.createElement("li"); li.textContent=t("e_"+k); ul.appendChild(li); }); box.appendChild(ul);
+    box.classList.add("show"); box.focus();
+    return false;
+  }
+  box.classList.remove("show"); return true;
+}
+
+function opt(field, v){ var m = MAP[field]; return (m.options && m.options[v]) || v; }
+
+function buildPayload(){
+  var first = val("first_name"), last = val("last_name"), now = new Date().toISOString();
+  var needs = checks("priority_needs");
+  var values = {};
+  values[MAP.first_name.slug] = { first_name: first, last_name: last, full_name: (first+" "+last).trim() };
+  values[MAP.email.slug] = [ val("email").toLowerCase() ];
+  values[MAP.preferred_language.slug] = opt("preferred_language", radio("preferred_language"));
+  values[MAP.country_of_origin.slug] = val("country_of_origin");
+  values[MAP.tuscany_area.slug] = opt("tuscany_area", form.elements.tuscany_area.value);
+  values[MAP.family_situation.slug] = opt("family_situation", radio("family_situation"));
+  values[MAP.priority_needs.slug] = needs.map(function(v){ return opt("priority_needs", v); });
+  values[MAP.preferred_channel.slug] = opt("preferred_channel", radio("preferred_channel"));
+  var consents = {
+    privacy_notice_read: form.elements.consent_privacy_notice.checked,
+    health_minimal_explicit: form.elements.consent_health_minimal.checked,
+    super_partes_optional: form.elements.consent_super_partes.checked,
+    recorded_at: now,
+    privacy_notice_version: CFG.PRIVACY_NOTICE_VERSION,
+    form_language: L(),
+    form_version: CFG.FORM_VERSION
+  };
+  values[MAP.consent_privacy_notice.slug] = consents.privacy_notice_read;
+  values[MAP.consent_health_minimal.slug] = consents.health_minimal_explicit;
+  values[MAP.consent_super_partes.slug] = consents.super_partes_optional;
+  return {
+    source: "nostos-pilot-apply",
+    form_version: CFG.FORM_VERSION,
+    submitted_at: now,
+    mode: (CFG.ATTIO_ENABLED === true && CFG.ATTIO_ENDPOINT) ? "live" : "offline-preview",
+    attio_request: {
+      method: "PUT",
+      path: "/v2/objects/people/records?matching_attribute=email_addresses",
+      note: "Da eseguire SOLO lato server dall'endpoint serverless/webhook, con ATTIO_API_KEY custodita lato server. Mai dal browser.",
+      body: { data: { values: values } }
+    },
+    consent_log: consents,
+    codes: {
+      preferred_language: radio("preferred_language"),
+      tuscany_area: form.elements.tuscany_area.value,
+      family_situation: radio("family_situation"),
+      priority_needs: needs,
+      preferred_channel: radio("preferred_channel")
+    }
+  };
+}
+
+function renderResult(r){
+  lastResult = r;
+  var sec = document.getElementById("result");
+  document.getElementById("result-title").textContent = t(r.state==="offline" ? "titleOff" : r.state==="sent" ? "titleOn" : "titleErr");
+  document.getElementById("result-text").textContent = t(r.state==="offline" ? "textOff" : r.state==="sent" ? "textOn" : "textErr");
+  document.getElementById("payload").textContent = r.state==="offline" ? JSON.stringify(r.payload, null, 2) : "";
+  document.getElementById("payload").style.display = r.state==="offline" ? "" : "none";
+  document.getElementById("copy").style.display = r.state==="offline" ? "" : "none";
+  sec.classList.add("show");
+}
+
+form.addEventListener("submit", function(ev){
+  ev.preventDefault();
+  if (form.elements.website && form.elements.website.value) return; // honeypot
+  if (!validate()) return;
+  var payload = buildPayload();
+  var live = CFG.ATTIO_ENABLED === true && !!CFG.ATTIO_ENDPOINT;
+  if (!live){
+    // MODALITÀ OFFLINE: nessuna richiesta di rete, solo anteprima del payload.
+    renderResult({ state: "offline", payload: payload });
+  } else {
+    fetch(CFG.ATTIO_ENDPOINT, { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify(payload) })
+      .then(function(res){ renderResult({ state: res.ok ? "sent" : "error", payload: payload }); if(res.ok) form.reset(); })
+      .catch(function(){ renderResult({ state: "error", payload: payload }); });
+  }
+  var sec = document.getElementById("result"); sec.scrollIntoView({behavior:"smooth", block:"start"}); sec.focus({preventScroll:true});
+});
+
+document.getElementById("copy").addEventListener("click", function(){
+  var txt = document.getElementById("payload").textContent, b = this;
+  function done(){ var old = b.innerHTML; b.textContent = t("copied"); setTimeout(function(){ b.innerHTML = old; }, 1600); }
+  if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(txt).then(done, done); else done();
+});
+document.getElementById("again").addEventListener("click", function(){
+  form.reset(); lastResult = null; document.getElementById("result").classList.remove("show");
+  form.elements.first_name.focus();
+});
+
+var initial = (location.hash === "#en" || /[?&]lang=en\b/.test(location.search)) ? "en" : "it";
+setLang(initial);
+})();
+</script>
+</body>
+</html>
