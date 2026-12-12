@@ -32,10 +32,11 @@ html[data-lang=en] [lang-en]{display:revert}
 .nav a:hover{background:rgba(201,166,107,.18)}
 .lang{flex:none;display:flex;border:1px solid rgba(246,239,228,.5);border-radius:999px;overflow:hidden}
 .hdr.solid .lang{border-color:var(--line)}
-.lang button{all:unset;cursor:pointer;min-width:44px;min-height:40px;display:flex;align-items:center;justify-content:center;font-size:16px;font-weight:600;color:var(--avorio)}
-.hdr.solid .lang button{color:var(--cipresso)}
-.lang button[aria-pressed=true]{background:var(--avorio);color:var(--cipresso)}
-.hdr.solid .lang button[aria-pressed=true]{background:var(--cipresso);color:var(--avorio)}
+.lang button,.lang a{all:unset;cursor:pointer;min-width:44px;min-height:40px;display:flex;align-items:center;justify-content:center;font-size:16px;font-weight:600;color:var(--avorio)}
+.hdr.solid .lang button,.hdr.solid .lang a{color:var(--cipresso)}
+.lang button[aria-pressed=true],.lang a[aria-current=true]{background:var(--avorio);color:var(--cipresso)}
+.hdr.solid .lang button[aria-pressed=true],.hdr.solid .lang a[aria-current=true]{background:var(--cipresso);color:var(--avorio)}
+.lang a:focus-visible{outline:2px solid var(--oro,#B8923B);outline-offset:-3px}
 .btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:48px;padding:12px 24px;border-radius:999px;background:var(--cotto);color:var(--avorio);font-weight:600;font-size:16px;text-decoration:none;border:0;cursor:pointer;transition:transform .3s var(--ease),background .3s}
 .btn:hover{background:var(--cipresso);color:var(--avorio);transform:translateY(-1px)}
 .btn.ghost{background:transparent;color:var(--cipresso);border:1px solid var(--cipresso)}
@@ -187,7 +188,7 @@ form.cf{background:var(--avorio);color:var(--cipresso);border-radius:var(--r);pa
 .cf .row{display:grid;grid-template-columns:1fr 1fr;gap:14px}
 .cf .chk{display:flex;gap:12px;align-items:flex-start;font-weight:400;font-size:16px}
 .cf .chk input{min-height:24px;width:24px;height:24px;margin-top:2px;flex:none}
-.cf .demo{font-size:16px;color:var(--mute);margin:0}
+.cf .cf-note{font-size:16px;color:var(--mute);margin:0}
 .ok{display:none;background:var(--avorio2);border-left:3px solid var(--oro);padding:14px 16px;border-radius:8px;font-size:16px}
 .ok.show{display:block}
 .placeholders{margin-top:28px;font-size:16px;color:#DCD3C3}
@@ -221,7 +222,7 @@ footer .links{display:flex;flex-wrap:wrap;gap:4px 22px}
  .mcta{display:flex;position:fixed;left:12px;right:12px;bottom:12px;z-index:60;transform:translateY(140%);transition:transform .45s var(--ease)}
  .mcta.show{transform:none}
  .mcta .btn{width:100%;min-height:54px;box-shadow:0 12px 30px -10px rgba(0,0,0,.45)}
- .hero{min-height:92svh}.hero .scroll-cue{display:none}.lang button{min-width:44px}}
+ .hero{min-height:92svh}.hero .scroll-cue{display:none}.lang button,.lang a{min-width:44px}}
 
 .hdr .btn{flex:none}
 

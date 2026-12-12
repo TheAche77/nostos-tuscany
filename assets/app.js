@@ -100,7 +100,7 @@ function renderZone(){
  var c=document.getElementById("zcard");if(!c||!zone)return;var z=Z.filter(function(q){return q.id===zone;})[0];
  document.querySelectorAll(".map g.z").forEach(function(g){var on=g.getAttribute("data-z")===zone;g.classList.toggle("on",on);g.setAttribute("aria-pressed",on);});
  document.querySelectorAll("#zsel .chip").forEach(function(b){b.setAttribute("aria-selected",b.getAttribute("data-z")===zone);});
- var ph=z.img?'<div class="ph"><img src="'+z.img+'" alt="'+esc(t(z.alt))+'" loading="lazy" width="800" height="400"><span class="cr">'+esc(z.cr)+'</span></div>':'';
+ var ph=z.img?'<div class="ph"><img src="'+BASE+z.img+'" alt="'+esc(t(z.alt))+'" loading="lazy" width="800" height="400"><span class="cr">'+esc(z.cr)+'</span></div>':'';
  var lab=L()==="it"?{v:"Vita e comunità",s:"Scuole internazionali e bilingui",h:"Sanità"}:{v:"Life and community",s:"International and bilingual schools",h:"Health care"};
  c.innerHTML=ph+'<div class="bd"><h3>'+esc(t(z.name))+'</h3><p class="prov">'+esc(t(z.prov))+'</p><p>'+esc(t(z.d))+'</p>'+
  '<details class="acc" open><summary>'+lab.v+'</summary><ul>'+z.vita.map(li).join("")+'</ul></details>'+
@@ -112,13 +112,16 @@ document.addEventListener("click",function(e){var b=e.target.closest("[data-z]")
 document.addEventListener("keydown",function(e){var g=e.target.closest&&e.target.closest("g.z");if(g&&(e.key==="Enter"||e.key===" ")){e.preventDefault();g.dispatchEvent(new MouseEvent("click",{bubbles:true}));}});
 
 /* ---------- language ---------- */
-function setLang(l){H.setAttribute("data-lang",l);H.setAttribute("lang",l);try{localStorage.setItem("nostos_lang",l);}catch(e){}
+var FIXED=H.hasAttribute("data-fixed"),BASE=H.getAttribute("data-base")||"";
+function setLang(l){H.setAttribute("data-lang",l);H.setAttribute("lang",l);if(!FIXED){try{localStorage.setItem("nostos_lang",l);}catch(e){}}
  document.querySelectorAll(".lang button").forEach(function(b){b.setAttribute("aria-pressed",b.getAttribute("data-l")===l);});
  document.querySelectorAll("[data-ph-it]").forEach(function(el){el.setAttribute("placeholder",el.getAttribute("data-ph-"+l));});
  document.querySelectorAll("[data-t-it]").forEach(function(el){el.setAttribute("title",el.getAttribute("data-t-"+l));});
  var ttl=document.querySelector("meta[name=x-title-"+l+"]");if(ttl)document.title=ttl.content;
  renderPersona(false);renderPhases();renderSteps();renderZsel();renderZone();}
 document.addEventListener("click",function(e){var b=e.target.closest(".lang button");if(b)setLang(b.getAttribute("data-l"));});
+
+document.addEventListener("click",function(e){var a=e.target.closest(".lang a");if(a&&location.hash&&a.getAttribute("href").indexOf("#")<0){a.setAttribute("href",a.getAttribute("href")+location.hash);}});
 
 /* ---------- header, menu, reveal, counters, cta ---------- */
 var hdr=document.querySelector(".hdr"),mcta=document.querySelector(".mcta"),hero=document.querySelector(".hero"),contact=document.getElementById("contatti");
@@ -130,7 +133,7 @@ if(mt)mt.addEventListener("click",function(){var o=nav.classList.toggle("open");
 if(nav)nav.addEventListener("click",function(e){if(e.target.closest("a")){nav.classList.remove("open");mt&&mt.setAttribute("aria-expanded","false");}});
 var io="IntersectionObserver" in window?new IntersectionObserver(function(es){es.forEach(function(en){if(en.isIntersecting){en.target.classList.add("in");if(en.target.hasAttribute("data-count"))count(en.target);io.unobserve(en.target);}});},{threshold:.15,rootMargin:"0px 0px -6% 0px"}):null;
 document.querySelectorAll(".rv,[data-count]").forEach(function(el){if(io)io.observe(el);else{el.classList.add("in");}});
-function count(el){var to=parseFloat(el.getAttribute("data-count")),dur=1600,st=null,fmt=function(v){return Math.round(v).toLocaleString("it-IT").replace(/\B(?=(\d{3})+(?!\d))/g,".");};
+function count(el){var to=parseFloat(el.getAttribute("data-count")),dur=1600,st=null,fmt=function(v){var n=Math.round(v);return L()==="en"?String(n).replace(/\B(?=(\d{3})+(?!\d))/g,","):n.toLocaleString("it-IT").replace(/\B(?=(\d{3})+(?!\d))/g,".");};
  if(matchMedia("(prefers-reduced-motion: reduce)").matches){el.textContent=fmt(to);return;}
  function f(ts){if(!st)st=ts;var p=Math.min(1,(ts-st)/dur);var e=1-Math.pow(1-p,3);el.textContent=fmt(to*e);if(p<1)requestAnimationFrame(f);}requestAnimationFrame(f);}
 /* contact form: confirmation on screen, nothing is transmitted */
@@ -154,7 +157,7 @@ if(form){var T=function(it,en){return '<span lang-it>'+it+'</span><span lang-en>
    else if(navigator.clipboard){navigator.clipboard.writeText(sum).then(function(){bt.classList.add("copied");bt.innerHTML=T("Copiato","Copied");}).catch(function(){});}};
  });
  var w=document.getElementById("cf-who");if(w)w.addEventListener("change",function(){w.dataset.touched="1";});}
-var l0="it";try{l0=localStorage.getItem("nostos_lang")||"";}catch(e){}
-var qs=/[?&]lang=(en|it)/.exec(location.search);if(qs)l0=qs[1];if(!l0)l0="it";
+var l0="it";if(FIXED){l0=H.getAttribute("data-lang")||"it";}else try{l0=localStorage.getItem("nostos_lang")||"";}catch(e){}
+var qs=FIXED?null:/[?&]lang=(en|it)/.exec(location.search);if(qs)l0=qs[1];if(!l0)l0="it";
 setLang(l0==="en"?"en":"it");
 })();
