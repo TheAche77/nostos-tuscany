@@ -1,6 +1,6 @@
 <!doctype html><html lang="it"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="robots" content="noindex,nofollow,noarchive"><meta name="googlebot" content="noindex,nofollow"><meta name="referrer" content="no-referrer">
-<title>Nostos Tuscany · Deck per Luciano e investitori · Area riservata</title><meta name="theme-color" content="#2F3B2F">
+<title>Nostos Tuscany · Deck per Luciano e investitori · Area riservata</title><link rel="alternate" hreflang="it" href="deck-nostos.html"><link rel="alternate" hreflang="en" href="deck-nostos-en.html"><meta name="theme-color" content="#2F3B2F">
 <link rel="icon" href="https://theache77.github.io/nostos-tuscany/assets/favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Inter:wght@400;600&display=swap" rel="stylesheet">
@@ -232,12 +232,18 @@ sup.r a{font-size:16px;text-decoration:none;font-weight:600;padding:0 2px}
  .grids{grid-template-columns:1fr 1fr;gap:12px}.dg{gap:3px}
  .field{grid-template-columns:repeat(24,1fr)}
 }
+.lang{display:inline-flex;align-items:stretch;border:1px solid var(--ci);border-radius:999px;overflow:hidden;font-size:16px;font-weight:600}
+.lang a,.lang span{display:inline-flex;align-items:center;justify-content:center;min-height:44px;min-width:46px;padding:0 12px;color:var(--ci);text-decoration:none}
+.lang>*+*{border-left:1px solid var(--ci)}
+.lang a:hover{background:var(--av2)}
+.lang [aria-current="true"]{background:var(--ci);color:var(--av)}
+@media(max-width:620px){.top{gap:8px}.top .sp{gap:6px}.top .pill{padding:6px 12px}.lang a,.lang span{min-width:44px;padding:0 9px}}
 @media(prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
 </style></head>
 <body>
 <div class="prog" id="prog" style="width:8%"></div>
 <header class="top"><b>nostos</b><span class="tg">Deck per Luciano e investitori · bozza riservata · 12/12/2026</span>
-<div class="sp"><button class="pill" id="openIdx" aria-haspopup="dialog">Indice</button><a class="pill" href="https://theache77.github.io/nostos-tuscany/r-dbtkohpwd1qki2ai/">Cruscotto</a></div></header>
+<div class="sp"><nav class="lang" aria-label="Lingua"><span aria-current="true" lang="it">IT</span><a href="deck-nostos-en.html" hreflang="en" lang="en" data-lang-link="deck-nostos-en.html" title="English version">EN</a></nav><button class="pill" id="openIdx" aria-haspopup="dialog">Indice</button><a class="pill" href="https://theache77.github.io/nostos-tuscany/r-dbtkohpwd1qki2ai/">Cruscotto</a></div></header>
 <main class="deck" id="deck">
 
 <!-- 1 COVER -->
@@ -582,7 +588,7 @@ sup.r a{font-size:16px;text-decoration:none;font-weight:600;padding:0 2px}
 <p class="ey">12 · Fonti e studi</p>
 <h2 class="t">Ogni numero ha una fonte: <span id="srcN">35</span> documenti a un clic.</h2>
 <p class="lead">I link a Drive si aprono solo per chi ha accesso ai file; le pagine dell'area riservata e del sito pubblico si aprono nel browser, anche dal telefono.</p>
-<div class="xl"><a href="https://theache77.github.io/nostos-tuscany/r-dbtkohpwd1qki2ai/">Cruscotto dell'area riservata</a><a href="https://theache77.github.io/nostos-tuscany/" target="_blank" rel="noopener">Sito pubblico ↗</a></div>
+<div class="xl"><a href="https://theache77.github.io/nostos-tuscany/r-dbtkohpwd1qki2ai/">Cruscotto dell'area riservata</a><a href="https://theache77.github.io/nostos-tuscany/" target="_blank" rel="noopener">Sito pubblico ↗</a><a href="deck-nostos-en.html" data-lang-link="deck-nostos-en.html" hreflang="en" lang="en">English version of the deck</a></div>
 <div class="sgrid" id="sgrid"></div>
 <p class="lbl" style="margin-top:18px">Deck v1 del 12/12/2026 (GB-69). Prezzi «proposta da discutere»; stime, ipotesi e dati non verificati marcati in ogni slide.</p>
 </div>
@@ -658,7 +664,7 @@ function go(i,init){i=Math.max(0,Math.min(N-1,i));var back=i<cur;sl.forEach(func
  cur=i;sl[i].scrollTop=0;document.getElementById("prog").style.width=((i+1)/N*100)+"%";document.getElementById("cnt").textContent=(i+1)+" / "+N;
  [].forEach.call(dots.children,function(b,j){b.setAttribute("aria-current",j===i?"true":"false")});
  document.getElementById("prev").disabled=i===0;var nx=document.getElementById("next");nx.disabled=i===N-1;
- if(history.replaceState)history.replaceState(null,"","#"+(i+1));
+ if(history.replaceState)history.replaceState(null,"","#"+(i+1));document.querySelectorAll("[data-lang-link]").forEach(function(a){a.setAttribute("href",a.dataset.langLink+"#"+(i+1))});
  if(!fired[i]){fired[i]=1;setTimeout(function(){activate(sl[i])},init?250:120)}}
 document.getElementById("prev").onclick=function(){go(cur-1)};document.getElementById("next").onclick=function(){go(cur+1)};
 document.addEventListener("keydown",function(ev){var t=ev.target;if(t&&(t.tagName==="INPUT"||t.tagName==="TEXTAREA"))return;if(document.getElementById("idx").classList.contains("open")){if(ev.key==="Escape")closeIdx();return}
@@ -731,11 +737,11 @@ function be(i){[].forEach.call(bt.children,function(b,j){b.setAttribute("aria-pr
 BE.forEach(function(x,i){var b=document.createElement("button");b.textContent=x[0];b.onclick=function(){be(i)};bt.appendChild(b)});
 var MR=[["Pilota 15",[691,691,691],[1160,958,813],18,[11,10,9]],["Pessimista 48",[1660,1660,1660],[3223,2547,2077],25,[13,12,12]],["Prudente 190",[8758,8758,8758],[14691,12133,10304],18,[11,10,9]],["Ottimista 322",[19325,19325,19325],[28985,24791,21695],13,[9,8,8]]];
 var mr=document.getElementById("mrr");mr.innerHTML=MR.map(function(r){return'<div class="row"><span>'+r[0]+'</span><div class="tr"><i></i><span class="a"></span><em></em><span class="b"></span></div></div>'}).join("");
-function loss(l){document.querySelectorAll("#lossTog button").forEach(function(b){b.setAttribute("aria-pressed",+b.dataset.l===l)});var mx=29000;
- [].forEach.call(mr.children,function(row,i){var r=MR[i],a=r[1][l],b=r[2][l],wa=Math.max(1.5,a/mx*72),wb=Math.max(1.5,b/mx*72);var I=row.querySelector("i"),E=row.querySelector("em"),A=row.querySelector(".a"),B=row.querySelector(".b");
+function loss(l){document.querySelectorAll("#lossTog button").forEach(function(b){b.setAttribute("aria-pressed",+b.dataset.l===l)});var mx=29000,tw=(mr.querySelector(".tr")||{}).clientWidth||0,K=tw?Math.max(30,Math.min(72,(tw-200)/tw*100)):72;
+ [].forEach.call(mr.children,function(row,i){var r=MR[i],a=r[1][l],b=r[2][l],wa=Math.max(1.5,a/mx*K),wb=Math.max(1.5,b/mx*K);var I=row.querySelector("i"),E=row.querySelector("em"),A=row.querySelector(".a"),B=row.querySelector(".b");
   I.style.width=wa+"%";E.style.width=wb+"%";A.style.left="calc("+wa+"% + 8px)";B.style.left="calc("+wb+"% + 8px)";A.textContent=fmt(a)+" € · pareggio "+r[3];B.textContent=fmt(b)+" € · pareggio "+r[4][l]})}
 document.querySelectorAll("#lossTog button").forEach(function(b){b.onclick=function(){loss(+b.dataset.l)}});
-be(1);loss(2);
+be(1);loss(2);var LL=2;document.querySelectorAll("#lossTog button").forEach(function(b){b.addEventListener("click",function(){LL=+b.dataset.l})});addEventListener("resize",function(){loss(LL)});
 
 /* seals */
 document.querySelectorAll(".seal").forEach(function(s){s.onclick=function(){s.setAttribute("aria-pressed",s.getAttribute("aria-pressed")!=="true")}});
