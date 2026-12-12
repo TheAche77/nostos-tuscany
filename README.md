@@ -1,7 +1,7 @@
-# Nostos · sito dimostrativo
+# Nostos Tuscany · sito pubblico
 
-Demo concept di un servizio di accompagnamento per chi si trasferisce in Toscana. Nome provvisorio, nessun servizio attivo, nessun dato raccolto. Il sito non è indicizzato (`noindex` e `robots.txt`).
+Sito pubblico di Nostos Tuscany, il servizio di accompagnamento per chi si trasferisce in Toscana (IT/EN). Non è indicizzato (`noindex` su ogni pagina e `robots.txt` con `Disallow: /`).
 
 - Pubblicato con GitHub Pages dal ramo `gh-pages`.
-- `cruscotto/`: area riservata. Tutto il contenuto è cifrato lato client (AES-256-GCM, chiave derivata con PBKDF2-SHA256, 600.000 iterazioni). Nel repository non c'è nessun contenuto riservato in chiaro.
+- `r-dbtkohpwd1qki2ai/`: area riservata di lavoro, non linkata dal sito pubblico.
 - Fonti e crediti fotografici: `fonti.html`.
