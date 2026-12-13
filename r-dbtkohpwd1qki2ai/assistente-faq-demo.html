@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="it"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex,nofollow,noarchive"><meta name="googlebot" content="noindex,nofollow"><meta name="referrer" content="no-referrer">
+<title>Nostos · Assistente FAQ (prototipo)</title><meta name="theme-color" content="#2F3B2F"><link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--av:#F6EFE4;--av2:#EFE6D6;--ci:#2F3B2F;--ci2:#243024;--co:#8F4029;--te:#B5543C;--oro:#C9A66B;--line:#DCD0BC;--mute:#4F5A4F}
+*{box-sizing:border-box}html,body{height:100%}body{margin:0;background:var(--av);color:var(--ci);font-family:Inter,system-ui,sans-serif;font-size:16px;line-height:1.55;-webkit-font-smoothing:antialiased;display:flex;flex-direction:column}
+h1,h2,h3,.serif{font-family:"Cormorant Garamond",Georgia,serif;font-weight:600;margin:0;line-height:1.1}
+a{color:var(--co)}button,input{font:inherit;color:inherit}:focus-visible{outline:3px solid var(--te);outline-offset:2px;border-radius:6px}
+.warn{background:#8F4029;color:#FFF3EC;padding:10px 16px;text-align:center;font-weight:700;font-size:15px}
+.warn small{display:block;font-weight:400;opacity:.9}
+.hd{background:var(--ci);color:var(--av)}
+.hd .in{max-width:860px;margin:0 auto;padding:10px 16px;display:flex;align-items:center;gap:10px}
+.hd b{font-family:"Cormorant Garamond",serif;font-size:28px;color:var(--oro);font-weight:500}
+.hd .sp{margin-left:auto;display:flex;gap:6px;align-items:center}
+.hd a{color:var(--av);font-size:14px}
+.lang{display:inline-flex;border:1px solid rgba(246,239,228,.5);border-radius:99px;overflow:hidden}.lang a,.lang span{padding:4px 12px;font-weight:700;font-size:14px;text-decoration:none;color:var(--av);min-height:36px;display:inline-flex;align-items:center}.lang span{background:var(--av);color:var(--ci)}
+.chat{flex:1;overflow:auto;-webkit-overflow-scrolling:touch}
+.chat .in{max-width:860px;margin:0 auto;padding:18px 16px 30px;display:flex;flex-direction:column;gap:12px}
+.msg{max-width:92%;border-radius:18px;padding:12px 16px;animation:pop .35s ease}
+@keyframes pop{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+.me{align-self:flex-end;background:var(--ci);color:var(--av);border-bottom-right-radius:6px}
+.bot{align-self:flex-start;background:#FBF7F0;border:1px solid var(--line);border-bottom-left-radius:6px}
+.bot h3{font-size:24px;margin:4px 0 6px}
+.meta{display:flex;flex-wrap:wrap;gap:6px;margin:4px 0}
+.pill{font-size:13px;font-weight:700;border-radius:99px;padding:1px 10px;background:var(--av2)}.pill.d{background:#F6DCD3;color:var(--co)}
+details{margin-top:8px}details summary{cursor:pointer;font-weight:700;color:var(--co);min-height:40px;display:flex;align-items:center}
+.src{font-size:14px;margin:6px 0 0;padding-left:18px}.src li{word-break:break-word;margin:3px 0}
+.nv{font-size:14px;background:#FFF3D6;border-left:4px solid #C9A227;padding:6px 10px;border-radius:0 10px 10px 0;margin-top:8px}
+.sug{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}.sug button{border:1px solid var(--line);background:#fff;border-radius:99px;padding:6px 12px;min-height:40px;cursor:pointer;font-size:14px;text-align:left}
+.sug button:hover{border-color:var(--te)}
+.typing span{display:inline-block;width:8px;height:8px;border-radius:50%;background:var(--mute);margin:0 2px;animation:bl 1s infinite}.typing span:nth-child(2){animation-delay:.15s}.typing span:nth-child(3){animation-delay:.3s}
+@keyframes bl{50%{opacity:.2}}
+.bar{border-top:1px solid var(--line);background:var(--av)}
+.bar .in{max-width:860px;margin:0 auto;padding:10px 16px calc(10px + env(safe-area-inset-bottom));display:flex;gap:8px}
+.bar input{flex:1;min-height:50px;border-radius:14px;border:1px solid #BFB29C;background:#fff;padding:0 14px;font-size:17px}
+.bar button{min-height:50px;border-radius:14px;border:0;background:var(--co);color:var(--av);font-weight:700;padding:0 18px;cursor:pointer}
+.score{height:6px;border-radius:9px;background:var(--av2);overflow:hidden;margin:6px 0}.score i{display:block;height:100%;background:linear-gradient(90deg,var(--oro),var(--te))}
+.themes{display:flex;gap:6px;overflow-x:auto;padding:2px 0 6px;scrollbar-width:none}.themes::-webkit-scrollbar{display:none}
+.themes button{flex:none;border:1px solid var(--line);background:#fff;border-radius:99px;padding:6px 12px;min-height:40px;font-size:14px;font-weight:600;cursor:pointer}
+.foot{font-size:13px;color:var(--mute);text-align:center;padding:0 16px 6px}
+@media(max-width:560px){#ttl{display:none}.hd .sp{gap:8px}.hd .sp a{font-size:13px}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style></head><body>
+<div class="warn" id="warn"></div>
+<header class="hd"><div class="in"><b>nostos</b><span id="ttl" style="font-size:15px;color:#DCD3C3"></span><div class="sp" id="sp"></div></div></header>
+<div class="chat" id="chat"><div class="in" id="log"></div></div>
+<p class="foot" id="foot"></p>
+<form class="bar" id="f" autocomplete="off"><div class="in"><input id="q" type="search" enterkeyhint="send"><button id="go" type="submit"></button></div></form>
+<script>(function(){
+"use strict";
+var P=new URLSearchParams(location.search),EN=P.get("lang")==="en";
+if(EN){document.documentElement.lang="en";document.title="Nostos · FAQ assistant (prototype)"}
+function t(i,e){return EN?e:i}
+var $=function(s){return document.querySelector(s)};
+function esc(s){return String(s||"").replace(/[&<>"]/g,function(c){return{"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]})}
+$("#warn").innerHTML=t("BOZZA · risposte non ancora validate dai professionisti","DRAFT · answers not yet validated by professionals")+'<small>'+t("Prototipo interno. Non è consulenza legale, fiscale o medica: ogni scheda va confermata dal professionista indicato prima dell'uso con i clienti.","Internal prototype. Not legal, tax or medical advice: each card must be confirmed by the named professional before use with clients.")+'</small>';
+$("#ttl").textContent=t("Assistente FAQ · prototipo","FAQ assistant · prototype");
+$("#sp").innerHTML='<a href="'+t("doc-abbonamenti.html","doc-abbonamenti-en.html")+'#digitale">'+t("Abbonamenti","Memberships")+'</a><a href="'+t("doc-faq.html","doc-faq-en.html")+'">'+t("Tutte le schede","All cards")+'</a><span class="lang">'+(EN?'<a href="?">IT</a><span>EN</span>':'<span>IT</span><a href="?lang=en">EN</a>')+'</span>';
+$("#q").placeholder=t("Scriva una domanda, ad es. «come rinnovo il permesso?»","Type a question, e.g. «how do I renew my permit?»");
+$("#q").setAttribute("aria-label",t("Domanda","Question"));
+$("#go").textContent=t("Chiedi","Ask");
+var KB=[],SRC="",READ="";
+var STOP=("il lo la i gli le un uno una di del della dei delle a al alla ai in nel nella con su per tra fra e ed o che chi come cosa quando dove quale quali quanto mi ti si ci vi ne è sono ho ha devo posso può mio mia miei suo sua non se da dal dalla anche più sì ma "+"the a an of to in on for with and or is are do does i my me can how what when where which who should must if from at as by it be it's we you your").split(" ");
+function norm(s){return String(s||"").toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g,"").replace(/[^a-z0-9\s-]/g," ")}
+var SYN={americana:"usa",americano:"usa",statunitense:"usa",america:"usa",us:"usa",dottore:"medico",doctor:"gp",tasse:"imposta",taxes:"tax",affittare:"affitto",rent:"rent",kids:"child",children:"child",figli:"figlio"};
+function toks(s){return norm(s).split(/\s+/).filter(function(w){return w.length>1&&STOP.indexOf(w)<0}).map(function(w){return SYN[w]||w})}
+function stem(w){return w.length>5?w.slice(0,w.length-2):w}
+function lev(a,b){if(Math.abs(a.length-b.length)>1)return 9;var m=[],i,j;for(i=0;i<=a.length;i++){m[i]=[i]}for(j=0;j<=b.length;j++)m[0][j]=j;for(i=1;i<=a.length;i++)for(j=1;j<=b.length;j++)m[i][j]=Math.min(m[i-1][j]+1,m[i][j-1]+1,m[i-1][j-1]+(a[i-1]===b[j-1]?0:1));return m[a.length][b.length]}
+function idx(){KB.forEach(function(c){c._f=[[toks(EN?c.qe:c.qi),4],[toks(c.t),3],[toks(EN?c.ae:c.ai),2],[toks(EN?c.de:c.di),1],[toks(EN?c.qi:c.qe),1]].map(function(x){return[x[0].map(stem),x[1]]})})}
+function search(q){
+ var qt=toks(q).map(stem);if(!qt.length)return[];
+ return KB.map(function(c){var s=0,hit=0;qt.forEach(function(w){var best=0;c._f.forEach(function(f){for(var i=0;i<f[0].length;i++){var x=f[0][i];var v=x===w?1:(x.indexOf(w)===0&&w.length>=4)||(w.indexOf(x)===0&&x.length>=4)?.7:(w.length>=5&&lev(x,w)<=1)?.6:0;if(v*f[1]>best)best=v*f[1]}});if(best)hit++;s+=best});return{c:c,s:s*(hit/qt.length)}}).filter(function(r){return r.s>0}).sort(function(a,b){return b.s-a.s});
+}
+function card(c,score,max){
+ var src=(c.src||[]).map(function(s){return '<li><a href="'+esc(s[1])+'" target="_blank" rel="noopener">'+esc(s[0])+' ↗</a></li>'}).join("");
+ return '<div class="meta"><span class="pill">'+esc(c.id)+'</span><span class="pill">'+esc(c.t)+'</span><span class="pill d">'+esc(EN?"draft – to be validated":c.st)+'</span></div>'+(score?'<div class="score" title="'+t("pertinenza","relevance")+'"><i style="width:'+Math.min(100,score/max*100)+'%"></i></div>':'')+
+  '<h3>'+esc(EN?c.qe:c.qi)+'</h3><p style="margin:0">'+esc(EN?c.ae:c.ai)+'</p>'+
+  '<details><summary>'+t("Dettagli e passi pratici","Details and practical steps")+'</summary><p style="margin:4px 0">'+esc(EN?c.de:c.di)+'</p></details>'+
+  '<p style="margin:8px 0 0;font-weight:700;font-size:14px">'+t("Fonti ufficiali","Official sources")+'</p><ul class="src">'+src+'</ul>'+
+  '<p class="muted" style="font-size:13px;color:var(--mute);margin:6px 0 0">'+t("Consultata il ","Source read on ")+esc(c.dc)+' · '+t("da validare: ","to be validated by: ")+esc(c.val)+'</p>'+(c.nv?'<div class="nv">'+esc(c.nv)+'</div>':'');
+}
+function add(cls,h){var d=document.createElement("div");d.className="msg "+cls;d.innerHTML=h;$("#log").appendChild(d);d.scrollIntoView({behavior:"smooth",block:"start"});return d}
+function chips(list){return '<div class="sug">'+list.map(function(c){return '<button data-id="'+esc(c.id)+'">'+esc(EN?c.qe:c.qi)+'</button>'}).join("")+'</div>'}
+function bindChips(el){el.querySelectorAll("[data-id]").forEach(function(b){b.onclick=function(){show(b.dataset.id,EN?b.textContent:b.textContent)}});el.querySelectorAll("[data-th]").forEach(function(b){b.onclick=function(){theme(b.dataset.th)}})}
+function show(id,label){var c=KB.filter(function(x){return x.id===id})[0];if(!c)return;add("me",esc(label||id));var d=add("bot",card(c));bindChips(d)}
+function theme(th){add("me",esc(th));var l=KB.filter(function(c){return c.t===th});var d=add("bot",'<p style="margin:0">'+t("Schede sul tema ","Cards on ")+'<b>'+esc(th)+'</b> ('+l.length+'):</p>'+chips(l));bindChips(d)}
+function ask(q){
+ if(!q.trim())return;add("me",esc(q));
+ var m=q.trim().toUpperCase().match(/^KB-[A-Z]{3}-\d{2}$/);
+ var ty=add("bot",'<span class="typing"><span></span><span></span><span></span></span>');
+ setTimeout(function(){
+  if(m){var c=KB.filter(function(x){return x.id===m[0]})[0];ty.innerHTML=c?card(c):t("Scheda non trovata.","Card not found.");bindChips(ty);return}
+  var r=search(q);
+  if(!r.length){ty.innerHTML='<p style="margin:0">'+t("Non ho trovato una scheda adatta tra le 100. Provi con altre parole, oppure scelga un tema:","I couldn't find a matching card among the 100. Try other words, or pick a theme:")+'</p><div class="sug">'+THEMES.map(function(x){return '<button data-th="'+esc(x)+'">'+esc(x)+'</button>'}).join("")+'</div><p class="muted" style="font-size:13px;margin:8px 0 0">'+t("Nel servizio reale qui risponderebbe il referente umano.","In the real service the human contact would answer here.")+'</p>';bindChips(ty);return}
+  var max=r[0].s;ty.innerHTML=card(r[0].c,r[0].s,max)+(r.length>1?'<p style="margin:12px 0 0;font-weight:700;font-size:14px">'+t("Forse cercava anche:","You may also want:")+'</p>'+chips(r.slice(1,4).map(function(x){return x.c})):"");bindChips(ty);
+ },380);
+}
+var THEMES=[];
+$("#f").onsubmit=function(e){e.preventDefault();var q=$("#q").value;$("#q").value="";ask(q)};
+fetch("data/faq-kb.json",{cache:"no-store"}).then(function(r){return r.json()}).then(function(d){
+ KB=d.cards;SRC=d.source;READ=d.read;idx();
+ THEMES=KB.map(function(c){return c.t}).filter(function(x,i,a){return a.indexOf(x)===i});
+ $("#foot").innerHTML=t("Ricerca per parole chiave nel suo browser, nessuna AI esterna e nessun dato inviato. ","Keyword search in your browser: no external AI, no data sent. ")+KB.length+t(" schede dal "," cards from the ")+'<a href="'+SRC+'" target="_blank" rel="noopener">'+t("foglio FAQ","FAQ sheet")+'</a> ('+t("letto il ","read on ")+READ+').';
+ var w=add("bot",'<h3>'+t("Buongiorno. Sono il prototipo dell'assistente Nostos.","Hello. I'm the Nostos assistant prototype.")+'</h3><p style="margin:0">'+t("Cerco la risposta nelle 100 schede della base di conoscenza e le mostro la fonte ufficiale. Le schede sono ancora in bozza.","I look for the answer in the 100 knowledge-base cards and show you the official source. The cards are still drafts.")+'</p><div class="sug">'+[t("Quando devo rinnovare il permesso di soggiorno?","When must I renew my residence permit?"),t("Come scelgo il pediatra?","How do I choose a paediatrician?"),t("Quando divento residente fiscale?","When do I become tax resident?"),t("Posso convertire la patente USA?","Can I convert my US licence?")].map(function(x){return '<button data-ask="'+esc(x)+'">'+esc(x)+'</button>'}).join("")+'</div><p style="margin:10px 0 4px;font-weight:700;font-size:14px">'+t("Oppure scelga un tema:","Or pick a theme:")+'</p><div class="themes">'+THEMES.map(function(x){return '<button data-th="'+esc(x)+'">'+esc(x)+'</button>'}).join("")+'</div>');
+ w.querySelectorAll("[data-ask]").forEach(function(b){b.onclick=function(){ask(b.dataset.ask)}});bindChips(w);
+ var q0=P.get("q");if(q0)ask(q0);
+}).catch(function(){add("bot",t("Errore nel caricamento delle schede.","Error loading the cards."))});
+})();</script></body></html>
