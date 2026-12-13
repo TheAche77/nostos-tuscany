@@ -1,0 +1,548 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow,noarchive"><meta name="googlebot" content="noindex,nofollow"><meta name="referrer" content="no-referrer">
+<link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+<title>Nostos · Memberships and recurring revenue · v1</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>:root{--paper:#FAF6EE;--paper2:#F3ECDD;--ink:#2B1D16;--terra:#B5543C;--cotto:#8F4029;--gold:#C9A227;--gold2:#E9D58A;--sage:#6E8B74;--line:#E2D6BF;--mute:#6B5648}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:64px}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:Inter,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;font-size:17px;line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+h1,h2,h3,.serif{font-feature-settings:"lnum" 1;font-family:"Cormorant Garamond",Georgia,"Times New Roman",serif;font-weight:600;letter-spacing:-.01em;line-height:1.1;margin:0}
+a{color:var(--cotto)}
+button{font:inherit;color:inherit}
+:focus-visible{outline:3px solid var(--gold);outline-offset:2px;border-radius:4px}
+.wrap{max-width:1080px;margin:0 auto;padding:0 20px}
+.progress{position:fixed;left:0;top:0;height:3px;background:var(--terra);z-index:60;width:0}
+/* barra superiore */
+.bar0{position:sticky;top:0;z-index:50;background:#2B1D16;color:#FAF6EE}
+.bar0 .in{display:flex;align-items:center;gap:6px;padding:6px 14px;overflow-x:auto;white-space:nowrap;scrollbar-width:none}
+.bar0 .in::-webkit-scrollbar{display:none}
+.bar0 b{font-family:"Cormorant Garamond",Georgia,serif;font-size:22px;color:#E8C9A8;margin-right:6px}
+.bar0 a,.bar0 summary{color:#FAF6EE;text-decoration:none;font-size:16px;padding:8px 12px;border-radius:99px;min-height:44px;display:inline-flex;align-items:center;cursor:pointer;list-style:none}
+.bar0 a:hover,.bar0 summary:hover,.bar0 a.on{background:rgba(255,255,255,.14)}
+.bar0 summary::-webkit-details-marker{display:none}
+.docs{position:absolute;left:0;right:0;top:100%;background:#2B1D16;padding:10px 14px 16px;border-top:1px solid rgba(255,255,255,.15);max-height:70vh;overflow:auto}
+.docs a{display:block;padding:10px 8px;border-radius:8px;white-space:normal}
+.docs h4{margin:10px 0 4px;font-size:16px;color:#E8C9A8;font-weight:600}
+/* testo */
+.eyebrow{font-size:16px;text-transform:uppercase;letter-spacing:.12em;color:var(--cotto);font-weight:600;margin:0 0 10px}
+.h2{font-size:clamp(34px,7.4vw,56px);margin:0 0 12px;max-width:900px}
+.lede{font-size:19px;color:var(--mute);max-width:720px;margin:0 0 18px}
+.muted{color:var(--mute);font-size:16px}
+.big{font-feature-settings:"lnum" 1;font-family:"Cormorant Garamond",Georgia,serif;font-weight:600;color:var(--terra);line-height:.95;font-size:clamp(84px,24vw,168px);margin:6px 0 4px;white-space:nowrap}
+.big.s{font-size:clamp(56px,16vw,104px)}
+.cap{font-size:18px;max-width:560px}
+.src{font-size:16px;color:var(--cotto)}
+.src a{color:var(--cotto)}
+.tag{display:inline-block;font-size:16px;font-weight:600;color:#fff;background:var(--terra);border-radius:99px;padding:1px 12px;white-space:normal;max-width:100%;line-height:1.35;border-radius:14px}
+.tag.gold{background:var(--gold);color:#2B1D16}
+.tag.line{background:transparent;color:var(--cotto);border:1px solid var(--cotto)}
+.tag.sage{background:var(--sage)}
+/* scene */
+.scene{padding:64px 0 36px;border-bottom:1px solid var(--line)}
+.scene:last-of-type{border-bottom:0}
+.reveal{opacity:0;transform:translateY(22px);transition:opacity .8s ease,transform .8s ease}
+.reveal.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none;transition:none}*{animation:none!important;transition:none!important}}
+/* hero */
+.hero{padding:44px 0 36px;background:linear-gradient(180deg,#F3ECDD 0,#FAF6EE 100%);border-bottom:1px solid var(--line);overflow:hidden}
+.hero h1{font-size:clamp(40px,10.5vw,82px);max-width:880px;margin:0 0 16px}
+.hero h1 em{color:var(--terra);font-style:italic}
+.stairs{display:flex;align-items:flex-end;gap:8px;height:150px;margin:18px 0 6px;max-width:420px}
+.stairs i{flex:1;background:linear-gradient(180deg,var(--gold),#B8921C);border-radius:8px 8px 0 0;height:0;animation:rise 1.1s cubic-bezier(.2,.8,.2,1) forwards}
+.stairs i:nth-child(1){--h:30%;animation-delay:.1s}.stairs i:nth-child(2){--h:52%;animation-delay:.3s}.stairs i:nth-child(3){--h:76%;animation-delay:.5s}.stairs i:nth-child(4){--h:100%;animation-delay:.7s;background:linear-gradient(180deg,var(--terra),var(--cotto))}
+@keyframes rise{to{height:var(--h)}}
+.mets{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin:22px 0 8px}
+@media(max-width:560px){.mets{grid-template-columns:1fr}}
+.met{background:#fff;border:1px solid var(--line);border-radius:16px;padding:14px 16px}
+.met b{display:block;font-family:"Cormorant Garamond",Georgia,serif;font-feature-settings:"lnum" 1;font-size:44px;line-height:1;color:var(--terra);font-weight:600}
+.met span{display:block;font-size:16px;margin-top:6px}
+.btn{display:inline-flex;align-items:center;gap:8px;min-height:48px;padding:10px 22px;border-radius:99px;border:0;background:var(--terra);color:#fff;font-weight:600;font-size:16px;cursor:pointer;text-decoration:none}
+.btn.gh{background:transparent;color:var(--cotto);border:1px solid var(--cotto)}
+/* controlli */
+.seg{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0}
+.seg button{font-size:16px;border:1px solid var(--line);background:#fff;padding:8px 16px;min-height:44px;border-radius:99px;cursor:pointer}
+.seg button.on{background:var(--terra);border-color:var(--terra);color:#fff}
+.seg button:hover{border-color:var(--terra)}
+.switch{display:inline-flex;background:#fff;border:1px solid var(--line);border-radius:99px;padding:4px;margin:8px 0}
+.switch button{border:0;background:transparent;padding:8px 18px;min-height:44px;border-radius:99px;font-size:16px;font-weight:600;cursor:pointer;color:var(--mute)}
+.switch button.on{background:var(--ink);color:#fff}
+.card{background:#fff;border:1px solid var(--line);border-radius:18px;padding:20px}
+/* scala */
+.rungs{display:grid;gap:6px;margin:14px 0}
+.rung{display:block;width:100%;text-align:left;border:1px solid transparent;background:#fff;border-radius:12px;padding:8px 12px 10px;cursor:pointer;border-color:var(--line)}
+.rung:hover{border-color:var(--terra)}
+.rung.nos{background:#FFF8DF;border-color:var(--gold)}
+.rung .top{display:flex;justify-content:space-between;gap:10px;align-items:baseline;font-size:16px}
+.rung .nm{font-weight:600}
+.rung .vl{font-weight:600;white-space:nowrap;color:var(--cotto)}
+.rung .tr{height:14px;background:var(--paper2);border-radius:99px;margin-top:6px;overflow:hidden}
+.rung .fl{height:100%;width:0;border-radius:99px;background:#A8A08F;transition:width .9s cubic-bezier(.2,.7,.2,1)}
+.rung.nos .fl{background:linear-gradient(90deg,var(--gold),var(--terra))}
+.rdet{display:none;font-size:16px;margin-top:8px;color:var(--mute)}
+.rung.open .rdet{display:block}
+.gapnote{border-left:4px dashed var(--terra);padding:8px 14px;margin:10px 0;background:rgba(181,84,60,.06);border-radius:0 12px 12px 0;font-size:16px}
+/* profili */
+.prof{display:grid;gap:8px;margin:14px 0}
+.pr{font-size:16px}
+.pr .l{display:flex;justify-content:space-between;gap:10px}
+.pr .t{height:16px;background:var(--paper2);border-radius:99px;overflow:hidden;margin-top:4px}
+.pr .f{height:100%;min-width:4px;border-radius:99px;background:#A8A08F;width:0;transition:width .9s cubic-bezier(.2,.7,.2,1)}
+.pr.nos .f{background:linear-gradient(90deg,var(--gold),var(--terra))}
+.pr.nos{font-weight:600}
+/* pacchetti */
+.tiers{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:16px;margin:16px 0}
+.tier{position:relative;background:#fff;border:1px solid var(--line);border-radius:20px;padding:22px 20px;display:flex;flex-direction:column;gap:6px}
+.tier.rec{border:2px solid var(--gold);box-shadow:0 12px 34px rgba(201,162,39,.2)}
+.tier h3{font-size:36px}
+.tier .who{font-size:16px;color:var(--mute);min-height:48px}
+.tier .pz{font-family:"Cormorant Garamond",Georgia,serif;font-feature-settings:"lnum" 1;font-weight:600;font-size:60px;line-height:1;color:var(--terra);white-space:nowrap}
+.tier .pz small{font-size:22px;color:var(--mute);font-weight:500}
+.tier ul{margin:8px 0;padding-left:20px;font-size:16px}
+.tier ul li{margin:4px 0}
+.tier .was{font-size:16px;color:var(--mute)}
+.tier .was s{color:var(--cotto)}
+.free{display:flex;flex-wrap:wrap;gap:8px 16px;align-items:center;border:1px dashed var(--sage);background:#fff;border-radius:16px;padding:12px 16px;margin:10px 0 0;font-size:16px}
+/* margini */
+.stk{display:flex;height:44px;border-radius:12px;overflow:hidden;margin:8px 0;background:var(--paper2)}
+.stk div{height:100%;transition:width .8s cubic-bezier(.2,.7,.2,1);min-width:0}
+.leg{display:flex;flex-wrap:wrap;gap:6px 16px;font-size:16px;margin:6px 0}
+.leg i{display:inline-block;width:12px;height:12px;border-radius:50%;margin-right:6px}
+.kv{display:grid;grid-template-columns:1fr auto;gap:4px 12px;font-size:16px;margin:10px 0}
+.kv b{text-align:right}
+/* simulatore */
+.sim{background:#fff;border:1px solid var(--line);border-radius:22px;padding:18px}
+input[type=range]{width:100%;height:44px;accent-color:var(--terra)}
+.dual{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:12px 0}
+.dual .col{background:var(--paper2);border-radius:16px;padding:12px 14px}
+.dual .col.p{background:#FFF8DF;border:1px solid var(--gold)}
+.dual .col b{display:block;font-family:"Cormorant Garamond",Georgia,serif;font-feature-settings:"lnum" 1;font-size:38px;line-height:1.05;color:var(--terra);white-space:nowrap}
+.dual .col span{font-size:16px}
+.gauge{height:22px;background:var(--paper2);border-radius:99px;overflow:hidden;margin:6px 0}
+.gauge div{height:100%;background:linear-gradient(90deg,var(--sage),var(--gold));transition:width .5s}
+.delta{font-size:19px;font-weight:600;color:var(--cotto)}
+.sfield{margin:12px 0}
+.sfield label{font-weight:600;font-size:16px;display:flex;justify-content:space-between;gap:10px}
+/* partenza */
+.cards2{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:14px;margin:14px 0}
+.mini{background:#fff;border:1px solid var(--line);border-radius:18px;padding:18px}
+.mini h3{font-size:28px;margin-bottom:4px}
+.mini .pz{font-family:"Cormorant Garamond",Georgia,serif;font-feature-settings:"lnum" 1;font-size:44px;color:var(--terra);font-weight:600;line-height:1}
+.mini .pz s{font-size:24px;color:var(--mute);font-weight:500;margin-right:8px}
+.mini p{margin:6px 0;font-size:16px}
+.mini.fond{border:2px solid var(--terra)}
+/* pannelli */
+details.panel{background:#fff;border:1px solid var(--line);border-radius:14px;overflow:hidden;margin-top:12px}
+details.panel>summary{cursor:pointer;list-style:none;padding:14px 18px;display:flex;gap:10px;align-items:center;font-family:"Cormorant Garamond",Georgia,serif;font-size:26px;font-weight:600;line-height:1.2;min-height:56px}
+details.panel>summary::-webkit-details-marker{display:none}
+details.panel>summary:hover{background:var(--paper2)}
+.chev{color:var(--terra);font-size:28px;transition:transform .25s}
+details[open]>summary .chev{transform:rotate(90deg)}
+.pb{padding:6px 18px 18px;border-top:1px solid var(--line);font-size:16px}
+.pb p{margin:8px 0}
+.tw{overflow-x:auto;margin:10px 0;border:1px solid var(--line);border-radius:12px;background:#fff}
+table{border-collapse:collapse;width:100%;font-size:16px;line-height:1.4;min-width:560px}
+th,td{padding:9px 11px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+th{background:var(--paper2);color:var(--cotto);font-weight:600}
+td.n,th.n{text-align:right;white-space:nowrap}
+tr:last-child td{border-bottom:0}
+.ok{color:#3F6B4A;font-weight:600}
+.psy{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:14px;margin:14px 0}
+.psy .card h3{font-size:28px;margin:4px 0 6px}
+.psy .n{font-family:"Cormorant Garamond",Georgia,serif;font-feature-settings:"lnum" 1;font-size:56px;line-height:1;color:var(--terra);font-weight:600}
+.flist{padding-left:20px;margin:6px 0;font-size:16px}
+.flist li{margin:6px 0;word-break:break-word}
+.flist small{display:block;color:var(--mute);font-size:16px}
+footer{padding:34px 0 60px;text-align:center;font-size:16px;color:var(--cotto)}
+@media print{.bar0,.progress{display:none}.reveal{opacity:1;transform:none}details.panel .pb{display:block}}
+
+.bar0 .lsw{display:inline-flex;flex:none;align-items:stretch;border:1px solid rgba(250,246,238,.6);border-radius:999px;overflow:hidden;margin-right:8px;vertical-align:middle}.bar0 .lsw a,.bar0 .lsw span{display:inline-flex;align-items:center;justify-content:center;min-height:40px;min-width:44px;padding:0 10px;border-radius:0;font-weight:600;font-size:16px;color:#FAF6EE;text-decoration:none;background:none}.bar0 .lsw>*+*{border-left:1px solid rgba(250,246,238,.6)}.bar0 .lsw a:hover{background:rgba(255,255,255,.12);text-decoration:none}.bar0 .lsw [aria-current="true"]{background:#FAF6EE;color:#2B1D16}
+.ref{font-size:13px;vertical-align:super;text-decoration:none;font-weight:700;margin-left:1px}
+.tsel{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:8px;margin:14px 0}
+@media(max-width:760px){.tsel{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.tb{border:1px solid var(--line);background:#fff;border-radius:16px;padding:12px;text-align:left;cursor:pointer;min-height:96px;display:flex;flex-direction:column;gap:2px;transition:transform .2s,box-shadow .2s}
+.tb:hover{transform:translateY(-2px)}
+.tb b{font-family:"Cormorant Garamond",Georgia,serif;font-size:24px;line-height:1.05}
+.tb span{font-size:15px;color:var(--mute)}
+.tb.on{border:2px solid var(--terra);box-shadow:0 10px 26px rgba(181,84,60,.18)}
+.tb.rec{background:#FFF8DF}
+.bld{display:grid;grid-template-columns:1.25fr 1fr;gap:16px;align-items:start}
+@media(max-width:860px){.bld{grid-template-columns:1fr}}
+.adds{display:grid;gap:6px}
+.ad{display:flex;gap:10px;align-items:center;background:#fff;border:1px solid var(--line);border-radius:12px;padding:8px 12px;min-height:48px;font-size:16px}
+.ad input[type=checkbox]{width:22px;height:22px;accent-color:var(--terra);flex:none}
+.ad .p{margin-left:auto;font-weight:600;color:var(--cotto);white-space:nowrap}
+.ad.inc{background:#EEF3EF;border-color:var(--sage)}
+.ad.inc .p{color:#3F6B4A}
+.ad select{font:inherit;min-height:40px;border-radius:8px;border:1px solid var(--line);background:#fff}
+.tot{position:sticky;top:70px;background:var(--ink);color:#FAF6EE;border-radius:22px;padding:20px}
+.tot .big{color:#E9D58A;font-size:clamp(56px,12vw,92px)}
+.tot .row{display:flex;justify-content:space-between;gap:10px;font-size:16px;border-bottom:1px solid rgba(255,255,255,.12);padding:6px 0}
+.tot .row b{white-space:nowrap}
+.tot ul{padding-left:18px;font-size:15px;color:#E8DCCB}
+.path{position:relative;margin:20px 0 6px}
+.path svg{width:100%;height:auto;display:block}
+.steps{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:6px;margin-top:6px}
+.steps button{border:1px solid var(--line);background:#fff;border-radius:12px;padding:8px;font-size:15px;cursor:pointer;min-height:56px}
+.steps button.on{background:var(--terra);color:#fff;border-color:var(--terra)}
+.diff{background:#fff;border:1px solid var(--line);border-radius:16px;padding:14px 18px;margin-top:10px;min-height:120px}
+.diff li{margin:4px 0}
+.svc{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:12px;margin:14px 0}
+.svc .card h3{font-size:28px;margin:6px 0}
+.svc .ic{font-size:34px}
+.months{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:4px;margin:14px 0}
+.months div{background:#fff;border:1px solid var(--line);border-radius:10px;min-height:86px;padding:6px 4px;font-size:13px;text-align:center;display:flex;flex-direction:column;gap:4px}
+.months div b{font-size:13px;color:var(--mute)}
+.months i{font-style:normal;background:var(--terra);color:#fff;border-radius:6px;padding:1px 3px;font-size:12px}
+.months i.p{background:var(--sage)}
+@media(max-width:620px){.months{grid-template-columns:repeat(6,minmax(0,1fr))}}
+.fly{display:grid;grid-template-columns:1fr 1fr;gap:16px;align-items:center}
+@media(max-width:820px){.fly{grid-template-columns:1fr}}
+.fly svg{width:100%;max-width:480px;margin:0 auto;display:block}
+.fly .node{cursor:pointer}
+.fly .node circle{transition:r .3s,fill .3s}
+.fly .node.on circle{fill:var(--terra)}
+.fly .node.on text{fill:#fff}
+@keyframes spin{to{transform:rotate(360deg)}}
+.orbit{transform-origin:240px 240px;animation:spin 24s linear infinite}
+.tl{position:relative;margin:26px 0 10px;padding-top:10px}
+.tl .line{position:absolute;left:0;right:0;top:34px;height:6px;background:var(--paper2);border-radius:9px}
+.tl .fillb{position:absolute;left:0;top:34px;height:6px;width:0;background:linear-gradient(90deg,var(--gold),var(--terra));border-radius:9px;transition:width 1.6s cubic-bezier(.2,.7,.2,1)}
+.tl .pts{position:relative;display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:6px}
+.tl .pt{text-align:center;font-size:15px;cursor:pointer;background:none;border:0;padding:0}
+.tl .pt i{display:block;width:30px;height:30px;margin:10px auto 8px;border-radius:50%;background:#fff;border:3px solid var(--gold)}
+.tl .pt.on i{background:var(--terra);border-color:var(--terra)}
+.tl .pt b{display:block;font-size:15px}
+@media(max-width:620px){.tl .pts{grid-template-columns:repeat(3,minmax(0,1fr))}.tl .line,.tl .fillb{display:none}}
+.law{display:grid;gap:8px;margin:10px 0}
+.law div{display:flex;gap:10px;align-items:flex-start;background:#fff;border:1px solid var(--line);border-radius:12px;padding:10px 14px;font-size:16px}
+.law .s{flex:none;font-weight:700;border-radius:99px;padding:0 10px;color:#fff}
+.law .s.y{background:var(--sage)}.law .s.w{background:var(--gold);color:#2B1D16}.law .s.n{background:var(--cotto)}
+.comp{border:2px solid var(--sage);background:#F1F6F2;border-radius:18px;padding:16px 20px;margin:16px 0;font-size:16px}
+.demo{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:14px}
+.demo a.card{text-decoration:none;color:inherit;display:block;transition:transform .2s}
+.demo a.card:hover{transform:translateY(-3px)}
+.demo h3{font-size:30px}
+.flist li a{word-break:break-all}
+</style></head><body>
+<div class="progress" id="prog"></div>
+<nav class="bar0"><div class="in" id="navin"></div></nav>
+<div id="app"></div>
+<noscript>JavaScript required / Questo documento interattivo richiede JavaScript.</noscript>
+<script>(function(){
+"use strict";
+var LANG="en",EN=LANG==="en";
+function t(i,e){return EN?e:i}
+var $=function(s){return document.querySelector(s)};
+function fmt(n,d){d=d||0;var s=Math.abs(n).toFixed(d);var p=s.split(".");p[0]=p[0].replace(/\B(?=(\d{3})+(?!\d))/g,EN?",":".");return (n<0?"−":"")+p[0]+(p[1]?(EN?".":",")+p[1]:"")}
+function eur(n,d){return EN?"€"+fmt(n,d):fmt(n,d)+" €"}
+var G="https://drive.google.com/file/d/",D="https://docs.google.com/document/d/",SH="https://docs.google.com/spreadsheets/d/";
+var PRIV="https://theache77.github.io/nostos-tuscany/r-dbtkohpwd1qki2ai/";
+/* ---------- FONTI (numerate, ognuna col link all'originale) ---------- */
+var S=[
+ ["prezzi",t("Analisi prezzi e pacchetti v1 (pagina interattiva): prezzi 60/170/330/800 € al mese, annuale = 10 mensilità, add-on","Pricing and packages analysis v1 (interactive page): €60/170/330/800 a month, annual = 10 months, add-ons"),t("doc-prezzi.html","doc-prezzi-en.html"),"11/12/2026",t("interno","internal")],
+ ["cat",t("Catalogo prodotti v3 (foglio): Casa custodita, Estate Care, Corporate Care, Corporate Relocation, desk aziendale, welcome desk","Product catalogue v3 (sheet): Casa custodita, Estate Care, Corporate Care, Corporate Relocation, corporate desk, welcome desk"),SH+"12F-MZH0K7ToM_LNMf-Wa3DvuAxIMvTvvsI0bxUCI3X0/edit","11/12/2026",t("interno","internal")],
+ ["reg",t("Registro unico, tab DECISIONI: D-029, D-032, D-033, D-034, D-035 (incassi, recesso, provvigioni, commissioni)","Master register, DECISIONS tab: D-029, D-032, D-033, D-034, D-035 (payments, withdrawal, fees, commissions)"),SH+"1v9eexRhs2dxcKrTPUO8-bhdttaCJaOkrIoXwPVh_zBg/edit","13/12/2026",t("interno","internal")],
+ ["kb",t("Base di conoscenza: 100 schede FAQ (foglio), tutte «bozza – da validare»","Knowledge base: 100 FAQ cards (sheet), all «draft – to be validated»"),SH+"1_tjH32ExF9ZmL2Uzr-pZDTDI3rgupPK_aQMeAxQhfXI/edit","13/12/2026",t("interno","internal")],
+ ["bivio",t("Offerta «Bivio 2027» (pagina di lavoro): stessi prezzi della scala","«Bivio 2027» offer (working page): same prices as the ladder"),"https://cursor.com/canvas/store-2ba18607-8b75-4e2c-9a7f-1368b4661465/89057f9e-fcd4-4d85-b4da-a676e6c869ed","13/12/2026",t("interno","internal")],
+ ["ann",t("Suff Digital: sconto annuale medio 27%, mediana 25%, su 16 pagine SaaS (settembre 2026)","Suff Digital: average annual discount 27%, median 25%, across 16 SaaS pages (September 2026)"),"https://www.suffdigital.com/resources/data-studies/saas-annual-billing-discount","24/09/2026",t("campione piccolo","small sample")],
+ ["ann2",t("Subscription Playbook: sconti annuali 15–25%; «due mesi gratis» = 16,7%","Subscription Playbook: annual discounts 15–25%; «two months free» = 16.7%"),"https://www.subscriptionplaybook.com/pricing/annual-vs-monthly/","27/10/2026",t("fonte di settore","industry source")],
+ ["ann3",t("ChurnTools: i clienti annuali abbandonano 3–7 volte meno dei mensili (stima di settore)","ChurnTools: annual customers churn 3–7 times less than monthly ones (industry estimate)"),"https://churntools.com/blog/annual-vs-monthly-billing-churn-data","22/03/2026",t("fonte di settore, non primaria","industry source, not primary")],
+ ["psy",t("Science-Based Software: ancoraggio, effetto compromesso, esca (Northcraft e Neale 1987; Simonson e Tversky 1992)","Science-Based Software: anchoring, compromise effect, decoy (Northcraft & Neale 1987; Simonson & Tversky 1992)"),"https://sciencebasedsoftware.com/topics/pricing/","11/12/2026",t("sintesi di studi accademici","summary of academic studies")],
+ ["imu",t("Dipartimento delle Finanze, IMU: versamenti (acconto entro il 16 giugno, saldo entro il 16 dicembre)","Italian Finance Department, IMU: payments (first instalment by 16 June, balance by 16 December)"),"https://www.finanze.gov.it/it/fiscalita/fiscalita-regionale-e-locale/Imposta-municipale-propria-IMU/disciplina-del-tributo/versamenti/","13/12/2026",t("ufficiale","official")],
+ ["bollo",t("Regione Toscana, guida alla tassa automobilistica (scadenza legata al veicolo)","Tuscany Region, guide to the car tax (deadline depends on the vehicle)"),"https://www.regione.toscana.it/-/guida-alla-tassa-automobilistica","13/12/2026",t("ufficiale","official")],
+ ["rev",t("Art. 80 Codice della Strada, revisioni: prima dopo 4 anni, poi ogni 2 (guida SicurAUTO)","Art. 80 Highway Code, inspections: first after 4 years, then every 2 (SicurAUTO guide)"),"https://www.sicurauto.it/guide-utili/codice-della-strada/art-80-revisioni/","13/12/2026",t("fonte secondaria","secondary source")],
+ ["cnf",t("Codice deontologico forense, art. 37: divieto di accaparramento di clientela","Italian Lawyers' Code of Conduct, art. 37: ban on client-touting"),"https://codicedeontologico-cnf.it/voci/art-37-cdf-divieto-di-accaparramento-di-clientela/","13/12/2026",t("ufficiale (CNF)","official (CNF)")],
+ ["med",t("Legge 39/1989, art. 6: provvigione solo ai mediatori iscritti","Law 39/1989, art. 6: commission only for registered agents"),"https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:1989-02-03;39~art6","13/12/2026",t("ufficiale (Normattiva)","official (Normattiva)")],
+ ["rui",t("IVASS, Registro Unico degli Intermediari assicurativi (RUI)","IVASS, Single Register of insurance Intermediaries (RUI)"),"https://www.ivass.it/consumatori/rui/","13/12/2026",t("ufficiale","official")]
+];
+var SI={};S.forEach(function(s,i){SI[s[0]]=i});
+function R(k){var i=SI[k],s=S[i];return '<a class="ref" href="'+s[2]+'" target="_blank" rel="noopener" title="'+s[1].replace(/"/g,"&quot;")+'">['+(i+1)+']</a>'}
+function KB(id){return '<a href="assistente-faq-demo.html?'+(EN?"lang=en&":"")+'q='+id+'">'+id+'</a>'}
+var PD=t("proposta da discutere","proposal to be discussed");
+/* ---------- SCALA CANONICA (ladder.md v1, 13/12/2026) ---------- */
+var TIERS=[
+ {k:"base",n:"Base",m:0,disc:0,h:0,who:t("Porta d'ingresso gratuita: per chi sta valutando il trasferimento.","Free front door: for those still weighing the move."),inc:[t("Guida digitale e newsletter delle scadenze","Digital guide and deadlines newsletter"),t("Area cliente in sola lettura e calcolatori","Read-only client area and calculators"),t("Assistente AI sulle 100 FAQ solo dopo la validazione delle schede, con uso limitato (limite da definire, non verificato)","AI assistant on the 100 FAQs only after the cards are validated, limited use (limit to be defined, not verified)")]},
+ {k:"ess",n:"Essenziale",m:60,disc:10,h:0,who:t("Per una persona: le scadenze sotto controllo e un referente.","For one person: deadlines under control and a contact person."),inc:[t("Calendario delle scadenze personali con promemoria (permesso, dichiarazioni, IMU, auto, assicurazione sanitaria)","Personal deadline calendar with reminders (permit, tax returns, IMU, car, health insurance)"),t("Referente condiviso, risposta entro 24 ore lavorative","Shared contact person, reply within 24 working hours"),t("Archivio documenti cifrato e area cliente completa","Encrypted document archive and full client area"),t("1 videochiamata di 30' a trimestre, 2 deleghe agli sportelli all'anno","1 video call of 30' per quarter, 2 counter-office proxies per year"),t("Report annuale «Il suo anno in Toscana»","Annual report «Your year in Tuscany»"),t("Sconto 10% sul coordinamento","10% discount on coordination")]},
+ {k:"plus",n:"Essenziale Plus",m:170,disc:15,h:4,rec:1,who:t("Singoli e coppie che vogliono una persona dedicata. Livello consigliato.","Singles and couples who want a dedicated person. Recommended tier."),inc:[t("Tutto Essenziale, con referente dedicato: risposta entro 4 ore lavorative","All of Essenziale, with a dedicated contact: reply within 4 working hours"),t("4 ore all'anno di coordinamento con i professionisti","4 hours per year of coordination with professionals"),t("Tracker dei 183 giorni, deleghe illimitate","183-day tracker, unlimited proxies"),t("1 check-up di prevenzione coordinato all'anno (esami a parte)","1 coordinated prevention check-up per year (tests extra)"),t("Club Nostos incluso, sconto 15% sul coordinamento","Club Nostos included, 15% discount on coordination")]},
+ {k:"fam",n:"Famiglia",m:330,disc:15,h:8,who:t("Fino a 2 adulti e 3 figli: scuole, sanità e pratiche dei figli.","Up to 2 adults and 3 children: schools, healthcare and children's paperwork."),inc:[t("Tutto Essenziale Plus per l'intero nucleo, 8 ore di coordinamento all'anno","All of Essenziale Plus for the whole household, 8 coordination hours per year"),t("Desk scuole: iscrizioni, scuole internazionali","Schools desk: enrolments, international schools"),t("Sanità: pediatra e medico che parlano inglese; pratiche dei figli; calendario di famiglia","Healthcare: English-speaking paediatrician and GP; children's paperwork; family calendar"),t("Linea emergenze 24/7 con accompagnatore interprete","24/7 emergency line with an interpreter escort"),t("Programma per il partner, Club Nostos per tutta la famiglia, sconto 15%","Partner programme, Club Nostos for the whole family, 15% discount")]},
+ {k:"pat",n:"Patrimonio",m:800,disc:20,h:20,tag:t("Su colloquio","By interview"),who:t("Giovani HNWI e proprietari di ville. Su colloquio.","Young HNWIs and villa owners. By interview."),inc:[t("Tutto Famiglia, referente dedicato con pochi clienti","All of Famiglia, dedicated contact with few clients"),t("20 ore all'anno di coordinamento dei professionisti partner","20 hours per year coordinating partner professionals"),t("Linea diretta 24/7, risposta entro 1 ora; concierge di vita quotidiana","24/7 direct line, reply within 1 hour; everyday-life concierge"),t("Coordinamento della gestione delle case: Casa custodita inclusa per 1 immobile (proposta nuova, margini da verificare)","Home management coordination: Casa custodita included for 1 property (new proposal, margins to be checked)"),t("Eventi riservati del Club, revisione annuale, sconto 20%","Private Club events, annual review, 20% discount")]}
+];
+var ADD=[
+ {k:"conc",n:t("Crediti concierge mensili","Monthly concierge credits"),opt:[[0,t("nessuno","none")],[220,t("2 ore · 220 €/mese","2 hours · €220/mo")],[520,t("5 ore · 520 €/mese","5 hours · €520/mo")]],nt:t("Le ore non usate slittano di 3 mesi. Prenotazioni, traduzioni, accompagnamento dal medico o in banca.","Unused hours roll over for 3 months. Bookings, translations, escort to the doctor or bank.")},
+ {k:"casa",n:t("Casa custodita (seconda casa)","Casa custodita (second home)"),m:190,inc:["pat"],nt:t("Visite, report, manutenzioni coordinate, chiavi, controlli dopo un temporale, apertura e chiusura stagionale.","Visits, reports, coordinated maintenance, keys, post-storm checks, seasonal opening and closing.")},
+ {k:"estate",n:t("Estate Care, ville e cantine (da)","Estate Care, villas and wineries (from)"),m:390,nt:t("Fascia 390–990 €/mese dal catalogo v3, non verificata: il calcolo usa il minimo.","Range €390–990/mo from catalogue v3, not verified: the calculation uses the minimum.")},
+ {k:"emerg",n:t("Linea emergenze 24/7","24/7 emergency line"),m:29,inc:["fam","pat"]},
+ {k:"track",n:t("Tracker residenza e giorni","Residence and days tracker"),m:29,inc:["plus","fam","pat"]},
+ {k:"cyber",n:t("Cybersicurezza di famiglia","Family cybersecurity"),m:19},
+ {k:"tutor",n:t("Tutor di italiano e sostegno scolastico","Italian tutor and school support"),m:190},
+ {k:"gen",n:t("Genitori al seguito","Accompanying parents"),m:149,setup:490,nt:t("490 € di avvio una tantum + 149 €/mese.","€490 one-off setup + €149/mo.")},
+ {k:"prev",n:t("Prevenzione Toscana, check-up annuale","Prevenzione Toscana, annual check-up"),y:690,inc:["plus","fam","pat"],nt:t("Da Essenziale Plus è incluso 1 check-up coordinato (esami a parte).","From Essenziale Plus 1 coordinated check-up is included (tests extra).")},
+ {k:"club",n:t("Club Nostos","Club Nostos"),y:490,inc:["plus","fam","pat"]},
+ {k:"fa",n:t("Familiare aggiuntivo","Additional family member"),fam:1}
+];
+var st={tier:"plus",bill:"a",add:{conc:0},fa:0,hrs:0,urg:0,up:{from:"ess",to:"fam",m:5},path:2,fly:0,tl:0,corp:{n:10,rel:0,relf:0,desk:0,wd:0},amb:{r:1,tier:"plus"},mrr:{ess:8,plus:6,fam:4,pat:2,sh:50}};
+function T(k){for(var i=0;i<TIERS.length;i++)if(TIERS[i].k===k)return TIERS[i]}
+function yearSub(tr,bill){return bill==="a"?tr.m*10:tr.m*12}
+/* ---------- NAV + DOC MENU ---------- */
+var DOCS=[[t("Area privata","Private area"),[[t("Cruscotto","Dashboard"),t("index.html","index-en.html")],[t("Analisi prezzi e pacchetti","Pricing and packages"),t("doc-prezzi.html","doc-prezzi-en.html")],[t("Catalogo prodotti v3","Product catalogue v3"),t("doc-cat.html","doc-cat-en.html")],[t("Stima ROI e previsionale","ROI and forecast"),t("doc-roi.html","doc-roi-en.html")],[t("Base di conoscenza 100 FAQ","Knowledge base 100 FAQs"),t("doc-faq.html","doc-faq-en.html")],[t("Prototipo area clienti","Client area prototype"),"area-clienti-demo.html"+(EN?"?lang=en":"")],[t("Prototipo assistente FAQ","FAQ assistant prototype"),"assistente-faq-demo.html"+(EN?"?lang=en":"")],[t("Candidatura Pilota","Pilot application"),"pilot-apply.html"+(EN?"?lang=en":"")]]],[t("Fogli e lavori","Sheets and working files"),[[t("Catalogo v3 (foglio)","Catalogue v3 (sheet)"),S[SI.cat][2]],[t("Registro unico","Master register"),S[SI.reg][2]],[t("100 schede FAQ (foglio)","100 FAQ cards (sheet)"),S[SI.kb][2]],[t("Offerta «Bivio 2027»","«Bivio 2027» offer"),S[SI.bivio][2]]]]];
+$("#navin").innerHTML='<b>Nostos</b><span class="lsw" role="group" aria-label="'+t("Lingua","Language")+'">'+(EN?'<a href="doc-abbonamenti.html" hreflang="it" lang="it" title="Versione italiana">IT</a><span aria-current="true" lang="en">EN</span>':'<span aria-current="true" lang="it">IT</span><a href="doc-abbonamenti-en.html" hreflang="en" lang="en" title="English version">EN</a>')+'</span>'+
+ [["scala",t("Scala","Ladder")],["builder",t("Componi","Build")],["upgrade",t("Upgrade","Upgrade")],["servizi",t("Servizi","Services")],["volano",t("Volano","Flywheel")],["aziende",t("Aziende","Companies")],["partner","Partner"],["club","Club"],["digitale",t("Digitale","Digital")],["fedelta",t("Fedeltà","Retention")],["mrr","MRR"],["fonti",t("Fonti","Sources")]].map(function(a){return '<a href="#'+a[0]+'">'+a[1]+'</a>'}).join("")+
+ '<details id="docmenu"><summary>'+t("Documenti","Documents")+' ▾</summary><div class="docs">'+DOCS.map(function(g){return "<h4>"+g[0]+"</h4>"+g[1].map(function(d){var ext=/^https?:/.test(d[1]);return '<a href="'+d[1]+'"'+(ext?' target="_blank" rel="noopener"':'')+'>'+d[0]+(ext?' ↗':'')+'</a>'}).join("")}).join("")+'</div></details>';
+/* ---------- PAGINA ---------- */
+function panel(title,body){return '<details class="panel"><summary><span class="chev">›</span>'+title+'</summary><div class="pb">'+body+'</div></details>'}
+var H='';
+H+='<header class="hero" id="top"><div class="wrap">'+
+ '<p class="eyebrow">Nostos · '+t("Prodotti · Abbonamenti v1 · 13/12/2026 · tutti i prezzi: proposta da discutere","Products · Memberships v1 · 13 Dec 2026 · all prices: proposal to be discussed")+'</p>'+
+ '<h1>'+t("Da un acquisto <em>a una relazione.</em>","From one purchase <em>to a relationship.</em>")+'</h1>'+
+ '<div class="big" id="hb">0</div>'+
+ '<p class="cap">'+t("<b>Cinque livelli</b>, da Base gratuito a Patrimonio: ogni cliente ha un gradino da cui entrare e un motivo per salire e restare.","<b>Five tiers</b>, from free Base to Patrimonio: every client has a step to enter on and a reason to climb and stay.")+' '+R("prezzi")+'</p>'+
+ '<div class="stairs" aria-hidden="true" style="max-width:520px"><i style="--h:8%;animation-delay:.05s;background:var(--sage)"></i><i style="--h:30%;animation-delay:.2s"></i><i style="--h:52%;animation-delay:.35s"></i><i style="--h:76%;animation-delay:.5s"></i><i style="--h:100%;animation-delay:.65s;background:linear-gradient(180deg,var(--terra),var(--cotto))"></i></div>'+
+ '<div class="mets"><div class="met"><b id="m1">–</b><span>'+t("per entrare: Base è gratuito e raccoglie i contatti","to enter: Base is free and collects leads")+'</span></div><div class="met"><b id="m2">–</b><span>'+t("l'anno, Essenziale Plus: il livello consigliato","a year, Essenziale Plus: the recommended tier")+' '+R("prezzi")+'</span></div><div class="met"><b id="m3">–</b><span>'+t("di sconto con l'annuale: 2 mesi in omaggio","off with annual billing: 2 months free")+' '+R("ann2")+'</span></div></div>'+
+ '<p><a class="btn" href="#builder">'+t("Componi il suo abbonamento ↓","Build your membership ↓")+'</a> <a class="btn gh" href="area-clienti-demo.html'+(EN?"?lang=en":"")+'">'+t("Prova l'area clienti","Try the client area")+'</a></p>'+
+ '<p class="muted">'+t("Fonte unica dei prezzi: scala canonica v1 del 13/12/2026, coerente con l'analisi prezzi e con «Bivio 2027». Dettagli nei pannelli «Approfondisci» e in «Fonti e studi».","Single price source: canonical ladder v1 of 13 Dec 2026, consistent with the pricing analysis and «Bivio 2027». Details in the «Read more» panels and «Sources and studies».")+' '+R("bivio")+'</p>'+
+ '</div></header><main class="wrap">';
+/* 1 scala */
+H+='<section class="scene reveal" id="scala"><p class="eyebrow">1 · '+t("La scala","The ladder")+'</p><h2 class="h2">'+t("Un gradino per ogni vita: si entra gratis, si sale quando la vita cambia.","A step for every life: enter free, climb when life changes.")+'</h2>'+
+ '<p class="lede">'+t("Tocchi un livello per vederlo nel compositore. Il livello consigliato sta al centro: è l'effetto compromesso, Patrimonio fa da àncora in alto.","Tap a tier to load it in the builder. The recommended tier sits in the middle: the compromise effect, with Patrimonio as the anchor at the top.")+' '+R("psy")+'</p>'+
+ '<div class="switch" id="swA" role="group" aria-label="'+t("Fatturazione","Billing")+'"><button data-m="m">'+t("Mensile","Monthly")+'</button><button data-m="a">'+t("Annuale, 2 mesi in omaggio","Annual, 2 months free")+'</button></div>'+
+ '<div class="tiers" id="tiers"></div>'+
+ panel(t("Approfondisci: da dove vengono nomi e prezzi","Read more: where names and prices come from"),'<p>'+t("I quattro prezzi 600 / 1.700 / 3.300 / 8.000 € l'anno restano quelli dell'analisi prezzi v1; cambiano solo i nomi, secondo la scala approvata da Alin.","The four prices €600 / 1,700 / 3,300 / 8,000 a year stay as in pricing analysis v1; only the names change, following the ladder Alin approved.")+' '+R("prezzi")+'</p><div class="tw"><table><tr><th>'+t("Nome nuovo","New name")+'</th><th>'+t("Ex nome","Former name")+'</th><th class="n">'+t("€/mese","€/month")+'</th><th class="n">'+t("€/anno","€/year")+'</th></tr><tr><td>Base</td><td>Ospite</td><td class="n">0</td><td class="n">0</td></tr><tr><td>Essenziale</td><td>Residente</td><td class="n">60</td><td class="n">600</td></tr><tr><td>Essenziale Plus</td><td>Dimora</td><td class="n">170</td><td class="n">1.700</td></tr><tr><td>Famiglia</td><td>Famiglia</td><td class="n">330</td><td class="n">3.300</td></tr><tr><td>Patrimonio</td><td>Tenuta</td><td class="n">800</td><td class="n">8.000</td></tr></table></div><p>'+t("Perché c'è Essenziale Plus: la scala approvata ha tre livelli a pagamento, l'analisi prezzi ne ha quattro. Così resta il livello da 1.700 €, il consigliato con il margine migliore, già usato in «Bivio 2027» e in Primo Anno.","Why Essenziale Plus exists: the approved ladder has three paid tiers, the pricing analysis has four. This keeps the €1,700 tier, the recommended one with the best margin, already used in «Bivio 2027» and Primo Anno.")+' '+R("bivio")+'</p><p>'+t("Regole: annuale = 10 mensilità (sconto 16,7%). Mensile senza vincoli, disdetta con un clic; annuale con avviso a 30 giorni e approvazione specifica della clausola (D-032). Nel pilota nessun rinnovo tacito. Upgrade in qualsiasi momento con credito pro-rata.","Rules: annual = 10 monthly payments (16.7% off). Monthly with no lock-in, cancel in one click; annual with 30 days' notice and specific approval of the clause (D-032). No tacit renewal in the pilot. Upgrade anytime with pro-rata credit.")+' '+R("reg")+'</p><p>'+t("Lo sconto annuale del 16,7% sta sotto la media del settore SaaS (27%, campione piccolo) e dentro la fascia 15–25%.","The 16.7% annual discount sits below the SaaS average (27%, small sample) and within the 15–25% range.")+' '+R("ann")+R("ann2")+'</p>')+
+ '</section>';
+/* 2 builder */
+H+='<section class="scene reveal" id="builder"><p class="eyebrow">2 · '+t("Componi","Build")+'</p><h2 class="h2">'+t("Il cliente sceglie il livello, aggiunge ciò che gli serve e vede subito il totale.","The client picks a tier, adds what they need and sees the total at once.")+'</h2>'+
+ '<div class="tsel" id="tsel"></div>'+
+ '<div class="switch" id="swB" role="group" aria-label="'+t("Fatturazione","Billing")+'"><button data-m="m">'+t("Mensile","Monthly")+'</button><button data-m="a">'+t("Annuale","Annual")+'</button></div>'+
+ '<div class="bld"><div><div class="adds" id="adds"></div>'+
+ '<div class="sfield card" style="margin-top:10px"><label for="hrs"><span>'+t("Ore di coordinamento extra all'anno (120 €/ora, meno lo sconto del livello)","Extra coordination hours per year (€120/hour, less the tier discount)")+'</span><span id="hrso"></span></label><input id="hrs" type="range" min="0" max="40" step="1" value="0">'+
+ '<label for="urg"><span>'+t("Urgenze in giornata all'anno (90 € l'una)","Same-day urgent requests per year (€90 each)")+'</span><span id="urgo"></span></label><input id="urg" type="range" min="0" max="12" step="1" value="0"></div></div>'+
+ '<aside class="tot" aria-live="polite"><p class="eyebrow" style="color:#E9D58A">'+t("Totale primo anno","First-year total")+' · '+PD+'</p><div class="big" id="tot">–</div><p id="totm" style="margin:0 0 10px"></p><div id="rows"></div><ul id="incl"></ul><p style="font-size:14px;color:#D8CBB8">'+t("Add-on calcolati al prezzo mensile × 12: un eventuale sconto annuale sugli add-on è da decidere (non verificato). Parcelle dei professionisti, spese e fornitori sono sempre a parte e li paga direttamente il cliente.","Add-ons calculated at monthly price × 12: any annual discount on add-ons is still to be decided (not verified). Professional fees, expenses and suppliers are always extra and paid directly by the client.")+' '+R("reg")+'</p></aside></div>'+
+ '</section>';
+/* 3 upgrade */
+H+='<section class="scene reveal" id="upgrade"><p class="eyebrow">3 · '+t("Il percorso di upgrade","The upgrade path")+'</p><h2 class="h2">'+t("Si sale quando cambia la vita, e non si perde nulla di ciò che si è già pagato.","You move up when life changes, and lose nothing already paid.")+'</h2>'+
+ '<div class="path"><svg viewBox="0 0 1000 220" aria-hidden="true"><path id="pp" d="M40 190 C 200 190, 220 150, 260 140 S 420 120, 500 100 S 680 70, 740 60 S 900 30, 960 24" fill="none" stroke="#E2D6BF" stroke-width="10" stroke-linecap="round"/><path id="pf" d="M40 190 C 200 190, 220 150, 260 140 S 420 120, 500 100 S 680 70, 740 60 S 900 30, 960 24" fill="none" stroke="url(#gr)" stroke-width="10" stroke-linecap="round"/><defs><linearGradient id="gr" x1="0" x2="1"><stop offset="0" stop-color="#6E8B74"/><stop offset=".5" stop-color="#C9A227"/><stop offset="1" stop-color="#B5543C"/></linearGradient></defs><circle id="dot" r="16" fill="#B5543C" stroke="#fff" stroke-width="4"/></svg></div>'+
+ '<div class="steps" id="steps"></div><div class="diff" id="diff"></div>'+
+ '<div class="card" style="margin-top:14px"><h3 style="font-size:28px">'+t("Calcolo del credito pro-rata","Pro-rata credit calculator")+'</h3><p class="muted">'+t("Esempio di calcolo con abbonamento annuale: la regola esatta va scritta nel contratto con l'avvocato.","Example calculation with annual billing: the exact rule must be written into the contract with the lawyer.")+'</p>'+
+ '<div class="seg" id="upf"></div><div class="seg" id="upt"></div><div class="sfield"><label for="upm"><span>'+t("Mese in cui passa di livello","Month of the upgrade")+'</span><span id="upmo"></span></label><input id="upm" type="range" min="1" max="11" value="5"></div><div class="kv" id="upkv"></div></div>'+
+ '</section>';
+/* 4 servizi */
+H+='<section class="scene reveal" id="servizi"><p class="eyebrow">4 · '+t("Servizi ricorrenti per natura","Inherently recurring services")+'</p><h2 class="h2">'+t("Le scadenze tornano ogni anno: è questo che rende naturale l'abbonamento.","Deadlines come back every year: that is what makes a membership natural.")+'</h2>'+
+ '<p class="lede">'+t("Un anno tipo: in rosso le date fisse per legge, in verde le scadenze personali che dipendono dai documenti del cliente (posizione di esempio).","A typical year: red for dates fixed by law, green for personal deadlines that depend on the client's documents (example placement).")+'</p><div class="months" id="months"></div>'+
+ '<div class="svc">'+
+ '<div class="card"><div class="ic">🗓️</div><h3>'+t("Calendario amministrativo","Admin calendar")+'</h3><p>'+t("Rinnovo del permesso di soggiorno","Residence permit renewal")+' ('+KB("KB-PER-03")+'), '+t("dichiarazione dei redditi tramite commercialista partner","tax return via a partner accountant")+' ('+KB("KB-TAX-01")+'), IMU '+R("imu")+', '+t("bollo","car tax")+' '+R("bollo")+' '+t("e revisione dell'auto","and car inspection")+' '+R("rev")+', '+t("assicurazione sanitaria","health insurance")+' ('+KB("KB-SSN-02")+').</p><p class="muted">'+t("Da Essenziale in su.","From Essenziale up.")+'</p></div>'+
+ '<div class="card"><div class="ic">🏡</div><h3>'+t("Seconda casa","Second home")+'</h3><p>'+t("Manutenzione, pulizie, chiavi, controlli dopo un temporale, apertura e chiusura stagionale.","Maintenance, cleaning, keys, post-storm checks, seasonal opening and closing.")+'</p><p class="muted">Casa custodita '+eur(190)+t("/mese; inclusa in Patrimonio per 1 immobile.","/mo; included in Patrimonio for 1 property.")+' '+R("cat")+'</p></div>'+
+ '<div class="card"><div class="ic">🛎️</div><h3>'+t("Crediti concierge","Concierge credits")+'</h3><p>'+t("Prenotazioni, traduzioni, accompagnamento dal medico o in banca. Le ore non usate slittano di 3 mesi.","Bookings, translations, escort to the doctor or bank. Unused hours roll over for 3 months.")+'</p><p class="muted">'+t("2 ore 220 €/mese · 5 ore 520 €/mese (nuovo).","2 hours €220/mo · 5 hours €520/mo (new).")+'</p></div>'+
+ '<div class="card"><div class="ic">🎒</div><h3>'+t("Famiglia","Family")+'</h3><p>'+t("Iscrizioni scolastiche ogni anno","School enrolment every year")+' ('+KB("KB-SCU-01")+'), '+t("pediatra","paediatrician")+' ('+KB("KB-SSN-07")+'), '+t("attività per i figli, tutor di italiano.","children's activities, Italian tutor.")+'</p><p class="muted">'+t("Nel livello Famiglia; tutor 190 €/mese.","In the Famiglia tier; tutor €190/mo.")+' '+R("cat")+'</p></div>'+
+ '</div>'+panel(t("Approfondisci: tutti gli add-on e da dove vengono","Read more: all add-ons and their origin"),'<div class="tw"><table id="addtab"></table></div><p>'+t("Nostos fattura solo il coordinamento. Parcelle, spese e fornitori li paga direttamente il cliente; Nostos non incassa mai per conto terzi (D-029, D-035).","Nostos bills coordination only. Fees, expenses and suppliers are paid directly by the client; Nostos never collects money on behalf of third parties (D-029, D-035).")+' '+R("reg")+'</p>')+
+ '</section>';
+/* 5 volano */
+H+='<section class="scene reveal" id="volano"><p class="eyebrow">5 · '+t("Il volano dei ricavi ricorrenti","The recurring-revenue flywheel")+'</p><h2 class="h2">'+t("Ogni cliente che resta porta il prossimo.","Every client who stays brings the next one.")+'</h2>'+
+ '<div class="fly"><svg viewBox="0 0 480 480" id="flysvg" role="img" aria-label="'+t("Volano","Flywheel")+'"></svg><div class="card" id="flyd" style="min-height:220px"></div></div>'+
+ '<p class="muted">'+t("Tocchi un nodo. Il cerchio esterno sono i canali che alimentano il volano: aziende, convenzioni e partner.","Tap a node. The outer ring shows the channels feeding the flywheel: companies, conventions and partners.")+'</p></section>';
+/* 6 aziende */
+H+='<section class="scene reveal" id="aziende"><p class="eyebrow">6 · '+t("Aziende e convenzioni","Companies and conventions")+'</p><h2 class="h2">'+t("Un contratto aziendale vale molti clienti singoli, e si rinnova da solo ogni anno.","One corporate contract is worth many individual clients, and renews every year.")+'</h2>'+
+ '<div class="sim"><div class="sfield"><label for="cn"><span>'+t("Dipendenti trasferiti con Corporate Care (39 €/mese ciascuno, minimo 10)","Relocated employees on Corporate Care (€39/mo each, minimum 10)")+'</span><span id="cno"></span></label><input id="cn" type="range" min="10" max="150" value="10"></div>'+
+ '<div class="sfield"><label for="cr"><span>'+t("Corporate Relocation una tantum (3.900 € a dipendente)","Corporate Relocation one-off (€3,900 per employee)")+'</span><span id="cro"></span></label><input id="cr" type="range" min="0" max="30" value="0"></div>'+
+ '<div class="sfield"><label for="crf"><span>'+t("…di cui con famiglia (+2.900 €)","…of which with family (+€2,900)")+'</span><span id="crfo"></span></label><input id="crf" type="range" min="0" max="30" value="0"></div>'+
+ '<div class="seg" id="cextra"></div>'+
+ '<div class="dual"><div class="col p"><span>'+t("Ricorrente all'anno","Recurring per year")+'</span><b id="crec">–</b></div><div class="col"><span>'+t("Una tantum","One-off")+'</span><b id="cone">–</b></div></div><p class="muted">'+t("Simulazione con numeri scelti da lei, non una previsione. Prezzi dal catalogo v3; il welcome desk è non verificato.","Simulation with numbers you choose, not a forecast. Prices from catalogue v3; the welcome desk is not verified.")+' '+R("cat")+'</p></div>'+
+ '<div class="cards2"><div class="mini"><h3>'+t("Convenzioni","Conventions")+'</h3><p>'+t("Con scuole internazionali, università e studi professionali che accolgono stranieri: gratuita per l'ente; iscritti, dipendenti o clienti hanno 1 mese gratis e il 10% di sconto sul primo anno (nuovo).","With international schools, universities and professional firms that host foreigners: free for the institution; their students, staff or clients get 1 month free and 10% off the first year (new).")+'</p></div><div class="mini"><h3>'+t("Desk immigrazione aziendale","Corporate immigration desk")+'</h3><p>'+t("1.500 €/mese più le pratiche, per le aziende con assunzioni continue dall'estero.","€1,500/mo plus case work, for companies hiring from abroad continuously.")+' '+R("cat")+'</p></div></div>'+
+ '</section>';
+/* 7 partner */
+H+='<section class="scene reveal" id="partner"><p class="eyebrow">7 · '+t("Entrate dai partner","Partner revenue")+'</p><h2 class="h2">'+t("I partner pagano per la qualità della rete, non per i clienti: e solo dopo il parere legale.","Partners pay for the quality of the network, not for clients: and only after legal clearance.")+'</h2>'+
+ '<div class="law">'+
+ '<div><span class="s w">'+t("Da verificare","To check")+'</span><span><b>'+t("Quota annuale Partner Certificato Nostos: 490 € l'anno","Nostos Certified Partner annual fee: €490 a year")+'</b> — '+t("verifica, scheda in area cliente, formazione. Non deve diventare un compenso per presentare clienti, soprattutto per i professionisti regolamentati (non verificato).","vetting, profile in the client area, training. It must not become a fee for referring clients, especially for regulated professionals (not verified).")+'</span></div>'+
+ '<div><span class="s w">'+t("Sospesa","Suspended")+'</span><span><b>'+t("Commissione di segnalazione 10% del primo ordine","Referral commission 10% of the first order")+'</b> — '+t("solo fornitori non regolamentati (traslochi, arredo, corsi di lingua, servizi per la casa), dichiarata al cliente. Sospesa da D-034 fino al parere legale.","non-regulated suppliers only (removals, furniture, language courses, home services), disclosed to the client. Suspended by D-034 until legal clearance.")+' '+R("reg")+'</span></div>'+
+ '<div><span class="s n">'+t("No","No")+'</span><span><b>'+t("Avvocati","Lawyers")+'</b> — '+t("nessuna commissione.","no commission.")+' '+R("cnf")+'</span></div>'+
+ '<div><span class="s n">'+t("No","No")+'</span><span><b>'+t("Agenzie immobiliari","Real estate agencies")+'</b> — '+t("nessuna provvigione (D-033).","no commission (D-033).")+' '+R("med")+'</span></div>'+
+ '<div><span class="s n">'+t("No","No")+'</span><span><b>'+t("Assicurazioni e banche","Insurers and banks")+'</b> — '+t("nessuna commissione senza iscrizione al RUI (D-034).","no commission without RUI registration (D-034).")+' '+R("rui")+'</span></div>'+
+ '</div></section>';
+/* 8 club */
+H+='<section class="scene reveal" id="club"><p class="eyebrow">8 · '+t("Club Nostos e ambassador","Club Nostos and ambassadors")+'</p><h2 class="h2">'+t("La comunità trattiene, gli ambassador portano clienti senza costi di pubblicità.","Community retains, ambassadors bring clients with no advertising cost.")+'</h2>'+
+ '<div class="cards2"><div class="mini"><h3>Club Nostos</h3><div class="pz">'+eur(490)+'</div><p>'+t("l'anno senza abbonamento; incluso da Essenziale Plus in su. Serate, cene, visite riservate, networking per i nuovi arrivati.","a year without a membership; included from Essenziale Plus up. Evenings, dinners, private visits, networking for newcomers.")+'</p></div>'+
+ '<div class="mini"><h3>Ambassador</h3><p>'+t("1 mese gratis a chi presenta un cliente e a chi arriva; con 3 clienti in un anno, 3 mesi gratis. Mai denaro ai professionisti regolamentati.","1 free month for the referrer and for the newcomer; with 3 clients in a year, 3 free months. Never money to regulated professionals.")+'</p><div class="seg" id="ambt"></div><div class="sfield"><label for="ambr"><span>'+t("Clienti presentati in un anno","Clients referred in a year")+'</span><span id="ambro"></span></label><input id="ambr" type="range" min="0" max="6" value="1"></div><div class="kv" id="ambkv"></div></div></div>'+
+ '</section>';
+/* 9 digitale */
+H+='<section class="scene reveal" id="digitale"><p class="eyebrow">9 · '+t("Il livello digitale","The digital layer")+'</p><h2 class="h2">'+t("Due prototipi da provare oggi, sul telefono.","Two prototypes to try today, on your phone.")+'</h2><div class="demo">'+
+ '<a class="card" href="area-clienti-demo.html'+(EN?"?lang=en":"")+'"><span class="tag gold">'+t("Prototipo","Prototype")+'</span><h3>'+t("Area clienti","Client area")+'</h3><p>'+t("Scadenze, documenti, stato delle pratiche, crediti concierge, livello e upgrade, anteprima del report annuale. Dati di esempio, nessun accesso reale.","Deadlines, documents, case status, concierge credits, tier and upgrade, annual report preview. Example data, no real login.")+'</p><span class="btn">'+t("Apri il prototipo →","Open the prototype →")+'</span></a>'+
+ '<a class="card" href="assistente-faq-demo.html'+(EN?"?lang=en":"")+'"><span class="tag">'+t("Bozza","Draft")+'</span><h3>'+t("Assistente FAQ","FAQ assistant")+'</h3><p>'+t("Cerca nelle 100 schede FAQ in italiano e inglese, con la fonte ufficiale di ogni risposta. Nessuna AI esterna: le schede non sono ancora validate dai professionisti.","Searches the 100 FAQ cards in Italian and English, with the official source for each answer. No external AI: the cards are not yet validated by professionals.")+' '+R("kb")+'</p><span class="btn">'+t("Apri l'assistente →","Open the assistant →")+'</span></a>'+
+ '</div></section>';
+/* 10 fedeltà */
+H+='<section class="scene reveal" id="fedelta"><p class="eyebrow">10 · '+t("Oltre il primo anno","Beyond the first year")+'</p><h2 class="h2">'+t("Il valore sta nel secondo e nel terzo anno: chi paga annuale resta di più.","The value is in years two and three: annual payers stay longer.")+' '+R("ann3")+'</h2>'+
+ '<div class="tl" id="tl"><div class="line"></div><div class="fillb" id="tlf"></div><div class="pts" id="tlp"></div></div><div class="card" id="tld" style="min-height:120px"></div>'+
+ '<p><button class="btn gh" id="tlplay">▶ '+t("Riproduci il percorso","Play the journey")+'</button></p></section>';
+/* 11 mrr */
+H+='<section class="scene reveal" id="mrr"><p class="eyebrow">11 · '+t("Simulatore dei ricavi ricorrenti","Recurring revenue simulator")+'</p><h2 class="h2">'+t("Quanto vale la scala con i clienti che sceglie lei.","What the ladder is worth with the clients you choose.")+'</h2>'+
+ '<div class="sim"><p class="muted">'+t("Valori iniziali di esempio: 20 clienti come il Pilota, ripartizione arbitraria. Non è una previsione.","Example starting values: 20 clients like the Pilot, arbitrary split. Not a forecast.")+'</p><div id="mrrs"></div>'+
+ '<div class="sfield"><label for="msh"><span>'+t("Quota di clienti con l'annuale","Share of clients on annual billing")+'</span><span id="msho"></span></label><input id="msh" type="range" min="0" max="100" step="5" value="50"></div>'+
+ '<div class="dual"><div class="col p"><span>'+t("Ricavo ricorrente mensile (MRR)","Monthly recurring revenue (MRR)")+'</span><b id="mm">–</b></div><div class="col"><span>'+t("All'anno (ARR)","Per year (ARR)")+'</span><b id="ma">–</b></div></div></div>'+
+ panel(t("Approfondisci: come si calcola","Read more: how it is calculated"),'<p>'+t("MRR = per ogni livello, clienti × prezzo mensile × (quota annuale × 10/12 + quota mensile). Stessa formula del ricavo medio nell'analisi prezzi v1. Margini e pareggio sono nell'analisi prezzi e nella stima ROI.","MRR = for each tier, clients × monthly price × (annual share × 10/12 + monthly share). Same formula as average revenue in pricing analysis v1. Margins and break-even are in the pricing analysis and ROI estimate.")+' '+R("prezzi")+' <a href="'+t("doc-roi.html","doc-roi-en.html")+'">'+t("Stima ROI","ROI estimate")+'</a></p>')+
+ '</section>';
+/* conformità */
+H+='<div class="comp"><b>'+t("Nota di conformità.","Compliance note.")+'</b> '+t("La consulenza fiscale e legale la danno sempre professionisti partner abilitati: Nostos coordina e basta, finché l'avvocato non chiarisce cosa è permesso. Nostos fattura solo il coordinamento e non incassa per conto terzi (D-029, D-035). Commissioni partner sospese fino al parere legale (D-034). Il passaggio a Super Partes avviene solo con consenso scritto e dopo la verifica dell'autorizzazione. Tutti i prezzi sono una proposta da discutere.","Tax and legal advice is always given by licensed partner professionals: Nostos only coordinates until the lawyer clarifies what is allowed. Nostos bills coordination only and never collects on behalf of third parties (D-029, D-035). Partner commissions are suspended pending legal clearance (D-034). Handover to Super Partes only with written consent and after the authorisation check. All prices are a proposal to be discussed.")+' '+R("reg")+'</div>';
+/* fonti */
+H+='<section class="scene" id="fonti"><p class="eyebrow">'+t("Appendice","Appendix")+'</p><h2 class="h2">'+t("Fonti e studi","Sources and studies")+'</h2><p class="lede">'+t("Ogni numero rimanda alla sua fonte. Letture del 13/12/2026 salvo diversa indicazione.","Every number links to its source. Read on 13 Dec 2026 unless stated otherwise.")+'</p><ol class="flist">'+S.map(function(s){return '<li><a href="'+s[2]+'" target="_blank" rel="noopener">'+s[1]+'</a><small>'+s[3]+' · '+s[4]+'</small></li>'}).join("")+'</ol>'+
+ '<p>'+t("Documenti collegati:","Related documents:")+' <a href="'+t("index.html","index-en.html")+'">'+t("Cruscotto","Dashboard")+'</a> · <a href="'+t("doc-prezzi.html","doc-prezzi-en.html")+'">'+t("Analisi prezzi","Pricing analysis")+'</a> · <a href="'+t("doc-cat.html","doc-cat-en.html")+'">'+t("Catalogo v3","Catalogue v3")+'</a> · <a href="'+t("doc-roi.html","doc-roi-en.html")+'">ROI</a> · <a href="'+t("doc-faq.html","doc-faq-en.html")+'">FAQ</a> · <a href="pilot-apply.html'+(EN?"?lang=en":"")+'">'+t("Pilota","Pilot")+'</a></p></section></main>';
+H+='<footer><div class="wrap">NOSTOS_PRODOTTI_Abbonamenti-e-ricorrenti_v1 · '+t("bozza di lavoro · tutti i prezzi Nostos sono «proposta da discutere» · non è consulenza legale né fiscale","working draft · all Nostos prices are «proposal to be discussed» · not legal or tax advice")+'</div></footer>';
+$("#app").innerHTML=H;
+/* ---------- RENDER ---------- */
+function bills(){document.querySelectorAll("#swA button,#swB button").forEach(function(b){b.classList.toggle("on",b.dataset.m===st.bill)})}
+function renderTiers(){var a=st.bill==="a";
+ $("#tiers").innerHTML=TIERS.map(function(tr){var pz=tr.m===0?0:(a?tr.m*10:tr.m);
+  return '<article class="tier'+(tr.rec?" rec":"")+'"><div>'+(tr.rec?'<span class="tag gold">'+t("Consigliato","Recommended")+'</span> ':'')+(tr.tag?'<span class="tag line">'+tr.tag+'</span> ':'')+(tr.m?'<span class="tag line">'+PD+'</span>':'<span class="tag sage">'+t("gratis","free")+'</span>')+'</div><h3>'+tr.n+'</h3><div class="who">'+tr.who+'</div><div class="pz">'+eur(pz)+'<small> '+(tr.m===0?"":a?t("l'anno","a year"):t("al mese","a month"))+'</small></div><div class="was">'+(tr.m===0?t("Lead magnet: raccoglie i contatti","Lead magnet: collects contacts"):a?t("pari a ","equal to ")+eur(tr.m*10/12)+t(" al mese · ","/mo · ")+eur(tr.m*2)+t(" risparmiati"," saved"):t("o ","or ")+eur(tr.m*10)+t(" l'anno con 2 mesi in omaggio"," a year with 2 months free"))+'</div><details><summary style="cursor:pointer;min-height:44px;display:flex;align-items:center;font-weight:600;color:var(--cotto)">'+t("Cosa include","What is included")+'</summary><ul>'+tr.inc.map(function(i){return "<li>"+i+"</li>"}).join("")+'</ul></details><button class="btn gh" data-pick="'+tr.k+'" style="margin-top:auto">'+t("Componi con ","Build with ")+tr.n+'</button></article>'}).join("");
+ document.querySelectorAll("[data-pick]").forEach(function(b){b.onclick=function(){st.tier=b.dataset.pick;renderBuilder();$("#builder").scrollIntoView({behavior:"smooth"})}});
+}
+function addPrice(a){return a.m?eur(a.m)+t("/mese","/mo"):a.y?eur(a.y)+t("/anno","/yr"):""}
+function renderBuilder(){
+ var tr=T(st.tier),a=st.bill==="a";
+ $("#tsel").innerHTML=TIERS.map(function(x){return '<button class="tb'+(x.k===st.tier?" on":"")+(x.rec?" rec":"")+'" data-k="'+x.k+'"><b>'+x.n+'</b><span>'+(x.m?eur(a?x.m*10:x.m)+(a?t("/anno","/yr"):t("/mese","/mo")):t("gratis","free"))+'</span>'+(x.rec?'<span style="color:var(--cotto);font-weight:600">★ '+t("consigliato","recommended")+'</span>':'')+'</button>'}).join("");
+ document.querySelectorAll("#tsel .tb").forEach(function(b){b.onclick=function(){st.tier=b.dataset.k;renderBuilder()}});
+ var h="";
+ ADD.forEach(function(ad){
+  var inc=ad.inc&&ad.inc.indexOf(st.tier)>=0;
+  if(ad.opt){h+='<div class="ad"><span>'+ad.n+'</span><select id="sel-conc" class="p" aria-label="'+ad.n+'">'+ad.opt.map(function(o){return '<option value="'+o[0]+'"'+(st.add.conc==o[0]?" selected":"")+'>'+o[1]+'</option>'}).join("")+'</select></div>';return}
+  if(ad.fam){var ok=st.tier==="ess"||st.tier==="plus";var pr=st.tier==="ess"?15:39;
+   h+='<div class="ad'+(ok?"":" inc")+'"><span>'+ad.n+(ok?' · '+eur(pr)+t("/mese ciascuno","/mo each"):"")+'</span><span class="p">'+(ok?'<select id="sel-fa" aria-label="'+ad.n+'">'+[0,1,2,3].map(function(n){return '<option'+(st.fa==n?" selected":"")+'>'+n+'</option>'}).join("")+'</select>':(st.tier==="fam"||st.tier==="pat"?t("nucleo incluso","household included"):"—"))+'</span></div>';return}
+  h+='<label class="ad'+(inc?" inc":"")+'"><input type="checkbox" data-a="'+ad.k+'"'+(inc?" checked disabled":(st.add[ad.k]?" checked":""))+'><span>'+ad.n+(ad.nt?'<br><small class="muted">'+ad.nt+'</small>':'')+'</span><span class="p">'+(inc?t("incluso","included"):addPrice(ad))+'</span></label>';
+ });
+ $("#adds").innerHTML=h;
+ var sc=$("#sel-conc");if(sc)sc.onchange=function(){st.add.conc=+sc.value;calc()};
+ var sf=$("#sel-fa");if(sf)sf.onchange=function(){st.fa=+sf.value;calc()};
+ document.querySelectorAll("[data-a]").forEach(function(c){c.onchange=function(){st.add[c.dataset.a]=c.checked;calc()}});
+ bills();calc();
+}
+function calc(){
+ var tr=T(st.tier),a=st.bill==="a",rows=[],tot=0;
+ var sub=yearSub(tr,st.bill);rows.push([tr.n+" ("+(a?t("annuale","annual"):t("12 × mensile","12 × monthly"))+")",sub]);tot+=sub;
+ ADD.forEach(function(ad){var inc=ad.inc&&ad.inc.indexOf(st.tier)>=0;if(inc)return;
+  if(ad.opt){if(st.add.conc){rows.push([ad.n,st.add.conc*12]);tot+=st.add.conc*12}return}
+  if(ad.fam){if((st.tier==="ess"||st.tier==="plus")&&st.fa){var v=st.fa*(st.tier==="ess"?15:39)*12;rows.push([ad.n+" × "+st.fa,v]);tot+=v}return}
+  if(st.add[ad.k]){var v2=(ad.m||0)*12+(ad.y||0)+(ad.setup||0);rows.push([ad.n,v2]);tot+=v2}
+ });
+ if(st.hrs){var hv=st.hrs*120*(1-tr.disc/100);rows.push([st.hrs+t(" ore coordinamento"," coordination hours")+(tr.disc?" (−"+tr.disc+"%)":""),hv]);tot+=hv}
+ if(st.urg){rows.push([st.urg+t(" urgenze"," urgent requests"),st.urg*90]);tot+=st.urg*90}
+ $("#tot").textContent=eur(tot);
+ $("#totm").textContent=t("pari a ","equal to ")+eur(tot/12)+t(" al mese in media"," a month on average")+(a&&tr.m?t(" · l'annuale fa risparmiare "," · annual billing saves ")+eur(tr.m*2):"");
+ $("#rows").innerHTML=rows.map(function(r){return '<div class="row"><span>'+r[0]+'</span><b>'+eur(r[1])+'</b></div>'}).join("");
+ var inc=ADD.filter(function(ad){return ad.inc&&ad.inc.indexOf(st.tier)>=0}).map(function(ad){return ad.n});
+ $("#incl").innerHTML=(tr.h?'<li>'+tr.h+t(" ore di coordinamento incluse all'anno"," coordination hours included per year")+'</li>':'')+inc.map(function(n){return '<li>'+t("Incluso: ","Included: ")+n+'</li>'}).join("");
+ $("#hrso").textContent=st.hrs+t(" ore"," h");$("#urgo").textContent=st.urg;
+}
+/* upgrade path */
+var PATH=[
+ {k:"base",ev:t("Sta valutando","Still weighing it"),add:[t("Guida, newsletter delle scadenze, calcolatori","Guide, deadlines newsletter, calculators")]},
+ {k:"ess",ev:t("Arriva da solo","Arrives alone"),add:[t("Calendario personale delle scadenze","Personal deadline calendar"),t("Referente condiviso in 24 ore lavorative","Shared contact within 24 working hours"),t("Archivio cifrato, report annuale","Encrypted archive, annual report")]},
+ {k:"plus",ev:t("Vuole una persona dedicata","Wants a dedicated person"),add:[t("Referente dedicato in 4 ore lavorative","Dedicated contact within 4 working hours"),t("4 ore di coordinamento, tracker 183 giorni","4 coordination hours, 183-day tracker"),t("Club Nostos","Club Nostos")]},
+ {k:"fam",ev:t("Arriva la famiglia","The family joins"),add:[t("Tutto il nucleo: 2 adulti e 3 figli","Whole household: 2 adults and 3 children"),t("Desk scuole e pediatra","Schools desk and paediatrician"),t("Linea emergenze 24/7, 8 ore di coordinamento","24/7 emergency line, 8 coordination hours")]},
+ {k:"pat",ev:t("Compra una villa","Buys a villa"),add:[t("Referente con pochi clienti, risposta in 1 ora","Contact with few clients, reply within 1 hour"),t("20 ore di coordinamento, concierge","20 coordination hours, concierge"),t("Casa custodita per 1 immobile","Casa custodita for 1 property")]}
+];
+var plen=0;
+function renderPath(){
+ var p=$("#pf"),dot=$("#dot");if(!plen)plen=p.getTotalLength();
+ var f=st.path/(PATH.length-1);p.style.strokeDasharray=plen;p.style.transition="stroke-dashoffset 1s cubic-bezier(.2,.7,.2,1)";p.style.strokeDashoffset=plen*(1-f);
+ var from=parseFloat(dot.getAttribute("data-f")||"0"),t0=performance.now();
+ function step(ts){var k=Math.min(1,(ts-t0)/900);k=1-Math.pow(1-k,3);var cur=from+(f-from)*k;var pt=p.getPointAtLength(plen*cur);dot.setAttribute("cx",pt.x);dot.setAttribute("cy",pt.y);if(k<1)requestAnimationFrame(step);else dot.setAttribute("data-f",f)}
+ requestAnimationFrame(step);
+ $("#steps").innerHTML=PATH.map(function(s,i){var tr=T(s.k);return '<button data-i="'+i+'" class="'+(i===st.path?"on":"")+'"><b>'+tr.n+'</b><br>'+s.ev+'</button>'}).join("");
+ document.querySelectorAll("#steps button").forEach(function(b){b.onclick=function(){st.path=+b.dataset.i;renderPath()}});
+ var s=PATH[st.path],tr=T(s.k);
+ $("#diff").innerHTML='<b>'+s.ev+' → '+tr.n+'</b> · '+(tr.m?eur(tr.m*10)+t("/anno","/yr")+' · '+PD:t("gratis","free"))+'<ul>'+s.add.map(function(x){return '<li>+ '+x+'</li>'}).join("")+'</ul>';
+}
+function renderUp(){
+ var paid=TIERS.filter(function(x){return x.m>0});
+ $("#upf").innerHTML='<span class="muted" style="align-self:center">'+t("Da:","From:")+'</span>'+paid.map(function(x){return '<button data-k="'+x.k+'" class="'+(x.k===st.up.from?"on":"")+'">'+x.n+'</button>'}).join("");
+ $("#upt").innerHTML='<span class="muted" style="align-self:center">'+t("A:","To:")+'</span>'+paid.filter(function(x){return x.m>T(st.up.from).m}).map(function(x){return '<button data-k="'+x.k+'" class="'+(x.k===st.up.to?"on":"")+'">'+x.n+'</button>'}).join("");
+ if(T(st.up.to).m<=T(st.up.from).m){var nx=paid.filter(function(x){return x.m>T(st.up.from).m})[0];st.up.to=nx?nx.k:st.up.from;return renderUp()}
+ document.querySelectorAll("#upf button").forEach(function(b){b.onclick=function(){st.up.from=b.dataset.k;renderUp()}});
+ document.querySelectorAll("#upt button").forEach(function(b){b.onclick=function(){st.up.to=b.dataset.k;renderUp()}});
+ var A=T(st.up.from),B=T(st.up.to),m=st.up.m,cr=A.m*10*(12-m)/12,np=B.m*10;
+ $("#upmo").textContent=t("dopo ","after ")+m+t(" mesi"," months");
+ if(A.k===B.k){$("#upkv").innerHTML='<span>'+t("È già al livello più alto.","Already on the top tier.")+'</span><b></b>';return}
+ $("#upkv").innerHTML='<span>'+t("Pagato per ","Paid for ")+A.n+'</span><b>'+eur(A.m*10)+'</b><span>'+t("Credito per i ","Credit for the ")+(12-m)+t(" mesi non usati"," unused months")+'</span><b>'+eur(cr)+'</b><span>'+t("Nuovo anno di ","New year of ")+B.n+'</span><b>'+eur(np)+'</b><span><b>'+t("Da pagare oggi","To pay today")+'</b></span><b>'+eur(np-cr)+'</b>';
+}
+/* mesi */
+function renderMonths(){
+ var M=EN?["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"]:["Gen","Feb","Mar","Apr","Mag","Giu","Lug","Ago","Set","Ott","Nov","Dic"];
+ var ev={5:[["IMU",1]],11:[["IMU",1]],2:[[t("Permesso","Permit"),0]],4:[[t("Redditi","Tax return"),0]],7:[[t("Bollo","Car tax"),0]],8:[[t("Scuola","School"),0]],9:[[t("Revisione","Inspection"),0]],0:[[t("Assicur.","Insurance"),0]],10:[[t("Report","Report"),0]]};
+ $("#months").innerHTML=M.map(function(n,i){return '<div><b>'+n+'</b>'+(ev[i]||[]).map(function(e){return '<i class="'+(e[1]?"":"p")+'">'+e[0]+'</i>'}).join("")+'</div>'}).join("");
+ var rows=[[t("Ora di coordinamento","Coordination hour"),t("120 €/ora · 5 ore 550 €","€120/hour · 5 hours €550"),"doc-prezzi"],[t("Crediti concierge","Concierge credits"),t("2 ore 220 €/mese · 5 ore 520 €/mese","2 h €220/mo · 5 h €520/mo"),t("nuovo","new")],["Casa custodita",t("190 €/mese","€190/mo"),t("catalogo v3","catalogue v3")],["Estate Care",t("390–990 €/mese (non verificato)","€390–990/mo (not verified)"),t("catalogo v3","catalogue v3")],[t("Linea emergenze 24/7","24/7 emergency line"),t("29 €/mese","€29/mo"),"doc-prezzi"],[t("Tracker residenza","Residence tracker"),t("29 €/mese","€29/mo"),"doc-prezzi"],[t("Cybersicurezza","Cybersecurity"),t("19 €/mese","€19/mo"),"doc-prezzi"],[t("Tutor di italiano","Italian tutor"),t("190 €/mese","€190/mo"),t("catalogo v3","catalogue v3")],[t("Genitori al seguito","Accompanying parents"),t("490 € + 149 €/mese","€490 + €149/mo"),t("catalogo v3","catalogue v3")],["Prevenzione Toscana",t("690 €/anno","€690/yr"),t("catalogo v3","catalogue v3")],[t("Familiare aggiuntivo","Additional family member"),t("15 €/mese su Essenziale, 39 €/mese su Essenziale Plus","€15/mo on Essenziale, €39/mo on Essenziale Plus"),"doc-prezzi"],[t("Urgenza in giornata","Same-day urgency"),t("90 € a richiesta","€90 per request"),"doc-prezzi"],[t("Pausa","Pause"),t("19 €/mese","€19/mo"),t("nuovo","new")],[t("Club Nostos senza abbonamento","Club Nostos without membership"),t("490 €/anno","€490/yr"),t("nuovo","new")]];
+ $("#addtab").innerHTML='<tr><th>Add-on</th><th>'+t("Prezzo","Price")+' ('+PD+')</th><th>'+t("Origine","Origin")+'</th></tr>'+rows.map(function(r){return '<tr><td>'+r[0]+'</td><td>'+r[1]+'</td><td>'+r[2]+'</td></tr>'}).join("");
+}
+/* volano */
+var FLY=[
+ [t("Base gratuito","Free Base"),t("Guida e newsletter delle scadenze raccolgono contatti con consenso. È la porta d'ingresso: costa poco servirla e alimenta tutto il resto.","Guide and deadlines newsletter collect consented contacts. The front door: cheap to serve and it feeds everything else.")],
+ [t("Ingresso","Entry"),t("Pilota, pacchetti d'ingresso (Primo passo 59 €, Esplora 390 €, Arrivo, Primo Anno 3.900 €) e «Bivio 2027». Ogni pacchetto include mesi di abbonamento.","Pilot, entry packages (Primo passo €59, Esplora €390, Arrivo, Primo Anno €3,900) and «Bivio 2027». Every package includes months of membership.")],
+ [t("Abbonamento","Membership"),t("Essenziale, Essenziale Plus, Famiglia, Patrimonio: il ricavo prevedibile, mese dopo mese.","Essenziale, Essenziale Plus, Famiglia, Patrimonio: predictable revenue, month after month.")],
+ [t("Servizi ricorrenti","Recurring services"),t("Scadenze, seconda casa, crediti concierge, famiglia: alzano lo scontrino medio senza nuovi clienti.","Deadlines, second home, concierge credits, family: they raise average spend without new clients.")],
+ [t("Report e anzianità","Report and seniority"),t("«Il suo anno in Toscana» mostra il valore ricevuto; dal 2° anno 1 ora in più, dal 3° prezzo bloccato 24 mesi.","«Your year in Tuscany» shows the value received; from year 2 one extra hour, from year 3 price locked for 24 months.")],
+ [t("Club e ambassador","Club and ambassadors"),t("La comunità trattiene; chi presenta un cliente riceve 1 mese gratis. I nuovi entrano da Base.","Community retains; whoever refers a client gets 1 free month. Newcomers enter through Base.")]
+];
+var OUT=[[t("Aziende","Companies"),t("Corporate Care 39 €/dipendente al mese (min. 10), Relocation 3.900 €, desk 1.500 €/mese.","Corporate Care €39 per employee a month (min. 10), Relocation €3,900, desk €1,500/mo.")],[t("Convenzioni","Conventions"),t("Scuole internazionali, università, studi: 1 mese gratis e −10% sul primo anno per i loro iscritti.","International schools, universities, firms: 1 month free and −10% on the first year for their people.")],["Partner",t("Quota di certificazione 490 €/anno e commissioni solo dopo il parere legale.","Certification fee €490/yr and commissions only after legal clearance.")]];
+function renderFly(){
+ var cx=240,cy=240,r=150,h='<circle cx="240" cy="240" r="150" fill="none" stroke="#E2D6BF" stroke-width="3" stroke-dasharray="6 8"/><g class="orbit"><circle cx="240" cy="90" r="7" fill="#C9A227"/></g><circle cx="240" cy="240" r="62" fill="#2B1D16"/><text x="240" y="234" text-anchor="middle" fill="#E9D58A" font-family="Cormorant Garamond,serif" font-size="26" font-weight="600">'+t("Ricavi","Recurring")+'</text><text x="240" y="262" text-anchor="middle" fill="#E9D58A" font-family="Cormorant Garamond,serif" font-size="26" font-weight="600">'+t("ricorrenti","revenue")+'</text>';
+ FLY.forEach(function(f,i){var a=-Math.PI/2+i*2*Math.PI/FLY.length,x=cx+r*Math.cos(a),y=cy+r*Math.sin(a);var lines=f[0].split(" ");
+  h+='<g class="node'+(i===st.fly?" on":"")+'" data-i="'+i+'" tabindex="0" role="button" aria-label="'+f[0]+'"><circle cx="'+x+'" cy="'+y+'" r="46" fill="#fff" stroke="#C9A227" stroke-width="2"/>'+lines.map(function(w,j){return '<text x="'+x+'" y="'+(y+5+(j-(lines.length-1)/2)*17)+'" text-anchor="middle" font-size="15" font-weight="600" fill="#2B1D16" font-family="Inter,sans-serif">'+w+'</text>'}).join("")+'</g>'});
+ OUT.forEach(function(o,i){var a=Math.PI/6+i*(Math.PI/3)+Math.PI/2,x=cx+222*Math.cos(a),y=cy+222*Math.sin(a);h+='<g class="node out" data-o="'+i+'" tabindex="0" role="button"><circle cx="'+x+'" cy="'+y+'" r="15" fill="#6E8B74"/><text x="'+x+'" y="'+(y-22)+'" text-anchor="middle" font-size="14" font-weight="600" fill="#3F6B4A" font-family="Inter,sans-serif">'+o[0]+'</text></g>'});
+ $("#flysvg").innerHTML=h;
+ var f=FLY[st.fly];$("#flyd").innerHTML='<p class="eyebrow">'+(st.fly+1)+' / '+FLY.length+'</p><h3 style="font-size:32px">'+f[0]+'</h3><p>'+f[1]+'</p><p class="muted">'+t("Poi: ","Next: ")+FLY[(st.fly+1)%FLY.length][0]+' →</p>';
+ document.querySelectorAll("#flysvg .node").forEach(function(g){g.onclick=function(){if(g.dataset.o!==undefined){var o=OUT[+g.dataset.o];$("#flyd").innerHTML='<p class="eyebrow">'+t("Canale esterno","External channel")+'</p><h3 style="font-size:32px">'+o[0]+'</h3><p>'+o[1]+'</p>';return}st.fly=+g.dataset.i;renderFly()};g.onkeydown=function(e){if(e.key==="Enter"||e.key===" "){e.preventDefault();g.onclick()}}});
+}
+var flyTimer=setInterval(function(){if(document.hidden)return;st.fly=(st.fly+1)%FLY.length;renderFly()},4500);
+document.addEventListener("click",function(e){if(e.target.closest&&e.target.closest("#flysvg")){clearInterval(flyTimer)}});
+/* corporate */
+function renderCorp(){var c=st.corp;
+ $("#cextra").innerHTML='<button data-x="desk" class="'+(c.desk?"on":"")+'">+ '+t("Desk immigrazione 1.500 €/mese","Immigration desk €1,500/mo")+'</button><button data-x="wd" class="'+(c.wd?"on":"")+'">+ '+t("Welcome desk 290 €/sede al mese (non verificato)","Welcome desk €290/site a month (not verified)")+'</button>';
+ document.querySelectorAll("#cextra button").forEach(function(b){b.onclick=function(){c[b.dataset.x]=c[b.dataset.x]?0:1;renderCorp()}});
+ if(c.relf>c.rel){c.relf=c.rel;$("#crf").value=c.relf}
+ $("#cno").textContent=c.n;$("#cro").textContent=c.rel;$("#crfo").textContent=c.relf;
+ $("#crec").textContent=eur(c.n*39*12+c.desk*1500*12+c.wd*290*12);$("#cone").textContent=eur(c.rel*3900+c.relf*2900);
+}
+/* ambassador */
+function renderAmb(){var a=st.amb,tr=T(a.tier);
+ $("#ambt").innerHTML=TIERS.filter(function(x){return x.m}).map(function(x){return '<button data-k="'+x.k+'" class="'+(x.k===a.tier?"on":"")+'">'+x.n+'</button>'}).join("");
+ document.querySelectorAll("#ambt button").forEach(function(b){b.onclick=function(){a.tier=b.dataset.k;renderAmb()}});
+ $("#ambro").textContent=a.r;
+ $("#ambkv").innerHTML='<span>'+t("Mesi gratis per l'ambassador","Free months for the ambassador")+'</span><b>'+a.r+'</b><span>'+t("Valore al prezzo mensile di ","Value at the monthly price of ")+tr.n+'</span><b>'+eur(a.r*tr.m)+'</b><span>'+t("Nuovi clienti con 1 mese gratis","New clients with 1 free month")+'</span><b>'+a.r+'</b>';
+}
+/* timeline */
+var TL=[
+ [t("Mese 0","Month 0"),t("Pacchetto d'ingresso","Entry package"),t("Arrivo o Primo Anno: include mesi di abbonamento. Nel pilota: 4 settimane gratuite con check-in fino al giorno 90.","Arrivo or Primo Anno: includes months of membership. In the pilot: 4 free weeks with check-ins up to day 90.")],
+ [t("Giorno 90","Day 90"),t("Trasferimento → residente","Relocation → resident"),t("A fine pacchetto si entra nel livello incluso, solo con consenso esplicito e senza rinnovo tacito nel pilota. L'abbonamento cambia forma, non si interrompe.","At the end of the package the client moves into the included tier, only with explicit consent and no tacit renewal in the pilot. The membership changes shape, it doesn't stop.")],
+ [t("Mese 12","Month 12"),t("«Il suo anno in Toscana»","«Your year in Tuscany»"),t("Report annuale in tutti i livelli a pagamento: scadenze gestite, ore usate, tempo risparmiato, il prossimo anno.","Annual report in all paid tiers: deadlines handled, hours used, time saved, the year ahead.")],
+ [t("Anno 2","Year 2"),t("+1 ora di coordinamento","+1 coordination hour"),t("Vantaggio di anzianità: un'ora in più all'anno (proposta).","Seniority perk: one extra hour a year (proposal).")],
+ [t("Anno 3","Year 3"),t("Prezzo bloccato 24 mesi","Price locked 24 months"),t("Dal 3° anno prezzo bloccato per 24 mesi (proposta). Essenziale Plus Fondatore: 1.360 €/anno bloccato per 24 mesi, solo con consenso.","From year 3 price locked for 24 months (proposal). Essenziale Plus Founder: €1,360/yr locked for 24 months, consent only.")],
+ [t("Se parte","If they leave"),t("Pausa o Base","Pause or Base"),t("Pausa a 19 €/mese: archivio e scadenzario attivi, nessuna ora. Oppure resta in Base gratuito, con il consenso, pronto a riattivarsi.","Pause at €19/mo: archive and deadline planner active, no hours. Or stays on free Base, with consent, ready to reactivate.")]
+];
+function renderTl(){
+ $("#tlp").innerHTML=TL.map(function(x,i){return '<button class="pt'+(i<=st.tl?" on":"")+'" data-i="'+i+'"><b>'+x[0]+'</b><i></i>'+x[1]+'</button>'}).join("");
+ $("#tlf").style.width=(st.tl/(TL.length-1)*100)+"%";
+ var x=TL[st.tl];$("#tld").innerHTML='<p class="eyebrow">'+x[0]+'</p><h3 style="font-size:30px">'+x[1]+'</h3><p>'+x[2]+'</p>';
+ document.querySelectorAll("#tlp .pt").forEach(function(b){b.onclick=function(){st.tl=+b.dataset.i;renderTl()}});
+}
+$("#tlplay").onclick=function(){st.tl=0;renderTl();var iv=setInterval(function(){if(st.tl>=TL.length-1){clearInterval(iv);return}st.tl++;renderTl()},1500)};
+/* mrr */
+function renderMrr(){var m=st.mrr;
+ $("#mrrs").innerHTML=TIERS.filter(function(x){return x.m}).map(function(x){return '<div class="sfield"><label for="mr-'+x.k+'"><span>'+x.n+' ('+eur(x.m)+t("/mese","/mo")+')</span><span>'+m[x.k]+'</span></label><input id="mr-'+x.k+'" data-k="'+x.k+'" type="range" min="0" max="100" value="'+m[x.k]+'"></div>'}).join("");
+ document.querySelectorAll("#mrrs input").forEach(function(i){i.oninput=function(){m[i.dataset.k]=+i.value;i.previousElementSibling.lastChild.textContent=i.value;calcMrr()}});
+ calcMrr();
+}
+function calcMrr(){var m=st.mrr,sh=m.sh/100,f=sh*10/12+(1-sh),v=0;TIERS.forEach(function(x){if(x.m)v+=m[x.k]*x.m*f});$("#mm").textContent=eur(v);$("#ma").textContent=eur(v*12);$("#msho").textContent=m.sh+"%"}
+/* bind */
+document.querySelectorAll("#swA button,#swB button").forEach(function(b){b.onclick=function(){st.bill=b.dataset.m;renderTiers();renderBuilder()}});
+$("#hrs").oninput=function(){st.hrs=+this.value;calc()};$("#urg").oninput=function(){st.urg=+this.value;calc()};
+$("#upm").oninput=function(){st.up.m=+this.value;renderUp()};
+$("#cn").oninput=function(){st.corp.n=+this.value;renderCorp()};$("#cr").oninput=function(){st.corp.rel=+this.value;renderCorp()};$("#crf").oninput=function(){st.corp.relf=+this.value;renderCorp()};
+$("#ambr").oninput=function(){st.amb.r=+this.value;renderAmb()};
+$("#msh").oninput=function(){st.mrr.sh=+this.value;calcMrr()};
+renderTiers();renderBuilder();renderPath();renderUp();renderMonths();renderFly();renderCorp();renderAmb();renderTl();renderMrr();
+/* hero count */
+function countTo(elm,to,f,dur){var red=window.matchMedia&&matchMedia("(prefers-reduced-motion: reduce)").matches;if(red){elm.textContent=f(to);return}var t0=performance.now();function step(ts){var k=Math.min(1,(ts-t0)/(dur||1100));k=1-Math.pow(1-k,3);elm.textContent=f(to*k);if(k<1)requestAnimationFrame(step)}requestAnimationFrame(step)}
+countTo($("#hb"),5,function(x){return Math.round(x)+t(" livelli"," tiers")});
+$("#m1").textContent=eur(0);countTo($("#m2"),1700,function(x){return eur(Math.round(x))});countTo($("#m3"),16.7,function(x){return fmt(x,1)+"%"});
+/* reveal + progress */
+var io="IntersectionObserver" in window?new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add("in");io.unobserve(e.target)}})},{threshold:.08}):null;
+document.querySelectorAll(".reveal").forEach(function(r){io?io.observe(r):r.classList.add("in")});
+window.addEventListener("scroll",function(){var h=document.documentElement;$("#prog").style.width=(h.scrollTop/(h.scrollHeight-h.clientHeight)*100)+"%"},{passive:true});
+})();</script></body></html>
