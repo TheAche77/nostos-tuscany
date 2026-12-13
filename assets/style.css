@@ -250,3 +250,7 @@ footer .links{display:flex;flex-wrap:wrap;gap:4px 22px}
 .ok .oka .btn.alt{background:transparent;color:var(--cipresso);border:1px solid var(--cipresso)}
 @media (prefers-reduced-motion:reduce){.ok .okc svg{animation:none;stroke-dashoffset:0}}
 @media (max-width:760px){.nums .grid{grid-template-columns:repeat(2,minmax(0,1fr))}.num,.num b,.num span{min-width:0;overflow-wrap:anywhere}}
+
+/* header con 10 voci di menu (13/12/2026) */
+.hdr .wrap{max-width:1600px}
+@media (max-width:1660px){.nav{display:none}.menu-t{display:inline-flex}.lang{margin-left:auto}.nav.open{display:flex;position:fixed;top:68px;left:0;right:0;flex-direction:column;background:var(--avorio);padding:10px 16px 20px;box-shadow:0 20px 40px -20px rgba(0,0,0,.3);max-height:calc(100vh - 68px);overflow:auto}.nav.open a{color:var(--cipresso)!important;font-size:18px;min-height:52px;border-bottom:1px solid var(--line);border-radius:0}}
