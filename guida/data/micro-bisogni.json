@@ -88,6 +88,49 @@
   "livello": "pubblico"
  },
  {
+  "id": "soggiorno-breve-regola-90-180",
+  "fase": 1,
+  "fase_nome": "Prima di decidere",
+  "categoria": "Prima di decidere",
+  "titolo": {
+   "it": "Quanto posso restare in Italia senza permesso: la regola dei 90 giorni su 180",
+   "en": "How long can I stay in Italy without a permit: the 90/180-day rule"
+  },
+  "sintesi": {
+   "it": "Chi viene in Italia per un soggiorno breve nell'area Schengen può restare di norma al massimo 90 giorni in qualsiasi periodo di 180: si contano a ritroso 180 giorni da ogni giorno di permanenza e il totale non deve superare 90. Per restare più a lungo servono un titolo di soggiorno o un visto adatto.",
+   "en": "If you visit the Schengen Area for a short stay you may normally stay up to 90 days in any 180-day period: count back 180 days from each day of your stay and the total must not exceed 90. To stay longer you need a residence permit or a suitable visa."
+  },
+  "perche_non_lo_sai": {
+   "it": "Il conteggio è mobile e include tutti i Paesi Schengen: chi alterna soggiorni in Toscana e altrove sfora senza accorgersene.",
+   "en": "The count is rolling and covers all Schengen countries: people who alternate between Tuscany and elsewhere can exceed it without noticing."
+  },
+  "profili": [
+   "extra-ue"
+  ],
+  "comune_specifico": false,
+  "trigger": {
+   "tipo": "sempre"
+  },
+  "priorita": 5,
+  "dolore": 4,
+  "frequenza": 4,
+  "servizio_nostos": "check-2027",
+  "partner_categoria": null,
+  "professionista_obbligatorio": false,
+  "fonti": [
+   {
+    "titolo": "Commissione europea – Calcolatore dei soggiorni di breve durata (27/10/2025)",
+    "url": "https://home-affairs.ec.europa.eu/policies/schengen/schengen-visas/short-stay-calculator_en"
+   }
+  ],
+  "verificato": true,
+  "data_verifica": "2026-12-14",
+  "tipo_fonte": "ente-pubblico",
+  "riverifica_entro": "2027-06-14",
+  "stato": "verificata",
+  "livello": "pubblico"
+ },
+ {
   "id": "ue-o-extra-ue-cosa-cambia",
   "fase": 1,
   "fase_nome": "Prima di decidere",
@@ -97,8 +140,8 @@
    "en": "What is the difference between EU and non-EU citizens when living in Tuscany?"
   },
   "sintesi": {
-   "it": "Il cittadino UE non ha bisogno del permesso di soggiorno: oltre tre mesi si iscrive all'anagrafe del Comune. Il cittadino extra-UE, entrato regolarmente, deve chiedere il permesso di soggiorno entro 8 giorni lavorativi dall'ingresso. (Non verificato: da confermare sulla fonte ufficiale.)",
-   "en": "EU citizens do not need a residence permit: after three months they register at the municipal registry office. Non-EU citizens who entered lawfully must apply for a residence permit within 8 working days of arrival. (Not verified: to be confirmed on the official source.)"
+   "it": "Il cittadino UE non ha bisogno del permesso di soggiorno: oltre tre mesi si iscrive all'anagrafe del Comune. Il cittadino extra-UE, entrato regolarmente, deve chiedere il permesso di soggiorno entro 8 giorni lavorativi dall'ingresso.",
+   "en": "EU citizens do not need a residence permit: after three months they register at the municipal registry office. Non-EU citizens who entered lawfully must apply for a residence permit within 8 working days of arrival."
   },
   "perche_non_lo_sai": {
    "it": "Molti pensano che «vivere in Europa» funzioni uguale per tutti: il passaporto cambia l'intero percorso.",
@@ -131,11 +174,11 @@
     "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:1998-07-25;286~art5"
    }
   ],
-  "verificato": false,
+  "verificato": true,
   "data_verifica": "2026-12-14",
   "tipo_fonte": "ente-pubblico",
   "riverifica_entro": "2027-06-14",
-  "stato": "bozza",
+  "stato": "verificata",
   "livello": "pubblico",
   "kb_ref": "KB-RES-01"
  },
@@ -149,8 +192,8 @@
    "en": "Digital nomad and remote-worker visa: what are the requirements?"
   },
   "sintesi": {
-   "it": "È un visto d'ingresso per cittadini non UE altamente qualificati che lavorano da remoto (D.Lgs. 286/1998, art.",
-   "en": "It is an entry visa for highly qualified non-EU citizens who work remotely (Legislative Decree 286/1998, art. 27(1)(q-bis) and 27-sexies); the Italian Consulate General in Moscow asks for lawful annual income of at least three times the healthcare-exemption level (about €27,000), health insurance valid in Italy, accommodation and at least 6 months of…"
+   "it": "È un visto d'ingresso per cittadini non UE altamente qualificati che lavorano da remoto (D.Lgs. 286/1998, art. 27, c. 1, lett. q-bis e c. 27-sexies); il Consolato di Mosca chiede un reddito annuo lecito non inferiore al triplo del livello di esenzione sanitaria (circa 27 mila €), assicurazione sanitaria valida in Italia, alloggio e almeno 6 mesi di esperienza.",
+   "en": "It is an entry visa for highly qualified non-EU citizens who work remotely (Legislative Decree 286/1998, art. 27(1)(q-bis) and 27-sexies); the Italian Consulate General in Moscow asks for lawful annual income of at least three times the healthcare-exemption level (about €27,000), health insurance valid in Italy, accommodation and at least 6 months of relevant experience."
   },
   "perche_non_lo_sai": {
    "it": "Il visto ha soglie di reddito, esperienza e assicurazione precise, e richiede un alloggio già trovato: va preparato mesi prima.",
@@ -384,8 +427,8 @@
    "en": "Can a foreigner buy a home in Tuscany?"
   },
   "sintesi": {
-   "it": "Dipende dalla cittadinanza: l'art. 16 delle preleggi ammette lo straniero ai diritti civili del cittadino «a condizione di reciprocità e salve le disposizioni contenute in leggi speciali». (Non verificato: da confermare sulla fonte ufficiale.)",
-   "en": "It depends on nationality: art. 16 of the Preliminary Provisions to the Civil Code admits foreigners to the civil rights of citizens «on condition of reciprocity and subject to the provisions of special laws». (Not verified: to be confirmed on the official source.)"
+   "it": "Dipende dalla cittadinanza: l'art. 16 delle preleggi ammette lo straniero ai diritti civili del cittadino «a condizione di reciprocità e salve le disposizioni contenute in leggi speciali».",
+   "en": "It depends on nationality: art. 16 of the Preliminary Provisions to the Civil Code admits foreigners to the civil rights of citizens «on condition of reciprocity and subject to the provisions of special laws»."
   },
   "perche_non_lo_sai": {
    "it": "Per i cittadini extra-UE vale la condizione di reciprocità con il Paese d'origine: va controllata prima di cercare casa.",
@@ -409,21 +452,13 @@
    {
     "titolo": "Normattiva – Disposizioni sulla legge in generale (preleggi), art. 16",
     "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262:1"
-   },
-   {
-    "titolo": "MAECI – Codice fiscale (cittadini stranieri non residenti)",
-    "url": "https://www.esteri.it/it/servizi-opportunita/italiani-all-estero/codice_fiscale/"
-   },
-   {
-    "titolo": "Agenzia delle Entrate – L'acquisto di una casa: le imposte",
-    "url": "https://www.agenziaentrate.gov.it/portale/acquisto-di-una-casa-le-imposte"
    }
   ],
-  "verificato": false,
+  "verificato": true,
   "data_verifica": "2026-12-14",
   "tipo_fonte": "legge",
   "riverifica_entro": "2027-12-14",
-  "stato": "bozza",
+  "stato": "verificata",
   "livello": "pubblico",
   "kb_ref": "KB-CAS-02"
  },
@@ -472,6 +507,106 @@
   "stato": "verificata",
   "livello": "pubblico",
   "kb_ref": "KB-VIT-02"
+ },
+ {
+  "id": "visto-investitori",
+  "fase": 1,
+  "fase_nome": "Prima di decidere",
+  "categoria": "Visti",
+  "titolo": {
+   "it": "Visto per investitori (Investor Visa for Italy)",
+   "en": "Investor visa (Investor Visa for Italy)"
+  },
+  "sintesi": {
+   "it": "Il visto per investitori è riservato a chi investe somme minime fissate per legge in titoli di Stato, società, startup innovative o donazioni filantropiche, con nulla osta del comitato al Ministero.",
+   "en": "The investor visa is for those investing statutory minimums in government bonds, companies, innovative startups or philanthropic donations, with clearance from the Ministry committee."
+  },
+  "perche_non_lo_sai": {
+   "it": "Il nulla osta del comitato viene prima del visto: la tempistica va costruita mesi prima del trasferimento.",
+   "en": "Committee clearance comes before the visa: timing must be planned months before moving."
+  },
+  "profili": [
+   "extra-ue",
+   "patrimonio",
+   "imprenditore"
+  ],
+  "comune_specifico": false,
+  "trigger": {
+   "tipo": "sempre"
+  },
+  "priorita": 4,
+  "dolore": 3,
+  "frequenza": 1,
+  "servizio_nostos": "patrimonio",
+  "partner_categoria": "avvocato",
+  "professionista_obbligatorio": true,
+  "fonti": [
+   {
+    "titolo": "MIMIT – Investor visa",
+    "url": "https://www.mise.gov.it/it/impresa/competitivita-e-nuove-imprese/investor-visa"
+   },
+   {
+    "titolo": "Normattiva – D.Lgs. 286/1998, art. 26-bis",
+    "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:1998-07-25;286~art26bis"
+   }
+  ],
+  "verificato": false,
+  "data_verifica": "2026-12-14",
+  "nota_verifica": {
+   "it": "Non verificato: da confermare sulla fonte ufficiale.",
+   "en": "Not verified: to be confirmed on the official source."
+  },
+  "tipo_fonte": "ente-pubblico",
+  "riverifica_entro": "2027-06-14",
+  "stato": "bozza",
+  "livello": "pubblico"
+ },
+ {
+  "id": "visto-lavoro-subordinato-flussi",
+  "fase": 1,
+  "fase_nome": "Prima di decidere",
+  "categoria": "Visti",
+  "titolo": {
+   "it": "Lavorare come dipendente: nulla osta e decreto flussi",
+   "en": "Working as an employee: work clearance and quota decree"
+  },
+  "sintesi": {
+   "it": "Per il lavoro subordinato il datore di lavoro chiede il nulla osta allo Sportello unico per l'immigrazione, di norma nei limiti delle quote del decreto flussi; poi il lavoratore chiede il visto.",
+   "en": "For employment the employer requests clearance from the immigration desk, usually within the quota decree; then the worker applies for the visa."
+  },
+  "perche_non_lo_sai": {
+   "it": "La domanda la fa il datore di lavoro, non il lavoratore, e solo in date precise dell'anno.",
+   "en": "The employer files the application, not the worker, and only on set dates each year."
+  },
+  "profili": [
+   "extra-ue"
+  ],
+  "comune_specifico": false,
+  "trigger": {
+   "tipo": "sempre"
+  },
+  "priorita": 4,
+  "dolore": 4,
+  "frequenza": 2,
+  "servizio_nostos": "trasferimento-2027",
+  "partner_categoria": "avvocato",
+  "professionista_obbligatorio": false,
+  "fonti": [
+   {
+    "titolo": "Integrazione Migranti (Ministero del Lavoro) – Nulla osta lavoro",
+    "url": "https://integrazionemigranti.gov.it/it-it/Ricerca-news/Dettaglio-news/id/2050"
+   },
+   {
+    "titolo": "Normattiva – D.Lgs. 286/1998, art. 22",
+    "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:1998-07-25;286~art22"
+   }
+  ],
+  "verificato": true,
+  "data_verifica": "2026-12-14",
+  "tipo_fonte": "ente-pubblico",
+  "riverifica_entro": "2027-06-14",
+  "stato": "verificata",
+  "livello": "pubblico"
  },
  {
   "id": "cittadinanza-per-discendenza-riforma-2025",
@@ -659,8 +794,8 @@
    "en": "Microclimate: damp winters and hot summers"
   },
   "sintesi": {
-   "it": "Il Consorzio LaMMA della Regione Toscana pubblica dati e bollettini meteo-climatici: tra costa, colline e conca fiorentina temperature e umidità cambiano molto. (Non verificato: da confermare sulla fonte ufficiale.)",
-   "en": "Tuscany's LaMMA consortium publishes weather and climate data: between coast, hills and the Florence basin temperature and humidity vary greatly. (Not verified: to be confirmed on the official source.)"
+   "it": "Il Consorzio LaMMA è l'ente della Regione Toscana per il servizio meteo-climatico. Che tra costa, colline e conca fiorentina temperature e umidità cambino molto è un'osservazione non ancora confermata da una fonte ufficiale (non verificato).",
+   "en": "The LaMMA Consortium is the Tuscany Region body for weather and climate services. That temperature and humidity differ a lot between the coast, the hills and the Florence basin is not yet confirmed by an official source (not verified)."
   },
   "perche_non_lo_sai": {
    "it": "Le case di pietra sono fresche d'estate ma umide e fredde d'inverno, e a Firenze l'estate è afosa: nessuno lo dice nelle foto.",
@@ -690,7 +825,11 @@
   "tipo_fonte": "ente-pubblico",
   "riverifica_entro": "2027-06-14",
   "stato": "bozza",
-  "livello": "pubblico"
+  "livello": "pubblico",
+  "nota_verifica": {
+   "it": "Non verificato: da confermare sulla fonte ufficiale.",
+   "en": "Not verified: to be confirmed on the official source."
+  }
  },
  {
   "id": "rischio-sismico-comune",
@@ -727,6 +866,50 @@
    {
     "titolo": "Protezione civile – Classificazione sismica",
     "url": "https://rischi.protezionecivile.gov.it/it/approfondimento/classificazione-sismica/"
+   }
+  ],
+  "verificato": true,
+  "data_verifica": "2026-12-14",
+  "tipo_fonte": "ente-pubblico",
+  "riverifica_entro": "2027-06-14",
+  "stato": "verificata",
+  "livello": "pubblico"
+ },
+ {
+  "id": "visto-startup",
+  "fase": 1,
+  "fase_nome": "Prima di decidere",
+  "categoria": "Visti",
+  "titolo": {
+   "it": "Italia Startup Visa",
+   "en": "Italia Startup Visa"
+  },
+  "sintesi": {
+   "it": "Chi vuole avviare una startup innovativa in Italia può chiedere il nulla osta Italia Startup Visa al MIMIT, con procedura online.",
+   "en": "Founders of innovative startups can apply online to MIMIT for Italia Startup Visa clearance."
+  },
+  "perche_non_lo_sai": {
+   "it": "Il programma ha requisiti di capitale e innovazione precisi: un'attività tradizionale non rientra.",
+   "en": "The programme has specific capital and innovation requirements: a traditional business doesn't qualify."
+  },
+  "profili": [
+   "extra-ue",
+   "imprenditore"
+  ],
+  "comune_specifico": false,
+  "trigger": {
+   "tipo": "sempre"
+  },
+  "priorita": 3,
+  "dolore": 3,
+  "frequenza": 1,
+  "servizio_nostos": "trasferimento-2027",
+  "partner_categoria": "avvocato",
+  "professionista_obbligatorio": false,
+  "fonti": [
+   {
+    "titolo": "MIMIT – Italia Startup Visa",
+    "url": "https://www.mimit.gov.it/en/italia-startup-visa/visa"
    }
   ],
   "verificato": true,
@@ -982,6 +1165,52 @@
   "kb_ref": "KB-PAT-02"
  },
  {
+  "id": "conversione-patente-paesi-accordo",
+  "fase": 2,
+  "fase_nome": "Entrare in regola",
+  "categoria": "Auto",
+  "titolo": {
+   "it": "Patente extra-UE: con quali Paesi si converte",
+   "en": "Non-EU licence: which countries allow conversion"
+  },
+  "sintesi": {
+   "it": "Il Ministero dei trasporti pubblica l'elenco dei Paesi con cui esistono accordi di reciprocità per convertire la patente senza esami.",
+   "en": "The Transport Ministry lists countries with reciprocity agreements allowing licence conversion without exams."
+  },
+  "perche_non_lo_sai": {
+   "it": "Se il proprio Paese non è nell'elenco serve rifare teoria e pratica in Italia: va saputo prima di trasferirsi.",
+   "en": "If your country isn't listed you must retake theory and driving tests in Italy: know this before moving."
+  },
+  "profili": [
+   "extra-ue",
+   "auto"
+  ],
+  "comune_specifico": false,
+  "trigger": {
+   "tipo": "dopo_arrivo",
+   "giorni_dopo_arrivo": 180,
+   "anticipo_giorni": 60
+  },
+  "priorita": 5,
+  "dolore": 5,
+  "frequenza": 3,
+  "servizio_nostos": "essenziale",
+  "partner_categoria": "agenzia-pratiche-auto",
+  "professionista_obbligatorio": false,
+  "fonti": [
+   {
+    "titolo": "MIT – Conversione patenti estere",
+    "url": "https://mit.gov.it/node/2820"
+   }
+  ],
+  "verificato": true,
+  "data_verifica": "2026-12-14",
+  "tipo_fonte": "ente-pubblico",
+  "riverifica_entro": "2027-06-14",
+  "stato": "verificata",
+  "livello": "pubblico"
+ },
+ {
   "id": "primo-permesso-di-soggiorno-kit-postale",
   "fase": 2,
   "fase_nome": "Entrare in regola",
@@ -1194,7 +1423,7 @@
    "en": "When must I apply to renew my residence permit?"
   },
   "sintesi": {
-   "it": "Almeno 90 giorni prima della scadenza: il termine è passato da 60 a 90 giorni con il D.Lgs. 83/2026, in vigore dal 4 giugno 2026.",
+   "it": "Almeno 90 giorni prima della scadenza: il termine è passato da 60 a 90 giorni con il D.Lgs. 83/2026, in vigore dal 4 giugno 2026. Alcune pagine della Polizia di Stato riportano ancora 60 giorni.",
    "en": "At least 90 days before it expires: the deadline moved from 60 to 90 days under Legislative Decree 83/2026, in force since 4 June 2026. Some State Police pages still show 60 days."
   },
   "perche_non_lo_sai": {
@@ -1237,6 +1466,49 @@
   "stato": "verificata",
   "livello": "pubblico",
   "kb_ref": "KB-PER-03"
+ },
+ {
+  "id": "brexit-carta-soggiorno-britannici",
+  "fase": 2,
+  "fase_nome": "Entrare in regola",
+  "categoria": "Permesso di soggiorno",
+  "titolo": {
+   "it": "Sono britannico e vivevo già in Italia prima del 2021: mi serve la carta di soggiorno?",
+   "en": "I am British and was already living in Italy before 2021: do I need the residence card?"
+  },
+  "sintesi": {
+   "it": "I cittadini del Regno Unito che hanno diritto ai sensi dell'Accordo di recesso possono chiedere la Carta di Soggiorno: non è obbligatoria ma è fortemente consigliata, perché attesta lo status e serve per essere esentati dal sistema europeo di ingresso/uscita (EES). Si prenota un appuntamento all'Ufficio Immigrazione della Questura competente.",
+   "en": "UK nationals entitled under the Withdrawal Agreement can apply for the Carta di Soggiorno: it is not mandatory but strongly recommended, since it proves your status and is needed for exemption from the EU Entry/Exit System (EES). You book an appointment with the Immigration Office of the competent Questura."
+  },
+  "perche_non_lo_sai": {
+   "it": "Molti britannici residenti da anni pensano che basti l'iscrizione all'anagrafe e scoprono il documento solo ai controlli di frontiera.",
+   "en": "Many long-term British residents assume registration at the town hall is enough and only discover the card at border checks."
+  },
+  "profili": [
+   "extra-ue"
+  ],
+  "comune_specifico": false,
+  "trigger": {
+   "tipo": "sempre"
+  },
+  "priorita": 4,
+  "dolore": 3,
+  "frequenza": 2,
+  "servizio_nostos": "essenziale-plus",
+  "partner_categoria": null,
+  "professionista_obbligatorio": false,
+  "fonti": [
+   {
+    "titolo": "Polizia di Stato – Accordo di recesso UK-UE: linee guida per carta di soggiorno in Italia",
+    "url": "https://www.poliziadistato.it/articolo/accordo-di-recesso-uk-ue--linee-guida-per-carta-di-soggiorno-in-italia"
+   }
+  ],
+  "verificato": true,
+  "data_verifica": "2026-12-14",
+  "tipo_fonte": "ente-pubblico",
+  "riverifica_entro": "2027-06-14",
+  "stato": "verificata",
+  "livello": "pubblico"
  },
  {
   "id": "carta-blu-ue",
@@ -1347,8 +1619,8 @@
    "en": "My spouse is not an EU citizen: which document do we need to live together in Italy?"
   },
   "sintesi": {
-   "it": "Se Lei è cittadino UE e vive in Italia, il coniuge straniero (non UE) deve chiedere alla Questura la «carta di soggiorno di familiare di cittadino dell'Unione», valida cinque anni, per i soggiorni superiori a tre mesi. (Non verificato: da confermare sulla fonte ufficiale.)",
-   "en": "If you are an EU citizen living in Italy, your non-EU spouse must apply to the Questura (police immigration office) for a «residence card of a family member of a Union citizen», valid for five years, for stays over three months. (Not verified: to be confirmed on the official source.)"
+   "it": "Se Lei è cittadino UE e vive in Italia, il coniuge straniero (non UE) deve chiedere alla Questura la «carta di soggiorno di familiare di cittadino dell'Unione», valida cinque anni, per i soggiorni superiori a tre mesi.",
+   "en": "If you are an EU citizen living in Italy, your non-EU spouse must apply to the Questura (police immigration office) for a «residence card of a family member of a Union citizen», valid for five years, for stays over three months."
   },
   "perche_non_lo_sai": {
    "it": "Il coniuge extra-UE di un cittadino UE ha una carta di soggiorno propria, con una procedura diversa da quella degli altri stranieri.",
@@ -1380,11 +1652,11 @@
     "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2007-02-06;30"
    }
   ],
-  "verificato": false,
+  "verificato": true,
   "data_verifica": "2026-12-14",
   "tipo_fonte": "ente-pubblico",
   "riverifica_entro": "2027-06-14",
-  "stato": "bozza",
+  "stato": "verificata",
   "livello": "pubblico",
   "kb_ref": "KB-RES-09"
  },
@@ -1481,6 +1753,100 @@
   "kb_ref": "KB-RES-05"
  },
  {
+  "id": "farmaci-in-valigia",
+  "fase": 2,
+  "fase_nome": "Entrare in regola",
+  "categoria": "Salute",
+  "titolo": {
+   "it": "Portare i propri farmaci in Italia",
+   "en": "Bringing your medicines to Italy"
+  },
+  "sintesi": {
+   "it": "Per i medicinali che contengono stupefacenti o psicotropi il Ministero della salute indica limiti e documenti per l'ingresso in Italia.",
+   "en": "For medicines containing narcotics or psychotropics the Health Ministry sets limits and documents for entry into Italy."
+  },
+  "perche_non_lo_sai": {
+   "it": "Farmaci comuni a casa (per ADHD, dolore, sonno) in Italia possono essere controllati: senza certificato si rischia il sequestro.",
+   "en": "Common home medicines (for ADHD, pain, sleep) may be controlled in Italy: without a certificate they can be seized."
+  },
+  "profili": [
+   "tutti"
+  ],
+  "comune_specifico": false,
+  "trigger": {
+   "tipo": "dopo_arrivo",
+   "giorni_dopo_arrivo": -30,
+   "anticipo_giorni": 30
+  },
+  "priorita": 4,
+  "dolore": 4,
+  "frequenza": 2,
+  "servizio_nostos": "trasferimento-2027",
+  "partner_categoria": "medico",
+  "professionista_obbligatorio": false,
+  "fonti": [
+   {
+    "titolo": "Ministero della Salute – Travelling with medicines containing narcotics",
+    "url": "https://www.salute.gov.it/new/en/tema/medicinali-stupefacenti-e-precursori-di-droghe/travelling-internationally-medicines-containing/"
+   }
+  ],
+  "verificato": false,
+  "data_verifica": "2026-12-14",
+  "nota_verifica": {
+   "it": "Non verificato: da confermare sulla fonte ufficiale.",
+   "en": "Not verified: to be confirmed on the official source."
+  },
+  "tipo_fonte": "ente-pubblico",
+  "riverifica_entro": "2027-06-14",
+  "stato": "bozza",
+  "livello": "pubblico"
+ },
+ {
+  "id": "importare-auto-immatricolazione-italiana",
+  "fase": 2,
+  "fase_nome": "Entrare in regola",
+  "categoria": "Auto",
+  "titolo": {
+   "it": "Immatricolare in Italia l'auto portata dall'estero",
+   "en": "Registering in Italy a car brought from abroad"
+  },
+  "sintesi": {
+   "it": "Chi diventa residente e vuole tenere l'auto estera deve nazionalizzarla: documenti, collaudo o omologazione e iscrizione al PRA.",
+   "en": "Residents keeping a foreign car must re-register it: documents, type approval or inspection and entry in the PRA register."
+  },
+  "perche_non_lo_sai": {
+   "it": "Il costo e i tempi di nazionalizzazione spesso superano il valore di un'auto usata: va valutato prima della spedizione.",
+   "en": "Re-registration cost and time often exceed a used car's value: assess before shipping it."
+  },
+  "profili": [
+   "auto"
+  ],
+  "comune_specifico": false,
+  "trigger": {
+   "tipo": "dopo_arrivo",
+   "giorni_dopo_arrivo": 30,
+   "anticipo_giorni": 30
+  },
+  "priorita": 4,
+  "dolore": 4,
+  "frequenza": 2,
+  "servizio_nostos": "essenziale",
+  "partner_categoria": "agenzia-pratiche-auto",
+  "professionista_obbligatorio": false,
+  "fonti": [
+   {
+    "titolo": "Normattiva – Codice della strada, art. 93-bis",
+    "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:1992-04-30;285~art93bis"
+   }
+  ],
+  "verificato": true,
+  "data_verifica": "2026-12-14",
+  "tipo_fonte": "legge",
+  "riverifica_entro": "2027-12-14",
+  "stato": "verificata",
+  "livello": "pubblico"
+ },
+ {
   "id": "permesso-per-studio",
   "fase": 2,
   "fase_nome": "Entrare in regola",
@@ -1541,8 +1907,8 @@
    "en": "Can I bring my dog or cat to Italy?"
   },
   "sintesi": {
-   "it": "Sì, se è identificato con un microchip (o tatuaggio chiaramente leggibile se apposto prima del 3 luglio 2011) e rispetta le regole UE sulla vaccinazione antirabbica. Non si possono introdurre in Italia cani, gatti e furetti sotto le dodici settimane non vaccinati contro la rabbia, né tra dodici e sedici settimane se la vaccinazione non è ancora valida. (Non verificato: da confermare sulla fonte ufficiale.)",
-   "en": "Yes, if it is identified by a microchip (or a clearly legible tattoo if applied before 3 July 2011) and complies with EU rabies vaccination rules. Dogs, cats and ferrets under twelve weeks that have not been vaccinated against rabies cannot be brought into Italy, nor can those between twelve and sixteen weeks if the vaccination is not yet valid. (Not verified: to be confirmed on the official source.)"
+   "it": "Sì, se è identificato con un microchip (o tatuaggio chiaramente leggibile se apposto prima del 3 luglio 2011) e rispetta le regole UE sulla vaccinazione antirabbica. Non si possono introdurre in Italia cani, gatti e furetti sotto le dodici settimane non vaccinati contro la rabbia, né tra dodici e sedici settimane se la vaccinazione non è ancora valida.",
+   "en": "Yes, if it is identified by a microchip (or a clearly legible tattoo if applied before 3 July 2011) and complies with EU rabies vaccination rules. Dogs, cats and ferrets under twelve weeks that have not been vaccinated against rabies cannot be brought into Italy, nor can those between twelve and sixteen weeks if the vaccination is not yet valid."
   },
   "perche_non_lo_sai": {
    "it": "Microchip, vaccino antirabbico e passaporto vanno fatti nei tempi giusti prima del viaggio, altrimenti l'animale può essere respinto.",
@@ -1569,11 +1935,11 @@
     "url": "https://www.salute.gov.it/new/it/tema/animali-daffezione/viaggio-verso-litalia/"
    }
   ],
-  "verificato": false,
+  "verificato": true,
   "data_verifica": "2026-12-14",
   "tipo_fonte": "ente-pubblico",
   "riverifica_entro": "2027-06-14",
-  "stato": "bozza",
+  "stato": "verificata",
   "livello": "pubblico",
   "kb_ref": "KB-VIT-01"
  },
@@ -1587,8 +1953,8 @@
    "en": "How does the Florence Questura appointment for fingerprints work, and what if I miss it?"
   },
   "sintesi": {
-   "it": "Chi ha spedito il kit postale riceve da Poste la data e l'ora della convocazione, con lettera o SMS, e non deve prenotare altro. Se non si presenta alla prima convocazione, la Questura invia una nuova data; dopo la seconda assenza ingiustificata la pratica viene definita con rigetto o archiviata. (Non verificato: da confermare sulla fonte ufficiale.)",
-   "en": "If you sent the postal kit, Poste Italiane give you the date and time of the appointment by letter or SMS; you do not need to book anything else. If you miss the first appointment the Questura sends a new date; after a second unjustified absence the case is closed with a notice of rejection or archived. (Not verified: to be confirmed on the official source.)"
+   "it": "Chi ha spedito il kit postale riceve da Poste la data e l'ora della convocazione, con lettera o SMS, e non deve prenotare altro. Se non si presenta alla prima convocazione, la Questura invia un nuovo appuntamento; alla seconda assenza senza giustificato motivo emette un preavviso di rigetto con un'ultima data e, se non si presenta nemmeno allora, il procedimento viene definito (una pagina della Questura parla di archiviazione della pratica).",
+   "en": "If you posted the postal kit, Poste sends you the date and time of your appointment by letter or SMS and you do not need to book anything else. If you miss the first appointment, the Questura sends a new one; after a second absence without a valid reason it issues a notice of intended rejection with a last date and, if you still do not attend, the procedure is closed (one Questura page speaks of the file being archived)."
   },
   "perche_non_lo_sai": {
    "it": "La data delle impronte arriva sulla ricevuta delle Poste ed è facile perderla: saltarla rallenta tutta la pratica.",
@@ -1619,11 +1985,11 @@
     "url": "https://questure.poliziadistato.it/it/Firenze/articolo/3333685d0c8686064511381967"
    }
   ],
-  "verificato": false,
+  "verificato": true,
   "data_verifica": "2026-12-14",
   "tipo_fonte": "ente-pubblico",
   "riverifica_entro": "2027-06-14",
-  "stato": "bozza",
+  "stato": "verificata",
   "livello": "pubblico",
   "kb_ref": "KB-PER-04",
   "alias": [
@@ -1677,6 +2043,51 @@
   "kb_ref": "KB-DOC-03"
  },
  {
+  "id": "valuta-contanti-dogana-10000",
+  "fase": 2,
+  "fase_nome": "Entrare in regola",
+  "categoria": "Entrare in regola",
+  "titolo": {
+   "it": "Arrivo o parto con tanti contanti: devo dichiararli alla dogana?",
+   "en": "Am I carrying a lot of cash: must I declare it at customs?"
+  },
+  "sintesi": {
+   "it": "Sì: se entra nell'UE o ne esce con 10.000 € in contanti (o l'equivalente in altre valute), o con prodotti equivalenti elencati dalla fonte per lo stesso valore, deve dichiararlo alle autorità doganali del Paese UE di ingresso o uscita con il modulo UE di dichiarazione.",
+   "en": "Yes: if you enter or leave the EU with €10,000 in cash (or the equivalent in other currencies), or with the equivalent products listed by the source, you must declare it to the customs authorities of the EU country of entry or exit using the EU cash declaration form."
+  },
+  "perche_non_lo_sai": {
+   "it": "Chi trasferisce i risparmi portandoli con sé scopre la regola solo al controllo; la dichiarazione è un obbligo diverso dal limite italiano ai pagamenti in contanti.",
+   "en": "People who move savings in their luggage often learn the rule only at the check; this declaration is separate from Italy's limit on cash payments."
+  },
+  "profili": [
+   "tutti"
+  ],
+  "comune_specifico": false,
+  "trigger": {
+   "tipo": "dopo_arrivo",
+   "giorni_dopo_arrivo": -14,
+   "anticipo_giorni": 14
+  },
+  "priorita": 4,
+  "dolore": 4,
+  "frequenza": 3,
+  "servizio_nostos": "trasferimento-2027",
+  "partner_categoria": null,
+  "professionista_obbligatorio": false,
+  "fonti": [
+   {
+    "titolo": "Your Europe – Norme sul trasporto di contanti nei viaggi da e verso l'UE",
+    "url": "https://europa.eu/youreurope/citizens/travel/carry/carrying-cash/indexamp_it.htm"
+   }
+  ],
+  "verificato": true,
+  "data_verifica": "2026-12-14",
+  "tipo_fonte": "ente-pubblico",
+  "riverifica_entro": "2027-06-14",
+  "stato": "verificata",
+  "livello": "pubblico"
+ },
+ {
   "id": "viaggiare-con-ricevuta-poste",
   "fase": 2,
   "fase_nome": "Entrare in regola",
@@ -1686,8 +2097,8 @@
    "en": "Can I travel with the Post Office receipt while waiting for my permit?"
   },
   "sintesi": {
-   "it": "La Polizia di Stato indica che la ricevuta delle Poste, insieme all'originale del permesso scaduto (o al visto d'ingresso, se è il primo rilascio), consente di tornare nel Paese d'origine. Per altri Paesi e per l'area Schengen non ci sono indicazioni sulla pagina. (Non verificato: da confermare sulla fonte ufficiale.)",
-   "en": "The State Police state that the Post Office receipt, together with the original of the expired permit (or the entry visa, for a first issue), allows you to return to your country of origin. The page gives no indication about other countries or the Schengen area. (Not verified: to be confirmed on the official source.)"
+   "it": "La Polizia di Stato indica che la ricevuta delle Poste, insieme all'originale del permesso scaduto (o al visto d'ingresso, se è il primo rilascio), consente di tornare nel Paese d'origine. Per altri Paesi e per l'area Schengen non ci sono indicazioni sulla pagina.",
+   "en": "The State Police state that the Post Office receipt, together with the original of the expired permit (or the entry visa, for a first issue), allows you to return to your country of origin. The page gives no indication about other countries or the Schengen area."
   },
   "perche_non_lo_sai": {
    "it": "Con la sola ricevuta si può viaggiare solo a certe condizioni e senza transitare da altri Paesi Schengen: è una trappola frequente.",
@@ -1714,11 +2125,11 @@
     "url": "https://www.poliziadistato.it/articolo/217"
    }
   ],
-  "verificato": false,
+  "verificato": true,
   "data_verifica": "2026-12-14",
   "tipo_fonte": "ente-pubblico",
   "riverifica_entro": "2027-06-14",
-  "stato": "bozza",
+  "stato": "verificata",
   "livello": "pubblico",
   "kb_ref": "KB-PER-09"
  },
@@ -1823,8 +2234,8 @@
    "en": "My relative is an Italian citizen: which permit does a foreign spouse need?"
   },
   "sintesi": {
-   "it": "Il familiare straniero di un cittadino italiano che non ha esercitato la libera circolazione in Europa riceve il permesso di soggiorno per motivi di famiglia (art. 5, comma 8, del Testo unico), senza pagare il contributo generale previsto per gli stranieri. (Non verificato: da confermare sulla fonte ufficiale.)",
-   "en": "The foreign family member of an Italian citizen who has not exercised free movement in Europe receives the residence permit for family reasons (article 5, paragraph 8, of the Consolidated Immigration Act), without paying the general contribution required of foreign nationals. (Not verified: to be confirmed on the official source.)"
+   "it": "Il familiare straniero di un cittadino italiano che non ha esercitato la libera circolazione in Europa riceve il permesso di soggiorno per motivi di famiglia (art. 5, comma 8, del Testo unico), senza pagare il contributo generale previsto per gli stranieri.",
+   "en": "The foreign family member of an Italian citizen who has not exercised free movement in Europe receives the residence permit for family reasons (article 5, paragraph 8, of the Consolidated Immigration Act), without paying the general contribution required of foreign nationals."
   },
   "perche_non_lo_sai": {
    "it": "Il familiare straniero di un italiano segue regole proprie, più vicine a quelle dei familiari UE.",
@@ -1850,11 +2261,11 @@
     "url": "https://www.poliziadistato.it/articolo/17985b2d0db2288ab785808552"
    }
   ],
-  "verificato": false,
+  "verificato": true,
   "data_verifica": "2026-12-14",
   "tipo_fonte": "ente-pubblico",
   "riverifica_entro": "2027-06-14",
-  "stato": "bozza",
+  "stato": "verificata",
   "livello": "pubblico",
   "kb_ref": "KB-PER-11"
  },
@@ -1914,8 +2325,8 @@
    "en": "With an EU driving licence, do I need to convert it in Italy?"
   },
   "sintesi": {
-   "it": "Le patenti UE e SEE sono equiparate a quelle italiane: si guida fino alla scadenza prevista dalle norme UE; dopo va convertita alla Motorizzazione. Chi ha una patente UE senza scadenza o con scadenza superiore al limite UE deve convertirla dopo due anni dalla residenza. (Non verificato: da confermare sulla fonte ufficiale.)",
-   "en": "EU and EEA driving licences are treated as equivalent to Italian ones: you can drive until the expiry set by EU rules, after which it must be converted at the Motorizzazione. A licence with no expiry or an expiry beyond the EU limit must be converted two years after taking up residence. (Not verified: to be confirmed on the official source.)"
+   "it": "Le patenti UE e SEE sono equiparate a quelle italiane: si guida fino alla scadenza prevista dalle norme UE; dopo va convertita alla Motorizzazione. Chi ha una patente UE senza scadenza o con scadenza superiore al limite UE deve convertirla dopo due anni dalla residenza.",
+   "en": "EU and EEA driving licences are treated as equivalent to Italian ones: you can drive until the expiry set by EU rules, after which it must be converted at the Motorizzazione. A licence with no expiry or an expiry beyond the EU limit must be converted two years after taking up residence."
   },
   "perche_non_lo_sai": {
    "it": "La patente UE resta valida, ma alla scadenza si rinnova in Italia con le regole e le visite mediche italiane.",
@@ -1941,11 +2352,11 @@
     "url": "http://www.mit.gov.it/index.php/conversione-patente-estera"
    }
   ],
-  "verificato": false,
+  "verificato": true,
   "data_verifica": "2026-12-14",
   "tipo_fonte": "ente-pubblico",
   "riverifica_entro": "2027-06-14",
-  "stato": "bozza",
+  "stato": "verificata",
   "livello": "pubblico",
   "kb_ref": "KB-PAT-01"
  },
@@ -1959,8 +2370,8 @@
    "en": "How much does a residence permit application cost?"
   },
   "sintesi": {
-   "it": "Secondo la Polizia di Stato servono 16 € di marca da bollo, 30 € di spese postali, 30,46 € per il permesso elettronico (se dura oltre 90 giorni) e un contributo di 40, 50 o 100 € a seconda di durata o tipo di permesso. (Non verificato: da confermare sulla fonte ufficiale.)",
-   "en": "According to the State Police: a €16 revenue stamp, €30 postage, €30.46 for the electronic card (if the permit lasts over 90 days) and a contribution of €40, €50 or €100 depending on the length or type of permit. (Not verified: to be confirmed on the official source.)"
+   "it": "Secondo la Polizia di Stato servono 16 € di marca da bollo, 30 € di spese postali, 30,46 € per il permesso elettronico (se dura oltre 90 giorni) e un contributo di 40, 50 o 100 € a seconda di durata o tipo di permesso.",
+   "en": "According to the State Police: a €16 revenue stamp, €30 postage, €30.46 for the electronic card (if the permit lasts over 90 days) and a contribution of €40, €50 or €100 depending on the length or type of permit."
   },
   "perche_non_lo_sai": {
    "it": "Ai costi del kit si sommano bollettino, marca da bollo e spedizione: le voci sono diverse e cambiano a seconda della durata.",
@@ -1983,15 +2394,19 @@
   "professionista_obbligatorio": false,
   "fonti": [
    {
+    "titolo": "Portale Immigrazione (Ministero dell'Interno) – Tabelle Costi",
+    "url": "https://www.portaleimmigrazione.it/ITA/tabelleCosti.html"
+   },
+   {
     "titolo": "Polizia di Stato – Permesso di soggiorno: come, dove e quanto costa",
     "url": "https://www.poliziadistato.it/articolo/217"
    }
   ],
-  "verificato": false,
+  "verificato": true,
   "data_verifica": "2026-12-14",
   "tipo_fonte": "ente-pubblico",
   "riverifica_entro": "2027-06-14",
-  "stato": "bozza",
+  "stato": "verificata",
   "livello": "pubblico",
   "kb_ref": "KB-PER-02"
  },
@@ -2005,7 +2420,7 @@
    "en": "What is the difference between residence and domicile?"
   },
   "sintesi": {
-   "it": "La residenza è il luogo della dimora abituale; il domicilio è il luogo in cui si ha la sede principale dei propri affari e interessi (art. 43 del codice civile).",
+   "it": "La residenza è il luogo della dimora abituale; il domicilio è il luogo in cui si ha la sede principale dei propri affari e interessi (art. 43 del codice civile). Possono coincidere o no.",
    "en": "Residence is the place of habitual abode; domicile is the place where you have your main business and interests (article 43 of the Civil Code). They may or may not coincide."
   },
   "perche_non_lo_sai": {
@@ -2094,6 +2509,50 @@
   "kb_ref": "KB-RES-04"
  },
  {
+  "id": "universitaly-preiscrizione-studenti-internazionali",
+  "fase": 2,
+  "fase_nome": "Entrare in regola",
+  "categoria": "Studio",
+  "titolo": {
+   "it": "Voglio studiare in un'università italiana da Paese extra-UE: da dove si parte?",
+   "en": "I want to study at an Italian university from a non-EU country: where do I start?"
+  },
+  "sintesi": {
+   "it": "Per entrare, soggiornare e immatricolarsi serve seguire le «Procedure» ministeriali per gli studenti internazionali, valide per gli anni accademici 2026/27 e 2027/28; la preiscrizione si fa tramite il portale Universitaly. Il visto di studio lo decide solo la Rappresentanza diplomatico-consolare: la convalida della preiscrizione non garantisce l'appuntamento.",
+   "en": "To enter, stay and enrol you must follow the Ministry's «Procedures» for international students, valid for academic years 2026/27 and 2027/28; pre-enrolment is done through the Universitaly portal. The study visa is decided only by the diplomatic-consular mission: validation of the pre-enrolment does not guarantee an appointment."
+  },
+  "perche_non_lo_sai": {
+   "it": "Le date e i documenti variano per Paese e per ateneo; arrivare tardi significa perdere l'anno.",
+   "en": "Dates and documents vary by country and university; arriving late can cost a whole year."
+  },
+  "profili": [
+   "studente",
+   "extra-ue"
+  ],
+  "comune_specifico": false,
+  "trigger": {
+   "tipo": "sempre"
+  },
+  "priorita": 3,
+  "dolore": 3,
+  "frequenza": 2,
+  "servizio_nostos": "essenziale",
+  "partner_categoria": null,
+  "professionista_obbligatorio": false,
+  "fonti": [
+   {
+    "titolo": "Universitaly – Studenti stranieri (Procedure a.a. 2026/27 e 2027/28)",
+    "url": "https://www.universitaly.it/studenti-stranieri"
+   }
+  ],
+  "verificato": true,
+  "data_verifica": "2026-12-14",
+  "tipo_fonte": "ente-pubblico",
+  "riverifica_entro": "2027-06-14",
+  "stato": "verificata",
+  "livello": "pubblico"
+ },
+ {
   "id": "cittadino-ue-meno-di-tre-mesi",
   "fase": 2,
   "fase_nome": "Entrare in regola",
@@ -2103,8 +2562,8 @@
    "en": "I am an EU citizen staying in Tuscany for less than three months: do I need to do anything?"
   },
   "sintesi": {
-   "it": "No: per un soggiorno inferiore a tre mesi non servono né permesso né iscrizione all'anagrafe, basta un documento d'identità valido per l'espatrio. La «dichiarazione di presenza» presso un ufficio di polizia è facoltativa. (Non verificato: da confermare sulla fonte ufficiale.)",
-   "en": "No. For stays under three months you need no permit and no registration with the municipality: a valid ID card or passport is enough. (Not verified: to be confirmed on the official source.)"
+   "it": "No: per un soggiorno inferiore a tre mesi non servono né permesso né iscrizione all'anagrafe, basta un documento d'identità valido per l'espatrio. La «dichiarazione di presenza» presso un ufficio di polizia è facoltativa.",
+   "en": "No. For stays under three months you need no permit and no registration with the municipality: a valid ID card or passport is enough. The «declaration of presence» at a police office is optional."
   },
   "perche_non_lo_sai": {
    "it": "Sotto i tre mesi non serve nulla, ma per affitti lunghi e servizi i fornitori chiedono comunque documenti italiani.",
@@ -2133,11 +2592,11 @@
     "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2007-02-06;30"
    }
   ],
-  "verificato": false,
+  "verificato": true,
   "data_verifica": "2026-12-14",
   "tipo_fonte": "ente-pubblico",
   "riverifica_entro": "2027-06-14",
-  "stato": "bozza",
+  "stato": "verificata",
   "livello": "pubblico",
   "kb_ref": "KB-RES-06"
  },
@@ -2251,8 +2710,8 @@
    "en": "How does the substitute tax for new residents work (the €300,000 flat tax)?"
   },
   "sintesi": {
-   "it": "Chi trasferisce la residenza fiscale in Italia dal 1° gennaio 2026 può optare per un'imposta sostitutiva forfettaria di 300.000 € l'anno sui redditi prodotti all'estero; per ogni familiare che aderisce sono 50.000 €. Per chi si è trasferito prima, l'importo dipende dalla data: 200.000 € (+25.000 € a familiare) per i trasferimenti successivi al 10 agosto…",
-   "en": "People who move their tax residence to Italy from 1 January 2026 can opt for a flat substitute tax of €300,000 a year on foreign-source income; €50,000 for each family member who joins. For those who moved earlier, the amount depends on the date: €200,000 (+€25,000 per family member) for moves after 10 August 2024 and up to 31 December 2025; €100,000…"
+   "it": "Chi trasferisce la residenza fiscale in Italia dal 1° gennaio 2026 può optare per un'imposta sostitutiva forfettaria di 300.000 € l'anno sui redditi prodotti all'estero; per ogni familiare che aderisce sono 50.000 €. Per chi si è trasferito prima, l'importo dipende dalla data: 200.000 € (+25.000 € a familiare) per i trasferimenti successivi al 10 agosto 2024 e fino al 31 dicembre 2025; 100.000 € (+25.000 €) per quelli fino al 10 agosto 2024.",
+   "en": "People who move their tax residence to Italy from 1 January 2026 can opt for a flat substitute tax of €300,000 a year on foreign-source income; €50,000 for each family member who joins. For those who moved earlier, the amount depends on the date: €200,000 (+€25,000 per family member) for moves after 10 August 2024 and up to 31 December 2025; €100,000 (+€25,000) for moves up to 10 August 2024."
   },
   "perche_non_lo_sai": {
    "it": "L'opzione si esercita nella prima dichiarazione utile: chi aspetta un anno può perderla per quel periodo.",
@@ -2411,7 +2870,7 @@
    "en": "What is the «impatriati» regime and who can use it?"
   },
   "sintesi": {
-   "it": "È un regime (D.Lgs. 209/2023, art.",
+   "it": "È un regime (D.Lgs. 209/2023, art. 5) per chi trasferisce la residenza fiscale in Italia: i redditi di lavoro dipendente, assimilati e di lavoro autonomo prodotti in Italia concorrono al reddito solo per il 50% (40% se si arriva con un figlio minore), fino a 600.000 € l'anno, per l'anno del trasferimento e i quattro successivi.",
    "en": "It is a regime (Legislative Decree 209/2023, art. 5) for people who move their tax residence to Italy: employment, similar income and professional self-employment income produced in Italy count toward taxable income at only 50% (40% if you arrive with a minor child), up to €600,000 a year, for the year of the move and the following four."
   },
   "perche_non_lo_sai": {
@@ -2775,6 +3234,98 @@
   "livello": "pubblico"
  },
  {
+  "id": "conformita-catastale-compravendita",
+  "fase": 4,
+  "fase_nome": "Casa",
+  "categoria": "Acquisto casa",
+  "titolo": {
+   "it": "Conformità catastale: prima del rogito",
+   "en": "Cadastral compliance: before the deed"
+  },
+  "sintesi": {
+   "it": "Nell'atto di vendita il venditore dichiara la conformità dei dati catastali e delle planimetrie allo stato di fatto; senza, l'atto è nullo (L. 52/1985, art. 29, c. 1-bis).",
+   "en": "In the deed the seller declares that cadastral data and plans match the actual state; otherwise the deed is void (L. 52/1985, art. 29(1-bis))."
+  },
+  "perche_non_lo_sai": {
+   "it": "Verande, soppalchi e annessi non dichiarati sono frequenti nei casali: vanno scoperti prima, non dal notaio.",
+   "en": "Undeclared verandas, mezzanines and outbuildings are common in farmhouses: find them before, not at the notary."
+  },
+  "profili": [
+   "casa-proprieta",
+   "casale-campagna"
+  ],
+  "comune_specifico": false,
+  "trigger": {
+   "tipo": "evento",
+   "evento": "acquisto-casa",
+   "anticipo_giorni": 60
+  },
+  "priorita": 5,
+  "dolore": 5,
+  "frequenza": 2,
+  "servizio_nostos": "essenziale-plus",
+  "partner_categoria": "geometra",
+  "professionista_obbligatorio": true,
+  "fonti": [
+   {
+    "titolo": "Normattiva – L. 52/1985, art. 29",
+    "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:1985-02-27;52~art29"
+   }
+  ],
+  "verificato": true,
+  "data_verifica": "2026-12-14",
+  "tipo_fonte": "legge",
+  "riverifica_entro": "2027-12-14",
+  "stato": "verificata",
+  "livello": "pubblico"
+ },
+ {
+  "id": "conformita-urbanistica-sanatorie",
+  "fase": 4,
+  "fase_nome": "Casa",
+  "categoria": "Acquisto casa",
+  "titolo": {
+   "it": "Conformità urbanistica e abusi edilizi",
+   "en": "Planning compliance and unauthorised works"
+  },
+  "sintesi": {
+   "it": "Oltre al catasto conta la conformità ai titoli edilizi: interventi senza permesso possono richiedere sanatoria o demolizione (DPR 380/2001).",
+   "en": "Beyond the cadastre, works must match building permits: unauthorised works may require regularisation or demolition (DPR 380/2001)."
+  },
+  "perche_non_lo_sai": {
+   "it": "Catasto in regola non significa casa in regola: lo scopre chi poi vuole ristrutturare o rivendere.",
+   "en": "A compliant cadastre doesn't mean a compliant house: buyers find out when they renovate or resell."
+  },
+  "profili": [
+   "casa-proprieta",
+   "casale-campagna"
+  ],
+  "comune_specifico": false,
+  "trigger": {
+   "tipo": "evento",
+   "evento": "acquisto-casa",
+   "anticipo_giorni": 60
+  },
+  "priorita": 5,
+  "dolore": 5,
+  "frequenza": 2,
+  "servizio_nostos": "essenziale-plus",
+  "partner_categoria": "geometra",
+  "professionista_obbligatorio": true,
+  "fonti": [
+   {
+    "titolo": "Normattiva – DPR 380/2001, art. 36",
+    "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:2001-06-06;380~art36"
+   }
+  ],
+  "verificato": true,
+  "data_verifica": "2026-12-14",
+  "tipo_fonte": "legge",
+  "riverifica_entro": "2027-12-14",
+  "stato": "verificata",
+  "livello": "pubblico"
+ },
+ {
   "id": "imposte-acquisto-casa",
   "fase": 4,
   "fase_nome": "Casa",
@@ -2825,6 +3376,52 @@
   "kb_ref": "KB-CAS-03"
  },
  {
+  "id": "bonus-ristrutturazioni",
+  "fase": 4,
+  "fase_nome": "Casa",
+  "categoria": "Casa",
+  "titolo": {
+   "it": "Detrazioni per ristrutturare casa",
+   "en": "Tax deductions for home renovation"
+  },
+  "sintesi": {
+   "it": "Le spese di ristrutturazione possono dare diritto a detrazioni IRPEF secondo le regole e le percentuali dell'anno, con pagamento tracciato e documenti specifici.",
+   "en": "Renovation costs may qualify for income-tax deductions under the year's rules and rates, with traceable payment and specific documents."
+  },
+  "perche_non_lo_sai": {
+   "it": "Le detrazioni servono solo se si ha IRPEF italiana da pagare, e un bonifico sbagliato fa perdere il diritto.",
+   "en": "Deductions only help if you owe Italian income tax, and a wrongly worded transfer loses the right."
+  },
+  "profili": [
+   "casa-proprieta",
+   "casale-campagna"
+  ],
+  "comune_specifico": false,
+  "trigger": {
+   "tipo": "evento",
+   "evento": "ristrutturazione",
+   "anticipo_giorni": 30
+  },
+  "priorita": 4,
+  "dolore": 3,
+  "frequenza": 2,
+  "servizio_nostos": "essenziale-plus",
+  "partner_categoria": "commercialista",
+  "professionista_obbligatorio": true,
+  "fonti": [
+   {
+    "titolo": "Agenzia delle Entrate – Agevolazioni per le ristrutturazioni edilizie",
+    "url": "https://www.agenziaentrate.gov.it/portale/aree-tematiche/casa/agevolazioni/agevolazioni-per-le-ristrutturazioni-edilizie"
+   }
+  ],
+  "verificato": true,
+  "data_verifica": "2026-12-14",
+  "tipo_fonte": "ente-pubblico",
+  "riverifica_entro": "2027-06-14",
+  "stato": "verificata",
+  "livello": "pubblico"
+ },
+ {
   "id": "casa-abbruciamenti-divieto",
   "fase": 4,
   "fase_nome": "Casa",
@@ -2860,6 +3457,57 @@
    {
     "titolo": "Regione Toscana – Prevenire gli incendi: le norme",
     "url": "https://www.regione.toscana.it/-/prevenire-gli-incendi-le-norme"
+   }
+  ],
+  "verificato": true,
+  "data_verifica": "2026-12-14",
+  "tipo_fonte": "ente-pubblico",
+  "riverifica_entro": "2027-06-14",
+  "stato": "verificata",
+  "livello": "pubblico"
+ },
+ {
+  "id": "casa-stufe-legna-pellet-regole",
+  "fase": 4,
+  "fase_nome": "Casa",
+  "categoria": "Casa",
+  "titolo": {
+   "it": "Stufe e camini a legna o pellet: cosa è vietato e dove",
+   "en": "Wood and pellet stoves and fireplaces: what is banned and where"
+  },
+  "sintesi": {
+   "it": "In Toscana il Piano regionale per la qualità dell'aria limita l'uso dei generatori di calore a biomassa meno efficienti nelle aree con superamenti di PM10, soprattutto d'inverno.",
+   "en": "Tuscany's regional air-quality plan restricts less efficient biomass heaters in areas exceeding PM10 limits, especially in winter."
+  },
+  "perche_non_lo_sai": {
+   "it": "Il camino del casale sembra la soluzione romantica e economica, ma in alcuni comuni è vietato se l'impianto non ha la classe di qualità richiesta.",
+   "en": "The farmhouse fireplace seems romantic and cheap, but in some towns it's banned unless the appliance meets the required class."
+  },
+  "profili": [
+   "casa-proprieta",
+   "casale-campagna",
+   "casa-affitto"
+  ],
+  "comune_specifico": true,
+  "trigger": {
+   "tipo": "data_annuale",
+   "data": "10-15",
+   "anticipo_giorni": 15
+  },
+  "priorita": 4,
+  "dolore": 3,
+  "frequenza": 4,
+  "servizio_nostos": "casa-custodita",
+  "partner_categoria": null,
+  "professionista_obbligatorio": false,
+  "fonti": [
+   {
+    "titolo": "Regione Toscana SIERT – FAQ generatori di calore a biomassa",
+    "url": "https://siert.regione.toscana.it/schedafaq.php?mn=11&stmn=1&faq_id=37"
+   },
+   {
+    "titolo": "Regione Toscana – Qualità dell'aria: incentivi, divieti e didattica",
+    "url": "https://www.regione.toscana.it/-/qualit%C3%A0-dell-aria-incentivi-divieti-e-didattica"
    }
   ],
   "verificato": true,
@@ -2929,8 +3577,8 @@
    "en": "How long does a residential lease last in Italy (4+4, 3+2, temporary)?"
   },
   "sintesi": {
-   "it": "Il contratto ordinario dura almeno quattro anni, rinnovato di quattro. I contratti a canone concordato (accordi locali) non possono durare meno di tre anni e alla prima scadenza sono prorogati di diritto per due anni (3+2).",
-   "en": "The ordinary lease lasts at least four years, renewed for four. Agreed-rent contracts (local agreements) may not last less than three years and at first expiry are extended by law for two years (3+2)."
+   "it": "Il contratto ordinario dura almeno quattro anni, rinnovato di quattro. I contratti a canone concordato (accordi locali) non possono durare meno di tre anni e alla prima scadenza sono prorogati di diritto per due anni (3+2). Alla seconda scadenza ciascuna parte può chiedere rinnovo a nuove condizioni o rinunciare con raccomandata inviata almeno sei mesi prima.",
+   "en": "The ordinary lease lasts at least four years, renewed for four. Agreed-rent contracts (local agreements) may not last less than three years and at first expiry are extended by law for two years (3+2). At the second expiry each party may ask for renewal on new terms or withdraw by registered letter sent at least six months before."
   },
   "perche_non_lo_sai": {
    "it": "Il «4+4» è vincolante per il proprietario, non per l'inquilino: capirlo cambia la trattativa.",
@@ -3159,6 +3807,52 @@
   "livello": "pubblico"
  },
  {
+  "id": "vincolo-paesaggistico-autorizzazione",
+  "fase": 4,
+  "fase_nome": "Casa",
+  "categoria": "Casale",
+  "titolo": {
+   "it": "Vincolo paesaggistico: autorizzazione per i lavori",
+   "en": "Landscape protection: permission for works"
+  },
+  "sintesi": {
+   "it": "Nelle aree tutelate i lavori che modificano l'aspetto esteriore richiedono l'autorizzazione paesaggistica (D.Lgs. 42/2004, art. 146).",
+   "en": "In protected areas, works altering external appearance need landscape authorisation (D.Lgs. 42/2004, art. 146)."
+  },
+  "perche_non_lo_sai": {
+   "it": "Gran parte della campagna toscana è vincolata: anche finestre, colori e piscine passano dalla Soprintendenza.",
+   "en": "Much of the Tuscan countryside is protected: even windows, colours and pools go through the heritage office."
+  },
+  "profili": [
+   "casale-campagna",
+   "casa-proprieta"
+  ],
+  "comune_specifico": false,
+  "trigger": {
+   "tipo": "evento",
+   "evento": "ristrutturazione",
+   "anticipo_giorni": 90
+  },
+  "priorita": 4,
+  "dolore": 4,
+  "frequenza": 2,
+  "servizio_nostos": "casa-custodita",
+  "partner_categoria": "architetto",
+  "professionista_obbligatorio": true,
+  "fonti": [
+   {
+    "titolo": "Normattiva – D.Lgs. 42/2004, art. 146",
+    "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2004-01-22;42~art146"
+   }
+  ],
+  "verificato": true,
+  "data_verifica": "2026-12-14",
+  "tipo_fonte": "legge",
+  "riverifica_entro": "2027-12-14",
+  "stato": "verificata",
+  "livello": "pubblico"
+ },
+ {
   "id": "acqua-contratto-publiacqua",
   "fase": 4,
   "fase_nome": "Casa",
@@ -3254,6 +3948,194 @@
   "kb_ref": "KB-CAS-07"
  },
  {
+  "id": "ape-attestato-prestazione-energetica",
+  "fase": 4,
+  "fase_nome": "Casa",
+  "categoria": "Casa",
+  "titolo": {
+   "it": "Compro o affitto casa: serve l'attestato di prestazione energetica (APE)?",
+   "en": "Am I buying or renting a home: do I need the energy performance certificate (APE)?"
+  },
+  "sintesi": {
+   "it": "L'attestato di prestazione energetica è previsto per gli edifici o le unità immobiliari costruiti, venduti o locati a un nuovo locatario (art. 6 D.Lgs. 192/2005). Prima di firmare conviene chiedere di vederlo.",
+   "en": "The energy performance certificate is required for buildings or units that are built, sold or let to a new tenant (art. 6, D.Lgs. 192/2005). Ask to see it before you sign."
+  },
+  "perche_non_lo_sai": {
+   "it": "Nel mercato toscano di case antiche la classe energetica pesa sulle bollette più del canone di cui si discute.",
+   "en": "In Tuscany's older housing stock, the energy class affects bills more than the rent being discussed."
+  },
+  "profili": [
+   "casa-affitto",
+   "casa-proprieta"
+  ],
+  "comune_specifico": false,
+  "trigger": {
+   "tipo": "evento",
+   "evento": "ricerca-casa",
+   "anticipo_giorni": 0
+  },
+  "priorita": 3,
+  "dolore": 3,
+  "frequenza": 3,
+  "servizio_nostos": "essenziale",
+  "partner_categoria": "geometra",
+  "professionista_obbligatorio": false,
+  "fonti": [
+   {
+    "titolo": "Normattiva – D.Lgs. 192/2005, art. 6 (attestato di prestazione energetica)",
+    "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2005-08-19;192~art6"
+   }
+  ],
+  "verificato": true,
+  "data_verifica": "2026-12-14",
+  "tipo_fonte": "legge",
+  "riverifica_entro": "2027-12-14",
+  "stato": "verificata",
+  "livello": "pubblico"
+ },
+ {
+  "id": "assicurazione-casa",
+  "fase": 4,
+  "fase_nome": "Casa",
+  "categoria": "Casa",
+  "titolo": {
+   "it": "Assicurazione della casa e responsabilità civile",
+   "en": "Home insurance and liability cover"
+  },
+  "sintesi": {
+   "it": "Le polizze casa e di responsabilità civile sono contratti privati; l'IVASS mette a disposizione dei consumatori informazioni e un servizio per i reclami.",
+   "en": "Home and liability policies are private contracts; the regulator IVASS provides consumer information and a complaints service."
+  },
+  "perche_non_lo_sai": {
+   "it": "Una perdita d'acqua al piano di sotto è un classico del condominio: senza RC il danno lo paga chi lo causa.",
+   "en": "A leak to the flat below is a condominium classic: without liability cover whoever causes it pays."
+  },
+  "profili": [
+   "casa-proprieta",
+   "casa-affitto"
+  ],
+  "comune_specifico": false,
+  "trigger": {
+   "tipo": "evento",
+   "evento": "nuova-casa",
+   "anticipo_giorni": 14
+  },
+  "priorita": 3,
+  "dolore": 3,
+  "frequenza": 3,
+  "servizio_nostos": "essenziale",
+  "partner_categoria": null,
+  "professionista_obbligatorio": false,
+  "fonti": [
+   {
+    "titolo": "IVASS – Consumatori",
+    "url": "https://www.ivass.it/consumatori/contact-center/index.html?com.dotmarketing.htmlpage.language=3"
+   }
+  ],
+  "verificato": true,
+  "data_verifica": "2026-12-14",
+  "tipo_fonte": "ente-pubblico",
+  "riverifica_entro": "2027-06-14",
+  "stato": "verificata",
+  "livello": "pubblico"
+ },
+ {
+  "id": "caldaia-controllo-libretto-cit",
+  "fase": 4,
+  "fase_nome": "Casa",
+  "categoria": "Casa",
+  "titolo": {
+   "it": "Caldaia: libretto e controlli periodici",
+   "en": "Boiler: logbook and periodic checks"
+  },
+  "sintesi": {
+   "it": "In Toscana gli impianti termici sono censiti nel Catasto regionale (CIT): manutenzione e controllo di efficienza energetica vanno fatti con la periodicità prevista.",
+   "en": "In Tuscany heating systems are recorded in the regional register (CIT): maintenance and efficiency checks follow set intervals."
+  },
+  "perche_non_lo_sai": {
+   "it": "Chi entra in una casa non sa che la caldaia ha un libretto e scadenze di controllo a carico dell'occupante.",
+   "en": "Newcomers don't know the boiler has a logbook and inspection dates that fall on the occupant."
+  },
+  "profili": [
+   "casa-affitto",
+   "casa-proprieta"
+  ],
+  "comune_specifico": false,
+  "trigger": {
+   "tipo": "evento",
+   "evento": "nuova-casa",
+   "anticipo_giorni": 30
+  },
+  "priorita": 3,
+  "dolore": 2,
+  "frequenza": 3,
+  "servizio_nostos": "casa-custodita",
+  "partner_categoria": null,
+  "professionista_obbligatorio": false,
+  "fonti": [
+   {
+    "titolo": "Regione Toscana – Controlli sugli impianti termici",
+    "url": "https://www.regione.toscana.it/controlli-sugli-impianti-termici"
+   },
+   {
+    "titolo": "SIERT – CIT per i cittadini",
+    "url": "https://siert.regione.toscana.it/cit_cittadini.php"
+   }
+  ],
+  "verificato": true,
+  "data_verifica": "2026-12-14",
+  "tipo_fonte": "ente-pubblico",
+  "riverifica_entro": "2027-06-14",
+  "stato": "verificata",
+  "livello": "pubblico"
+ },
+ {
+  "id": "casa-vuota-custodia",
+  "fase": 4,
+  "fase_nome": "Casa",
+  "categoria": "Casa",
+  "titolo": {
+   "it": "La casa quando non c'è: custodia e controlli",
+   "en": "Your home while you're away: keeping an eye on it"
+  },
+  "sintesi": {
+   "it": "Chi passa mesi fuori deve organizzare controlli periodici, letture, manutenzioni e accesso per emergenze.",
+   "en": "Those away for months need periodic checks, meter readings, maintenance and emergency access."
+  },
+  "perche_non_lo_sai": {
+   "it": "Una perdita o un temporale scoperti dopo settimane diventano danni molto più grandi.",
+   "en": "A leak or storm discovered weeks later becomes far bigger damage."
+  },
+  "profili": [
+   "casa-proprieta",
+   "casale-campagna",
+   "patrimonio"
+  ],
+  "comune_specifico": false,
+  "trigger": {
+   "tipo": "evento",
+   "evento": "partenza-lunga",
+   "anticipo_giorni": 14
+  },
+  "priorita": 3,
+  "dolore": 4,
+  "frequenza": 3,
+  "servizio_nostos": "casa-custodita",
+  "partner_categoria": null,
+  "professionista_obbligatorio": false,
+  "fonti": [],
+  "verificato": false,
+  "data_verifica": "2026-12-14",
+  "nota_verifica": {
+   "it": "Non verificato: da confermare sulla fonte ufficiale.",
+   "en": "Not verified: to be confirmed on the official source."
+  },
+  "tipo_fonte": "altro",
+  "riverifica_entro": "2027-03-14",
+  "stato": "bozza",
+  "livello": "pubblico"
+ },
+ {
   "id": "cauzione-affitto-massimo",
   "fase": 4,
   "fase_nome": "Casa",
@@ -3263,7 +4145,7 @@
    "en": "How high can the security deposit be for a rental in Italy?"
   },
   "sintesi": {
-   "it": "Il deposito cauzionale non può essere superiore a tre mensilità del canone, e produce interessi legali che devono essere corrisposti all'inquilino alla fine di ogni anno (art. 11 L.",
+   "it": "Il deposito cauzionale non può essere superiore a tre mensilità del canone, e produce interessi legali che devono essere corrisposti all'inquilino alla fine di ogni anno (art. 11 L. 392/1978).",
    "en": "The security deposit may not exceed three months' rent, and bears legal interest that must be paid to the tenant at the end of each year (article 11 of Law 392/1978)."
   },
   "perche_non_lo_sai": {
@@ -3395,6 +4277,52 @@
   "kb_ref": "KB-CAS-04"
  },
  {
+  "id": "condominio-regole-spese",
+  "fase": 4,
+  "fase_nome": "Casa",
+  "categoria": "Casa",
+  "titolo": {
+   "it": "Condominio: spese, assemblee e regolamento",
+   "en": "Condominium: costs, meetings and rules"
+  },
+  "sintesi": {
+   "it": "In condominio le parti comuni sono regolate dal Codice civile e le spese si ripartiscono per millesimi; il regolamento può vietare alcuni usi.",
+   "en": "In a condominium common parts are governed by the Civil Code and costs are shared by thousandths; rules can ban some uses."
+  },
+  "perche_non_lo_sai": {
+   "it": "Spese straordinarie già deliberate possono restare a carico di chi compra: vanno chieste all'amministratore prima del rogito.",
+   "en": "Extraordinary costs already approved may fall on the buyer: ask the administrator before the deed."
+  },
+  "profili": [
+   "casa-proprieta",
+   "casa-affitto"
+  ],
+  "comune_specifico": false,
+  "trigger": {
+   "tipo": "evento",
+   "evento": "acquisto-casa",
+   "anticipo_giorni": 30
+  },
+  "priorita": 3,
+  "dolore": 3,
+  "frequenza": 3,
+  "servizio_nostos": "essenziale",
+  "partner_categoria": null,
+  "professionista_obbligatorio": false,
+  "fonti": [
+   {
+    "titolo": "Normattiva – Codice civile, art. 1117",
+    "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262:2~art1117"
+   }
+  ],
+  "verificato": true,
+  "data_verifica": "2026-12-14",
+  "tipo_fonte": "legge",
+  "riverifica_entro": "2027-12-14",
+  "stato": "verificata",
+  "livello": "pubblico"
+ },
+ {
   "id": "disdetta-affitto-recesso",
   "fase": 4,
   "fase_nome": "Casa",
@@ -3404,8 +4332,8 @@
    "en": "Can the landlord throw me out? How can I leave the home before the end of the lease?"
   },
   "sintesi": {
-   "it": "Il proprietario può negare il rinnovo solo alla prima scadenza, con preavviso di almeno sei mesi e per i motivi tassativi indicati dalla legge (per esempio uso proprio o di familiari fino al secondo grado, vendita senza altri immobili abitativi, ristrutturazione). Il motivo va indicato a pena di nullità.",
-   "en": "The landlord can refuse renewal only at the first expiry, with at least six months' notice and for the strictly listed legal reasons (for example own use or by relatives up to the second degree, sale where no other dwellings are owned, renovation). The reason must be stated, on pain of nullity."
+   "it": "Il proprietario può negare il rinnovo solo alla prima scadenza, con preavviso di almeno sei mesi e per i motivi tassativi indicati dalla legge (per esempio uso proprio o di familiari fino al secondo grado, vendita senza altri immobili abitativi, ristrutturazione). Il motivo va indicato a pena di nullità. Lei può recedere in qualsiasi momento se ricorrono gravi motivi, con preavviso di sei mesi.",
+   "en": "The landlord can refuse renewal only at the first expiry, with at least six months' notice and for the strictly listed legal reasons (for example own use or by relatives up to the second degree, sale where no other dwellings are owned, renovation). The reason must be stated, on pain of nullity. You may withdraw at any time if serious grounds exist, with six months' notice."
   },
   "perche_non_lo_sai": {
    "it": "L'inquilino può lasciare prima solo per gravi motivi o se previsto dal contratto, di solito con 6 mesi di preavviso.",
@@ -3439,6 +4367,188 @@
   "stato": "verificata",
   "livello": "pubblico",
   "kb_ref": "KB-CAS-10"
+ },
+ {
+  "id": "fossa-settica-scarichi",
+  "fase": 4,
+  "fase_nome": "Casa",
+  "categoria": "Casale",
+  "titolo": {
+   "it": "Fossa settica e scarichi fuori fognatura",
+   "en": "Septic tank and off-mains drainage"
+  },
+  "sintesi": {
+   "it": "Le case non allacciate alla fognatura scaricano con sistemi (fosse, impianti) che richiedono autorizzazione allo scarico secondo la normativa toscana.",
+   "en": "Homes not on mains sewerage discharge through systems (tanks, plants) that need a discharge permit under Tuscan rules."
+  },
+  "perche_non_lo_sai": {
+   "it": "Un'autorizzazione scaduta o mancante passa all'acquirente insieme alla casa.",
+   "en": "An expired or missing permit passes to the buyer with the house."
+  },
+  "profili": [
+   "casale-campagna"
+  ],
+  "comune_specifico": false,
+  "trigger": {
+   "tipo": "evento",
+   "evento": "acquisto-casa",
+   "anticipo_giorni": 30
+  },
+  "priorita": 3,
+  "dolore": 3,
+  "frequenza": 2,
+  "servizio_nostos": "casa-custodita",
+  "partner_categoria": "geometra",
+  "professionista_obbligatorio": false,
+  "fonti": [
+   {
+    "titolo": "ARPAT – Acque di scarico",
+    "url": "https://www.arpat.toscana.it/acque-di-scarico/"
+   }
+  ],
+  "verificato": true,
+  "data_verifica": "2026-12-14",
+  "tipo_fonte": "ente-pubblico",
+  "riverifica_entro": "2027-06-14",
+  "stato": "verificata",
+  "livello": "pubblico"
+ },
+ {
+  "id": "piscina-permessi",
+  "fase": 4,
+  "fase_nome": "Casa",
+  "categoria": "Casale",
+  "titolo": {
+   "it": "Costruire una piscina in campagna",
+   "en": "Building a pool in the countryside"
+  },
+  "sintesi": {
+   "it": "Una piscina è un intervento edilizio che richiede titolo abilitativo comunale e, in area vincolata, l'autorizzazione paesaggistica; regole e acqua disponibile variano per comune.",
+   "en": "A pool is a building work needing a municipal permit and, in protected areas, landscape authorisation; rules and water availability vary by town."
+  },
+  "perche_non_lo_sai": {
+   "it": "Chi compra il casale «con spazio per la piscina» scopre dopo che permessi e acqua non sono scontati.",
+   "en": "Buyers of a farmhouse «with room for a pool» later find permits and water aren't a given."
+  },
+  "profili": [
+   "casale-campagna"
+  ],
+  "comune_specifico": true,
+  "trigger": {
+   "tipo": "sempre"
+  },
+  "priorita": 3,
+  "dolore": 4,
+  "frequenza": 1,
+  "servizio_nostos": "casa-custodita",
+  "partner_categoria": "architetto",
+  "professionista_obbligatorio": true,
+  "fonti": [
+   {
+    "titolo": "Normattiva – D.Lgs. 42/2004, art. 146",
+    "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2004-01-22;42~art146"
+   }
+  ],
+  "verificato": false,
+  "data_verifica": "2026-12-14",
+  "nota_verifica": {
+   "it": "Non verificato: da confermare sulla fonte ufficiale.",
+   "en": "Not verified: to be confirmed on the official source."
+  },
+  "tipo_fonte": "legge",
+  "riverifica_entro": "2027-12-14",
+  "stato": "bozza",
+  "livello": "pubblico"
+ },
+ {
+  "id": "pozzo-acque-sotterranee",
+  "fase": 4,
+  "fase_nome": "Casa",
+  "categoria": "Casale",
+  "titolo": {
+   "it": "Il pozzo del casale: denuncia e uso",
+   "en": "The farmhouse well: registration and use"
+  },
+  "sintesi": {
+   "it": "In Toscana i pozzi per acque sotterranee, anche a uso domestico, sono soggetti a regole regionali di denuncia o autorizzazione; ARPAT ne spiega i casi.",
+   "en": "In Tuscany groundwater wells, even for domestic use, are subject to regional registration or authorisation rules; ARPAT explains the cases."
+  },
+  "perche_non_lo_sai": {
+   "it": "Il pozzo «c'è sempre stato» ma può non essere denunciato, e l'acqua non è detto sia potabile.",
+   "en": "The well «has always been there» but may be unregistered, and the water isn't necessarily drinkable."
+  },
+  "profili": [
+   "casale-campagna"
+  ],
+  "comune_specifico": false,
+  "trigger": {
+   "tipo": "evento",
+   "evento": "acquisto-casa",
+   "anticipo_giorni": 30
+  },
+  "priorita": 3,
+  "dolore": 3,
+  "frequenza": 2,
+  "servizio_nostos": "casa-custodita",
+  "partner_categoria": "geometra",
+  "professionista_obbligatorio": false,
+  "fonti": [
+   {
+    "titolo": "ARPAT – FAQ acque sotterranee",
+    "url": "https://www.arpat.toscana.it/faq-acque-sotterranee/"
+   }
+  ],
+  "verificato": true,
+  "data_verifica": "2026-12-14",
+  "tipo_fonte": "ente-pubblico",
+  "riverifica_entro": "2027-06-14",
+  "stato": "verificata",
+  "livello": "pubblico"
+ },
+ {
+  "id": "pulizie-giardino-personale",
+  "fase": 4,
+  "fase_nome": "Casa",
+  "categoria": "Casa",
+  "titolo": {
+   "it": "Pulizie e giardino: con chi e con quale contratto",
+   "en": "Cleaning and gardening: who and on what contract"
+  },
+  "sintesi": {
+   "it": "Per pulizie e giardino si può usare un'impresa con fattura oppure assumere un lavoratore domestico con contratto e contributi INPS.",
+   "en": "For cleaning and gardening you can use a firm that invoices or hire a domestic worker with a contract and INPS contributions."
+  },
+  "perche_non_lo_sai": {
+   "it": "La formula «pago a ore in contanti» espone a sanzioni e a rischi in caso di infortunio in casa.",
+   "en": "«Cash by the hour» exposes you to fines and to risks if someone is injured at home."
+  },
+  "profili": [
+   "casa-proprieta",
+   "casale-campagna",
+   "patrimonio"
+  ],
+  "comune_specifico": false,
+  "trigger": {
+   "tipo": "sempre"
+  },
+  "priorita": 3,
+  "dolore": 2,
+  "frequenza": 4,
+  "servizio_nostos": "concierge",
+  "partner_categoria": null,
+  "professionista_obbligatorio": false,
+  "fonti": [
+   {
+    "titolo": "INPS – Pagamento dei contributi al lavoratore domestico",
+    "url": "https://www.inps.it/it/it/dettaglio-scheda.it.schede-servizio-strumento.schede-servizi.50061.pagamento-dei-contributi-al-lavoratore-domestico.html"
+   }
+  ],
+  "verificato": true,
+  "data_verifica": "2026-12-14",
+  "tipo_fonte": "ente-pubblico",
+  "riverifica_entro": "2027-06-14",
+  "stato": "verificata",
+  "livello": "pubblico"
  },
  {
   "id": "riscaldamento-periodo-accensione",
@@ -3484,6 +4594,93 @@
   "tipo_fonte": "legge",
   "riverifica_entro": "2027-12-14",
   "stato": "verificata",
+  "livello": "pubblico"
+ },
+ {
+  "id": "strade-vicinali-manutenzione",
+  "fase": 4,
+  "fase_nome": "Casa",
+  "categoria": "Casale",
+  "titolo": {
+   "it": "Strada vicinale: chi paga la manutenzione",
+   "en": "Private-access country road: who pays for upkeep"
+  },
+  "sintesi": {
+   "it": "Molti casali sono raggiungibili da strade vicinali, la cui manutenzione può spettare ai frontisti riuniti in consorzio; va verificato prima dell'acquisto.",
+   "en": "Many farmhouses are reached by «vicinal» roads whose upkeep may fall on the owners in a consortium; check before buying."
+  },
+  "perche_non_lo_sai": {
+   "it": "Lo sterrato di 2 km fino a casa può diventare un costo e una lite tra vicini dopo ogni temporale.",
+   "en": "The 2 km dirt track home can become a cost and a neighbours' dispute after every storm."
+  },
+  "profili": [
+   "casale-campagna"
+  ],
+  "comune_specifico": false,
+  "trigger": {
+   "tipo": "evento",
+   "evento": "acquisto-casa",
+   "anticipo_giorni": 30
+  },
+  "priorita": 3,
+  "dolore": 3,
+  "frequenza": 2,
+  "servizio_nostos": "casa-custodita",
+  "partner_categoria": "avvocato",
+  "professionista_obbligatorio": false,
+  "fonti": [],
+  "verificato": false,
+  "data_verifica": "2026-12-14",
+  "nota_verifica": {
+   "it": "Non verificato: da confermare sulla fonte ufficiale.",
+   "en": "Not verified: to be confirmed on the official source."
+  },
+  "tipo_fonte": "altro",
+  "riverifica_entro": "2027-03-14",
+  "stato": "bozza",
+  "livello": "pubblico"
+ },
+ {
+  "id": "cinghiali-danni-fauna",
+  "fase": 4,
+  "fase_nome": "Casa",
+  "categoria": "Casale",
+  "titolo": {
+   "it": "Cinghiali e caprioli: orto, giardino e auto",
+   "en": "Wild boar and deer: garden, vegetable patch and car"
+  },
+  "sintesi": {
+   "it": "Nella campagna toscana gli ungulati selvatici sono molto diffusi; per i danni a colture e incidenti esistono procedure regionali di indennizzo.",
+   "en": "Wild ungulates are widespread in rural Tuscany; regional procedures exist for crop damage and road accidents."
+  },
+  "perche_non_lo_sai": {
+   "it": "Il prato rovesciato in una notte e l'urto in auto al tramonto sono esperienze tipiche del primo anno.",
+   "en": "A lawn dug up overnight and a collision at dusk are typical first-year experiences."
+  },
+  "profili": [
+   "casale-campagna",
+   "auto"
+  ],
+  "comune_specifico": false,
+  "trigger": {
+   "tipo": "sempre"
+  },
+  "priorita": 2,
+  "dolore": 3,
+  "frequenza": 3,
+  "servizio_nostos": "casa-custodita",
+  "partner_categoria": null,
+  "professionista_obbligatorio": false,
+  "fonti": [],
+  "verificato": false,
+  "data_verifica": "2026-12-14",
+  "nota_verifica": {
+   "it": "Non verificato: da confermare sulla fonte ufficiale.",
+   "en": "Not verified: to be confirmed on the official source."
+  },
+  "tipo_fonte": "altro",
+  "riverifica_entro": "2027-03-14",
+  "stato": "bozza",
   "livello": "pubblico"
  },
  {
@@ -3741,6 +4938,52 @@
   "kb_ref": "KB-SSN-07"
  },
  {
+  "id": "assicurazione-sanitaria-privata",
+  "fase": 5,
+  "fase_nome": "Salute",
+  "categoria": "Sanità",
+  "titolo": {
+   "it": "Assicurazione sanitaria privata o integrativa",
+   "en": "Private or supplementary health insurance"
+  },
+  "sintesi": {
+   "it": "Molti visti richiedono un'assicurazione sanitaria; da residenti si può affiancare al servizio pubblico una polizza privata per tempi e scelta del medico. I contratti sono vigilati dall'IVASS.",
+   "en": "Many visas require health insurance; as residents a private policy can complement public care for speed and choice. Contracts are supervised by IVASS."
+  },
+  "perche_non_lo_sai": {
+   "it": "Le polizze «per il visto» spesso escludono malattie preesistenti o scadono dopo un anno senza rinnovo automatico.",
+   "en": "«Visa» policies often exclude pre-existing conditions or expire after a year without renewal."
+  },
+  "profili": [
+   "tutti",
+   "extra-ue"
+  ],
+  "comune_specifico": false,
+  "trigger": {
+   "tipo": "evento",
+   "evento": "scadenza-polizza-sanitaria",
+   "anticipo_giorni": 45
+  },
+  "priorita": 4,
+  "dolore": 4,
+  "frequenza": 3,
+  "servizio_nostos": "essenziale",
+  "partner_categoria": null,
+  "professionista_obbligatorio": false,
+  "fonti": [
+   {
+    "titolo": "IVASS – Consumatori",
+    "url": "https://www.ivass.it/consumatori/contact-center/index.html?com.dotmarketing.htmlpage.language=3"
+   }
+  ],
+  "verificato": true,
+  "data_verifica": "2026-12-14",
+  "tipo_fonte": "ente-pubblico",
+  "riverifica_entro": "2027-06-14",
+  "stato": "verificata",
+  "livello": "pubblico"
+ },
+ {
   "id": "farmaci-nomi-diversi-aifa",
   "fase": 5,
   "fase_nome": "Salute",
@@ -3830,6 +5073,50 @@
   "kb_ref": "KB-SSN-06"
  },
  {
+  "id": "medici-dentisti-lingua-inglese",
+  "fase": 5,
+  "fase_nome": "Salute",
+  "categoria": "Sanità",
+  "titolo": {
+   "it": "Medici e dentisti che parlano inglese",
+   "en": "English-speaking doctors and dentists"
+  },
+  "sintesi": {
+   "it": "Il servizio pubblico non garantisce la lingua; elenchi di medici che parlano altre lingue sono pubblicati da alcuni consolati e associazioni.",
+   "en": "Public care doesn't guarantee language; lists of doctors speaking other languages are published by some consulates and associations."
+  },
+  "perche_non_lo_sai": {
+   "it": "Il dentista in Italia è quasi sempre privato e a pagamento: la ricerca va fatta prima del mal di denti.",
+   "en": "Dentists in Italy are nearly always private and paid: search before the toothache."
+  },
+  "profili": [
+   "tutti"
+  ],
+  "comune_specifico": false,
+  "trigger": {
+   "tipo": "dopo_arrivo",
+   "giorni_dopo_arrivo": 30,
+   "anticipo_giorni": 0
+  },
+  "priorita": 4,
+  "dolore": 4,
+  "frequenza": 3,
+  "servizio_nostos": "essenziale",
+  "partner_categoria": "medico",
+  "professionista_obbligatorio": false,
+  "fonti": [],
+  "verificato": false,
+  "data_verifica": "2026-12-14",
+  "nota_verifica": {
+   "it": "Non verificato: da confermare sulla fonte ufficiale.",
+   "en": "Not verified: to be confirmed on the official source."
+  },
+  "tipo_fonte": "altro",
+  "riverifica_entro": "2027-03-14",
+  "stato": "bozza",
+  "livello": "pubblico"
+ },
+ {
   "id": "prenotare-visite-esami-cup",
   "fase": 5,
   "fase_nome": "Salute",
@@ -3887,8 +5174,8 @@
    "en": "How does the emergency department work in Tuscany and do I have to pay?"
   },
   "sintesi": {
-   "it": "Al pronto soccorso si accede direttamente o con l'ambulanza chiamando il 112. All'arrivo il triage assegna un codice numerico da 1 a 5 (al posto dei colori) in base all'urgenza e a un percorso di cura.",
-   "en": "You can go to the emergency department directly or by ambulance by calling 112. On arrival, triage assigns a numeric code from 1 to 5 (replacing colours) by urgency and a care pathway."
+   "it": "Al pronto soccorso si accede direttamente o con l'ambulanza chiamando il 112. All'arrivo il triage assegna un codice numerico da 1 a 5 (al posto dei colori) in base all'urgenza e a un percorso di cura. Per le situazioni non urgenti, di bassa complessità, si paga un ticket.",
+   "en": "You can go to the emergency department directly or by ambulance by calling 112. On arrival, triage assigns a numeric code from 1 to 5 (replacing colours) by urgency and a care pathway. For non-urgent, low-complexity cases a ticket is payable."
   },
   "perche_non_lo_sai": {
    "it": "Al pronto soccorso i casi non urgenti (codice bianco) pagano un ticket: non è sempre gratuito.",
@@ -3924,6 +5211,139 @@
   "stato": "verificata",
   "livello": "pubblico",
   "kb_ref": "KB-SSN-09"
+ },
+ {
+  "id": "salute-mentale-servizi-pubblici",
+  "fase": 5,
+  "fase_nome": "Salute",
+  "categoria": "Sanità",
+  "titolo": {
+   "it": "Salute mentale: i servizi pubblici per adulti",
+   "en": "Mental health: public services for adults"
+  },
+  "sintesi": {
+   "it": "Le Aziende USL toscane hanno servizi di salute mentale per adulti con accesso diretto o tramite medico di base; esistono anche psicologi privati che lavorano in inglese.",
+   "en": "Tuscan health authorities run adult mental-health services, accessed directly or via the GP; private psychologists working in English also exist."
+  },
+  "perche_non_lo_sai": {
+   "it": "Lontani dalla rete di casa la solitudine pesa: pochi sanno che il servizio pubblico è accessibile anche agli stranieri iscritti.",
+   "en": "Far from your home network loneliness weighs: few know public services are open to enrolled foreigners."
+  },
+  "profili": [
+   "tutti"
+  ],
+  "comune_specifico": false,
+  "trigger": {
+   "tipo": "dopo_arrivo",
+   "giorni_dopo_arrivo": 180,
+   "anticipo_giorni": 0
+  },
+  "priorita": 4,
+  "dolore": 4,
+  "frequenza": 2,
+  "servizio_nostos": "essenziale",
+  "partner_categoria": "psicologo",
+  "professionista_obbligatorio": true,
+  "fonti": [
+   {
+    "titolo": "USL Toscana Centro – Salute mentale adulti: prestazioni e accesso",
+    "url": "https://www.uslcentro.toscana.it/diagnosi-e-cura/i-servizi-per-la-salute-mentale/salute-mentale-adulti/tipo-di-prestazioni-e-modalita-di-accesso-al-servizio-salute-mentale-adulti"
+   }
+  ],
+  "verificato": true,
+  "data_verifica": "2026-12-14",
+  "tipo_fonte": "ente-pubblico",
+  "riverifica_entro": "2027-06-14",
+  "stato": "verificata",
+  "livello": "pubblico"
+ },
+ {
+  "id": "calendario-vaccinale-toscana",
+  "fase": 5,
+  "fase_nome": "Salute",
+  "categoria": "Sanità",
+  "titolo": {
+   "it": "Calendario delle vaccinazioni in Toscana",
+   "en": "Vaccination calendar in Tuscany"
+  },
+  "sintesi": {
+   "it": "La Regione Toscana pubblica il calendario delle vaccinazioni offerte per età, inclusi richiami e campagne stagionali.",
+   "en": "Tuscany publishes the calendar of vaccinations offered by age, including boosters and seasonal campaigns."
+  },
+  "perche_non_lo_sai": {
+   "it": "Il calendario italiano non coincide con quello di casa: un richiamo dimenticato blocca l'iscrizione a scuola.",
+   "en": "Italy's schedule differs from home: a missed booster can block school enrolment."
+  },
+  "profili": [
+   "tutti",
+   "famiglia-figli"
+  ],
+  "comune_specifico": false,
+  "trigger": {
+   "tipo": "data_annuale",
+   "data": "10-01",
+   "anticipo_giorni": 30
+  },
+  "priorita": 3,
+  "dolore": 3,
+  "frequenza": 3,
+  "servizio_nostos": "famiglia",
+  "partner_categoria": "pediatra",
+  "professionista_obbligatorio": false,
+  "fonti": [
+   {
+    "titolo": "Regione Toscana – Calendario delle vaccinazioni",
+    "url": "https://www.regione.toscana.it/calendario-delle-vaccinazioni"
+   }
+  ],
+  "verificato": true,
+  "data_verifica": "2026-12-14",
+  "tipo_fonte": "ente-pubblico",
+  "riverifica_entro": "2027-06-14",
+  "stato": "verificata",
+  "livello": "pubblico"
+ },
+ {
+  "id": "farmacie-di-turno",
+  "fase": 5,
+  "fase_nome": "Salute",
+  "categoria": "Sanità",
+  "titolo": {
+   "it": "Farmacie di turno di notte e nei festivi",
+   "en": "Pharmacies on duty at night and on holidays"
+  },
+  "sintesi": {
+   "it": "Di notte e nei festivi resta aperta a turno almeno una farmacia per zona; i turni sono esposti sulle porte delle farmacie e pubblicati online.",
+   "en": "At night and on holidays at least one pharmacy per area stays open on rota; rotas are posted on pharmacy doors and online."
+  },
+  "perche_non_lo_sai": {
+   "it": "Le farmacie chiudono a pranzo e la domenica: chi cerca un antipiretico alle 23 non sa dove andare.",
+   "en": "Pharmacies close at lunch and on Sundays: those needing a fever reducer at 11 pm don't know where to go."
+  },
+  "profili": [
+   "tutti"
+  ],
+  "comune_specifico": false,
+  "trigger": {
+   "tipo": "sempre"
+  },
+  "priorita": 3,
+  "dolore": 3,
+  "frequenza": 3,
+  "servizio_nostos": "essenziale",
+  "partner_categoria": null,
+  "professionista_obbligatorio": false,
+  "fonti": [],
+  "verificato": false,
+  "data_verifica": "2026-12-14",
+  "nota_verifica": {
+   "it": "Non verificato: da confermare sulla fonte ufficiale.",
+   "en": "Not verified: to be confirmed on the official source."
+  },
+  "tipo_fonte": "altro",
+  "riverifica_entro": "2027-03-14",
+  "stato": "bozza",
+  "livello": "pubblico"
  },
  {
   "id": "fascicolo-sanitario-elettronico",
@@ -4111,6 +5531,51 @@
   "livello": "pubblico"
  },
  {
+  "id": "guardia-medica-turistica",
+  "fase": 5,
+  "fase_nome": "Salute",
+  "categoria": "Sanità",
+  "titolo": {
+   "it": "Guardia medica turistica d'estate",
+   "en": "Summer tourist medical service"
+  },
+  "sintesi": {
+   "it": "In estate le USL toscane attivano punti di guardia medica turistica nelle località di vacanza, per chi non è nel proprio comune di residenza.",
+   "en": "In summer Tuscan health authorities open tourist medical points in holiday areas for people away from their home town."
+  },
+  "perche_non_lo_sai": {
+   "it": "Al mare o in montagna il proprio medico non c'è: esiste un servizio dedicato, aperto solo in stagione.",
+   "en": "At the seaside or in the mountains your GP isn't there: a dedicated service exists, open only in season."
+  },
+  "profili": [
+   "tutti"
+  ],
+  "comune_specifico": false,
+  "trigger": {
+   "tipo": "data_annuale",
+   "data": "06-15",
+   "anticipo_giorni": 14
+  },
+  "priorita": 2,
+  "dolore": 2,
+  "frequenza": 2,
+  "servizio_nostos": null,
+  "partner_categoria": null,
+  "professionista_obbligatorio": false,
+  "fonti": [
+   {
+    "titolo": "USL Toscana Nord Ovest – Accedere alla guardia medica turistica",
+    "url": "https://www.uslnordovest.toscana.it/come-fare-per/accedere-alla-guardia-medica-turistica"
+   }
+  ],
+  "verificato": true,
+  "data_verifica": "2026-12-14",
+  "tipo_fonte": "ente-pubblico",
+  "riverifica_entro": "2027-06-14",
+  "stato": "verificata",
+  "livello": "pubblico"
+ },
+ {
   "id": "assegno-unico-figli",
   "fase": 6,
   "fase_nome": "Famiglia",
@@ -4121,7 +5586,7 @@
   },
   "sintesi": {
    "it": "Può averlo se è cittadino italiano o UE (o familiare) con diritto di soggiorno, oppure cittadino non UE con determinati permessi (lungo periodo, lavoro subordinato di almeno sei mesi, Carta Blu, motivi familiari, lavoro autonomo ex art. 26 e altri), con ISEE valido e presenza in Italia da almeno due anni o contratto di lavoro di almeno sei mesi.",
-   "en": "You may be, if you are an Italian or EU citizen (or a family member) with a right of residence, or a non-EU citizen with certain permits (long-term, employment of at least six months, Blue Card, family reasons, self-employment under article 26 and others), with a valid ISEE and presence in Italy for at least two years or an employment contract of at least…"
+   "en": "You may be, if you are an Italian or EU citizen (or a family member) with a right of residence, or a non-EU citizen with certain permits (long-term, employment of at least six months, Blue Card, family reasons, self-employment under article 26 and others), with a valid ISEE and presence in Italy for at least two years or an employment contract of at least six months."
   },
   "perche_non_lo_sai": {
    "it": "L'assegno unico spetta anche a molti stranieri residenti, ma va chiesto all'INPS: non arriva da solo.",
@@ -4166,7 +5631,7 @@
    "en": "How do I enrol my child in school in Italy?"
   },
   "sintesi": {
-   "it": "I minori stranieri hanno diritto all'istruzione indipendentemente dalla regolarità del soggiorno. Le iscrizioni alle prime classi di primo e secondo ciclo si fanno online sulla piattaforma Unica del MIM con SPID, CIE, CNS o eIDAS; per l'a.s.",
+   "it": "I minori stranieri hanno diritto all'istruzione indipendentemente dalla regolarità del soggiorno. Le iscrizioni alle prime classi di primo e secondo ciclo si fanno online sulla piattaforma Unica del MIM con SPID, CIE, CNS o eIDAS; per l'a.s. 2026/27 erano aperte dal 13 gennaio al 14 febbraio 2026.",
    "en": "Foreign minors have the right to education regardless of the regularity of their stay. Enrolment in first classes of the first and second cycles is done online on the Ministry's Unica platform with SPID, CIE, CNS or eIDAS; for the 2026/27 school year it was open from 13 January to 14 February 2026."
   },
   "perche_non_lo_sai": {
@@ -4213,6 +5678,139 @@
   "stato": "verificata",
   "livello": "pubblico",
   "kb_ref": "KB-SCU-01"
+ },
+ {
+  "id": "partner-al-seguito-lavoro",
+  "fase": 6,
+  "fase_nome": "Famiglia",
+  "categoria": "Famiglia",
+  "titolo": {
+   "it": "Il partner che segue: lavoro, rete e identità",
+   "en": "The trailing partner: work, network and identity"
+  },
+  "sintesi": {
+   "it": "Il partner che si trasferisce senza lavoro deve verificare il diritto a lavorare con il proprio permesso e può rivolgersi ai Centri per l'impiego.",
+   "en": "A partner moving without a job must check their right to work under their permit and can use public employment centres."
+  },
+  "perche_non_lo_sai": {
+   "it": "È spesso il punto in cui un trasferimento fallisce: il partner perde lavoro, rete e ruolo, e nessuno lo prepara.",
+   "en": "It's often where relocations fail: the partner loses job, network and role, and nobody prepares them."
+  },
+  "profili": [
+   "famiglia-figli"
+  ],
+  "comune_specifico": false,
+  "trigger": {
+   "tipo": "dopo_arrivo",
+   "giorni_dopo_arrivo": 90,
+   "anticipo_giorni": 0
+  },
+  "priorita": 5,
+  "dolore": 5,
+  "frequenza": 3,
+  "servizio_nostos": "famiglia",
+  "partner_categoria": null,
+  "professionista_obbligatorio": false,
+  "fonti": [],
+  "verificato": false,
+  "data_verifica": "2026-12-14",
+  "nota_verifica": {
+   "it": "Non verificato: da confermare sulla fonte ufficiale.",
+   "en": "Not verified: to be confirmed on the official source."
+  },
+  "tipo_fonte": "altro",
+  "riverifica_entro": "2027-03-14",
+  "stato": "bozza",
+  "livello": "pubblico"
+ },
+ {
+  "id": "scuole-internazionali-scelta",
+  "fase": 6,
+  "fase_nome": "Famiglia",
+  "categoria": "Scuola",
+  "titolo": {
+   "it": "Scuola internazionale o scuola italiana",
+   "en": "International or Italian school"
+  },
+  "sintesi": {
+   "it": "In Toscana esistono scuole internazionali private con programmi stranieri, accanto alle scuole statali e paritarie; costi, titoli e liste d'attesa vanno valutati presto.",
+   "en": "Tuscany has private international schools with foreign curricula alongside state and recognised schools; costs, diplomas and waiting lists should be assessed early."
+  },
+  "perche_non_lo_sai": {
+   "it": "Le liste d'attesa delle scuole internazionali si chiudono un anno prima, e non tutti i titoli sono riconosciuti in Italia.",
+   "en": "International school waiting lists close a year ahead, and not every diploma is recognised in Italy."
+  },
+  "profili": [
+   "famiglia-figli"
+  ],
+  "comune_specifico": false,
+  "trigger": {
+   "tipo": "dopo_arrivo",
+   "giorni_dopo_arrivo": -300,
+   "anticipo_giorni": 60
+  },
+  "priorita": 5,
+  "dolore": 4,
+  "frequenza": 3,
+  "servizio_nostos": "famiglia",
+  "partner_categoria": null,
+  "professionista_obbligatorio": false,
+  "fonti": [],
+  "verificato": false,
+  "data_verifica": "2026-12-14",
+  "nota_verifica": {
+   "it": "Non verificato: da confermare sulla fonte ufficiale.",
+   "en": "Not verified: to be confirmed on the official source."
+  },
+  "tipo_fonte": "altro",
+  "riverifica_entro": "2027-03-14",
+  "stato": "bozza",
+  "livello": "pubblico"
+ },
+ {
+  "id": "centri-estivi-comunali",
+  "fase": 6,
+  "fase_nome": "Famiglia",
+  "categoria": "Famiglia",
+  "titolo": {
+   "it": "Centri estivi: le domande si fanno in primavera",
+   "en": "Summer camps: applications are in spring"
+  },
+  "sintesi": {
+   "it": "A Firenze le domande per i centri estivi comunali si presentano online in primavera; i posti sono limitati.",
+   "en": "In Florence applications for municipal summer camps are made online in spring; places are limited."
+  },
+  "perche_non_lo_sai": {
+   "it": "La scuola italiana finisce a giugno e riprende a settembre: tre mesi da coprire che sorprendono chi lavora.",
+   "en": "Italian school ends in June and restarts in September: three months to cover that surprise working parents."
+  },
+  "profili": [
+   "famiglia-figli"
+  ],
+  "comune_specifico": true,
+  "trigger": {
+   "tipo": "data_annuale",
+   "data": "03-30",
+   "anticipo_giorni": 30
+  },
+  "priorita": 4,
+  "dolore": 4,
+  "frequenza": 4,
+  "servizio_nostos": "famiglia",
+  "partner_categoria": null,
+  "professionista_obbligatorio": false,
+  "fonti": [
+   {
+    "titolo": "Comune di Firenze – Centri estivi 2026, domande online",
+    "url": "https://www.comune.firenze.it/novita/area-stampa/comunicati-stampa/centri-estivi-2026-dal-30-marzo-al-le-domande-online"
+   }
+  ],
+  "verificato": true,
+  "data_verifica": "2026-12-14",
+  "tipo_fonte": "comune",
+  "riverifica_entro": "2027-06-14",
+  "stato": "verificata",
+  "livello": "pubblico"
  },
  {
   "id": "figli-studiato-estero-classe-e-documenti",
@@ -4323,6 +5921,50 @@
   "kb_ref": "KB-SCU-04"
  },
  {
+  "id": "genitori-anziani-ricongiungimento",
+  "fase": 6,
+  "fase_nome": "Famiglia",
+  "categoria": "Famiglia",
+  "titolo": {
+   "it": "Portare in Italia i genitori anziani",
+   "en": "Bringing elderly parents to Italy"
+  },
+  "sintesi": {
+   "it": "Il ricongiungimento con i genitori a carico è possibile solo a condizioni precise (ad esempio se non hanno altri figli nel Paese d'origine o per gravi motivi di salute) (D.Lgs. 286/1998, art. 29).",
+   "en": "Reunification with dependent parents is possible only under specific conditions (e.g. no other children at home or serious health reasons) (D.Lgs. 286/1998, art. 29)."
+  },
+  "perche_non_lo_sai": {
+   "it": "Si pensa di poterli far venire «dopo», ma le condizioni sono strette e l'assistenza sanitaria non è automatica.",
+   "en": "People plan to bring them «later», but conditions are strict and healthcare isn't automatic."
+  },
+  "profili": [
+   "extra-ue",
+   "famiglia-figli"
+  ],
+  "comune_specifico": false,
+  "trigger": {
+   "tipo": "sempre"
+  },
+  "priorita": 4,
+  "dolore": 5,
+  "frequenza": 2,
+  "servizio_nostos": "famiglia",
+  "partner_categoria": "avvocato",
+  "professionista_obbligatorio": false,
+  "fonti": [
+   {
+    "titolo": "Normattiva – D.Lgs. 286/1998, art. 29",
+    "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:1998-07-25;286~art29"
+   }
+  ],
+  "verificato": true,
+  "data_verifica": "2026-12-14",
+  "tipo_fonte": "legge",
+  "riverifica_entro": "2027-12-14",
+  "stato": "verificata",
+  "livello": "pubblico"
+ },
+ {
   "id": "iscrizione-nido-infanzia-comunale",
   "fase": 6,
   "fase_nome": "Famiglia",
@@ -4376,6 +6018,96 @@
   ]
  },
  {
+  "id": "vaccinazioni-obbligatorie-minori-0-16",
+  "fase": 6,
+  "fase_nome": "Famiglia",
+  "categoria": "Famiglia",
+  "titolo": {
+   "it": "Quali vaccini sono obbligatori per i miei figli in Italia?",
+   "en": "Which vaccines are mandatory for my children in Italy?"
+  },
+  "sintesi": {
+   "it": "Per i minori da zero a sedici anni (e per i minori stranieri non accompagnati) sono obbligatorie dieci vaccinazioni: antipolio, antidifterica, antitetanica, anti-epatite B, antipertosse, anti-Haemophilus influenzae tipo b, anti-morbillo, anti-rosolia, anti-parotite e anti-varicella. Le ultime quattro sono soggette a revisione ogni tre anni.",
+   "en": "For minors aged zero to sixteen (and unaccompanied foreign minors) ten vaccinations are mandatory: polio, diphtheria, tetanus, hepatitis B, pertussis, Haemophilus influenzae type b, measles, rubella, mumps and varicella. The last four are reviewed every three years."
+  },
+  "perche_non_lo_sai": {
+   "it": "Il calendario del Paese d'origine può essere diverso da quello italiano: conviene confrontarlo con il pediatra.",
+   "en": "Your home country's schedule may differ from the Italian one: it is worth comparing it with the paediatrician."
+  },
+  "profili": [
+   "famiglia-figli"
+  ],
+  "comune_specifico": false,
+  "trigger": {
+   "tipo": "dopo_arrivo",
+   "giorni_dopo_arrivo": 14,
+   "anticipo_giorni": 7
+  },
+  "priorita": 4,
+  "dolore": 3,
+  "frequenza": 3,
+  "servizio_nostos": "famiglia",
+  "partner_categoria": "pediatra",
+  "professionista_obbligatorio": false,
+  "fonti": [
+   {
+    "titolo": "Ministero della Salute – Legge vaccini (agg. 29/02/2024)",
+    "url": "https://www.salute.gov.it/new/it/tema/vaccinazioni/legge-vaccini"
+   }
+  ],
+  "verificato": true,
+  "data_verifica": "2026-12-14",
+  "tipo_fonte": "ente-pubblico",
+  "riverifica_entro": "2027-06-14",
+  "stato": "verificata",
+  "livello": "pubblico"
+ },
+ {
+  "id": "certificato-medico-sport",
+  "fase": 6,
+  "fase_nome": "Famiglia",
+  "categoria": "Famiglia",
+  "titolo": {
+   "it": "Certificato medico per lo sport",
+   "en": "Medical certificate for sport"
+  },
+  "sintesi": {
+   "it": "Per l'attività sportiva organizzata serve un certificato medico: non agonistico dal medico di base o pediatra, agonistico dal medico dello sport.",
+   "en": "Organised sport requires a medical certificate: non-competitive from the GP or paediatrician, competitive from a sports physician."
+  },
+  "perche_non_lo_sai": {
+   "it": "Il club non fa allenare il bambino senza certificato, e la visita agonistica ha tempi d'attesa.",
+   "en": "The club won't let the child train without a certificate, and competitive check-ups have waiting times."
+  },
+  "profili": [
+   "famiglia-figli",
+   "tutti"
+  ],
+  "comune_specifico": false,
+  "trigger": {
+   "tipo": "data_annuale",
+   "data": "09-01",
+   "anticipo_giorni": 21
+  },
+  "priorita": 3,
+  "dolore": 2,
+  "frequenza": 4,
+  "servizio_nostos": "famiglia",
+  "partner_categoria": "medico",
+  "professionista_obbligatorio": false,
+  "fonti": [],
+  "verificato": false,
+  "data_verifica": "2026-12-14",
+  "nota_verifica": {
+   "it": "Non verificato: da confermare sulla fonte ufficiale.",
+   "en": "Not verified: to be confirmed on the official source."
+  },
+  "tipo_fonte": "altro",
+  "riverifica_entro": "2027-03-14",
+  "stato": "bozza",
+  "livello": "pubblico"
+ },
+ {
   "id": "libretto-famiglia-babysitter",
   "fase": 6,
   "fase_nome": "Famiglia",
@@ -4414,6 +6146,51 @@
   "verificato": true,
   "data_verifica": "2026-12-14",
   "tipo_fonte": "ente-pubblico",
+  "riverifica_entro": "2027-06-14",
+  "stato": "verificata",
+  "livello": "pubblico"
+ },
+ {
+  "id": "mensa-scolastica-iscrizione",
+  "fase": 6,
+  "fase_nome": "Famiglia",
+  "categoria": "Scuola",
+  "titolo": {
+   "it": "Mensa scolastica: iscrizione e tariffe",
+   "en": "School canteen: enrolment and fees"
+  },
+  "sintesi": {
+   "it": "A Firenze la refezione scolastica si chiede al Comune, con tariffe legate all'ISEE; ogni comune ha le sue regole e scadenze.",
+   "en": "In Florence school meals are requested from the municipality, with fees linked to ISEE; each town has its own rules and dates."
+  },
+  "perche_non_lo_sai": {
+   "it": "La mensa non è automatica con l'iscrizione a scuola, e senza ISEE si paga la tariffa massima.",
+   "en": "The canteen isn't automatic with school enrolment, and without ISEE you pay the top rate."
+  },
+  "profili": [
+   "famiglia-figli"
+  ],
+  "comune_specifico": true,
+  "trigger": {
+   "tipo": "data_annuale",
+   "data": "07-01",
+   "anticipo_giorni": 30
+  },
+  "priorita": 3,
+  "dolore": 2,
+  "frequenza": 3,
+  "servizio_nostos": "famiglia",
+  "partner_categoria": null,
+  "professionista_obbligatorio": false,
+  "fonti": [
+   {
+    "titolo": "Comune di Firenze – Refezione / mensa scolastica",
+    "url": "https://www.comune.firenze.it/servizi/educazione-e-formazione/refezione-mensa-scolastica"
+   }
+  ],
+  "verificato": true,
+  "data_verifica": "2026-12-14",
+  "tipo_fonte": "comune",
   "riverifica_entro": "2027-06-14",
   "stato": "verificata",
   "livello": "pubblico"
@@ -4465,6 +6242,57 @@
   "stato": "verificata",
   "livello": "pubblico",
   "kb_ref": "KB-SCU-03"
+ },
+ {
+  "id": "regime-patrimoniale-coniugi-stranieri",
+  "fase": 6,
+  "fase_nome": "Famiglia",
+  "categoria": "Famiglia",
+  "titolo": {
+   "it": "Comunione o separazione dei beni per coniugi stranieri",
+   "en": "Community or separate property for foreign spouses"
+  },
+  "sintesi": {
+   "it": "Per le coppie internazionali la legge applicabile al regime patrimoniale si determina con il Regolamento (UE) 2016/1103, che consente anche di sceglierla.",
+   "en": "For international couples the law governing matrimonial property is set by Regulation (EU) 2016/1103, which also allows choosing it."
+  },
+  "perche_non_lo_sai": {
+   "it": "Comprando casa in Italia la coppia scopre dal notaio che il regime patrimoniale conta, e non è quello che pensava.",
+   "en": "Buying a home in Italy the couple learns from the notary that the property regime matters, and isn't what they thought."
+  },
+  "profili": [
+   "famiglia-figli",
+   "patrimonio",
+   "casa-proprieta"
+  ],
+  "comune_specifico": false,
+  "trigger": {
+   "tipo": "evento",
+   "evento": "acquisto-casa",
+   "anticipo_giorni": 60
+  },
+  "priorita": 3,
+  "dolore": 3,
+  "frequenza": 2,
+  "servizio_nostos": "patrimonio",
+  "partner_categoria": "notaio",
+  "professionista_obbligatorio": true,
+  "fonti": [
+   {
+    "titolo": "EUR-Lex – Regolamento (UE) 2016/1103",
+    "url": "https://eur-lex.europa.eu/legal-content/IT/TXT/?uri=CELEX:32016R1103"
+   }
+  ],
+  "verificato": false,
+  "data_verifica": "2026-12-14",
+  "nota_verifica": {
+   "it": "Non verificato: da confermare sulla fonte ufficiale.",
+   "en": "Not verified: to be confirmed on the official source."
+  },
+  "tipo_fonte": "legge",
+  "riverifica_entro": "2027-12-14",
+  "stato": "bozza",
+  "livello": "pubblico"
  },
  {
   "id": "bambini-biglietto-bus-tram",
@@ -4520,7 +6348,7 @@
    "en": "What is de facto cohabitation and what rights does it give?"
   },
   "sintesi": {
-   "it": "Sono conviventi di fatto due persone maggiorenni unite stabilmente da legami affettivi di coppia e di reciproca assistenza morale e materiale, non vincolate da parentela, affinità, adozione, matrimonio o unione civile (L. 76/2016, art.",
+   "it": "Sono conviventi di fatto due persone maggiorenni unite stabilmente da legami affettivi di coppia e di reciproca assistenza morale e materiale, non vincolate da parentela, affinità, adozione, matrimonio o unione civile (L. 76/2016, art. 1 c. 36).",
    "en": "De facto cohabitants are two adults stably bound by emotional ties as a couple and mutual moral and material assistance, not linked by kinship, affinity, adoption, marriage or civil union (Law 76/2016, article 1 paragraph 36)."
   },
   "perche_non_lo_sai": {
@@ -4603,6 +6431,51 @@
   "stato": "verificata",
   "livello": "pubblico",
   "kb_ref": "KB-LAV-01"
+ },
+ {
+  "id": "inps-gestione-separata",
+  "fase": 7,
+  "fase_nome": "Lavoro e impresa",
+  "categoria": "Lavoro",
+  "titolo": {
+   "it": "Contributi INPS per i liberi professionisti",
+   "en": "INPS contributions for freelancers"
+  },
+  "sintesi": {
+   "it": "I professionisti senza cassa propria si iscrivono alla Gestione separata INPS e versano i contributi in base al reddito.",
+   "en": "Professionals without their own fund enrol in INPS's separate scheme and pay contributions based on income."
+  },
+  "perche_non_lo_sai": {
+   "it": "Con la partita IVA arrivano contributi che possono pesare quanto le tasse: chi fa il budget sul solo forfettario sbaglia.",
+   "en": "A VAT number brings contributions that can weigh as much as tax: budgeting on the flat tax alone is wrong."
+  },
+  "profili": [
+   "partita-iva"
+  ],
+  "comune_specifico": false,
+  "trigger": {
+   "tipo": "evento",
+   "evento": "inizio-attivita",
+   "anticipo_giorni": 0
+  },
+  "priorita": 5,
+  "dolore": 4,
+  "frequenza": 3,
+  "servizio_nostos": "essenziale-plus",
+  "partner_categoria": "commercialista",
+  "professionista_obbligatorio": true,
+  "fonti": [
+   {
+    "titolo": "INPS – Iscrizione liberi professionisti",
+    "url": "https://www.inps.it/it/it/dettaglio-scheda.it.schede-servizio-strumento.schede-servizi.iscrizione-liberi-professionisti-50169.iscrizione-liberi-professionisti.html"
+   }
+  ],
+  "verificato": true,
+  "data_verifica": "2026-12-14",
+  "tipo_fonte": "ente-pubblico",
+  "riverifica_entro": "2027-06-14",
+  "stato": "verificata",
+  "livello": "pubblico"
  },
  {
   "id": "regime-forfettario",
@@ -4717,6 +6590,53 @@
   "kb_ref": "KB-LAV-03"
  },
  {
+  "id": "assumere-domestico-comunicazione-inps",
+  "fase": 7,
+  "fase_nome": "Lavoro e impresa",
+  "categoria": "Personale domestico",
+  "titolo": {
+   "it": "Assumere colf, badante o babysitter: comunicazione INPS",
+   "en": "Hiring a cleaner, carer or nanny: INPS notification"
+  },
+  "sintesi": {
+   "it": "L'assunzione di un lavoratore domestico si comunica all'INPS entro le 24 ore del giorno precedente l'inizio del rapporto, applicando il contratto collettivo di settore.",
+   "en": "Hiring a domestic worker must be notified to INPS by midnight of the day before work starts, applying the sector collective agreement."
+  },
+  "perche_non_lo_sai": {
+   "it": "La comunicazione va fatta prima del primo giorno, non dopo il periodo di prova.",
+   "en": "The notification must be made before day one, not after a trial period."
+  },
+  "profili": [
+   "famiglia-figli",
+   "pensionato",
+   "patrimonio"
+  ],
+  "comune_specifico": false,
+  "trigger": {
+   "tipo": "evento",
+   "evento": "assunzione-domestico",
+   "anticipo_giorni": 1
+  },
+  "priorita": 4,
+  "dolore": 3,
+  "frequenza": 2,
+  "servizio_nostos": "famiglia",
+  "partner_categoria": "commercialista",
+  "professionista_obbligatorio": false,
+  "fonti": [
+   {
+    "titolo": "INPS – Pagamento dei contributi al lavoratore domestico",
+    "url": "https://www.inps.it/it/it/dettaglio-scheda.it.schede-servizio-strumento.schede-servizi.50061.pagamento-dei-contributi-al-lavoratore-domestico.html"
+   }
+  ],
+  "verificato": true,
+  "data_verifica": "2026-12-14",
+  "tipo_fonte": "ente-pubblico",
+  "riverifica_entro": "2027-06-14",
+  "stato": "verificata",
+  "livello": "pubblico"
+ },
+ {
   "id": "colf-contributi-trimestrali",
   "fase": 7,
   "fase_nome": "Lavoro e impresa",
@@ -4781,6 +6701,49 @@
   "livello": "pubblico"
  },
  {
+  "id": "costituire-societa-srl",
+  "fase": 7,
+  "fase_nome": "Lavoro e impresa",
+  "categoria": "Impresa",
+  "titolo": {
+   "it": "Aprire una società (SRL) in Italia",
+   "en": "Setting up a company (SRL) in Italy"
+  },
+  "sintesi": {
+   "it": "La SRL si costituisce con atto notarile e si iscrive al Registro delle imprese della Camera di commercio, con PEC e adempimenti fiscali e previdenziali.",
+   "en": "An SRL is formed by notarial deed and entered in the Chamber of Commerce companies register, with PEC and tax and social-security filings."
+  },
+  "perche_non_lo_sai": {
+   "it": "Tra notaio, capitale, PEC, commercialista e diritto annuale camerale i costi fissi annui sorprendono chi viene da sistemi più snelli.",
+   "en": "Between notary, capital, PEC, accountant and annual chamber fee, fixed yearly costs surprise those used to leaner systems."
+  },
+  "profili": [
+   "imprenditore"
+  ],
+  "comune_specifico": false,
+  "trigger": {
+   "tipo": "sempre"
+  },
+  "priorita": 4,
+  "dolore": 3,
+  "frequenza": 1,
+  "servizio_nostos": "essenziale-plus",
+  "partner_categoria": "notaio",
+  "professionista_obbligatorio": true,
+  "fonti": [
+   {
+    "titolo": "Camera di commercio di Firenze – Registro delle imprese",
+    "url": "https://www.fi.camcom.gov.it/registro-delle-imprese"
+   }
+  ],
+  "verificato": true,
+  "data_verifica": "2026-12-14",
+  "tipo_fonte": "ente-pubblico",
+  "riverifica_entro": "2027-06-14",
+  "stato": "verificata",
+  "livello": "pubblico"
+ },
+ {
   "id": "extra-ue-lavoro-autonomo-attivita",
   "fase": 7,
   "fase_nome": "Lavoro e impresa",
@@ -4825,6 +6788,97 @@
   "stato": "verificata",
   "livello": "pubblico",
   "kb_ref": "KB-PER-10"
+ },
+ {
+  "id": "fatturazione-elettronica",
+  "fase": 7,
+  "fase_nome": "Lavoro e impresa",
+  "categoria": "Lavoro",
+  "titolo": {
+   "it": "Fattura elettronica obbligatoria",
+   "en": "Mandatory e-invoicing"
+  },
+  "sintesi": {
+   "it": "In Italia le fatture tra operatori e verso privati passano dal Sistema di interscambio dell'Agenzia delle Entrate; dal 2024 l'obbligo riguarda anche i forfettari.",
+   "en": "In Italy invoices pass through the Revenue Agency's exchange system; since 2024 the obligation also covers flat-rate taxpayers."
+  },
+  "perche_non_lo_sai": {
+   "it": "Una fattura PDF come all'estero non vale: serve un software e un codice destinatario.",
+   "en": "A PDF invoice like abroad isn't valid: you need software and a recipient code."
+  },
+  "profili": [
+   "partita-iva",
+   "imprenditore"
+  ],
+  "comune_specifico": false,
+  "trigger": {
+   "tipo": "evento",
+   "evento": "inizio-attivita",
+   "anticipo_giorni": 0
+  },
+  "priorita": 4,
+  "dolore": 3,
+  "frequenza": 4,
+  "servizio_nostos": "essenziale-plus",
+  "partner_categoria": "commercialista",
+  "professionista_obbligatorio": false,
+  "fonti": [
+   {
+    "titolo": "Agenzia delle Entrate – Fatturazione elettronica",
+    "url": "https://www.agenziaentrate.gov.it/portale/aree-tematiche/fatturazione-elettronica"
+   }
+  ],
+  "verificato": true,
+  "data_verifica": "2026-12-14",
+  "tipo_fonte": "ente-pubblico",
+  "riverifica_entro": "2027-06-14",
+  "stato": "verificata",
+  "livello": "pubblico"
+ },
+ {
+  "id": "qualifiche-professionali-riconoscimento",
+  "fase": 7,
+  "fase_nome": "Lavoro e impresa",
+  "categoria": "Lavoro",
+  "titolo": {
+   "it": "Riconoscimento della qualifica professionale (medico, avvocato, ingegnere…)",
+   "en": "Recognition of professional qualifications (doctor, lawyer, engineer…)"
+  },
+  "sintesi": {
+   "it": "Per esercitare in Italia una professione regolamentata serve il riconoscimento della qualifica dal ministero competente, secondo la direttiva 2005/36/CE per i titoli UE.",
+   "en": "Practising a regulated profession in Italy requires recognition from the competent ministry, under Directive 2005/36/EC for EU qualifications."
+  },
+  "perche_non_lo_sai": {
+   "it": "Ogni professione ha il suo ministero e i suoi tempi: senza riconoscimento non si può lavorare, nemmeno in proprio.",
+   "en": "Each profession has its own ministry and timing: without recognition you can't work, not even self-employed."
+  },
+  "profili": [
+   "tutti"
+  ],
+  "comune_specifico": false,
+  "trigger": {
+   "tipo": "dopo_arrivo",
+   "giorni_dopo_arrivo": -120,
+   "anticipo_giorni": 60
+  },
+  "priorita": 4,
+  "dolore": 4,
+  "frequenza": 2,
+  "servizio_nostos": "trasferimento-2027",
+  "partner_categoria": "avvocato",
+  "professionista_obbligatorio": false,
+  "fonti": [
+   {
+    "titolo": "Ministero del Lavoro – Riconoscimento delle qualifiche",
+    "url": "https://www.lavoro.gov.it/temi-e-priorita/occupazione/focus-on/riconoscimento-delle-qualifiche/pagine/default"
+   }
+  ],
+  "verificato": true,
+  "data_verifica": "2026-12-14",
+  "tipo_fonte": "ente-pubblico",
+  "riverifica_entro": "2027-06-14",
+  "stato": "verificata",
+  "livello": "pubblico"
  },
  {
   "id": "titolo-studio-estero-riconoscimento",
@@ -4873,6 +6927,51 @@
   "kb_ref": "KB-LAV-02"
  },
  {
+  "id": "dimissioni-online-procedura",
+  "fase": 7,
+  "fase_nome": "Lavoro e impresa",
+  "categoria": "Lavoro",
+  "titolo": {
+   "it": "Voglio dare le dimissioni: come si fa?",
+   "en": "I want to resign from my job: how do I do it?"
+  },
+  "sintesi": {
+   "it": "Le dimissioni volontarie si danno con una procedura online del Ministero del Lavoro, sul sito Servizi.lavoro.gov.it, accedendo con SPID. Chi non ha lo SPID deve prima ottenerlo.",
+   "en": "Voluntary resignation is done through an online procedure of the Ministry of Labour on Servizi.lavoro.gov.it, logging in with SPID. If you do not have SPID you must get it first."
+  },
+  "perche_non_lo_sai": {
+   "it": "Molti pensano basti una lettera: la procedura ufficiale è online e richiede lo SPID.",
+   "en": "Many assume a letter is enough: the official procedure is online and requires SPID."
+  },
+  "profili": [
+   "dipendente-remoto"
+  ],
+  "comune_specifico": false,
+  "trigger": {
+   "tipo": "evento",
+   "evento": "perdita-lavoro",
+   "anticipo_giorni": 0
+  },
+  "priorita": 3,
+  "dolore": 3,
+  "frequenza": 2,
+  "servizio_nostos": "essenziale",
+  "partner_categoria": "avvocato",
+  "professionista_obbligatorio": false,
+  "fonti": [
+   {
+    "titolo": "Ministero del Lavoro – Dimissioni (Sportello unico digitale)",
+    "url": "https://www.lavoro.gov.it/sportello-unico-digitale/termini-e-condizioni-di-impiego/dimissioni"
+   }
+  ],
+  "verificato": true,
+  "data_verifica": "2026-12-14",
+  "tipo_fonte": "ente-pubblico",
+  "riverifica_entro": "2027-06-14",
+  "stato": "verificata",
+  "livello": "pubblico"
+ },
+ {
   "id": "contratto-tempo-determinato-durata",
   "fase": 7,
   "fase_nome": "Lavoro e impresa",
@@ -4915,6 +7014,51 @@
   "stato": "verificata",
   "livello": "pubblico",
   "kb_ref": "KB-LAV-05"
+ },
+ {
+  "id": "coworking-lavoro-remoto",
+  "fase": 7,
+  "fase_nome": "Lavoro e impresa",
+  "categoria": "Lavoro",
+  "titolo": {
+   "it": "Coworking e luoghi per lavorare da remoto",
+   "en": "Coworking and places to work remotely"
+  },
+  "sintesi": {
+   "it": "A Firenze e nei centri toscani esistono coworking privati e spazi pubblici come le biblioteche comunali; connessione e orari vanno verificati.",
+   "en": "Florence and Tuscan towns have private coworking spaces and public spaces such as municipal libraries; check connectivity and hours."
+  },
+  "perche_non_lo_sai": {
+   "it": "Lavorare da casa in una casa di pietra con il wifi debole isola più del previsto.",
+   "en": "Working from a stone house with weak wifi isolates more than expected."
+  },
+  "profili": [
+   "dipendente-remoto",
+   "partita-iva"
+  ],
+  "comune_specifico": false,
+  "trigger": {
+   "tipo": "dopo_arrivo",
+   "giorni_dopo_arrivo": 14,
+   "anticipo_giorni": 0
+  },
+  "priorita": 2,
+  "dolore": 2,
+  "frequenza": 4,
+  "servizio_nostos": "concierge",
+  "partner_categoria": null,
+  "professionista_obbligatorio": false,
+  "fonti": [],
+  "verificato": false,
+  "data_verifica": "2026-12-14",
+  "nota_verifica": {
+   "it": "Non verificato: da confermare sulla fonte ufficiale.",
+   "en": "Not verified: to be confirmed on the official source."
+  },
+  "tipo_fonte": "altro",
+  "riverifica_entro": "2027-03-14",
+  "stato": "bozza",
+  "livello": "pubblico"
  },
  {
   "id": "orario-lavoro-e-ferie",
@@ -5057,6 +7201,100 @@
   "stato": "verificata",
   "livello": "pubblico",
   "kb_ref": "KB-BAN-01"
+ },
+ {
+  "id": "isee-glossario",
+  "fase": 8,
+  "fase_nome": "Burocrazia quotidiana",
+  "categoria": "Glossario",
+  "titolo": {
+   "it": "ISEE: l'indicatore che decide tariffe e bonus",
+   "en": "ISEE: the indicator that sets fees and benefits"
+  },
+  "sintesi": {
+   "it": "L'ISEE misura la situazione economica della famiglia e si ottiene con la DSU all'INPS; serve per mensa, nidi, assegno unico, esenzioni.",
+   "en": "ISEE measures the household's economic situation and is obtained by filing the DSU with INPS; it's needed for canteen, nursery, child allowance and exemptions."
+  },
+  "perche_non_lo_sai": {
+   "it": "Senza ISEE si paga la tariffa massima ovunque, e va rinnovato ogni anno da gennaio.",
+   "en": "Without ISEE you pay the top rate everywhere, and it must be renewed every year from January."
+  },
+  "profili": [
+   "famiglia-figli",
+   "tutti"
+  ],
+  "comune_specifico": false,
+  "trigger": {
+   "tipo": "data_annuale",
+   "data": "01-15",
+   "anticipo_giorni": 14
+  },
+  "priorita": 4,
+  "dolore": 3,
+  "frequenza": 4,
+  "servizio_nostos": "famiglia",
+  "partner_categoria": null,
+  "professionista_obbligatorio": false,
+  "fonti": [
+   {
+    "titolo": "INPS – ISEE",
+    "url": "https://www.inps.it/it/it/dettaglio-scheda.it.schede-servizio-strumento.schede-servizi.isee-precompilato-50088.isee-precompilato.html"
+   }
+  ],
+  "verificato": false,
+  "data_verifica": "2026-12-14",
+  "nota_verifica": {
+   "it": "Non verificato: da confermare sulla fonte ufficiale.",
+   "en": "Not verified: to be confirmed on the official source."
+  },
+  "tipo_fonte": "ente-pubblico",
+  "riverifica_entro": "2027-06-14",
+  "stato": "bozza",
+  "livello": "pubblico"
+ },
+ {
+  "id": "sim-italiana-codice-fiscale",
+  "fase": 8,
+  "fase_nome": "Burocrazia quotidiana",
+  "categoria": "Telefono",
+  "titolo": {
+   "it": "SIM italiana: documento e codice fiscale",
+   "en": "Italian SIM: ID and tax code"
+  },
+  "sintesi": {
+   "it": "Per attivare una SIM italiana l'operatore identifica il cliente con documento e codice fiscale.",
+   "en": "To activate an Italian SIM the operator identifies you with an ID document and tax code."
+  },
+  "perche_non_lo_sai": {
+   "it": "Senza numero italiano non arrivano gli SMS di banca, SPID e sanità: è uno dei primi passi.",
+   "en": "Without an Italian number bank, SPID and health text messages don't arrive: it's one of the first steps."
+  },
+  "profili": [
+   "tutti"
+  ],
+  "comune_specifico": false,
+  "trigger": {
+   "tipo": "dopo_arrivo",
+   "giorni_dopo_arrivo": 2,
+   "anticipo_giorni": 0
+  },
+  "priorita": 4,
+  "dolore": 2,
+  "frequenza": 5,
+  "servizio_nostos": "trasferimento-2027",
+  "partner_categoria": null,
+  "professionista_obbligatorio": false,
+  "fonti": [],
+  "verificato": false,
+  "data_verifica": "2026-12-14",
+  "nota_verifica": {
+   "it": "Non verificato: da confermare sulla fonte ufficiale.",
+   "en": "Not verified: to be confirmed on the official source."
+  },
+  "tipo_fonte": "altro",
+  "riverifica_entro": "2027-03-14",
+  "stato": "bozza",
+  "livello": "pubblico"
  },
  {
   "id": "spid-per-stranieri",
@@ -5263,6 +7501,402 @@
   "kb_ref": "KB-DOC-01"
  },
  {
+  "id": "certificati-anagrafici-online-anpr",
+  "fase": 8,
+  "fase_nome": "Burocrazia quotidiana",
+  "categoria": "Digitale",
+  "titolo": {
+   "it": "Certificati anagrafici online (ANPR)",
+   "en": "Registry certificates online (ANPR)"
+  },
+  "sintesi": {
+   "it": "I certificati anagrafici (residenza, stato di famiglia) si scaricano gratis dal portale ANPR con identità digitale, senza andare in Comune.",
+   "en": "Registry certificates (residence, family status) can be downloaded free from the ANPR portal with a digital ID, without visiting the town hall."
+  },
+  "perche_non_lo_sai": {
+   "it": "Molti fanno code all'anagrafe per un certificato che si scarica in due minuti, ma solo con SPID o CIE.",
+   "en": "Many queue at the registry for a certificate downloadable in two minutes, but only with SPID or CIE."
+  },
+  "profili": [
+   "tutti"
+  ],
+  "comune_specifico": false,
+  "trigger": {
+   "tipo": "evento",
+   "evento": "residenza-ottenuta",
+   "anticipo_giorni": 0
+  },
+  "priorita": 3,
+  "dolore": 2,
+  "frequenza": 4,
+  "servizio_nostos": "concierge",
+  "partner_categoria": null,
+  "professionista_obbligatorio": false,
+  "fonti": [
+   {
+    "titolo": "ANPR – Certificati per il cittadino",
+    "url": "https://anpr.interno.it/area-cittadino/certificati/"
+   }
+  ],
+  "verificato": true,
+  "data_verifica": "2026-12-14",
+  "tipo_fonte": "ente-pubblico",
+  "riverifica_entro": "2027-06-14",
+  "stato": "verificata",
+  "livello": "pubblico"
+ },
+ {
+  "id": "f24-come-pagare",
+  "fase": 8,
+  "fase_nome": "Burocrazia quotidiana",
+  "categoria": "Fisco",
+  "titolo": {
+   "it": "F24: il modulo per pagare tasse e contributi",
+   "en": "F24: the form for paying taxes and contributions"
+  },
+  "sintesi": {
+   "it": "Con il modello F24 si pagano imposte, IMU, contributi e sanzioni; l'Agenzia delle Entrate pubblica modello e istruzioni.",
+   "en": "The F24 form pays taxes, IMU, contributions and penalties; the Revenue Agency publishes the form and instructions."
+  },
+  "perche_non_lo_sai": {
+   "it": "Codici tributo e anno di riferimento sbagliati fanno risultare il pagamento non fatto.",
+   "en": "Wrong tax codes or reference years make the payment appear missing."
+  },
+  "profili": [
+   "tutti"
+  ],
+  "comune_specifico": false,
+  "trigger": {
+   "tipo": "sempre"
+  },
+  "priorita": 3,
+  "dolore": 3,
+  "frequenza": 4,
+  "servizio_nostos": "essenziale",
+  "partner_categoria": "commercialista",
+  "professionista_obbligatorio": false,
+  "fonti": [
+   {
+    "titolo": "Agenzia delle Entrate – Modello e istruzioni F24",
+    "url": "https://www.agenziaentrate.gov.it/portale/schede/pagamenti/f24/modello-e-istruzioni-f24"
+   }
+  ],
+  "verificato": true,
+  "data_verifica": "2026-12-14",
+  "tipo_fonte": "ente-pubblico",
+  "riverifica_entro": "2027-06-14",
+  "stato": "verificata",
+  "livello": "pubblico"
+ },
+ {
+  "id": "isee-stranieri-redditi-esteri",
+  "fase": 8,
+  "fase_nome": "Burocrazia quotidiana",
+  "categoria": "Burocrazia",
+  "titolo": {
+   "it": "Ho redditi o patrimoni all'estero: come si fa l'ISEE?",
+   "en": "I have income or assets abroad: how do I get an ISEE?"
+  },
+  "sintesi": {
+   "it": "Non verificato: per l'ISEE vanno dichiarati anche redditi e patrimoni esteri e la documentazione estera va in genere tradotta e legalizzata. Non abbiamo ancora letto la fonte ufficiale INPS: da confermare prima di pubblicare.",
+   "en": "Not verified: foreign income and assets must also be declared for the ISEE and foreign documents generally need translation and legalisation. We have not yet read the official INPS source: confirm before publishing."
+  },
+  "perche_non_lo_sai": {
+   "it": "Chi ha casa o conti all'estero scopre al CAF che mancano documenti tradotti e perde settimane.",
+   "en": "People with a home or accounts abroad find at the tax assistance centre that translated documents are missing and lose weeks."
+  },
+  "profili": [
+   "patrimonio",
+   "famiglia-figli"
+  ],
+  "comune_specifico": false,
+  "trigger": {
+   "tipo": "dopo_arrivo",
+   "giorni_dopo_arrivo": 60,
+   "anticipo_giorni": 30
+  },
+  "priorita": 3,
+  "dolore": 3,
+  "frequenza": 3,
+  "servizio_nostos": "famiglia",
+  "partner_categoria": "caf-patronato",
+  "professionista_obbligatorio": false,
+  "fonti": [],
+  "verificato": false,
+  "data_verifica": "2026-12-14",
+  "tipo_fonte": "altro",
+  "riverifica_entro": "2027-06-14",
+  "stato": "bozza",
+  "livello": "pubblico",
+  "nota_verifica": {
+   "it": "Non verificato: da confermare sulla fonte ufficiale.",
+   "en": "Not verified: to be confirmed on the official source."
+  }
+ },
+ {
+  "id": "marca-da-bollo-glossario",
+  "fase": 8,
+  "fase_nome": "Burocrazia quotidiana",
+  "categoria": "Glossario",
+  "titolo": {
+   "it": "«Marca da bollo»: cos'è e quando serve",
+   "en": "«Marca da bollo»: what it is and when you need it"
+  },
+  "sintesi": {
+   "it": "La marca da bollo è il modo di pagare l'imposta di bollo su istanze, certificati e atti; per molte domande alla PA vale 16 euro e si può pagare anche con @e.bollo o pagoPA.",
+   "en": "The revenue stamp pays stamp duty on applications, certificates and deeds; for many public applications it's €16 and can also be paid via @e.bollo or pagoPA."
+  },
+  "perche_non_lo_sai": {
+   "it": "Non esiste in molti Paesi: senza marca la domanda viene rifiutata allo sportello.",
+   "en": "It doesn't exist in many countries: without the stamp the application is refused at the counter."
+  },
+  "profili": [
+   "tutti"
+  ],
+  "comune_specifico": false,
+  "trigger": {
+   "tipo": "sempre"
+  },
+  "priorita": 3,
+  "dolore": 2,
+  "frequenza": 5,
+  "servizio_nostos": "concierge",
+  "partner_categoria": null,
+  "professionista_obbligatorio": false,
+  "fonti": [
+   {
+    "titolo": "Agenzia delle Entrate – Imposta di bollo per istanze alla PA (@e.bollo)",
+    "url": "https://www.agenziaentrate.gov.it/portale/web/guest/archivio/archivioschedeadempimento/schede-adempimento-2018/pagamenti-e-rimborsi/imposta-di-bollo-per-le-istanze-trasmesse-alla-pa-ebollo/infogen-scheda-servizio-ebollo"
+   }
+  ],
+  "verificato": true,
+  "data_verifica": "2026-12-14",
+  "tipo_fonte": "ente-pubblico",
+  "riverifica_entro": "2027-06-14",
+  "stato": "verificata",
+  "livello": "pubblico"
+ },
+ {
+  "id": "pagopa-pagare-avvisi",
+  "fase": 8,
+  "fase_nome": "Burocrazia quotidiana",
+  "categoria": "Digitale",
+  "titolo": {
+   "it": "pagoPA: pagare tasse e servizi pubblici",
+   "en": "pagoPA: paying public taxes and services"
+  },
+  "sintesi": {
+   "it": "Gli avvisi di pagamento della PA (mensa, TARI, multe, bolli) si pagano con pagoPA online, in app, in banca, alle Poste o nei punti abilitati.",
+   "en": "Public payment notices (canteen, TARI, fines, stamps) are paid via pagoPA online, in apps, at banks, post offices or authorised outlets."
+  },
+  "perche_non_lo_sai": {
+   "it": "Un avviso pagoPA ha un codice e una scadenza: un bonifico «normale» non vale come pagamento.",
+   "en": "A pagoPA notice has a code and a due date: an ordinary bank transfer doesn't count as payment."
+  },
+  "profili": [
+   "tutti"
+  ],
+  "comune_specifico": false,
+  "trigger": {
+   "tipo": "sempre"
+  },
+  "priorita": 3,
+  "dolore": 2,
+  "frequenza": 5,
+  "servizio_nostos": "concierge",
+  "partner_categoria": null,
+  "professionista_obbligatorio": false,
+  "fonti": [
+   {
+    "titolo": "pagoPA – Come pagare con pagoPA",
+    "url": "https://assistenza.pagopa.gov.it/hc/it/articles/31958790454417-Pagare-con-pagoPA"
+   }
+  ],
+  "verificato": true,
+  "data_verifica": "2026-12-14",
+  "tipo_fonte": "ente-pubblico",
+  "riverifica_entro": "2027-06-14",
+  "stato": "verificata",
+  "livello": "pubblico"
+ },
+ {
+  "id": "pec-posta-certificata",
+  "fase": 8,
+  "fase_nome": "Burocrazia quotidiana",
+  "categoria": "Digitale",
+  "titolo": {
+   "it": "PEC: la posta elettronica certificata",
+   "en": "PEC: certified email"
+  },
+  "sintesi": {
+   "it": "La PEC ha valore legale di una raccomandata con ricevuta di ritorno; è obbligatoria per imprese e professionisti e utile ai privati per comunicare con la PA.",
+   "en": "PEC has the legal value of registered mail with receipt; it is mandatory for companies and professionals and useful for private people dealing with public offices."
+  },
+  "perche_non_lo_sai": {
+   "it": "Molti uffici rispondono solo via PEC, e una PEC non letta si considera comunque ricevuta.",
+   "en": "Many offices reply only by PEC, and an unread PEC is deemed received anyway."
+  },
+  "profili": [
+   "tutti",
+   "partita-iva",
+   "imprenditore"
+  ],
+  "comune_specifico": false,
+  "trigger": {
+   "tipo": "dopo_arrivo",
+   "giorni_dopo_arrivo": 60,
+   "anticipo_giorni": 0
+  },
+  "priorita": 3,
+  "dolore": 2,
+  "frequenza": 4,
+  "servizio_nostos": "concierge",
+  "partner_categoria": null,
+  "professionista_obbligatorio": false,
+  "fonti": [
+   {
+    "titolo": "AgID – Posta elettronica certificata",
+    "url": "https://www.agid.gov.it/it/piattaforme/posta-elettronica-certificata"
+   }
+  ],
+  "verificato": true,
+  "data_verifica": "2026-12-14",
+  "tipo_fonte": "ente-pubblico",
+  "riverifica_entro": "2027-06-14",
+  "stato": "verificata",
+  "livello": "pubblico"
+ },
+ {
+  "id": "app-io-servizi",
+  "fase": 8,
+  "fase_nome": "Burocrazia quotidiana",
+  "categoria": "Digitale",
+  "titolo": {
+   "it": "App IO: avvisi e documenti della PA sul telefono",
+   "en": "IO app: public notices and documents on your phone"
+  },
+  "sintesi": {
+   "it": "L'app IO riceve messaggi, scadenze e avvisi di pagamento da Comuni ed enti pubblici e contiene alcuni documenti digitali.",
+   "en": "The IO app receives messages, deadlines and payment notices from municipalities and public bodies and holds some digital documents."
+  },
+  "perche_non_lo_sai": {
+   "it": "Scadenze e avvisi arrivano sempre più spesso solo in app: chi non la usa li perde.",
+   "en": "Deadlines and notices increasingly arrive only in the app: those who don't use it miss them."
+  },
+  "profili": [
+   "tutti"
+  ],
+  "comune_specifico": false,
+  "trigger": {
+   "tipo": "dopo_arrivo",
+   "giorni_dopo_arrivo": 45,
+   "anticipo_giorni": 0
+  },
+  "priorita": 2,
+  "dolore": 1,
+  "frequenza": 4,
+  "servizio_nostos": "concierge",
+  "partner_categoria": null,
+  "professionista_obbligatorio": false,
+  "fonti": [
+   {
+    "titolo": "App IO – Tutti i servizi",
+    "url": "https://ioapp.it/tutti-gli-altri-servizi"
+   }
+  ],
+  "verificato": true,
+  "data_verifica": "2026-12-14",
+  "tipo_fonte": "ente-pubblico",
+  "riverifica_entro": "2027-06-14",
+  "stato": "verificata",
+  "livello": "pubblico"
+ },
+ {
+  "id": "autocertificazione-glossario",
+  "fase": 8,
+  "fase_nome": "Burocrazia quotidiana",
+  "categoria": "Glossario",
+  "titolo": {
+   "it": "«Autocertificazione»: dichiarare da sé invece di un certificato",
+   "en": "«Autocertificazione»: self-declaring instead of a certificate"
+  },
+  "sintesi": {
+   "it": "Con la dichiarazione sostitutiva di certificazione si attestano da sé stati e fatti (residenza, stato civile, titolo di studio) davanti alla PA (DPR 445/2000, art. 46).",
+   "en": "With a self-certification you declare facts yourself (residence, civil status, qualifications) to public offices (DPR 445/2000, art. 46)."
+  },
+  "perche_non_lo_sai": {
+   "it": "Gli uffici pubblici devono accettarla, ma vale solo per dati registrati in Italia: per i fatti esteri serve il documento.",
+   "en": "Public offices must accept it, but it only covers data recorded in Italy: foreign facts still need the document."
+  },
+  "profili": [
+   "tutti"
+  ],
+  "comune_specifico": false,
+  "trigger": {
+   "tipo": "sempre"
+  },
+  "priorita": 2,
+  "dolore": 2,
+  "frequenza": 4,
+  "servizio_nostos": null,
+  "partner_categoria": null,
+  "professionista_obbligatorio": false,
+  "fonti": [
+   {
+    "titolo": "Normattiva – DPR 445/2000, art. 46",
+    "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:2000-12-28;445~art46"
+   }
+  ],
+  "verificato": true,
+  "data_verifica": "2026-12-14",
+  "tipo_fonte": "legge",
+  "riverifica_entro": "2027-12-14",
+  "stato": "verificata",
+  "livello": "pubblico"
+ },
+ {
+  "id": "caf-patronato-glossario",
+  "fase": 8,
+  "fase_nome": "Burocrazia quotidiana",
+  "categoria": "Glossario",
+  "titolo": {
+   "it": "CAF e patronato: chi aiuta con le pratiche",
+   "en": "CAF and patronato: who helps with paperwork"
+  },
+  "sintesi": {
+   "it": "I CAF assistono per dichiarazione dei redditi e ISEE; i patronati per pratiche INPS, pensioni e permessi; molti servizi sono gratuiti o a costo ridotto.",
+   "en": "CAFs assist with tax returns and ISEE; patronati with INPS, pension and permit files; many services are free or low-cost."
+  },
+  "perche_non_lo_sai": {
+   "it": "Sono istituzioni tipicamente italiane: chi arriva non sa che esistono.",
+   "en": "They're typically Italian institutions: newcomers don't know they exist."
+  },
+  "profili": [
+   "tutti"
+  ],
+  "comune_specifico": false,
+  "trigger": {
+   "tipo": "sempre"
+  },
+  "priorita": 2,
+  "dolore": 2,
+  "frequenza": 3,
+  "servizio_nostos": null,
+  "partner_categoria": null,
+  "professionista_obbligatorio": false,
+  "fonti": [],
+  "verificato": false,
+  "data_verifica": "2026-12-14",
+  "nota_verifica": {
+   "it": "Non verificato: da confermare sulla fonte ufficiale.",
+   "en": "Not verified: to be confirmed on the official source."
+  },
+  "tipo_fonte": "altro",
+  "riverifica_entro": "2027-03-14",
+  "stato": "bozza",
+  "livello": "pubblico"
+ },
+ {
   "id": "conto-di-base-gratuito",
   "fase": 8,
   "fase_nome": "Burocrazia quotidiana",
@@ -5349,6 +7983,49 @@
   "stato": "verificata",
   "livello": "pubblico",
   "kb_ref": "KB-RES-16"
+ },
+ {
+  "id": "domicilio-digitale-inad",
+  "fase": 8,
+  "fase_nome": "Burocrazia quotidiana",
+  "categoria": "Digitale",
+  "titolo": {
+   "it": "Domicilio digitale (INAD)",
+   "en": "Digital domicile (INAD)"
+  },
+  "sintesi": {
+   "it": "I cittadini possono eleggere un domicilio digitale nell'Indice nazionale INAD: le comunicazioni ufficiali della PA arrivano lì con valore legale.",
+   "en": "Citizens can register a digital domicile in the national INAD index: official public-office communications arrive there with legal value."
+  },
+  "perche_non_lo_sai": {
+   "it": "Una volta registrato, multe e avvisi arrivano solo lì: va controllato come una cassetta delle lettere.",
+   "en": "Once registered, fines and notices arrive only there: check it like a mailbox."
+  },
+  "profili": [
+   "tutti"
+  ],
+  "comune_specifico": false,
+  "trigger": {
+   "tipo": "sempre"
+  },
+  "priorita": 2,
+  "dolore": 2,
+  "frequenza": 3,
+  "servizio_nostos": "concierge",
+  "partner_categoria": null,
+  "professionista_obbligatorio": false,
+  "fonti": [
+   {
+    "titolo": "AgID – INAD",
+    "url": "https://www.agid.gov.it/it/piattaforme/inad"
+   }
+  ],
+  "verificato": true,
+  "data_verifica": "2026-12-14",
+  "tipo_fonte": "ente-pubblico",
+  "riverifica_entro": "2027-06-14",
+  "stato": "verificata",
+  "livello": "pubblico"
  },
  {
   "id": "casellario-giudiziale-carichi-pendenti",
@@ -5583,8 +8260,8 @@
    "en": "Winter tyres or chains from 15 November"
   },
   "sintesi": {
-   "it": "Su molte strade, con apposita ordinanza o segnaletica, dal 15 novembre al 15 aprile si circola con pneumatici invernali o catene a bordo. (Non verificato: da confermare sulla fonte ufficiale.)",
-   "en": "On many roads, by order or signage, from 15 November to 15 April you must use winter tyres or carry chains. (Not verified: to be confirmed on the official source.)"
+   "it": "Su molte strade, con apposita ordinanza o segnaletica, dal 15 novembre al 15 aprile si circola con pneumatici invernali o catene a bordo.",
+   "en": "On many roads, by order or signage, from 15 November to 15 April you must use winter tyres or carry chains."
   },
   "perche_non_lo_sai": {
    "it": "Chi arriva da Paesi caldi o da città senza neve non immagina che anche in Toscana l'obbligo valga su strade e autostrade.",
@@ -5618,11 +8295,11 @@
     "url": "https://www.poliziadistato.it/articolo/dal-15-novembre-scatta-l-obbligo-degli-pneumatici-invernali"
    }
   ],
-  "verificato": false,
+  "verificato": true,
   "data_verifica": "2026-12-14",
   "tipo_fonte": "ente-pubblico",
   "riverifica_entro": "2027-06-14",
-  "stato": "bozza",
+  "stato": "verificata",
   "livello": "pubblico"
  },
  {
@@ -5713,6 +8390,53 @@
   "stato": "verificata",
   "livello": "pubblico",
   "kb_ref": "KB-TRA-09"
+ },
+ {
+  "id": "sosta-permesso-residenti",
+  "fase": 9,
+  "fase_nome": "Micro-bisogni quotidiani",
+  "categoria": "Mobilità",
+  "titolo": {
+   "it": "Permesso di sosta per residenti (ZCS)",
+   "en": "Resident parking permit (ZCS)"
+  },
+  "sintesi": {
+   "it": "A Firenze i residenti nelle Zone a controllo sosta possono parcheggiare nelle strisce del proprio settore con un pass, da chiedere online e collegare alla targa.",
+   "en": "In Florence residents of controlled parking zones can park in their sector's bays with a pass, requested online and tied to the plate."
+  },
+  "perche_non_lo_sai": {
+   "it": "Le strisce blu sembrano a pagamento per tutti, ma per i residenti esiste un pass: senza registrare la targa arrivano le multe.",
+   "en": "Blue bays look paid for everyone, but residents can get a pass: without registering the plate fines arrive."
+  },
+  "profili": [
+   "auto",
+   "casa-affitto",
+   "casa-proprieta"
+  ],
+  "comune_specifico": true,
+  "trigger": {
+   "tipo": "evento",
+   "evento": "residenza-ottenuta",
+   "anticipo_giorni": 0
+  },
+  "priorita": 4,
+  "dolore": 3,
+  "frequenza": 5,
+  "servizio_nostos": "concierge",
+  "partner_categoria": null,
+  "professionista_obbligatorio": false,
+  "fonti": [
+   {
+    "titolo": "Servizi alla Strada (Comune di Firenze) – Pass sosta ZCS",
+    "url": "https://www.serviziallastrada.it/servizi-al-cittadino/autorizzazioni-circolazione-ztl-e-sosta-zcs-dei-veicoli/zcs/pass-sosta"
+   }
+  ],
+  "verificato": true,
+  "data_verifica": "2026-12-14",
+  "tipo_fonte": "comune",
+  "riverifica_entro": "2027-06-14",
+  "stato": "verificata",
+  "livello": "pubblico"
  },
  {
   "id": "ztl-firenze-orari",
@@ -5835,8 +8559,8 @@
    "en": "Can I drive my foreign-plated car in Tuscany if I am not resident?"
   },
   "sintesi": {
-   "it": "Sì, come non residente può circolare con un veicolo immatricolato all'estero, per cui siano state assolte le formalità doganali, per la durata massima di un anno in base al certificato di immatricolazione del Paese di origine. (Non verificato: da confermare sulla fonte ufficiale.)",
-   "en": "Yes, as a non-resident you may drive a vehicle registered abroad, for which customs formalities have been completed, for a maximum of one year on the basis of the registration certificate of the country of origin. (Not verified: to be confirmed on the official source.)"
+   "it": "Sì, come non residente può circolare con un veicolo immatricolato all'estero, per cui siano state assolte le formalità doganali, per la durata massima di un anno in base al certificato di immatricolazione del Paese di origine.",
+   "en": "Yes, as a non-resident you may drive a vehicle registered abroad, for which customs formalities have been completed, for a maximum of one year on the basis of the registration certificate of the country of origin."
   },
   "perche_non_lo_sai": {
    "it": "Chi non è residente può circolare con la propria auto, ma deve poter dimostrare il titolo d'uso a bordo.",
@@ -5861,11 +8585,11 @@
     "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:1992-04-30;285~art132"
    }
   ],
-  "verificato": false,
+  "verificato": true,
   "data_verifica": "2026-12-14",
   "tipo_fonte": "legge",
   "riverifica_entro": "2027-12-14",
-  "stato": "bozza",
+  "stato": "verificata",
   "livello": "pubblico",
   "kb_ref": "KB-AUT-02"
  },
@@ -6084,7 +8808,7 @@
    "en": "Can I pay in cash in Italy? What is the limit?"
   },
   "sintesi": {
-   "it": "Nel 2026 il limite è di 5.000 €: è vietato trasferire denaro contante tra soggetti diversi per importi pari o superiori a 5.000 € (si può pagare fino a 4.999,99 €), anche se il pagamento è frazionato artificiosamente. Il limite vale dal 1° gennaio 2023 (art.",
+   "it": "Nel 2026 il limite è di 5.000 €: è vietato trasferire denaro contante tra soggetti diversi per importi pari o superiori a 5.000 € (si può pagare fino a 4.999,99 €), anche se il pagamento è frazionato artificiosamente. Il limite vale dal 1° gennaio 2023 (art. 49, c. 1 e 3-bis, D.Lgs. 231/2007).",
    "en": "In 2026 the limit is €5,000: transferring cash between different parties is prohibited for amounts equal to or above €5,000 (you may pay up to €4,999.99), even if the payment is artificially split. The limit has applied since 1 January 2023 (article 49, paragraphs 1 and 3-bis, of Legislative Decree 231/2007)."
   },
   "perche_non_lo_sai": {
@@ -6239,6 +8963,49 @@
   "kb_ref": "KB-TRA-06"
  },
  {
+  "id": "passaggio-proprieta-auto-pra",
+  "fase": 9,
+  "fase_nome": "Micro-bisogni quotidiani",
+  "categoria": "Auto",
+  "titolo": {
+   "it": "Ho comprato un'auto usata: come si registra il passaggio di proprietà?",
+   "en": "I bought a used car: how do I register the transfer of ownership?"
+  },
+  "sintesi": {
+   "it": "L'acquirente chiede la trascrizione del passaggio di proprietà al PRA, presso uno sportello PRA con appuntamento online. Servono la targa, l'istanza unificata e i documenti di identità; per l'acquirente extra-UE residente in Italia, anche il permesso di soggiorno in corso di validità (o la ricevuta se scaduto).",
+   "en": "The buyer asks the PRA (Public Vehicle Register) to record the transfer at a PRA counter, by online appointment. You need the plate number, the unified application and ID documents; a non-EU buyer resident in Italy also needs a valid residence permit (or the receipt if expired)."
+  },
+  "perche_non_lo_sai": {
+   "it": "Chi compra tra privati spesso crede che bastino atto e consegna delle chiavi: finché non si trascrive, le pratiche restano a nome del venditore.",
+   "en": "Private buyers often think a deed and the keys are enough: until it is recorded the paperwork stays in the seller's name."
+  },
+  "profili": [
+   "auto"
+  ],
+  "comune_specifico": false,
+  "trigger": {
+   "tipo": "sempre"
+  },
+  "priorita": 3,
+  "dolore": 3,
+  "frequenza": 3,
+  "servizio_nostos": "essenziale",
+  "partner_categoria": "agenzia-pratiche-auto",
+  "professionista_obbligatorio": false,
+  "fonti": [
+   {
+    "titolo": "ACI – Passaggio di proprietà: trascrizione",
+    "url": "https://aci.gov.it/pratica-auto/passaggio-di-proprieta-trascrizione/"
+   }
+  ],
+  "verificato": true,
+  "data_verifica": "2026-12-14",
+  "tipo_fonte": "ente-pubblico",
+  "riverifica_entro": "2027-06-14",
+  "stato": "verificata",
+  "livello": "pubblico"
+ },
+ {
   "id": "patente-italiana-durata-rinnovo",
   "fase": 9,
   "fase_nome": "Micro-bisogni quotidiani",
@@ -6283,6 +9050,52 @@
   "stato": "verificata",
   "livello": "pubblico",
   "kb_ref": "KB-PAT-03"
+ },
+ {
+  "id": "rifiuti-raccolta-ingombranti",
+  "fase": 9,
+  "fase_nome": "Micro-bisogni quotidiani",
+  "categoria": "Rifiuti",
+  "titolo": {
+   "it": "Mobili vecchi e ingombranti: il ritiro a domicilio",
+   "en": "Old furniture and bulky waste: home collection"
+  },
+  "sintesi": {
+   "it": "Nell'area servita da Alia il ritiro degli ingombranti si prenota online o per telefono; in altri comuni il gestore e le regole cambiano.",
+   "en": "In the Alia area bulky waste collection is booked online or by phone; in other towns operator and rules differ."
+  },
+  "perche_non_lo_sai": {
+   "it": "Al trasloco il materasso o il divano vecchio non si lascia vicino ai cassonetti: è abbandono di rifiuti e si multa.",
+   "en": "When moving, an old mattress or sofa can't be left by the bins: it counts as dumping and is fined."
+  },
+  "profili": [
+   "casa-affitto",
+   "casa-proprieta"
+  ],
+  "comune_specifico": true,
+  "trigger": {
+   "tipo": "evento",
+   "evento": "trasloco",
+   "anticipo_giorni": 7
+  },
+  "priorita": 3,
+  "dolore": 2,
+  "frequenza": 3,
+  "servizio_nostos": "concierge",
+  "partner_categoria": null,
+  "professionista_obbligatorio": false,
+  "fonti": [
+   {
+    "titolo": "Alia Servizi Ambientali – Ritiro ingombranti",
+    "url": "https://www.aliaserviziambientali.it/ritiri-ondemand/ingombranti"
+   }
+  ],
+  "verificato": true,
+  "data_verifica": "2026-12-14",
+  "tipo_fonte": "ente-pubblico",
+  "riverifica_entro": "2027-06-14",
+  "stato": "verificata",
+  "livello": "pubblico"
  },
  {
   "id": "scioperi-calendario",
@@ -6341,8 +9154,8 @@
    "en": "How much are extra-urban bus tickets in Tuscany, and are there discounts for residents?"
   },
   "sintesi": {
-   "it": "Il prezzo dipende dalla distanza. Dal 1° agosto 2026 il biglietto extraurbano di corsa semplice va da 2,00 € (fino a 10 km) a 11,90 € (90-100 km).",
-   "en": "The price depends on distance. From 1 August 2026 a single extra-urban ticket ranges from €2.00 (up to 10 km) to €11.90 (90-100 km)."
+   "it": "Il prezzo dipende dalla distanza. Dal 1° agosto 2026 il biglietto extraurbano di corsa semplice va da 2,00 € (fino a 10 km) a 11,90 € (90-100 km). Chi risiede in Toscana e ha un ISEE fino a 36.151,98 € può avere abbonamenti a tariffa ridotta.",
+   "en": "The price depends on distance. From 1 August 2026 a single extra-urban ticket ranges from €2.00 (up to 10 km) to €11.90 (90-100 km). People resident in Tuscany with an ISEE of up to €36,151.98 can get reduced-fare passes."
   },
   "perche_non_lo_sai": {
    "it": "Per chi vive fuori città gli abbonamenti e le agevolazioni per residenti cambiano molto il costo mensile.",
@@ -6393,8 +9206,8 @@
    "en": "Can I return something I bought online or at home?"
   },
   "sintesi": {
-   "it": "Sì: per contratti a distanza o fuori dai locali commerciali il consumatore ha quattordici giorni per recedere senza motivazione e senza costi diversi da quelli previsti dal Codice del consumo (art. 52 D.Lgs.",
-   "en": "Yes: for distance contracts or those concluded away from business premises the consumer has fourteen days to withdraw without giving reasons and without costs other than those provided by the Consumer Code (article 52 of Legislative Decree 206/2005). The period is thirty days for contracts concluded during unsolicited home visits or organised excursions by…"
+   "it": "Sì: per contratti a distanza o fuori dai locali commerciali il consumatore ha quattordici giorni per recedere senza motivazione e senza costi diversi da quelli previsti dal Codice del consumo (art. 52 D.Lgs. 206/2005). Il termine è di trenta giorni per i contratti conclusi in visite non richieste presso l'abitazione o in escursioni organizzate dal professionista.",
+   "en": "Yes: for distance contracts or those concluded away from business premises the consumer has fourteen days to withdraw without giving reasons and without costs other than those provided by the Consumer Code (article 52 of Legislative Decree 206/2005). The period is thirty days for contracts concluded during unsolicited home visits or organised excursions by the trader."
   },
   "perche_non_lo_sai": {
    "it": "Per acquisti online o a domicilio ci sono 14 giorni per ripensarci, ma non nei negozi fisici.",
@@ -6437,12 +9250,12 @@
    "en": "Public holidays and «bridges»"
   },
   "sintesi": {
-   "it": "Le festività civili e religiose italiane sono fissate per legge; in quei giorni uffici e molti negozi sono chiusi, e quando cadono vicino al weekend si fa il «ponte».",
-   "en": "Italian civil and religious holidays are set by law; offices and many shops close, and when they fall near a weekend people take a «bridge»."
+   "it": "Le festività civili e religiose italiane sono fissate per legge (dal 2026 si aggiunge il 4 ottobre, San Francesco, L. 151/2025); in quei giorni uffici e molti negozi sono chiusi, e quando cadono vicino al weekend si fa il «ponte».",
+   "en": "Italian civil and religious holidays are set by law (from 2026 including 4 October, St Francis, L. 151/2025); offices and many shops close, and when they fall near a weekend people take a «bridge»."
   },
   "perche_non_lo_sai": {
-   "it": "Il 25 aprile, il 1° maggio, il 2 giugno, Ferragosto e l'8 dicembre bloccano pratiche e consegne: chi pianifica un trasloco lo scopre tardi.",
-   "en": "25 April, 1 May, 2 June, Ferragosto and 8 December stall paperwork and deliveries: those planning a move find out late."
+   "it": "Il 25 aprile, il 1° maggio, il 2 giugno, Ferragosto, dal 2026 anche il 4 ottobre (San Francesco) e l'8 dicembre bloccano pratiche e consegne: chi pianifica un trasloco lo scopre tardi.",
+   "en": "25 April, 1 May, 2 June, Ferragosto, from 2026 also 4 October (St Francis) and 8 December stall paperwork and deliveries: those planning a move find out late."
   },
   "profili": [
    "tutti"
@@ -6471,6 +9284,11 @@
    },
    {
     "tipo": "data_annuale",
+    "data": "10-04",
+    "anticipo_giorni": 7
+   },
+   {
+    "tipo": "data_annuale",
     "data": "11-01",
     "anticipo_giorni": 7
    },
@@ -6488,8 +9306,12 @@
   "professionista_obbligatorio": false,
   "fonti": [
    {
-    "titolo": "Normattiva – L. 260/1949 (ricorrenze festive)",
+    "titolo": "Normattiva – L. 260/1949, art. 2 (ricorrenze festive)",
     "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:1949-05-27;260~art2"
+   },
+   {
+    "titolo": "Normattiva – L. 151/2025, festa nazionale di San Francesco (4 ottobre)",
+    "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:2025-10-08;151"
    }
   ],
   "verificato": true,
@@ -6602,8 +9424,8 @@
    "en": "24 June: St John's Day, holiday in Florence"
   },
   "sintesi": {
-   "it": "Il 24 giugno, festa del patrono San Giovanni, a Firenze uffici comunali e molte attività sono chiusi. Ogni Comune ha il suo patrono. (Non verificato: da confermare sulla fonte ufficiale.)",
-   "en": "On 24 June, feast of the patron St John, municipal offices and many businesses close in Florence. Every town has its own patron. (Not verified: to be confirmed on the official source.)"
+   "it": "Il 24 giugno è la festa di San Giovanni Battista, patrono di Firenze. Ogni anno il Comune pubblica un avviso con le chiusure e gli orari di uffici e servizi (anche nel giorno di ponte): conviene controllarlo prima di fissare un appuntamento. Ogni Comune ha il suo patrono.",
+   "en": "24 June is the feast of Saint John the Baptist, patron saint of Florence. Every year the Comune publishes a notice with the closures and hours of its offices and services (including bridge days): check it before booking an appointment. Every municipality has its own patron saint."
   },
   "perche_non_lo_sai": {
    "it": "Il patrono cambia da comune a comune e non compare nei calendari internazionali.",
@@ -6626,15 +9448,15 @@
   "professionista_obbligatorio": false,
   "fonti": [
    {
-    "titolo": "Comune di Firenze – Festa di San Giovanni (pagina non individuata)",
-    "url": "https://www.comune.firenze.it/"
+    "titolo": "Città di Firenze – Aperture e orari uffici per il ponte della festività di San Giovanni (avviso 20/06/2025)",
+    "url": "https://www.comune.firenze.it/istruzione/novita/avvisi/aperture-e-orari-uffici-il-ponte-della-festivita-di-san-giovanni"
    }
   ],
-  "verificato": false,
+  "verificato": true,
   "data_verifica": "2026-12-14",
   "tipo_fonte": "comune",
   "riverifica_entro": "2027-06-14",
-  "stato": "bozza",
+  "stato": "verificata",
   "livello": "pubblico"
  },
  {
@@ -6692,8 +9514,8 @@
    "en": "Can I take a bicycle, a dog or luggage on the Florence tram?"
   },
   "sintesi": {
-   "it": "Sì, con regole precise. La bicicletta e il monopattino si possono portare solo sui tram segnalati e in certi orari.",
-   "en": "Yes, with specific rules. Bicycles and scooters may only be taken on marked trams and at certain times."
+   "it": "Sì, con regole precise. La bicicletta e il monopattino si possono portare solo sui tram segnalati e in certi orari. Gli animali d'affezione viaggiano gratis, uno per passeggero. Ogni passeggero può portare gratis un bagaglio entro limiti di misura e peso.",
+   "en": "Yes, with specific rules. Bicycles and scooters may only be taken on marked trams and at certain times. Pets travel free, one per passenger. Each passenger may take one bag free within size and weight limits."
   },
   "perche_non_lo_sai": {
    "it": "Bici, cani e bagagli hanno regole precise sul tram: meglio saperle prima di salire.",
@@ -6741,8 +9563,8 @@
    "en": "Free Italian courses for foreigners (CPIA)"
   },
   "sintesi": {
-   "it": "I Centri provinciali per l'istruzione degli adulti (CPIA) organizzano corsi di italiano per stranieri, anche utili per il test A2 e l'accordo di integrazione. (Non verificato: da confermare sulla fonte ufficiale.)",
-   "en": "Adult education centres (CPIA) run Italian courses for foreigners, also useful for the A2 test and the integration agreement. (Not verified: to be confirmed on the official source.)"
+   "it": "I Centri provinciali per l'istruzione degli adulti (CPIA) organizzano corsi di italiano per stranieri; a Firenze il CPIA 1 propone percorsi di italiano L2 ai livelli A1, A2 e B1.",
+   "en": "Provincial Adult Education Centres (CPIA) run Italian courses for foreigners; in Florence CPIA 1 offers Italian-as-a-second-language courses at levels A1, A2 and B1."
   },
   "perche_non_lo_sai": {
    "it": "Esistono corsi pubblici gratuiti, ma le iscrizioni si aprono in periodi precisi e i posti finiscono.",
@@ -6769,11 +9591,54 @@
     "url": "https://www.cpia1firenze.edu.it/"
    }
   ],
-  "verificato": false,
+  "verificato": true,
   "data_verifica": "2026-12-14",
   "tipo_fonte": "ente-pubblico",
   "riverifica_entro": "2027-06-14",
-  "stato": "bozza",
+  "stato": "verificata",
+  "livello": "pubblico"
+ },
+ {
+  "id": "cils-b1-cittadinanza-esame",
+  "fase": 10,
+  "fase_nome": "Integrazione e solitudine",
+  "categoria": "Lingua",
+  "titolo": {
+   "it": "Che certificato di italiano serve per la cittadinanza e dove si fa?",
+   "en": "Which Italian language certificate do I need for citizenship and where do I take it?"
+  },
+  "sintesi": {
+   "it": "Il livello B1 è quello richiesto anche per la cittadinanza italiana. La certificazione CILS dell'Università per Stranieri di Siena si può sostenere ai livelli da A1 a C2: sul sito del CILS si trovano le date d'esame e le sedi.",
+   "en": "Level B1 is the one also required for Italian citizenship. The CILS certification of the University for Foreigners of Siena can be taken at levels A1 to C2: exam dates and venues are on the CILS website."
+  },
+  "perche_non_lo_sai": {
+   "it": "Molti iniziano le pratiche di cittadinanza e scoprono tardi che la sessione d'esame più vicina è lontana nel calendario.",
+   "en": "Many start the citizenship process and find out late that the next exam session is months away."
+  },
+  "profili": [
+   "tutti"
+  ],
+  "comune_specifico": false,
+  "trigger": {
+   "tipo": "sempre"
+  },
+  "priorita": 3,
+  "dolore": 3,
+  "frequenza": 3,
+  "servizio_nostos": "essenziale-plus",
+  "partner_categoria": null,
+  "professionista_obbligatorio": false,
+  "fonti": [
+   {
+    "titolo": "CILS – Università per Stranieri di Siena – FAQ",
+    "url": "https://cils.unistrasi.it/1/210/FAQ.htm"
+   }
+  ],
+  "verificato": true,
+  "data_verifica": "2026-12-14",
+  "tipo_fonte": "ente-pubblico",
+  "riverifica_entro": "2027-06-14",
+  "stato": "verificata",
   "livello": "pubblico"
  },
  {
@@ -6786,7 +9651,7 @@
    "en": "How does the Italian test for the EU long-term residence permit work?"
   },
   "sintesi": {
-   "it": "La domanda per sostenere il test si presenta alla Prefettura della provincia di residenza tramite la procedura informatica del sito interno.gov.it, con credenziali SPID o CIE. Il test serve per ottenere il permesso UE per soggiornanti di lungo periodo (D.M.",
+   "it": "La domanda per sostenere il test si presenta alla Prefettura della provincia di residenza tramite la procedura informatica del sito interno.gov.it, con credenziali SPID o CIE. Il test serve per ottenere il permesso UE per soggiornanti di lungo periodo (D.M. 4 giugno 2010).",
    "en": "The application to take the test is filed with the Prefecture of the province of residence via the online procedure on interno.gov.it, with SPID or CIE credentials. The test is required to obtain the EU long-term residence permit (Ministerial Decree 4 June 2010)."
   },
   "perche_non_lo_sai": {
@@ -6825,6 +9690,283 @@
   "stato": "verificata",
   "livello": "pubblico",
   "kb_ref": "KB-PER-12"
+ },
+ {
+  "id": "voto-cittadini-ue-elezioni-comunali",
+  "fase": 10,
+  "fase_nome": "Integrazione e solitudine",
+  "categoria": "Cittadinanza",
+  "titolo": {
+   "it": "Sono cittadino UE residente in Italia: posso votare alle elezioni comunali?",
+   "en": "I am an EU citizen living in Italy: can I vote in municipal elections?"
+  },
+  "sintesi": {
+   "it": "Sì: il cittadino UE residente deve presentare al sindaco del Comune di residenza una domanda di iscrizione nella lista elettorale aggiunta, entro il quinto giorno successivo all'affissione del manifesto di convocazione dei comizi. Per le europee la domanda va presentata entro il novantesimo giorno prima del voto, dichiarando di votare solo in Italia.",
+   "en": "Yes: an EU citizen resident in Italy must apply to the mayor of the municipality of residence to be entered on the supplementary electoral list, by the fifth day after the notice convening the elections is posted. For European elections the application is due by the 90th day before the vote, declaring you will vote only in Italy."
+  },
+  "perche_non_lo_sai": {
+   "it": "Il termine per le comunali è brevissimo e parte dal manifesto, non da un avviso personale.",
+   "en": "The municipal deadline is very short and starts from the public notice, not from a personal letter."
+  },
+  "profili": [
+   "ue"
+  ],
+  "comune_specifico": true,
+  "trigger": {
+   "tipo": "sempre"
+  },
+  "priorita": 3,
+  "dolore": 2,
+  "frequenza": 2,
+  "servizio_nostos": "essenziale",
+  "partner_categoria": null,
+  "professionista_obbligatorio": false,
+  "fonti": [
+   {
+    "titolo": "Ministero dell'Interno – Cittadini comunitari alle urne",
+    "url": "https://www.interno.gov.it/it/temi/elezioni-e-referendum/cittadini-comunitari-urne"
+   }
+  ],
+  "verificato": true,
+  "data_verifica": "2026-12-14",
+  "tipo_fonte": "ente-pubblico",
+  "riverifica_entro": "2027-06-14",
+  "stato": "verificata",
+  "livello": "pubblico"
+ },
+ {
+  "id": "biblioteche-comunali-iscrizione",
+  "fase": 10,
+  "fase_nome": "Integrazione e solitudine",
+  "categoria": "Integrazione",
+  "titolo": {
+   "it": "Biblioteche comunali: tessera gratuita e spazi",
+   "en": "Municipal libraries: free card and spaces"
+  },
+  "sintesi": {
+   "it": "Le biblioteche comunali fiorentine offrono iscrizione, prestito, sale studio e attività; molti comuni toscani hanno servizi simili.",
+   "en": "Florence's municipal libraries offer membership, loans, study rooms and activities; many Tuscan towns have similar services."
+  },
+  "perche_non_lo_sai": {
+   "it": "Sono tra i pochi luoghi gratuiti per lavorare, leggere in lingua e conoscere gente del quartiere.",
+   "en": "They're among the few free places to work, read in your language and meet neighbours."
+  },
+  "profili": [
+   "tutti"
+  ],
+  "comune_specifico": true,
+  "trigger": {
+   "tipo": "dopo_arrivo",
+   "giorni_dopo_arrivo": 30,
+   "anticipo_giorni": 0
+  },
+  "priorita": 2,
+  "dolore": 1,
+  "frequenza": 4,
+  "servizio_nostos": null,
+  "partner_categoria": null,
+  "professionista_obbligatorio": false,
+  "fonti": [
+   {
+    "titolo": "Comune di Firenze – Biblioteche comunali fiorentine: iscrizione",
+    "url": "https://www.comune.firenze.it/servizi/cultura-e-tempo-libero/biblioteche-comunali-fiorentine-iscrizione"
+   }
+  ],
+  "verificato": true,
+  "data_verifica": "2026-12-14",
+  "tipo_fonte": "comune",
+  "riverifica_entro": "2027-06-14",
+  "stato": "verificata",
+  "livello": "pubblico"
+ },
+ {
+  "id": "volontariato-toscana",
+  "fase": 10,
+  "fase_nome": "Integrazione e solitudine",
+  "categoria": "Integrazione",
+  "titolo": {
+   "it": "Fare volontariato in Toscana",
+   "en": "Volunteering in Tuscany"
+  },
+  "sintesi": {
+   "it": "Il Centro servizi volontariato Toscana (Cesvot) supporta le associazioni e orienta chi vuole fare volontariato.",
+   "en": "Tuscany's volunteering service centre (Cesvot) supports associations and guides would-be volunteers."
+  },
+  "perche_non_lo_sai": {
+   "it": "Il volontariato è il modo più rapido per fare amicizie italiane, ma le associazioni non cercano stranieri: bisogna farsi avanti.",
+   "en": "Volunteering is the fastest way to make Italian friends, but associations don't seek foreigners: you must step forward."
+  },
+  "profili": [
+   "tutti",
+   "pensionato"
+  ],
+  "comune_specifico": false,
+  "trigger": {
+   "tipo": "dopo_arrivo",
+   "giorni_dopo_arrivo": 120,
+   "anticipo_giorni": 0
+  },
+  "priorita": 2,
+  "dolore": 2,
+  "frequenza": 3,
+  "servizio_nostos": null,
+  "partner_categoria": null,
+  "professionista_obbligatorio": false,
+  "fonti": [
+   {
+    "titolo": "Cesvot – Chi siamo",
+    "url": "https://www.cesvot.it/chi-siamo"
+   }
+  ],
+  "verificato": true,
+  "data_verifica": "2026-12-14",
+  "tipo_fonte": "ente-pubblico",
+  "riverifica_entro": "2027-06-14",
+  "stato": "verificata",
+  "livello": "pubblico"
+ },
+ {
+  "id": "domenica-al-museo-gratis",
+  "fase": 10,
+  "fase_nome": "Integrazione e solitudine",
+  "categoria": "Cultura",
+  "titolo": {
+   "it": "Musei statali gratis la prima domenica del mese",
+   "en": "State museums free on the first Sunday of the month"
+  },
+  "sintesi": {
+   "it": "Con l'iniziativa «Domenica al museo» del Ministero della cultura i musei statali sono gratuiti la prima domenica del mese.",
+   "en": "Under the Culture Ministry's «Domenica al museo» scheme state museums are free on the first Sunday of the month."
+  },
+  "perche_non_lo_sai": {
+   "it": "Uffizi e Accademia gratis sembrano un sogno, ma le code e le prenotazioni vanno conosciute.",
+   "en": "Free Uffizi and Accademia sound like a dream, but queues and booking rules matter."
+  },
+  "profili": [
+   "tutti"
+  ],
+  "comune_specifico": false,
+  "trigger": {
+   "tipo": "data_annuale",
+   "data": "01-01",
+   "anticipo_giorni": 3
+  },
+  "priorita": 1,
+  "dolore": 1,
+  "frequenza": 4,
+  "servizio_nostos": null,
+  "partner_categoria": null,
+  "professionista_obbligatorio": false,
+  "fonti": [
+   {
+    "titolo": "Ministero della cultura – Domenica al museo",
+    "url": "https://cultura.gov.it/comunicato/27659"
+   }
+  ],
+  "verificato": false,
+  "data_verifica": "2026-12-14",
+  "nota_verifica": {
+   "it": "Non verificato: da confermare sulla fonte ufficiale.",
+   "en": "Not verified: to be confirmed on the official source."
+  },
+  "tipo_fonte": "ente-pubblico",
+  "riverifica_entro": "2027-06-14",
+  "stato": "bozza",
+  "livello": "pubblico"
+ },
+ {
+  "id": "lutto-dichiarazione-di-morte-24-ore",
+  "fase": 11,
+  "fase_nome": "Grandi eventi della vita",
+  "categoria": "Lutto",
+  "titolo": {
+   "it": "Un familiare è morto in Italia: entro quanto va dichiarato il decesso?",
+   "en": "A relative has died in Italy: by when must the death be declared?"
+  },
+  "sintesi": {
+   "it": "La dichiarazione di morte si fa all'ufficiale dello stato civile del luogo del decesso entro ventiquattro ore dal decesso (art. 72 DPR 396/2000), anche in formato digitale con invio per PEC. La fanno i congiunti o le altre persone indicate dalla norma.",
+   "en": "The declaration of death is made to the civil registrar of the place of death within twenty-four hours of the death (art. 72, DPR 396/2000), also in digital format by certified email. It is made by relatives or the other persons named in the rule."
+  },
+  "perche_non_lo_sai": {
+   "it": "In un momento di dolore e in un Paese non proprio, il termine è breve e di solito se ne occupano le pompe funebri: sapere chi lo fa evita doppioni.",
+   "en": "In a moment of grief and in a foreign country the deadline is short and usually handled by the funeral director: knowing who does it avoids duplication."
+  },
+  "profili": [
+   "tutti"
+  ],
+  "comune_specifico": true,
+  "trigger": {
+   "tipo": "evento",
+   "evento": "lutto",
+   "anticipo_giorni": 0
+  },
+  "priorita": 5,
+  "dolore": 5,
+  "frequenza": 1,
+  "servizio_nostos": "famiglia-patrimonio",
+  "partner_categoria": "avvocato",
+  "professionista_obbligatorio": false,
+  "fonti": [
+   {
+    "titolo": "Normattiva – DPR 396/2000, art. 72 (dichiarazione di morte)",
+    "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:presidente.repubblica:decreto:2000-11-03;396~art72"
+   }
+  ],
+  "verificato": true,
+  "data_verifica": "2026-12-14",
+  "tipo_fonte": "legge",
+  "riverifica_entro": "2027-12-14",
+  "stato": "verificata",
+  "livello": "pubblico"
+ },
+ {
+  "id": "nascita-figlio-dichiarazione-10-giorni",
+  "fase": 11,
+  "fase_nome": "Grandi eventi della vita",
+  "categoria": "Famiglia",
+  "titolo": {
+   "it": "È nato mio figlio in Toscana: entro quando va dichiarata la nascita?",
+   "en": "My child was born in Tuscany: by when must the birth be declared?"
+  },
+  "sintesi": {
+   "it": "La dichiarazione di nascita si può rendere entro tre giorni presso la direzione sanitaria dell'ospedale, oppure entro dieci giorni presso il Comune dove è avvenuto il parto (art. 30 DPR 396/2000). Per i cittadini stranieri è obbligatorio il passaporto.",
+   "en": "The birth can be declared within three days at the hospital's medical directorate, or within ten days at the municipality where the birth took place (art. 30, DPR 396/2000). Foreign citizens must present their passport."
+  },
+  "perche_non_lo_sai": {
+   "it": "Nei giorni dopo il parto nessuno ricorda il termine: conviene saperlo in anticipo e portare il passaporto.",
+   "en": "In the days after the birth nobody remembers the deadline: it helps to know it in advance and to bring your passport."
+  },
+  "profili": [
+   "famiglia-figli"
+  ],
+  "comune_specifico": true,
+  "trigger": {
+   "tipo": "evento",
+   "evento": "nascita-figlio",
+   "anticipo_giorni": 0
+  },
+  "priorita": 5,
+  "dolore": 4,
+  "frequenza": 2,
+  "servizio_nostos": "famiglia",
+  "partner_categoria": "traduttore",
+  "professionista_obbligatorio": false,
+  "fonti": [
+   {
+    "titolo": "Normattiva – DPR 396/2000, art. 30 (dichiarazione di nascita)",
+    "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:presidente.repubblica:decreto:2000-11-03;396~art30"
+   },
+   {
+    "titolo": "USL Toscana Centro – Come effettuare la dichiarazione di nascita",
+    "url": "https://www.uslcentro.toscana.it/percorso-nascita/la-nascita/la-dichiarazione-di-nascita/chi-puo-fare-la-dichiarazione"
+   }
+  ],
+  "verificato": true,
+  "data_verifica": "2026-12-14",
+  "tipo_fonte": "legge",
+  "riverifica_entro": "2027-12-14",
+  "stato": "verificata",
+  "livello": "pubblico"
  },
  {
   "id": "cittadinanza-per-residenza",
@@ -7070,6 +10212,55 @@
   "livello": "pubblico"
  },
  {
+  "id": "successione-straniero-legge-applicabile",
+  "fase": 11,
+  "fase_nome": "Grandi eventi della vita",
+  "categoria": "Patrimonio",
+  "titolo": {
+   "it": "Sono residente in Italia ma straniero: quale legge si applica alla mia eredità?",
+   "en": "I live in Italy but I am a foreigner: which law governs my estate?"
+  },
+  "sintesi": {
+   "it": "Non verificato: il Regolamento (UE) n. 650/2012 sulle successioni indica come regola generale la legge del Paese di ultima residenza abituale, con possibilità di scegliere per testamento la legge della propria cittadinanza. Il testo ufficiale su EUR-Lex non è stato letto: servono conferma sulla fonte e consulenza di un notaio.",
+   "en": "Not verified: Regulation (EU) No 650/2012 on succession sets as the general rule the law of the country of last habitual residence, with the option to choose by will the law of one's nationality. The official EUR-Lex text was not read: confirmation from the source and a notary's advice are needed."
+  },
+  "perche_non_lo_sai": {
+   "it": "Chi sposta la residenza in Toscana può trovarsi con un testamento scritto per un altro ordinamento.",
+   "en": "Someone who moves residence to Tuscany may hold a will written for another legal system."
+  },
+  "profili": [
+   "patrimonio"
+  ],
+  "comune_specifico": false,
+  "trigger": {
+   "tipo": "dopo_arrivo",
+   "giorni_dopo_arrivo": 180,
+   "anticipo_giorni": 30
+  },
+  "priorita": 4,
+  "dolore": 4,
+  "frequenza": 1,
+  "servizio_nostos": "famiglia-patrimonio",
+  "partner_categoria": "notaio",
+  "professionista_obbligatorio": true,
+  "fonti": [
+   {
+    "titolo": "EUR-Lex – Regolamento (UE) n. 650/2012 (testo non letto: fetch bloccato)",
+    "url": "https://eur-lex.europa.eu/eli/reg/2012/650/oj/eng"
+   }
+  ],
+  "verificato": false,
+  "data_verifica": "2026-12-14",
+  "tipo_fonte": "legge",
+  "riverifica_entro": "2027-12-14",
+  "stato": "bozza",
+  "livello": "pubblico",
+  "nota_verifica": {
+   "it": "Non verificato: da confermare sulla fonte ufficiale.",
+   "en": "Not verified: to be confirmed on the official source."
+  }
+ },
+ {
   "id": "disoccupazione-naspi",
   "fase": 11,
   "fase_nome": "Grandi eventi della vita",
@@ -7116,6 +10307,56 @@
   "kb_ref": "KB-LAV-04"
  },
  {
+  "id": "divorzio-internazionale-legge-applicabile",
+  "fase": 11,
+  "fase_nome": "Grandi eventi della vita",
+  "categoria": "Famiglia",
+  "titolo": {
+   "it": "Separazione e divorzio di una coppia internazionale",
+   "en": "Separation and divorce of an international couple"
+  },
+  "sintesi": {
+   "it": "Per i divorzi con elementi internazionali la legge applicabile segue il Regolamento (UE) 1259/2010 (Roma III), che permette ai coniugi di sceglierla.",
+   "en": "For cross-border divorces the applicable law follows Regulation (EU) 1259/2010 (Rome III), which lets spouses choose it."
+  },
+  "perche_non_lo_sai": {
+   "it": "Il Paese in cui ci si separa cambia tempi, costi e diritti: pochi ci pensano finché va tutto bene.",
+   "en": "The country where you separate changes timing, costs and rights: few consider it while all is well."
+  },
+  "profili": [
+   "famiglia-figli",
+   "patrimonio"
+  ],
+  "comune_specifico": false,
+  "trigger": {
+   "tipo": "evento",
+   "evento": "crisi-coppia",
+   "anticipo_giorni": 0
+  },
+  "priorita": 3,
+  "dolore": 5,
+  "frequenza": 1,
+  "servizio_nostos": "famiglia",
+  "partner_categoria": "avvocato",
+  "professionista_obbligatorio": true,
+  "fonti": [
+   {
+    "titolo": "EUR-Lex – Regolamento (UE) 1259/2010",
+    "url": "https://eur-lex.europa.eu/legal-content/IT/TXT/?uri=CELEX:32010R1259"
+   }
+  ],
+  "verificato": false,
+  "data_verifica": "2026-12-14",
+  "nota_verifica": {
+   "it": "Non verificato: da confermare sulla fonte ufficiale.",
+   "en": "Not verified: to be confirmed on the official source."
+  },
+  "tipo_fonte": "legge",
+  "riverifica_entro": "2027-12-14",
+  "stato": "bozza",
+  "livello": "pubblico"
+ },
+ {
   "id": "soggiorno-permanente-ue-5-anni",
   "fase": 11,
   "fase_nome": "Grandi eventi della vita",
@@ -7125,8 +10366,8 @@
    "en": "After how many years does an EU citizen obtain permanent residence?"
   },
   "sintesi": {
-   "it": "Dopo cinque anni di soggiorno legale e continuativo in Italia. Da quel momento il diritto non dipende più da lavoro, risorse o assicurazione.",
-   "en": "After five years of lawful, continuous residence in Italy. From then on the right no longer depends on work, resources or insurance."
+   "it": "Dopo cinque anni di soggiorno legale e continuativo in Italia. Da quel momento il diritto non dipende più da lavoro, risorse o assicurazione. Su richiesta il Comune rilascia un attestato.",
+   "en": "After five years of lawful, continuous residence in Italy. From then on the right no longer depends on work, resources or insurance. On request, the municipality issues a certificate."
   },
   "perche_non_lo_sai": {
    "it": "Dopo 5 anni il diritto diventa permanente, ma l'attestazione va chiesta: non arriva da sola.",
@@ -7221,8 +10462,8 @@
    "en": "Am I entitled to the municipal maternity allowance if I have a child in Florence?"
   },
   "sintesi": {
-   "it": "L'assegno di maternità spetta alla madre non lavoratrice (o con indennità inferiore) residente in Italia, se è cittadina italiana o comunitaria, oppure cittadina non UE con permesso UE di lungo periodo, carta di soggiorno di familiare UE, status di rifugiata o protezione sussidiaria, permesso unico lavoro (e familiari) o apolide, con ISEE entro il limite…",
-   "en": "The maternity allowance is for a non-working mother (or one with a lower indemnity) resident in Italy, if she is an Italian or EU citizen, or a non-EU citizen with the EU long-term permit, a residence card as an EU family member, refugee or subsidiary protection status, single work permit (and family members) or stateless, with ISEE within the limit…"
+   "it": "L'assegno di maternità spetta alla madre non lavoratrice (o con indennità inferiore) residente in Italia, se è cittadina italiana o comunitaria, oppure cittadina non UE con permesso UE di lungo periodo, carta di soggiorno di familiare UE, status di rifugiata o protezione sussidiaria, permesso unico lavoro (e familiari) o apolide, con ISEE entro il limite (20.382,90 € per il 2025).",
+   "en": "The maternity allowance is for a non-working mother (or one with a lower indemnity) resident in Italy, if she is an Italian or EU citizen, or a non-EU citizen with the EU long-term permit, a residence card as an EU family member, refugee or subsidiary protection status, single work permit (and family members) or stateless, with ISEE within the limit (€20,382.90 for 2025)."
   },
   "perche_non_lo_sai": {
    "it": "L'assegno di maternità del Comune ha requisiti di reddito e un termine di sei mesi dalla nascita.",
@@ -7317,7 +10558,7 @@
    "en": "How do we form a civil union in Florence if one of us is a foreign national?"
   },
   "sintesi": {
-   "it": "Due persone maggiorenni dello stesso sesso costituiscono un'unione civile con dichiarazione davanti all'ufficiale di stato civile e due testimoni (L. 76/2016).",
+   "it": "Due persone maggiorenni dello stesso sesso costituiscono un'unione civile con dichiarazione davanti all'ufficiale di stato civile e due testimoni (L. 76/2016). Si prende prima un appuntamento per il verbale di richiesta.",
    "en": "Two adults of the same sex form a civil union by declaration before the civil registrar and two witnesses (Law 76/2016). You first book an appointment for the request record."
   },
   "perche_non_lo_sai": {
@@ -7352,5 +10593,140 @@
   "stato": "verificata",
   "livello": "pubblico",
   "kb_ref": "KB-FAM-04"
+ },
+ {
+  "id": "aire-iscrizione-90-giorni",
+  "fase": 12,
+  "fase_nome": "Andarsene o tornare",
+  "categoria": "Residenza",
+  "titolo": {
+   "it": "Mi trasferisco all'estero da cittadino italiano: devo iscrivermi all'AIRE?",
+   "en": "I am an Italian citizen moving abroad: do I have to register with AIRE?"
+  },
+  "sintesi": {
+   "it": "I cittadini italiani che trasferiscono la residenza all'estero per più di dodici mesi devono chiedere l'iscrizione all'Anagrafe degli Italiani Residenti all'Estero (AIRE) entro novanta giorni dall'espatrio.",
+   "en": "Italian citizens who move their residence abroad for more than twelve months must apply to be entered in the register of Italians residing abroad (AIRE) within ninety days of emigrating."
+  },
+  "perche_non_lo_sai": {
+   "it": "Chi parte «per un po'» resta spesso residente in Italia sulla carta, con conseguenze su tasse e sanità.",
+   "en": "People who leave «for a while» often stay resident in Italy on paper, with consequences for tax and healthcare."
+  },
+  "profili": [
+   "tutti"
+  ],
+  "comune_specifico": true,
+  "trigger": {
+   "tipo": "evento",
+   "evento": "lasciare-casa",
+   "anticipo_giorni": 30
+  },
+  "priorita": 5,
+  "dolore": 4,
+  "frequenza": 2,
+  "servizio_nostos": "trasferimento-2027",
+  "partner_categoria": "commercialista",
+  "professionista_obbligatorio": false,
+  "fonti": [
+   {
+    "titolo": "Città di Firenze – Iscrizione all'Anagrafe Italiani Residenti Estero (AIRE)",
+    "url": "https://www.comune.firenze.it/servizi/anagrafe-e-stato-civile/iscrizione-allanagrafe-italiani-residenti-estero-aire"
+   }
+  ],
+  "verificato": true,
+  "data_verifica": "2026-12-14",
+  "tipo_fonte": "comune",
+  "riverifica_entro": "2027-06-14",
+  "stato": "verificata",
+  "livello": "pubblico"
+ },
+ {
+  "id": "cancellazione-anagrafica-trasferimento-estero",
+  "fase": 12,
+  "fase_nome": "Andarsene o tornare",
+  "categoria": "Residenza",
+  "titolo": {
+   "it": "Lascio l'Italia: come mi cancello dall'anagrafe di Firenze?",
+   "en": "I am leaving Italy: how do I be removed from the Florence population register?"
+  },
+  "sintesi": {
+   "it": "Chi non ha più la dimora abituale a Firenze perché si trasferisce all'estero (cittadini comunitari o stranieri extra-UE) deve comunicarlo all'Ufficio Anagrafe con il modulo del Comune, compilato e firmato, allegando il documento d'identità. Si invia per PEC (anche da indirizzo non PEC), per raccomandata o, in via residuale, per fax; comporta la cancellazione dall'ANPR.",
+   "en": "Anyone who no longer has their habitual residence in Florence because they move abroad (EU or non-EU citizens) must tell the Registry Office using the Comune's form, completed and signed, attaching an ID document. It is sent by certified email (accepted from any address), registered post or, as a last resort, fax; it leads to removal from the ANPR."
+  },
+  "perche_non_lo_sai": {
+   "it": "Chi parte e non comunica nulla resta iscritto all'anagrafe del Comune.",
+   "en": "Anyone who leaves without telling the Comune stays on its population register."
+  },
+  "profili": [
+   "tutti"
+  ],
+  "comune_specifico": true,
+  "trigger": {
+   "tipo": "evento",
+   "evento": "lasciare-casa",
+   "anticipo_giorni": 30
+  },
+  "priorita": 5,
+  "dolore": 4,
+  "frequenza": 2,
+  "servizio_nostos": "trasferimento-2027",
+  "partner_categoria": "commercialista",
+  "professionista_obbligatorio": false,
+  "fonti": [
+   {
+    "titolo": "Città di Firenze – Residenza: cancellazione anagrafica per trasferimento all'estero",
+    "url": "https://www.comune.firenze.it/servizi/anagrafe-e-stato-civile/residenza-cancellazione-anagrafica-trasferimento-allestero"
+   }
+  ],
+  "verificato": true,
+  "data_verifica": "2026-12-14",
+  "tipo_fonte": "comune",
+  "riverifica_entro": "2027-06-14",
+  "stato": "verificata",
+  "livello": "pubblico"
+ },
+ {
+  "id": "pensione-inps-estero-esistenza-in-vita",
+  "fase": 12,
+  "fase_nome": "Andarsene o tornare",
+  "categoria": "Pensione",
+  "titolo": {
+   "it": "Mi trasferisco all'estero e prendo la pensione INPS: che controllo devo aspettarmi?",
+   "en": "I am moving abroad and receive an INPS pension: what check should I expect?"
+  },
+  "sintesi": {
+   "it": "I pensionati che ricevono la pensione INPS fuori dall'Italia sono sottoposti ogni anno all'accertamento dell'esistenza in vita: un modulo da compilare e consegnare alla banca incaricata (al momento Citibank). Alcuni gruppi hanno controlli alternativi, per esempio chi risiede in Stati con cui l'INPS ha accordi di scambio dati.",
+   "en": "Pensioners who receive their INPS pension outside Italy undergo an annual proof-of-life check: a form to complete and return to the appointed bank (currently Citibank). Some groups have alternative checks, for example those living in countries with which INPS has data-exchange agreements."
+  },
+  "perche_non_lo_sai": {
+   "it": "Il controllo è annuale: chi si trasferisce spesso non sa che esiste.",
+   "en": "The check is annual: people who move often do not know it exists."
+  },
+  "profili": [
+   "pensionato"
+  ],
+  "comune_specifico": false,
+  "trigger": {
+   "tipo": "evento",
+   "evento": "lasciare-casa",
+   "anticipo_giorni": 60
+  },
+  "priorita": 4,
+  "dolore": 4,
+  "frequenza": 2,
+  "servizio_nostos": "trasferimento-2027",
+  "partner_categoria": "caf-patronato",
+  "professionista_obbligatorio": false,
+  "fonti": [
+   {
+    "titolo": "INPS – Accertamento dell'esistenza in vita: cos'è e come funziona (agg. 01/10/2026)",
+    "url": "https://www.inps.it/it/it/dettaglio-scheda.it.schede-servizio-strumento.schede-servizi.accertamento-dell-esistenza-in-vita-cos-e-come-funziona--50197.accertamento-dell-esistenza-in-vita-cos-e-come-funziona-.html"
+   }
+  ],
+  "verificato": true,
+  "data_verifica": "2026-12-14",
+  "tipo_fonte": "ente-pubblico",
+  "riverifica_entro": "2027-06-14",
+  "stato": "verificata",
+  "livello": "pubblico"
  }
 ]
