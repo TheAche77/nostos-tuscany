@@ -1,3 +1,10 @@
+@font-face{font-family:'Cormorant Garamond';font-style:italic;font-weight:400;font-display:swap;src:url(fonts/cormorant-garamond-italic-var.woff2) format('woff2');unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD}
+@font-face{font-family:'Cormorant Garamond';font-style:italic;font-weight:500;font-display:swap;src:url(fonts/cormorant-garamond-italic-var.woff2) format('woff2');unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD}
+@font-face{font-family:'Cormorant Garamond';font-style:normal;font-weight:400;font-display:swap;src:url(fonts/cormorant-garamond-roman-var.woff2) format('woff2');unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD}
+@font-face{font-family:'Cormorant Garamond';font-style:normal;font-weight:500;font-display:swap;src:url(fonts/cormorant-garamond-roman-var.woff2) format('woff2');unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD}
+@font-face{font-family:'Cormorant Garamond';font-style:normal;font-weight:600;font-display:swap;src:url(fonts/cormorant-garamond-roman-var.woff2) format('woff2');unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD}
+@font-face{font-family:'Inter';font-style:normal;font-weight:400;font-display:swap;src:url(fonts/inter-roman-var.woff2) format('woff2');unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD}
+@font-face{font-family:'Inter';font-style:normal;font-weight:600;font-display:swap;src:url(fonts/inter-roman-var.woff2) format('woff2');unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD}
 :root{--avorio:#F6EFE4;--avorio2:#EFE6D6;--cipresso:#2F3B2F;--cipresso2:#243024;--terra:#B5573A;--cotto:#8F4029;--oro:#C9A66B;--ink:#1E1E1E;--mute:#4F5A4F;--line:#DCD0BC;--r:14px;--ease:cubic-bezier(.22,.61,.36,1)}
 *{box-sizing:border-box}
 html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
@@ -254,3 +261,14 @@ footer .links{display:flex;flex-wrap:wrap;gap:4px 22px}
 /* header con 10 voci di menu (13/12/2026) */
 .hdr .wrap{max-width:1600px}
 @media (max-width:1660px){.nav{display:none}.menu-t{display:inline-flex}.lang{margin-left:auto}.nav.open{display:flex;position:fixed;top:68px;left:0;right:0;flex-direction:column;background:var(--avorio);padding:10px 16px 20px;box-shadow:0 20px 40px -20px rgba(0,0,0,.3);max-height:calc(100vh - 68px);overflow:auto}.nav.open a{color:var(--cipresso)!important;font-size:18px;min-height:52px;border-bottom:1px solid var(--line);border-radius:0}}
+
+/* NOSTOS-COMPLIANCE: pre-launch banner, disabled form, notices */
+.prelaunch{position:fixed;left:0;right:0;bottom:0;z-index:90;background:var(--cipresso);color:var(--avorio);font-size:15px;line-height:1.45;padding:10px 0;border-top:3px solid var(--oro)}
+.prelaunch .wrap{display:flex;gap:12px;align-items:baseline}
+.prelaunch b{color:var(--oro);white-space:nowrap;text-transform:uppercase;letter-spacing:.06em;font-size:13px}
+body{padding-bottom:84px}
+@media (max-width:760px){.prelaunch{font-size:14px}.prelaunch .wrap{flex-direction:column;gap:2px}body{padding-bottom:132px}}
+.mcta{display:none!important}
+.cf-warn{background:var(--avorio2);border-left:4px solid var(--oro);padding:14px 16px;border-radius:8px;font-size:17px;margin:0 0 18px;color:var(--ink)}
+.cf-off fieldset{border:0;padding:0;margin:0;display:grid;gap:16px;opacity:.55}
+.cf-off .btn[disabled]{opacity:.55;cursor:not-allowed;pointer-events:none}
