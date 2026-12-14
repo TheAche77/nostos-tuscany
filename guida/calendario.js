@@ -10,42 +10,42 @@ var DAY=864e5;
 /* ---------------- testi ---------------- */
 var T={
 it:{fasi:["Prima di decidere","Entrare in regola","Fisco e patrimonio","Casa","Salute","Famiglia","Lavoro e impresa","Burocrazia quotidiana","Micro-bisogni quotidiani","Integrazione e solitudine","Grandi eventi della vita","Andarsene o tornare"],
- buckets:{past:"Già da fare",d30:"Prossimi 30 giorni",m3:"Prossimi 3 mesi",y1:"Entro un anno",later:"Più avanti",always:"Da sapere",event:"Eventi di vita",undated:"Senza data"},
+ buckets:{past:"Da controllare",pre:"Prima dell'arrivo",d30:"Prossimi 30 giorni",m3:"Prossimi 3 mesi",y1:"Entro un anno",later:"Più avanti",always:"Da sapere",event:"Eventi di vita",undated:"Senza data"},
  months:["gen","feb","mar","apr","mag","giu","lug","ago","set","ott","nov","dic"],
  monthsL:["gennaio","febbraio","marzo","aprile","maggio","giugno","luglio","agosto","settembre","ottobre","novembre","dicembre"],
- why:"Perché non lo vede arrivare", pro:"Serve un professionista abilitato", nopro:"Nostos coordina", unv:"non verificato", ver:"verificato", src:"Fonti", nosrc:"Fonte da aggiungere",
- guide:"Apra la scheda", svc:"Servizio Nostos", partner:"Professionista di riferimento", done:"Fatto", remind:"Promemoria", daysBefore:"giorni prima",
- inDays:function(n){return n===0?"oggi":n===1?"domani":"tra "+n+" giorni";}, ago:function(n){return n===1?"scaduto da 1 giorno":"scaduto da "+n+" giorni";},
+ why:"Perché è utile saperlo prima", pro:"Serve un professionista abilitato", nopro:"Nostos coordina", unv:"non verificato", ver:"fonte ufficiale indicata", src:"Fonti", nosrc:"Fonte da aggiungere",
+ guide:"Apra la scheda",srcOpen:"Apra la fonte ufficiale", svc:"Servizio Nostos", partner:"Professionista di riferimento", done:"Fatto", remind:"Promemoria", daysBefore:"giorni prima",
+ inDays:function(n){return n===0?"oggi":n===1?"domani":"tra "+n+" giorni";}, ago:function(n){return n===1?"scaduto da 1 giorno":"scaduto da "+n+" giorni";},legal:"Termine di legge",est:"Stima indicativa, non è una scadenza di legge",by:"Consigliato entro",byLegal:"Entro il",passed:"Data indicativa già trascorsa: verifichi con l'ente o con un professionista se serve ancora.",
  ready:"pronto per la Toscana",comune:"Il Suo comune",comuneData:function(c){return "Regola specifica del Comune di "+c+".";},comuneSee:function(c){return "Vedi la regola del Comune di "+c+" nel calendario";},comStar:"★ = regole del comune già raccolte", of:"di", items:"cose da sapere e da fare", empty:"Nessuna voce per questi filtri.",
  comuneNote:function(c){return "Le regole cambiano da comune a comune: verifichi con il Comune di "+c+".";}, comuneNoneSel:"Le regole cambiano da comune a comune: scelga il Suo comune.",
- ics:"Calendario .ics", icsOne:"Aggiungi al calendario", print:"Stampa / PDF", share:"Copia link", copied:"Link copiato", reset:"Azzera spunte",
+ icsWarn:"Il file contiene i titoli e le date delle voci scelte. Se lo importa in un calendario online (Google, Apple, Microsoft…), quei dati passano al fornitore del calendario. Vuole scaricarlo?",icsEst:"Data indicativa, non è una scadenza di legge.",shareWarn:"Il link contiene la data di arrivo e le scelte del profilo (cittadinanza, età dei figli, auto, casa, lavoro, patrimonio, comune), ma non gli eventi di vita. Lo condivida solo con chi vuole: chi lo apre lo vede nell'indirizzo e nella cronologia del proprio browser.",shareMake:"Crea link da condividere",shareCopy:"Copia",wiped:"Dati cancellati da questo dispositivo.",exNote:"Sta vedendo un profilo di esempio: non viene salvato.",remOn:"Il profilo e le spunte sono salvati solo su questo dispositivo.",remWait:"Attivo. Il salvataggio parte quando inserisce i Suoi dati (gli esempi non vengono salvati).",ics:"Calendario .ics", icsOne:"Aggiungi al calendario", print:"Stampa / PDF", share:"Crea link da condividere", copied:"Link copiato", reset:"Azzera spunte",
  demo:"Anteprima con dati di esempio: l'archivio completo delle schede è in preparazione. Le voci qui sotto sono dimostrative e non verificate.",
- dataInfo:function(n,v){return n+" schede caricate, di cui "+v+" verificate su fonte ufficiale.";},
+ dataInfo:function(n,v){return n+" schede caricate; per "+v+" la fonte ufficiale è stata controllata in automatico, non ancora riletta da un professionista.";},
  evDate:"Data prevista (facoltativa)", evNoDate:"Indichi una data per collocarlo nel calendario.",
- tier:"Il livello più vicino al Suo profilo", tierNote:"Prezzi indicativi di pre-lancio, IVA inclusa. Nessun contratto e nessun pagamento prima della costituzione della società.",
+ tier:"Il livello più vicino al Suo profilo", tierNote:"Suggerimento automatico e indicativo, calcolato nel Suo browser dalle risposte che ha dato. Non è un'offerta vincolante. Prezzi indicativi di pre-lancio, IVA inclusa. Nessun contratto e nessun pagamento prima della costituzione della società.",
  river:"Il fiume del Suo primo anno", today:"oggi", arrival:"arrivo", search:"Cerca…", all:"Tutte",
  icsDesc:"Data indicativa. Verifichi sempre la scheda e le fonti. Consulenze fiscali, legali e mediche solo da professionisti abilitati.",
  calName:"Nostos · Il mio calendario Toscana", noDated:"Non ci sono voci con data da esportare.",
- evLabels:{"nuova-casa":"Cambio casa","firma-contratto-affitto":"Firmo un contratto d'affitto","notifica-multa":"Mi arriva una multa","perdita-lavoro":"Perdo il lavoro","scadenza-permesso":"Mi scade il permesso","rinnovo-permesso":"Rinnovo il permesso","viaggio-estero":"Viaggio all'estero","ricerca-casa":"Cerco casa","ricongiungimento-familiare":"Mi raggiunge la famiglia","firma-compromesso":"Firmo il compromesso","ospitare-straniero":"Ospito uno straniero","lasciare-casa":"Lascio la casa","inizio-attivita":"Avvio un'attività","assunzione-domestico":"Assumo una persona in casa","residenza-ottenuta":"Ho ottenuto la residenza","scadenza-assicurazione-auto":"Scade l'assicurazione auto","scadenza-bollo":"Scade il bollo auto","scadenza-revisione":"Scade la revisione","scadenza-patente":"Scade la patente","unione-civile":"Unione civile","nascita-figlio":"Aspetto un figlio","acquisto-casa":"Compro casa","compro-casa":"Compro casa","matrimonio":"Mi sposo","separazione":"Separazione o divorzio","divorzio":"Separazione o divorzio","lutto":"Un lutto","decesso":"Un lutto","malattia":"Una malattia grave","malattia-grave":"Una malattia grave","arrivo-genitori":"Arrivano i miei genitori","genitori-anziani":"Arrivano i miei genitori","apertura-attivita":"Apro un'attività","apertura-partita-iva":"Apro la partita IVA","cambio-lavoro":"Cambio lavoro","ristrutturazione":"Ristrutturo casa","trasloco":"Cambio casa o comune","cambio-residenza":"Cambio casa o comune","partenza":"Lascio l'Italia","rientro":"Lascio l'Italia","cittadinanza":"Chiedo la cittadinanza","nuovo-animale":"Prendo un animale","assunzione-colf":"Assumo una persona in casa","iscrizione-scuola":"Iscrivo un figlio a scuola"}
+ evLabels:{"arrivo-ospiti":"Arrivano ospiti","nuova-casa":"Cambio casa","firma-contratto-affitto":"Firmo un contratto d'affitto","notifica-multa":"Mi arriva una multa","perdita-lavoro":"Perdo il lavoro","scadenza-permesso":"Mi scade il permesso","rinnovo-permesso":"Rinnovo il permesso","viaggio-estero":"Viaggio all'estero","ricerca-casa":"Cerco casa","ricongiungimento-familiare":"Mi raggiunge la famiglia","firma-compromesso":"Firmo il compromesso","ospitare-straniero":"Ospito uno straniero","lasciare-casa":"Lascio la casa","inizio-attivita":"Avvio un'attività","assunzione-domestico":"Assumo una persona in casa","residenza-ottenuta":"Ho ottenuto la residenza","scadenza-assicurazione-auto":"Scade l'assicurazione auto","scadenza-bollo":"Scade il bollo auto","scadenza-revisione":"Scade la revisione","scadenza-patente":"Scade la patente","unione-civile":"Unione civile","nascita-figlio":"Aspetto un figlio","acquisto-casa":"Compro casa","compro-casa":"Compro casa","matrimonio":"Mi sposo","separazione":"Separazione o divorzio","divorzio":"Separazione o divorzio","lutto":"Un lutto","decesso":"Un lutto","malattia":"Una malattia grave","malattia-grave":"Una malattia grave","arrivo-genitori":"Arrivano i miei genitori","genitori-anziani":"Arrivano i miei genitori","apertura-attivita":"Apro un'attività","apertura-partita-iva":"Apro la partita IVA","cambio-lavoro":"Cambio lavoro","ristrutturazione":"Ristrutturo casa","trasloco":"Cambio casa o comune","cambio-residenza":"Cambio casa o comune","partenza":"Lascio l'Italia","rientro":"Lascio l'Italia","cittadinanza":"Chiedo la cittadinanza","nuovo-animale":"Prendo un animale","assunzione-colf":"Assumo una persona in casa","iscrizione-scuola":"Iscrivo un figlio a scuola"}
 },
 en:{fasi:["Before deciding","Getting legal","Tax and assets","Home","Health","Family","Work and business","Everyday paperwork","Everyday micro-needs","Belonging and loneliness","Big life events","Leaving or returning"],
- buckets:{past:"Already due",d30:"Next 30 days",m3:"Next 3 months",y1:"Within a year",later:"Further ahead",always:"Good to know",event:"Life events",undated:"No date"},
+ buckets:{past:"To check",pre:"Before arrival",d30:"Next 30 days",m3:"Next 3 months",y1:"Within a year",later:"Further ahead",always:"Good to know",event:"Life events",undated:"No date"},
  months:["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"],
  monthsL:["January","February","March","April","May","June","July","August","September","October","November","December"],
- why:"Why you won't see it coming", pro:"A licensed professional is required", nopro:"Nostos coordinates", unv:"not verified", ver:"verified", src:"Sources", nosrc:"Source to be added",
- guide:"Open the guide", svc:"Nostos service", partner:"Professional to involve", done:"Done", remind:"Reminder", daysBefore:"days before",
- inDays:function(n){return n===0?"today":n===1?"tomorrow":"in "+n+" days";}, ago:function(n){return n===1?"overdue by 1 day":"overdue by "+n+" days";},
+ why:"Why it helps to know early", pro:"A licensed professional is required", nopro:"Nostos coordinates", unv:"not verified", ver:"official source listed", src:"Sources", nosrc:"Source to be added",
+ guide:"Open the guide",srcOpen:"Open the official source", svc:"Nostos service", partner:"Professional to involve", done:"Done", remind:"Reminder", daysBefore:"days before",
+ inDays:function(n){return n===0?"today":n===1?"tomorrow":"in "+n+" days";}, ago:function(n){return n===1?"overdue by 1 day":"overdue by "+n+" days";},legal:"Legal deadline",est:"Indicative estimate, not a legal deadline",by:"Suggested by",byLegal:"By",passed:"Indicative date already passed: check with the authority or a professional whether it still applies.",
  ready:"ready for Tuscany",comune:"Your municipality",comuneData:function(c){return "Rule specific to the Comune di "+c+".";},comuneSee:function(c){return "See the Comune di "+c+" rule in your calendar";},comStar:"★ = municipal rules already collected", of:"of", items:"things to know and do", empty:"Nothing matches these filters.",
  comuneNote:function(c){return "Rules differ from one municipality to the next: check with the Comune di "+c+".";}, comuneNoneSel:"Rules differ by municipality: choose yours.",
- ics:"Calendar .ics", icsOne:"Add to calendar", print:"Print / PDF", share:"Copy link", copied:"Link copied", reset:"Clear ticks",
+ icsWarn:"The file contains the titles and dates of the chosen items. If you import it into an online calendar (Google, Apple, Microsoft…), that data goes to the calendar provider. Download it?",icsEst:"Indicative date, not a legal deadline.",shareWarn:"The link contains your arrival date and profile choices (citizenship, children's ages, car, home, work, assets, municipality) but not life events. Share it only with people you choose: whoever opens it will see it in their browser's address bar and history.",shareMake:"Create a link to share",shareCopy:"Copy",wiped:"Data deleted from this device.",exNote:"You are viewing an example profile: it is not saved.",remOn:"Your profile and ticks are saved on this device only.",remWait:"On. Saving starts once you enter your own details (examples are never saved).",ics:"Calendar .ics", icsOne:"Add to calendar", print:"Print / PDF", share:"Create a link to share", copied:"Link copied", reset:"Clear ticks",
  demo:"Preview with sample data: the full library of guides is being prepared. The items below are illustrative and not verified.",
- dataInfo:function(n,v){return n+" guides loaded, "+v+" of them verified against an official source.";},
+ dataInfo:function(n,v){return n+" guides loaded; for "+v+" the official source was checked automatically, not yet reviewed by a professional.";},
  evDate:"Expected date (optional)", evNoDate:"Add a date to place it in the calendar.",
- tier:"The plan closest to your profile", tierNote:"Indicative pre-launch prices, VAT included. No contract and no payment before the company is set up.",
+ tier:"The plan closest to your profile", tierNote:"Automatic, indicative suggestion computed in your browser from the answers you gave. It is not a binding offer. Indicative pre-launch prices, VAT included. No contract and no payment before the company is set up.",
  river:"The river of your first year", today:"today", arrival:"arrival", search:"Search…", all:"All",
  icsDesc:"Indicative date. Always check the guide and its sources. Tax, legal and medical advice only from licensed professionals.",
  calName:"Nostos · My Tuscany calendar", noDated:"There are no dated items to export.",
- evLabels:{"nuova-casa":"Moving home","firma-contratto-affitto":"Signing a lease","notifica-multa":"Getting a fine","perdita-lavoro":"Losing my job","scadenza-permesso":"My permit is expiring","rinnovo-permesso":"Renewing my permit","viaggio-estero":"Travelling abroad","ricerca-casa":"Looking for a home","ricongiungimento-familiare":"Family joining me","firma-compromesso":"Signing the preliminary contract","ospitare-straniero":"Hosting a foreign guest","lasciare-casa":"Leaving my home","inizio-attivita":"Starting a business","assunzione-domestico":"Hiring household help","residenza-ottenuta":"Residence granted","scadenza-assicurazione-auto":"Car insurance expiring","scadenza-bollo":"Car tax due","scadenza-revisione":"MOT due","scadenza-patente":"Licence expiring","unione-civile":"Civil union","nascita-figlio":"Expecting a baby","acquisto-casa":"Buying a home","compro-casa":"Buying a home","matrimonio":"Getting married","separazione":"Separation or divorce","divorzio":"Separation or divorce","lutto":"A bereavement","decesso":"A bereavement","malattia":"A serious illness","malattia-grave":"A serious illness","arrivo-genitori":"My parents are joining","genitori-anziani":"My parents are joining","apertura-attivita":"Starting a business","apertura-partita-iva":"Opening a partita IVA","cambio-lavoro":"Changing jobs","ristrutturazione":"Renovating","trasloco":"Moving home or town","cambio-residenza":"Moving home or town","partenza":"Leaving Italy","rientro":"Leaving Italy","cittadinanza":"Applying for citizenship","nuovo-animale":"Getting a pet","assunzione-colf":"Hiring household help","iscrizione-scuola":"Enrolling a child at school"}
+ evLabels:{"arrivo-ospiti":"Guests arriving","nuova-casa":"Moving home","firma-contratto-affitto":"Signing a lease","notifica-multa":"Getting a fine","perdita-lavoro":"Losing my job","scadenza-permesso":"My permit is expiring","rinnovo-permesso":"Renewing my permit","viaggio-estero":"Travelling abroad","ricerca-casa":"Looking for a home","ricongiungimento-familiare":"Family joining me","firma-compromesso":"Signing the preliminary contract","ospitare-straniero":"Hosting a foreign guest","lasciare-casa":"Leaving my home","inizio-attivita":"Starting a business","assunzione-domestico":"Hiring household help","residenza-ottenuta":"Residence granted","scadenza-assicurazione-auto":"Car insurance expiring","scadenza-bollo":"Car tax due","scadenza-revisione":"MOT due","scadenza-patente":"Licence expiring","unione-civile":"Civil union","nascita-figlio":"Expecting a baby","acquisto-casa":"Buying a home","compro-casa":"Buying a home","matrimonio":"Getting married","separazione":"Separation or divorce","divorzio":"Separation or divorce","lutto":"A bereavement","decesso":"A bereavement","malattia":"A serious illness","malattia-grave":"A serious illness","arrivo-genitori":"My parents are joining","genitori-anziani":"My parents are joining","apertura-attivita":"Starting a business","apertura-partita-iva":"Opening a partita IVA","cambio-lavoro":"Changing jobs","ristrutturazione":"Renovating","trasloco":"Moving home or town","cambio-residenza":"Moving home or town","partenza":"Leaving Italy","rientro":"Leaving Italy","cittadinanza":"Applying for citizenship","nuovo-animale":"Getting a pet","assunzione-colf":"Hiring household help","iscrizione-scuola":"Enrolling a child at school"}
 }}[L];
 var PH_COL=["#C9A66B","#B5573A","#6E5A8A","#8F4029","#3E7C6B","#D08C60","#4F6D8F","#7A8450","#A0522D","#5E8C7A","#2F3B2F","#8C7B6B"];
 
@@ -88,36 +88,40 @@ function fromQS(){if(!qs.get("a"))return null;var p=defProfile();p.a=parseD(qs.g
  p.c=qs.get("c")==="ue"?"ue":"extra-ue";p.k=(qs.get("k")||"").split(",").map(function(x){return parseInt(x,10);}).filter(function(x){return x>=0&&x<30;});
  p.car=["no","it","estera"].indexOf(qs.get("car"))>=0?qs.get("car"):"no";p.h=qs.get("h")==="proprieta"?"proprieta":"affitto";p.rural=qs.get("r")==="1";
  p.pet=qs.get("pet")==="1";p.w=qs.get("w")||p.w;p.pat=qs.get("pat")==="1";p.m=qs.get("m")||"";
- (qs.get("ev")||"").split(",").filter(Boolean).forEach(function(e){var kv=e.split(":");p.ev[kv[0]]=kv[1]&&parseD(kv[1])?kv[1]:"";});return p;}
+ return p;}
 function toQS(p){var o={a:p.a,c:p.c};if(p.k.length)o.k=p.k.join(",");if(p.car!=="no")o.car=p.car;o.h=p.h;if(p.rural)o.r="1";if(p.pet)o.pet="1";o.w=p.w;if(p.pat)o.pat="1";if(p.m)o.m=p.m;
- var ev=Object.keys(p.ev).map(function(k){return p.ev[k]?k+":"+p.ev[k]:k;});if(ev.length)o.ev=ev.join(",");if(qs.get("oggi"))o.oggi=qs.get("oggi");return new URLSearchParams(o).toString();}
+ if(qs.get("oggi"))o.oggi=qs.get("oggi");return new URLSearchParams(o).toString();}
 function tags(p){var t=[p.c];if(p.k.length)t.push("famiglia-figli");if(p.car!=="no")t.push("auto");t.push(p.h==="proprieta"?"casa-proprieta":"casa-affitto");if(p.rural)t.push("casale-campagna");if(p.pet)t.push("animali");t.push(p.w);if(p.pat)t.push("patrimonio");return t;}
 function matches(item,t){var pr=Array.isArray(item.profili)?item.profili:["tutti"];if(!pr.length||pr.indexOf("tutti")>=0)return true;
  var need={};pr.forEach(function(x){var d=DIM[x];if(!d)return;(need[d]=need[d]||[]).push(x);});var ks=Object.keys(need);if(!ks.length)return true;
  return ks.every(function(d){return need[d].some(function(x){return t.indexOf(x)>=0;});});}
 
 /* ---------------- dati ---------------- */
-var DATA=[],COMUNI=null,DEMO=false,P=null,DONE=ls(LS_D)||{};
+var DATA=[],COMUNI=null,DEMO=false,P=null,DONE={},EX=false,REM=false,SCHEDA=false;
+var SENS=/(nascit|gravid|lutto|decess|mort|unione|crisi|separaz|divorz|malatt|salute|disabil|invalid|adozion)/;
+function sensEv(k){return SENS.test(String(k||""));}
+var SKIP_IDS={"emergenza-112":1};
 var F={fase:"all",bucket:"all",pro:false,unv:false,hideDone:false,q:"",view:"month"};
 function norm(x,i){if(!x||typeof x!=="object")return null;var tr=x.trigger&&typeof x.trigger==="object"?x.trigger:{tipo:"sempre"};
  var fase=parseInt(x.fase,10);if(!(fase>=1&&fase<=12))fase=0;
  return {id:x.id||("voce-"+i),fase:fase,cat:x.categoria||"",titolo:x.titolo,sintesi:x.sintesi,why:x.perche_non_lo_sai,profili:x.profili,cs:!!x.comune_specifico,
   tr:{tipo:tr.tipo||"sempre",g:+tr.giorni_dopo_arrivo||0,data:tr.data||"",ev:tr.evento||"",ant:tr.anticipo_giorni!=null&&!isNaN(+tr.anticipo_giorni)?+tr.anticipo_giorni:14,ge:tr.giorni_dopo_evento!=null?+tr.giorni_dopo_evento:null},
   prio:+x.priorita||3,dolore:+x.dolore||0,svc:x.servizio_nostos&&x.servizio_nostos!=="null"?x.servizio_nostos:null,partner:x.partner_categoria&&x.partner_categoria!=="null"?x.partner_categoria:null,
-  pro:x.professionista_obbligatorio===true,extra:Array.isArray(x.trigger_extra)?x.trigger_extra.filter(function(t){return t&&t.tipo==="data_annuale"&&t.data;}):[],hidden:x.livello==="interno"||x.livello==="membri"||x.stato==="ritirata",com:x._com||null,fonti:Array.isArray(x.fonti)?x.fonti.filter(function(f){return f&&f.url;}):[],ver:x.verificato===true,dv:x.data_verifica||""};}
+  pro:x.professionista_obbligatorio===true,tl:x.termine_legale===true,extra:Array.isArray(x.trigger_extra)?x.trigger_extra.filter(function(t){return t&&t.tipo==="data_annuale"&&t.data;}):[],hidden:x.livello==="interno"||x.livello==="membri"||x.stato==="ritirata",com:x._com||null,fonti:Array.isArray(x.fonti)?x.fonti.filter(function(f){return f&&f.url;}):[],ver:x.verificato===true,dv:x.data_verifica||""};}
 function nextAnnual(mmdd,from){var m=/^(\d{2})-(\d{2})$/.exec(mmdd||"");if(!m)return null;var y=from.getFullYear();var d=new Date(y,+m[1]-1,+m[2]);if(d0(d)<from)d=new Date(y+1,+m[1]-1,+m[2]);return d0(d);}
+function arrD(){return parseD(P.a)||TODAY;}
 function compute(){var t=tags(P),arr=parseD(P.a)||TODAY,base=arr>TODAY?arr:TODAY,out=[];
  var src=DATA.concat(comuneItems());
  function fin(e){var it=e.it,ant=e.ant!=null?e.ant:it.tr.ant;e.key=it.id+(e.date?"@"+iso(e.date):"");e.done=!!(DONE[e.key]||DONE[it.id]);
-  if(e.date){var n=diff(e.date,TODAY);e.n=n;e.bucket=n<0?"past":n<=30?"d30":n<=90?"m3":n<=365?"y1":"later";e.rem=addD(e.date,-ant);}
+  if(e.date){var n=diff(e.date,TODAY);e.n=n;e.bucket=n<0?((e.date<arrD()&&arrD()>TODAY)?"pre":"past"):n<=30?"d30":n<=90?"m3":n<=365?"y1":"later";e.rem=addD(e.date,-ant);}
   else e.bucket=e.kind==="event"?"event":"always";}
- src.forEach(function(it){if(it.hidden||!matches(it,t))return;var e={it:it,date:null,kind:"dated"};
+ src.forEach(function(it){if(it.hidden||SKIP_IDS[it.id]||!matches(it,t))return;var e={it:it,date:null,kind:"dated"};
   var tp=it.tr.tipo;
   if(tp==="dopo_arrivo"){e.date=addD(arr,it.tr.g);}
   else if(tp==="data_annuale"){e.date=nextAnnual(it.tr.data,base);if(!e.date){e.kind="always";}
    else if(it.extra.length){it.extra.forEach(function(t2){var d2=nextAnnual(t2.data,base);if(!d2)return;var e2={it:it,date:d2,kind:"dated",ant:t2.anticipo_giorni!=null?+t2.anticipo_giorni:null};fin(e2);out.push(e2);});}}
-  else if(tp==="evento"){if(!it.tr.ev||!(it.tr.ev in P.ev))return;e.kind="event";var ed=parseD(P.ev[it.tr.ev]);
-   if(ed){var off=it.tr.ge!=null?it.tr.ge:(it.tr.g||0);e.date=addD(ed,off);e.kind="dated";e.evt=it.tr.ev;}else e.evt=it.tr.ev;}
+  else if(tp==="evento"){if(!it.tr.ev||sensEv(it.tr.ev)||!(it.tr.ev in P.ev))return;e.kind="event";var ed=parseD(P.ev[it.tr.ev]);
+   if(ed){var off=it.tr.ge!=null?it.tr.ge:(it.tr.g||0);e.date=addD(ed,off);e.kind="dated";e.evt=it.tr.ev;e.fromEv=true;}else e.evt=it.tr.ev;e.fromEv=true;}
   else {e.kind="always";}
   fin(e);out.push(e);});
  out.sort(function(a,b){if(a.date&&b.date)return a.date-b.date||b.it.prio-a.it.prio;if(a.date)return -1;if(b.date)return 1;return (a.it.fase-b.it.fase)||(b.it.prio-a.it.prio);});
@@ -132,7 +136,7 @@ function comuneItems(){if(!P||!P.m)return [];if(COM_CACHE[P.m])return COM_CACHE[
    if(m)dated.push({tipo:"data_annuale",data:m[1]+"-"+m[2],d:m[3]});else if(g)dated.push({tipo:"dopo_arrivo",g:+g[1],d:g[2].replace(/^[^:]*:\s*/,"")||g[2]});else notes.push(sc);});
   var mk=function(tr,suffix,desc){var raw={id:"com-"+P.m+"-"+e.micro_bisogno_id+(suffix?"-"+suffix:""),fase:base?base.fase:0,categoria:base?base.cat:"",
     titolo:desc?{it:tx(e.titolo)+" · "+desc,en:tx(e.titolo)+" · "+desc}:e.titolo,sintesi:e.testo,perche_non_lo_sai:base?base.why:null,profili:base?base.profili:["tutti"],
-    trigger:tr,servizio_nostos:base?base.svc:null,partner_categoria:base?base.partner:null,professionista_obbligatorio:base?base.pro:false,fonti:e.fonti,verificato:e.verificato===true,data_verifica:e.data_verifica,_com:P.m};
+    trigger:tr,servizio_nostos:base?base.svc:null,partner_categoria:base?base.partner:null,professionista_obbligatorio:base?base.pro:false,termine_legale:base&&base.tl?true:undefined,fonti:e.fonti,verificato:e.verificato===true,data_verifica:e.data_verifica,_com:P.m};
    var n=norm(raw,0);n.scheda=e.micro_bisogno_id;n.notes=notes;return n;};
   if(!dated.length)out.push(mk({tipo:"sempre"},"",""));
   dated.forEach(function(d,k){out.push(mk(d.tipo==="data_annuale"?{tipo:"data_annuale",data:d.data,anticipo_giorni:base?base.tr.ant:14}:{tipo:"dopo_arrivo",giorni_dopo_arrivo:d.g,anticipo_giorni:Math.min(7,d.g)},k?String(k):"",d.d));});});
@@ -151,18 +155,21 @@ function comuneInfo(it){if(it.com)return '<p class="cl-com">📍 '+esc(T.comuneD
  if(c&&c._raw){var r=c._raw,hit=null;Object.keys(r).forEach(function(k){var v=r[k];if(hit)return;if(v&&typeof v==="object"&&!Array.isArray(v)&&v[it.id])hit=v[it.id];
   if(Array.isArray(v))v.forEach(function(o){if(!hit&&o&&typeof o==="object"&&(o.id===it.id||o.micro_bisogno===it.id||o.micro_bisogno_id===it.id))hit=o;});});
   if(hit){var txt=typeof hit==="string"?hit:tx(hit.testo||hit.nota||hit.sintesi||hit.regola||hit.titolo);var u=typeof hit==="object"?(hit.url||(hit.fonti&&hit.fonti[0]&&hit.fonti[0].url)):null;
-   extra=(txt?' '+esc(txt):'')+(u?' <a href="'+esc(u)+'" target="_blank" rel="noopener">'+esc(comuneName(P.m))+' ↗</a>':'')+(hit.verificato===true?'':' <span class="cl-unv">'+T.unv+'</span>');}
-  else if(r.url||r.sito){extra=' <a href="'+esc(r.url||r.sito)+'" target="_blank" rel="noopener">'+esc(c._nome)+' ↗</a>';}}
+   extra=(txt?' '+esc(txt):'')+(u?' <a href="'+esc(u)+'" target="_blank" rel="noopener noreferrer">'+esc(comuneName(P.m))+' ↗</a>':'')+(hit.verificato===true?'':' <span class="cl-unv">'+T.unv+'</span>');}
+  else if(r.url||r.sito){extra=' <a href="'+esc(r.url||r.sito)+'" target="_blank" rel="noopener noreferrer">'+esc(c._nome)+' ↗</a>';}}
  return '<p class="cl-com">📍 '+esc(T.comuneNote(comuneName(P.m)))+extra+'</p>';}
 function svcHtml(id){var s=SVC[id];if(!s)return "";return '<a class="cl-svc" href="'+SITE+(L==="en"?s.hrefEn:s.href)+'"><span>'+T.svc+'</span><b>'+esc(s[L])+'</b><em>'+esc(s.p[L])+'</em></a>';}
 function card(e,i){var it=e.it,col=faseCol(it.fase),when="";
- if(e.date){when='<time datetime="'+iso(e.date)+'">'+fmt(e.date)+'</time><span class="cl-cd '+(e.n<0?"neg":"")+'">'+(e.n<0?T.ago(-e.n):T.inDays(e.n))+'</span>';}
+ if(e.date){var lg=it.tl===true;
+   when=(lg?'<span class="cl-lg">⚖ '+T.legal+'</span> '+T.byLegal+' ':'<span class="cl-es">'+T.est+'</span> '+T.by+' ')+'<time datetime="'+iso(e.date)+'">'+fmt(e.date)+'</time>'+
+   (e.n>=0?'<span class="cl-cd">'+T.inDays(e.n)+'</span>':(lg?'<span class="cl-cd neg">'+T.ago(-e.n)+'</span>':'<span class="cl-cd">'+T.passed+'</span>'));}
  else if(e.kind==="event"){when='<span class="cl-cd">'+esc(T.evNoDate)+'</span>';}
- var href=ROOT+"scheda.html?"+(L==="en"?"lang=en&":"")+"id="+encodeURIComponent(it.scheda||it.id);
- var fonti=it.fonti.length?'<ul class="cl-src">'+it.fonti.map(function(f){return '<li><a href="'+esc(f.url)+'" target="_blank" rel="noopener">'+esc(tx(f.titolo)||f.url)+'</a></li>';}).join("")+'</ul>':'<p class="cl-src0">'+T.nosrc+'</p>';
+ var href=SCHEDA?ROOT+"scheda.html?"+(L==="en"?"lang=en&":"")+"id="+encodeURIComponent(it.scheda||it.id):(it.fonti[0]?it.fonti[0].url:"");
+  var ext=!SCHEDA;
+ var fonti=it.fonti.length?'<ul class="cl-src">'+it.fonti.map(function(f){return '<li><a href="'+esc(f.url)+'" target="_blank" rel="noopener noreferrer">'+esc(tx(f.titolo)||f.url)+'</a></li>';}).join("")+'</ul>':'<p class="cl-src0">'+T.nosrc+'</p>';
  return '<article class="cl-card'+(e.done?" is-done":"")+'" style="--pc:'+col+';--i:'+(i%12)+'" data-key="'+esc(e.key)+'" data-id="'+esc(it.id)+'" id="v-'+esc(slug(e.key))+'">'+
  '<div class="cl-dot" aria-hidden="true"></div>'+
- '<header><span class="cl-ph">'+(it.fase?it.fase+" · ":"")+esc(faseName(it.fase))+'</span>'+(it.ver?'<span class="cl-ver">✓ '+T.ver+(it.dv?" "+esc(it.dv):"")+'</span>':'<span class="cl-unv">'+T.unv+'</span>')+(it.pro?'<span class="cl-pro">⚖ '+T.pro+'</span>':'')+'</header>'+
+ '<header><span class="cl-ph">'+(it.fase?it.fase+" · ":"")+esc(faseName(it.fase))+'</span>'+(it.ver?'<span class="cl-ver" title="'+(L==="en"?"Official source linked and checked automatically; not yet reviewed by a professional":"Fonte ufficiale collegata e controllata in automatico; non ancora riletta da un professionista")+'">✓ '+T.ver+'</span>':'<span class="cl-unv">'+T.unv+'</span>')+(it.pro?'<span class="cl-pro">⚖ '+T.pro+'</span>':'')+'</header>'+
  '<h3>'+esc(tx(it.titolo)||it.id)+'</h3><div class="cl-when">'+when+(e.rem&&e.n>=0&&e.rem>=TODAY?'<span class="cl-rem">🔔 '+T.remind+': '+fmt(e.rem)+'</span>':'')+'</div>'+
  (tx(it.sintesi)?'<p class="cl-sint">'+esc(tx(it.sintesi))+'</p>':'')+
  (tx(it.why)?'<div class="cl-why"><b>'+T.why+'</b><p>'+esc(tx(it.why))+'</p></div>':'')+
@@ -170,7 +177,7 @@ function card(e,i){var it=e.it,col=faseCol(it.fase),when="";
  '<div class="cl-foot">'+svcHtml(it.svc)+(it.partner?'<span class="cl-part">'+T.partner+': <b>'+esc(it.partner.replace(/-/g," "))+'</b></span>':'')+'</div>'+
  '<details class="cl-det"><summary>'+T.src+' ('+it.fonti.length+')</summary>'+fonti+'</details>'+
  '<div class="cl-act"><label class="cl-chk"><input type="checkbox" '+(e.done?"checked":"")+' data-done="'+esc(e.key)+'"><span>'+T.done+'</span></label>'+
- '<a class="cl-link" href="'+href+'">'+T.guide+' →</a>'+(e.date?'<button type="button" class="cl-ics1" data-ics="'+esc(e.key)+'">📅 '+T.icsOne+'</button>':'')+'</div></article>';}
+ (href?'<a class="cl-link" href="'+esc(href)+'"'+(ext?' target="_blank" rel="noopener noreferrer"':'')+'>'+(ext?T.srcOpen+' ↗':T.guide+' →')+'</a>':'')+(e.date&&!e.fromEv?'<button type="button" class="cl-ics1" data-ics="'+esc(e.key)+'">📅 '+T.icsOne+'</button>':'')+'</div></article>';}
 
 function renderRing(list){var tot=list.length,dn=list.filter(function(e){return e.done;}).length,pct=tot?Math.round(dn/tot*100):0;
  var c=2*Math.PI*52,el=$("#cl-ring");if(!el)return;
@@ -180,7 +187,7 @@ function renderRing(list){var tot=list.length,dn=list.filter(function(e){return 
  countUp($("[data-count]",el));
  var s=$("#cl-stats");if(s){var by={};list.forEach(function(e){by[e.bucket]=(by[e.bucket]||0)+1;});
   s.innerHTML='<p class="cl-big"><b data-count="'+tot+'">0</b> '+T.items+'</p><p class="cl-sub">'+dn+' '+T.of+' '+tot+' · '+T.done.toLowerCase()+'</p>'+
-  '<div class="cl-bk">'+["past","d30","m3","y1","later","event","always"].filter(function(b){return by[b];}).map(function(b){return '<button type="button" data-bucket="'+b+'" class="cl-bkb b-'+b+(F.bucket===b?" on":"")+'"><b>'+by[b]+'</b>'+T.buckets[b]+'</button>';}).join("")+'</div>';
+  '<div class="cl-bk">'+["pre","past","d30","m3","y1","later","event","always"].filter(function(b){return by[b];}).map(function(b){return '<button type="button" data-bucket="'+b+'" class="cl-bkb b-'+b+(F.bucket===b?" on":"")+'"><b>'+by[b]+'</b>'+T.buckets[b]+'</button>';}).join("")+'</div>';
   countUp($("[data-count]",s));}}
 function countUp(el){if(!el)return;var to=+el.getAttribute("data-count"),t0=performance.now(),dur=matchMedia("(prefers-reduced-motion: reduce)").matches?0:900;
  function f(t){var k=dur?Math.min(1,(t-t0)/dur):1;el.textContent=Math.round(to*(1-Math.pow(1-k,3)));if(k<1)requestAnimationFrame(f);}requestAnimationFrame(f);}
@@ -208,7 +215,7 @@ function renderList(list){var box=$("#cl-list");var vis=list.filter(passes);if(!
  if(F.view==="phase"){for(var f=0;f<=12;f++){var g=vis.filter(function(e){return e.it.fase===f;});if(!g.length)continue;
    html+='<section class="cl-grp"><h2 class="cl-gh" style="--pc:'+faseCol(f)+'"><span>'+(f||"")+'</span>'+esc(faseName(f))+' <small>'+g.length+'</small></h2>'+g.map(function(e){return card(e,i++);}).join("")+'</section>';}}
  else{var dated=vis.filter(function(e){return e.date;}),groups=[],cur=null;
-  var past=dated.filter(function(e){return e.n<0;});if(past.length)html+='<section class="cl-grp"><h2 class="cl-gh past"><span>!</span>'+T.buckets.past+' <small>'+past.length+'</small></h2>'+past.map(function(e){return card(e,i++);}).join("")+'</section>';
+  [["pre","→"],["past","?"]].forEach(function(bk){var pl=dated.filter(function(e){return e.n<0&&e.bucket===bk[0];});if(pl.length)html+='<section class="cl-grp"><h2 class="cl-gh past"><span>'+bk[1]+'</span>'+T.buckets[bk[0]]+' <small>'+pl.length+'</small></h2>'+pl.map(function(e){return card(e,i++);}).join("")+'</section>';});
   dated.filter(function(e){return e.n>=0;}).forEach(function(e){var k=e.date.getFullYear()+"-"+(e.date.getMonth()+1);if(!cur||cur.k!==k){cur={k:k,d:e.date,items:[]};groups.push(cur);}cur.items.push(e);});
   groups.forEach(function(g){html+='<section class="cl-grp" id="m-'+g.k+'"><h2 class="cl-gh"><span>'+T.months[g.d.getMonth()]+'</span>'+T.monthsL[g.d.getMonth()]+' '+g.d.getFullYear()+' <small>'+g.items.length+'</small></h2>'+
    '<div class="cl-phs">'+uniq(g.items.map(function(e){return e.it.fase;})).map(function(f){return '<i style="background:'+faseCol(f)+'" title="'+esc(faseName(f))+'"></i>';}).join("")+'</div>'+g.items.map(function(e){return card(e,i++);}).join("")+'</section>';});
@@ -228,17 +235,22 @@ function renderPhaseChips(list){var el=$("#cl-fasi");if(!el)return;var cnt={};li
 
 function render(){ALL=compute();renderRing(ALL);renderRiver(ALL);renderPhaseChips(ALL);renderList(ALL);renderTier();
  var di=$("#cl-datainfo");if(di){di.textContent=DEMO?T.demo:T.dataInfo(DATA.length,DATA.filter(function(x){return x.ver;}).length);di.classList.toggle("demo",DEMO);}
- try{history.replaceState(null,"",location.pathname+"?"+toQS(P)+location.hash);}catch(e){}
- ls(LS_P,P);syncLangLinks();}
-function syncLangLinks(){$$(".lang a, a[data-keepqs]").forEach(function(a){var h=a.getAttribute("href").split("?")[0].split("#")[0];a.setAttribute("href",h+"?"+toQS(P));});}
+ var xn=$("#cl-exnote");if(xn){xn.hidden=!EX;xn.textContent=T.exNote;}}
+function savable(){var o=JSON.parse(JSON.stringify(P)),ev={};Object.keys(o.ev||{}).forEach(function(k){if(!sensEv(k))ev[k]=o.ev[k];});o.ev=ev;return o;}
+function persist(){var st=$("#cl-status");if(!REM)return;if(EX){if(st)st.textContent=T.remWait;return;}ls(LS_P,savable());ls(LS_D,DONE);if(st)st.textContent=T.remOn;}
+function wipe(){try{Object.keys(localStorage).filter(function(k){return k.indexOf("nostos_")===0;}).forEach(function(k){localStorage.removeItem(k);});}catch(e){}
+ try{if(String(window.name).indexOf("nostoscal:")===0)window.name="";}catch(e){}
+ DONE={};REM=false;var rc=$("#cl-rem");if(rc)rc.checked=false;var st=$("#cl-status");if(st)st.textContent=T.wiped;
+ if(location.search){try{history.replaceState(null,"",location.pathname+location.hash);}catch(e){}}render();}
+function shareURL(){var q=new URLSearchParams(toQS(P));q.delete("ev");q.delete("oggi");if(qs.get("oggi"))q.set("oggi",qs.get("oggi"));return location.origin+location.pathname+"?"+q.toString();}
 
 /* ---------------- form ---------------- */
 function fillForm(){var f=$("#cl-form");f.a.value=P.a;f.c.value=P.c;f.kids.value=P.k.join(", ");f.car.value=P.car;f.h.value=P.h;f.r.checked=P.rural;f.pet.checked=P.pet;f.w.value=P.w;f.pat.checked=P.pat;f.m.value=P.m;
  $$("[data-ev]").forEach(function(b){var k=b.getAttribute("data-ev"),on=k in P.ev;b.setAttribute("aria-pressed",on);var d=$('[data-evd="'+k+'"]');if(d){d.hidden=!on;d.querySelector("input").value=P.ev[k]||"";}});}
 function readForm(){var f=$("#cl-form");P.a=parseD(f.a.value)?f.a.value:P.a;P.c=f.c.value;P.k=f.kids.value.split(/[ ,;]+/).map(function(x){return parseInt(x,10);}).filter(function(x){return x>=0&&x<30;});
  P.car=f.car.value;P.h=f.h.value;P.rural=f.r.checked;P.pet=f.pet.checked;P.w=f.w.value;P.pat=f.pat.checked;P.m=f.m.value;}
-function buildEvents(){var el=$("#cl-events");if(!el)return;var evs=uniq(DATA.filter(function(x){return x.tr.tipo==="evento"&&x.tr.ev;}).map(function(x){return x.tr.ev;}));
- var pref=["nascita-figlio","acquisto-casa","firma-compromesso","ricerca-casa","firma-contratto-affitto","nuova-casa","matrimonio","ricongiungimento-familiare","inizio-attivita"];evs.sort(function(a,b){var ia=pref.indexOf(a),ib=pref.indexOf(b);return (ia<0?99:ia)-(ib<0?99:ib)||a.localeCompare(b);});
+function buildEvents(){var el=$("#cl-events");if(!el)return;var evs=uniq(DATA.filter(function(x){return x.tr.tipo==="evento"&&x.tr.ev&&!sensEv(x.tr.ev);}).map(function(x){return x.tr.ev;}));
+ var pref=["acquisto-casa","firma-compromesso","ricerca-casa","firma-contratto-affitto","nuova-casa","matrimonio","ricongiungimento-familiare","inizio-attivita"];evs.sort(function(a,b){var ia=pref.indexOf(a),ib=pref.indexOf(b);return (ia<0?99:ia)-(ib<0?99:ib)||a.localeCompare(b);});
  el.innerHTML=evs.map(function(k){return '<div class="cl-ev"><button type="button" data-ev="'+esc(k)+'" aria-pressed="false">✦ '+esc(evLabel(k))+'</button><label data-evd="'+esc(k)+'" hidden><span>'+T.evDate+'</span><input type="date" data-evdate="'+esc(k)+'"></label></div>';}).join("")||'<p class="cl-sub">—</p>';}
 function buildComuni(){var s=$("#cl-form").m;var list=(COMUNI&&COMUNI.length?COMUNI:COMUNI_FALLBACK.map(function(n){return {_id:slug(n),_nome:n};}));COMUNI=list;
  s.innerHTML='<option value="">—</option>'+list.slice().sort(function(a,b){return a._nome.localeCompare(b._nome);}).map(function(c){return '<option value="'+esc(c._id)+'">'+esc(c._nome)+(c._entries?" ★":"")+'</option>';}).join("");}
@@ -246,41 +258,46 @@ function buildComuni(){var s=$("#cl-form").m;var list=(COMUNI&&COMUNI.length?COM
 /* ---------------- .ics ---------------- */
 function icsEsc(s){return String(s||"").replace(/\\/g,"\\\\").replace(/\r?\n/g,"\\n").replace(/,/g,"\\,").replace(/;/g,"\\;");}
 function fold(line){var out=[],enc=new TextEncoder(),cur="",n=0;for(var ch of line){var b=enc.encode(ch).length;if(n+b>(out.length?74:75)){out.push(cur);cur="";n=0;}cur+=ch;n+=b;}out.push(cur);return out.join("\r\n ");}
-function icsFor(list){var abs=new URL(ROOT+"scheda.html?"+(L==="en"?"lang=en&":"")+"id=",location.href).href;
+function icsFor(list){var abs=new URL(ROOT+"scheda.html?"+(L==="en"?"lang=en&":"")+"id=",location.href).href;list=list.filter(function(e){return !e.fromEv&&!SKIP_IDS[e.it.id];});
  var now=new Date(),st=now.toISOString().replace(/[-:]/g,"").replace(/\.\d+/,"");
  var L1=["BEGIN:VCALENDAR","VERSION:2.0","PRODID:-//Nostos Tuscany//Calendario personale anteprima//"+L.toUpperCase(),"CALSCALE:GREGORIAN","METHOD:PUBLISH","X-WR-CALNAME:"+icsEsc(T.calName)];
- list.forEach(function(e){if(!e.date)return;var it=e.it,d=iso(e.date).replace(/-/g,""),d2=iso(addD(e.date,1)).replace(/-/g,""),url=abs+encodeURIComponent(it.scheda||it.id);
-  var desc=[tx(it.sintesi),tx(it.why)?T.why+": "+tx(it.why):"",it.pro?T.pro:"",it.ver?"":"("+T.unv+")",T.src+": "+(it.fonti.map(function(f){return f.url;}).join(" ")||T.nosrc),url,T.icsDesc].filter(Boolean).join("\n");
-  L1.push("BEGIN:VEVENT","UID:"+it.id+"-"+d+"@nostos-tuscany.preview","DTSTAMP:"+st,"DTSTART;VALUE=DATE:"+d,"DTEND;VALUE=DATE:"+d2,"SUMMARY:"+icsEsc((it.ver?"":"[!] ")+tx(it.titolo)),"DESCRIPTION:"+icsEsc(desc),"URL:"+url,"CATEGORIES:"+icsEsc(faseName(it.fase)),"TRANSP:TRANSPARENT");
+ list.forEach(function(e){if(!e.date)return;var it=e.it,d=iso(e.date).replace(/-/g,""),d2=iso(addD(e.date,1)).replace(/-/g,""),url=SCHEDA?abs+encodeURIComponent(it.scheda||it.id):(it.fonti[0]?it.fonti[0].url:"");
+   var desc=[it.tl===true?"":T.icsEst,tx(it.sintesi),tx(it.why)?T.why+": "+tx(it.why):"",it.pro?T.pro:"",it.ver?"":"("+T.unv+")",T.src+": "+(it.fonti.map(function(f){return f.url;}).join(" ")||T.nosrc),url,T.icsDesc].filter(Boolean).join("\n");
+  L1.push.apply(L1,["BEGIN:VEVENT","UID:"+it.id+"-"+d+"@nostos-tuscany.preview","DTSTAMP:"+st,"DTSTART;VALUE=DATE:"+d,"DTEND;VALUE=DATE:"+d2,"SUMMARY:"+icsEsc((it.ver?"":"[!] ")+tx(it.titolo)),"DESCRIPTION:"+icsEsc(desc),].concat(url?["URL:"+url]:[]).concat(["CATEGORIES:"+icsEsc(faseName(it.fase)),"TRANSP:TRANSPARENT"]));
   var ant=Math.max(0,Math.round((e.ant!=null?e.ant:it.tr.ant)||0));L1.push("BEGIN:VALARM","ACTION:DISPLAY","DESCRIPTION:"+icsEsc(tx(it.titolo)),"TRIGGER:-P"+ant+"D","END:VALARM");
   if(ant>1)L1.push("BEGIN:VALARM","ACTION:DISPLAY","DESCRIPTION:"+icsEsc(tx(it.titolo)),"TRIGGER:-P1D","END:VALARM");
   L1.push("END:VEVENT");});
  L1.push("END:VCALENDAR");return L1.map(fold).join("\r\n")+"\r\n";}
 function download(name,text){var b=new Blob([text],{type:"text/calendar;charset=utf-8"}),u=URL.createObjectURL(b),a=document.createElement("a");a.href=u;a.download=name;document.body.appendChild(a);a.click();setTimeout(function(){URL.revokeObjectURL(u);a.remove();},500);}
-window.NostosCal={ics:function(){return icsFor(ALL.filter(function(e){return e.date&&!e.done&&e.n>=0;}));},state:function(){return {n:ALL.length,demo:DEMO,data:DATA.length,profile:P};}};
+window.NostosCal={ics:function(){return icsFor(ALL.filter(function(e){return e.date&&!e.done&&e.n>=0;}));},state:function(){return {evIds:ALL.filter(function(e){return e.fromEv;}).map(function(e){return e.it.id;}),n:ALL.length,demo:DEMO,data:DATA.length,profile:P,scheda:SCHEDA,ex:EX,rem:REM};},share:shareURL};
 
 /* ---------------- eventi UI ---------------- */
 function bind(){var f=$("#cl-form");
- f.addEventListener("change",function(e){if(e.target.hasAttribute("data-evdate")){P.ev[e.target.getAttribute("data-evdate")]=e.target.value||"";render();return;}readForm();render();});
- f.addEventListener("submit",function(e){e.preventDefault();readForm();render();var t=$("#cl-tl");if(t)t.scrollIntoView({behavior:"smooth"});});
+ f.addEventListener("change",function(e){if(e.target.hasAttribute("data-evdate")){P.ev[e.target.getAttribute("data-evdate")]=e.target.value||"";EX=false;render();persist();return;}readForm();EX=false;render();persist();});
+  f.addEventListener("submit",function(e){e.preventDefault();readForm();EX=false;render();persist();var t=$("#cl-tl");if(t)t.scrollIntoView({behavior:"smooth"});});
  document.addEventListener("click",function(e){var b;
-  if((b=e.target.closest("[data-ev]"))){var k=b.getAttribute("data-ev");if(k in P.ev)delete P.ev[k];else P.ev[k]="";fillForm();render();return;}
+  if((b=e.target.closest("[data-ev]"))){var k=b.getAttribute("data-ev");if(k in P.ev)delete P.ev[k];else P.ev[k]="";EX=false;fillForm();render();persist();return;}
   if((b=e.target.closest("[data-jump]"))){e.preventDefault();var tg=document.querySelector('[data-id="'+b.getAttribute("data-jump")+'"]');if(tg){tg.classList.add("in");tg.scrollIntoView({behavior:"smooth",block:"center"});tg.classList.add("flash");setTimeout(function(){tg.classList.remove("flash");},1600);}return;}
   if((b=e.target.closest("[data-fase]"))){F.fase=b.getAttribute("data-fase");render();return;}
   if((b=e.target.closest("[data-bucket]"))){var v=b.getAttribute("data-bucket");F.bucket=F.bucket===v?"all":v;render();var t=$("#cl-tl");if(t)t.scrollIntoView({behavior:"smooth"});return;}
   if((b=e.target.closest("[data-view]"))){F.view=b.getAttribute("data-view");$$("[data-view]").forEach(function(x){x.setAttribute("aria-pressed",x===b);});renderList(ALL);return;}
-  if((b=e.target.closest("[data-preset]"))){var p=PRESETS[+b.getAttribute("data-preset")];P=JSON.parse(JSON.stringify(p.p));F.fase="all";F.bucket="all";fillForm();render();$$("[data-preset]").forEach(function(x){x.setAttribute("aria-pressed",x===b);});var t2=$("#cl-dash");if(t2)t2.scrollIntoView({behavior:"smooth"});return;}
-  if((b=e.target.closest("[data-ics]"))){var key=b.getAttribute("data-ics"),en=ALL.filter(function(x){return x.key===key;});download("nostos-"+slug(key)+".ics",icsFor(en));return;}
-  if(e.target.closest("#cl-ics")){var l=ALL.filter(function(x){return x.date&&!x.done&&x.n>=0;});if(!l.length){alert(T.noDated);return;}download("nostos-calendario-toscana.ics",icsFor(l));return;}
+  if((b=e.target.closest("[data-preset]"))){var p=PRESETS[+b.getAttribute("data-preset")];P=JSON.parse(JSON.stringify(p.p));EX=true;F.fase="all";F.bucket="all";fillForm();render();$$("[data-preset]").forEach(function(x){x.setAttribute("aria-pressed",x===b);});var t2=$("#cl-dash");if(t2)t2.scrollIntoView({behavior:"smooth"});return;}
+  if((b=e.target.closest("[data-ics]"))){var key=b.getAttribute("data-ics"),en=ALL.filter(function(x){return x.key===key;});if(confirm(T.icsWarn))download("nostos-"+slug(key)+".ics",icsFor(en));return;}
+  if(e.target.closest("#cl-ics")){var l=ALL.filter(function(x){return x.date&&!x.done&&x.n>=0;});l=l.filter(function(x){return !x.fromEv;});if(!l.length){alert(T.noDated);return;}if(confirm(T.icsWarn))download("nostos-calendario-toscana.ics",icsFor(l));return;}
   if(e.target.closest("#cl-print")){$$(".cl-det").forEach(function(d){d.open=true;});window.print();return;}
-  if(e.target.closest("#cl-reset")){DONE={};ls(LS_D,DONE);render();return;}
-  if((b=e.target.closest("#cl-share"))){var u=location.href;var ok=function(){b.textContent="✓ "+T.copied;setTimeout(function(){b.textContent="🔗 "+T.share;},1800);};
-   if(navigator.clipboard&&navigator.clipboard.writeText)navigator.clipboard.writeText(u).then(ok,function(){prompt("URL",u);});else{prompt("URL",u);}return;}
+  if(e.target.closest("#cl-reset")){DONE={};if(REM&&!EX)ls(LS_D,DONE);render();return;}
+   if(e.target.closest("#cl-wipe")){wipe();return;}
+   if((b=e.target.closest("#cl-share"))){var bx=$("#cl-sharebox");if(bx){bx.hidden=false;$("#cl-sharewarn").textContent=T.shareWarn;$("#cl-shareurl").value=shareURL();$("#cl-shareurl").focus();$("#cl-shareurl").select();}return;}
+   if((b=e.target.closest("#cl-sharecopy"))){var u0=$("#cl-shareurl").value;var ok0=function(){b.textContent="✓ "+T.copied;setTimeout(function(){b.textContent=T.shareCopy;},1800);};
+    if(navigator.clipboard&&navigator.clipboard.writeText)navigator.clipboard.writeText(u0).then(ok0,function(){$("#cl-shareurl").select();});else{$("#cl-shareurl").select();}return;}
+  
  });
- document.addEventListener("change",function(e){var c=e.target.closest("[data-done]");if(c){var k=c.getAttribute("data-done");if(c.checked)DONE[k]=1;else{delete DONE[k];delete DONE[k.split("@")[0]];}ls(LS_D,DONE);
+ document.addEventListener("change",function(e){var c=e.target.closest("[data-done]");if(c){var k=c.getAttribute("data-done");if(c.checked)DONE[k]=1;else{delete DONE[k];delete DONE[k.split("@")[0]];}persist();
   var cardEl=c.closest(".cl-card");if(cardEl)cardEl.classList.toggle("is-done",c.checked);ALL.forEach(function(x){if(x.key===k)x.done=c.checked;});renderRing(ALL);renderRiver(ALL);if(F.hideDone)renderList(ALL);return;}
-  if(e.target.id==="cl-pro"){F.pro=e.target.checked;renderList(ALL);}if(e.target.id==="cl-unvf"){F.unv=e.target.checked;renderList(ALL);}if(e.target.id==="cl-hide"){F.hideDone=e.target.checked;renderList(ALL);}});
- var q=$("#cl-q");if(q)q.addEventListener("input",function(){F.q=q.value.trim();renderList(ALL);});}
+  if(e.target.id==="cl-rem"){REM=e.target.checked;if(REM)persist();else{try{localStorage.removeItem(LS_P);localStorage.removeItem(LS_D);}catch(x){}var st=$("#cl-status");if(st)st.textContent=T.wiped;}return;}
+   if(e.target.id==="cl-pro"){F.pro=e.target.checked;renderList(ALL);}if(e.target.id==="cl-unvf"){F.unv=e.target.checked;renderList(ALL);}if(e.target.id==="cl-hide"){F.hideDone=e.target.checked;renderList(ALL);}});
+ document.addEventListener("click",function(e){var a=e.target.closest(".lang a");if(a&&!REM){try{window.name="nostoscal:"+JSON.stringify({P:P,D:DONE,EX:EX});}catch(x){}}});
+  var q=$("#cl-q");if(q)q.addEventListener("input",function(){F.q=q.value.trim();renderList(ALL);});}
 
 /* ---------------- profili di esempio (date relative a oggi) ---------------- */
 function rel(n){return iso(addD(TODAY,n));}
@@ -301,14 +318,19 @@ function normComuni(j){if(j&&!Array.isArray(j)&&typeof j==="object"&&Object.keys
   var ids=withData.map(function(x){return x._id;});return withData.concat(COMUNI_FALLBACK.map(function(n){return {_id:slug(n),_nome:n};}).filter(function(x){return ids.indexOf(x._id)<0;}));}var arr=Array.isArray(j)?j:(j&&Array.isArray(j.comuni)?j.comuni:(j&&typeof j==="object"?Object.keys(j).map(function(k){var v=j[k];return typeof v==="object"?Object.assign({id:k},v):{id:k,nome:v};}):[]));
  return arr.map(function(c){if(typeof c==="string")return {_id:slug(c),_nome:c};var n=tx(c.nome)||tx(c.name)||c.comune||c.id;return n?{_id:c.id||slug(n),_nome:n,_raw:c}:null;}).filter(Boolean);}
 function start(){buildPresets();
- Promise.all([loadJSON(ROOT+"data/micro-bisogni.json").catch(function(){return null;}),loadJSON(ROOT+"data/comuni.json").catch(function(){return null;})]).then(function(r){
-  var raw=r[0];if(raw&&!Array.isArray(raw)&&Array.isArray(raw.micro_bisogni))raw=raw.micro_bisogni;if(raw&&!Array.isArray(raw)&&Array.isArray(raw.items))raw=raw.items;
+ Promise.all([fetch(ROOT+"scheda.html",{method:"HEAD",cache:"no-cache"}).then(function(r){SCHEDA=r.ok;}).catch(function(){SCHEDA=false;}),loadJSON(ROOT+"data/micro-bisogni.json").catch(function(){return null;}),loadJSON(ROOT+"data/comuni.json").catch(function(){return null;})]).then(function(r){
+   r.shift();var raw=r[0];if(raw&&!Array.isArray(raw)&&Array.isArray(raw.micro_bisogni))raw=raw.micro_bisogni;if(raw&&!Array.isArray(raw)&&Array.isArray(raw.items))raw=raw.items;
   if(Array.isArray(raw)&&raw.length){DATA=raw.map(norm).filter(Boolean);}else{DEMO=true;DATA=(window.NOSTOS_CAL_FIXTURE||[]).map(norm).filter(Boolean);}
   var seen={};DATA=DATA.filter(function(x){if(seen[x.id])return false;seen[x.id]=1;return true;});
   if(r[1]){try{COMUNI=normComuni(r[1]);}catch(e){COMUNI=null;}}
   buildComuni();buildEvents();
-  P=fromQS()||ls(LS_P)||null;if(!P){P=JSON.parse(JSON.stringify(PRESETS[0].p));}
-  P=Object.assign(defProfile(),P);P.ev=P.ev||{};P.k=Array.isArray(P.k)?P.k:[];
+  var tr=null;try{if(String(window.name).indexOf("nostoscal:")===0){tr=JSON.parse(window.name.slice(10));window.name="";}}catch(x){window.name="";}
+   var stored=ls(LS_P);P=fromQS();
+   if(P){EX=false;}else if(tr&&tr.P){P=tr.P;DONE=tr.D||{};EX=!!tr.EX;}else if(stored){P=stored;DONE=ls(LS_D)||{};REM=true;EX=false;}else{P=JSON.parse(JSON.stringify(PRESETS[0].p));EX=true;}
+   if(stored&&!REM&&!tr){REM=true;DONE=ls(LS_D)||DONE;}
+   var rc=$("#cl-rem");if(rc)rc.checked=REM;
+   $$("[data-preset]").forEach(function(x,ix){x.setAttribute("aria-pressed",EX&&ix===0);});
+  P=Object.assign(defProfile(),P);P.ev=P.ev||{};Object.keys(P.ev).forEach(function(k){if(sensEv(k))delete P.ev[k];});P.k=Array.isArray(P.k)?P.k:[];
   fillForm();bind();render();document.body.classList.add("cl-ready");
   if(location.hash){var t=document.getElementById(location.hash.slice(1));if(t)setTimeout(function(){t.scrollIntoView();},300);}
  });}
