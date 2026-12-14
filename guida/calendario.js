@@ -4,7 +4,8 @@
 var H=document.documentElement, L=(H.getAttribute("lang")||"it").slice(0,2)==="en"?"en":"it";
 var ROOT=document.body.getAttribute("data-guida")||"";          // path to guida/ from this page
 var SITE=document.body.getAttribute("data-site")||"../";        // path to site root
-var LS_P="nostos_cal_profile", LS_D="nostos_cal_done";
+var LS_P="nostos_cal_profile", LS_D="nostos_cal_done", LS_R="nostos_cal_remember"; // LS_R: consenso esplicito «Ricordami» (v1.2)
+var LG=(function(){var m=/(?:^|\/)(en|de|fr|nl)\/[^\/]*$/.exec(location.pathname);if(m)return m[1];var h=(H.getAttribute("data-lang")||H.getAttribute("lang")||"it").slice(0,2).toLowerCase();return ["en","de","fr","nl"].indexOf(h)>=0?h:L;})(); // lingua dei testi privacy: dalla cartella (assets/app.js riporta lang a it per de/fr/nl)
 var DAY=864e5;
 
 /* ---------------- testi ---------------- */
@@ -237,10 +238,10 @@ function render(){ALL=compute();renderRing(ALL);renderRiver(ALL);renderPhaseChip
  var di=$("#cl-datainfo");if(di){di.textContent=DEMO?T.demo:T.dataInfo(DATA.length,DATA.filter(function(x){return x.ver;}).length);di.classList.toggle("demo",DEMO);}
  var xn=$("#cl-exnote");if(xn){xn.hidden=!EX;xn.textContent=T.exNote;}}
 function savable(){var o=JSON.parse(JSON.stringify(P)),ev={};Object.keys(o.ev||{}).forEach(function(k){if(!sensEv(k))ev[k]=o.ev[k];});o.ev=ev;return o;}
-function persist(){var st=$("#cl-status");if(!REM)return;if(EX){if(st)st.textContent=T.remWait;return;}ls(LS_P,savable());ls(LS_D,DONE);if(st)st.textContent=T.remOn;}
-function wipe(){try{Object.keys(localStorage).filter(function(k){return k.indexOf("nostos_")===0;}).forEach(function(k){localStorage.removeItem(k);});}catch(e){}
+function persist(){var st=$("#cl-status");if(!REM)return;if(EX){if(st)st.textContent=T.remWait;return;}try{localStorage.setItem(LS_R,"1");}catch(x){}ls(LS_P,savable());ls(LS_D,DONE);LEGACY=false;legacyBox();if(st)st.textContent=T.remOn;}
+function wipe(){PENDING=null;LEGACY=false;try{Object.keys(localStorage).filter(function(k){return k.indexOf("nostos_")===0;}).forEach(function(k){localStorage.removeItem(k);});}catch(e){}
  try{if(String(window.name).indexOf("nostoscal:")===0)window.name="";}catch(e){}
- DONE={};REM=false;var rc=$("#cl-rem");if(rc)rc.checked=false;var st=$("#cl-status");if(st)st.textContent=T.wiped;
+ DONE={};REM=false;var rc=$("#cl-rem");if(rc)rc.checked=false;legacyBox();var st=$("#cl-status");if(st)st.textContent=T.wiped;
  if(location.search){try{history.replaceState(null,"",location.pathname+location.hash);}catch(e){}}render();}
 function shareURL(){var q=new URLSearchParams(toQS(P));q.delete("ev");q.delete("oggi");if(qs.get("oggi"))q.set("oggi",qs.get("oggi"));return location.origin+location.pathname+"?"+q.toString();}
 
@@ -294,9 +295,8 @@ function bind(){var f=$("#cl-form");
  });
  document.addEventListener("change",function(e){var c=e.target.closest("[data-done]");if(c){var k=c.getAttribute("data-done");if(c.checked)DONE[k]=1;else{delete DONE[k];delete DONE[k.split("@")[0]];}persist();
   var cardEl=c.closest(".cl-card");if(cardEl)cardEl.classList.toggle("is-done",c.checked);ALL.forEach(function(x){if(x.key===k)x.done=c.checked;});renderRing(ALL);renderRiver(ALL);if(F.hideDone)renderList(ALL);return;}
-  if(e.target.id==="cl-rem"){REM=e.target.checked;if(REM)persist();else{try{localStorage.removeItem(LS_P);localStorage.removeItem(LS_D);}catch(x){}var st=$("#cl-status");if(st)st.textContent=T.wiped;}return;}
+  if(e.target.id==="cl-rem"){REM=e.target.checked;if(REM)persist();else{try{localStorage.removeItem(LS_P);localStorage.removeItem(LS_D);localStorage.removeItem(LS_R);}catch(x){}LEGACY=false;legacyBox();var st=$("#cl-status");if(st)st.textContent=T.wiped;}return;}
    if(e.target.id==="cl-pro"){F.pro=e.target.checked;renderList(ALL);}if(e.target.id==="cl-unvf"){F.unv=e.target.checked;renderList(ALL);}if(e.target.id==="cl-hide"){F.hideDone=e.target.checked;renderList(ALL);}});
- document.addEventListener("click",function(e){var a=e.target.closest(".lang a");if(a&&!REM){try{window.name="nostoscal:"+JSON.stringify({P:P,D:DONE,EX:EX});}catch(x){}}});
   var q=$("#cl-q");if(q)q.addEventListener("input",function(){F.q=q.value.trim();renderList(ALL);});}
 
 /* ---------------- profili di esempio (date relative a oggi) ---------------- */
@@ -309,6 +309,50 @@ var PRESETS=[
  {it:"Studentessa brasiliana a Siena",en:"Brazilian student in Siena",p:{a:rel(10),c:"extra-ue",k:[],car:"no",h:"affitto",rural:false,pet:false,w:"studente",pat:false,m:"siena",ev:{}}}
 ];
 function buildPresets(){var el=$("#cl-presets");if(!el)return;el.innerHTML=PRESETS.map(function(p,i){return '<button type="button" data-preset="'+i+'" aria-pressed="false"><span>'+["🇺🇸","🇩🇪","🇳🇱","🇬🇧","🇧🇷"][i]+'</span>'+esc(p[L])+'</button>';}).join("");}
+
+
+/* testi privacy v1.2 (IT di riferimento; Lei/you/Sie/vous/u) */
+var PT={it:{oldT:"Su questo dispositivo ci sono dati salvati da una versione precedente del calendario, senza che «Ricordami su questo dispositivo» sia stato attivato. Non li usiamo: il salvataggio riparte solo se attiva «Ricordami».",oldDel:"Cancella i vecchi dati",oldDone:"Vecchi dati cancellati da questo dispositivo.",
+ shT:"Sostituire il profilo salvato?",shB:"Questo link contiene un profilo diverso da quello salvato su questo dispositivo con «Ricordami». Vuole sostituire il profilo salvato con quello del link?",shY:"Sostituisci",shN:"Mantieni il profilo salvato",shKept:"Ha mantenuto il profilo salvato su questo dispositivo.",shRepl:"Il profilo del link ha sostituito quello salvato su questo dispositivo."},
+en:{oldT:"This device holds data saved by an earlier version of the calendar, without “Remember me on this device” having been turned on. We do not use it: saving starts again only if you turn on “Remember me”.",oldDel:"Delete the old data",oldDone:"Old data deleted from this device.",
+ shT:"Replace the saved profile?",shB:"This link contains a profile that differs from the one saved on this device with “Remember me”. Do you want to replace the saved profile with the one from the link?",shY:"Replace",shN:"Keep the saved profile",shKept:"You kept the profile saved on this device.",shRepl:"The profile from the link has replaced the one saved on this device."},
+de:{oldT:"Auf diesem Gerät sind Daten gespeichert, die eine frühere Version des Kalenders ohne ausdrückliche Aktivierung von „Auf diesem Gerät merken“ abgelegt hat. Wir verwenden sie nicht: Das Speichern beginnt erst wieder, wenn Sie „Auf diesem Gerät merken“ aktivieren.",oldDel:"Alte Daten löschen",oldDone:"Alte Daten wurden von diesem Gerät gelöscht.",
+ shT:"Gespeichertes Profil ersetzen?",shB:"Dieser Link enthält ein anderes Profil als das, das mit „Auf diesem Gerät merken“ auf diesem Gerät gespeichert ist. Möchten Sie das gespeicherte Profil durch das Profil aus dem Link ersetzen?",shY:"Ersetzen",shN:"Gespeichertes Profil behalten",shKept:"Sie haben das auf diesem Gerät gespeicherte Profil behalten.",shRepl:"Das Profil aus dem Link hat das auf diesem Gerät gespeicherte Profil ersetzt."},
+fr:{oldT:"Cet appareil contient des données enregistrées par une version précédente du calendrier, sans que « Se souvenir de moi sur cet appareil » ait été activé. Nous ne les utilisons pas : l’enregistrement ne reprend que si vous activez « Se souvenir de moi ».",oldDel:"Supprimer les anciennes données",oldDone:"Anciennes données supprimées de cet appareil.",
+ shT:"Remplacer le profil enregistré ?",shB:"Ce lien contient un profil différent de celui enregistré sur cet appareil avec « Se souvenir de moi ». Voulez-vous remplacer le profil enregistré par celui du lien ?",shY:"Remplacer",shN:"Conserver le profil enregistré",shKept:"Vous avez conservé le profil enregistré sur cet appareil.",shRepl:"Le profil du lien a remplacé celui enregistré sur cet appareil."},
+nl:{oldT:"Op dit apparaat staan gegevens die een eerdere versie van de kalender heeft opgeslagen zonder dat «Onthoud mij op dit apparaat» is ingeschakeld. We gebruiken ze niet: het opslaan begint pas weer als u «Onthoud mij» inschakelt.",oldDel:"Oude gegevens verwijderen",oldDone:"Oude gegevens van dit apparaat verwijderd.",
+ shT:"Opgeslagen profiel vervangen?",shB:"Deze link bevat een ander profiel dan het profiel dat met «Onthoud mij» op dit apparaat is opgeslagen. Wilt u het opgeslagen profiel vervangen door dat uit de link?",shY:"Vervangen",shN:"Opgeslagen profiel behouden",shKept:"U hebt het profiel behouden dat op dit apparaat is opgeslagen.",shRepl:"Het profiel uit de link heeft het profiel vervangen dat op dit apparaat is opgeslagen."}}[LG];
+var LEGACY=false, PENDING=null;
+function rawLS(k){try{return localStorage.getItem(k);}catch(e){return null;}}
+function consented(){return rawLS(LS_R)==="1";}
+function hasLegacy(){return !consented()&&(rawLS(LS_P)!==null||rawLS(LS_D)!==null);}
+function dropLegacy(){try{localStorage.removeItem(LS_P);localStorage.removeItem(LS_D);}catch(e){}LEGACY=false;}
+function dropQuery(){if(location.search){try{history.replaceState(null,"",location.pathname+location.hash);}catch(e){}}qs=new URLSearchParams("");}
+function setStatus(t){var st=$("#cl-status");if(st)st.textContent=t;}
+function legacyBox(){var box=$("#cl-legacy");var mem=$(".cl-mem");if(!mem)return;
+ if(!box){box=document.createElement("div");box.id="cl-legacy";box.setAttribute("role","note");box.style.cssText="margin:10px 0 4px;padding:10px 14px;border:1px dashed var(--line,#ccc);border-radius:10px;font-size:14px";
+  box.innerHTML='<p style="margin:0 0 4px"></p><button type="button" id="cl-legacy-del"></button>';var st=$("#cl-status");mem.insertBefore(box,st||null);
+  $("#cl-legacy-del",box).addEventListener("click",function(){dropLegacy();box.hidden=true;setStatus(PT.oldDone);});}
+ $("p",box).textContent=PT.oldT;$("#cl-legacy-del",box).textContent=PT.oldDel;box.hidden=!LEGACY;}
+function sameProfile(a,b){function n(p){var o=Object.assign(defProfile(),JSON.parse(JSON.stringify(p||{})));return JSON.stringify([o.a,o.c,(o.k||[]).slice().sort(),o.car,o.h,!!o.rural,!!o.pet,o.w,!!o.pat,o.m||""]);}return n(a)===n(b);}
+function askShare(linkP,savedP,savedD){var d=document.getElementById("cl-shareask");
+ if(!d){d=document.createElement("dialog");d.id="cl-shareask";d.setAttribute("aria-labelledby","cl-shareask-t");d.setAttribute("aria-describedby","cl-shareask-b");
+  d.style.cssText="max-width:min(460px,92vw);border:1px solid var(--line,#ccc);border-radius:14px;padding:22px 24px;color:var(--cipresso,#2F3B2F);background:#fff;box-shadow:0 20px 60px rgba(0,0,0,.25)";
+  d.innerHTML='<h2 id="cl-shareask-t" style="margin:0 0 8px;font-size:22px"></h2><p id="cl-shareask-b" style="margin:0 0 16px"></p><div style="display:flex;flex-wrap:wrap;gap:10px;justify-content:flex-end"><button type="button" id="cl-shareask-no" style="all:unset;cursor:pointer;min-height:44px;padding:0 18px;border-radius:999px;background:var(--cipresso,#2F3B2F);color:#fff;font-weight:600"></button><button type="button" id="cl-shareask-yes" style="all:unset;cursor:pointer;min-height:44px;padding:0 18px;border-radius:999px;border:1px solid var(--terra,#B5573A);color:var(--cotto,#B5573A);font-weight:600"></button></div>';
+  document.body.appendChild(d);
+  if(!document.getElementById("cl-shareask-css")){var cs=document.createElement("style");cs.id="cl-shareask-css";cs.textContent="#cl-shareask::backdrop{background:rgba(47,59,47,.45)}#cl-shareask button:focus-visible{outline:3px solid var(--terra,#B5573A);outline-offset:2px}#cl-shareask:not([open]){display:none}dialog#cl-shareask[open]{position:fixed;inset:0;margin:auto;height:fit-content}";document.head.appendChild(cs);}
+ }
+ $("#cl-shareask-t",d).textContent=PT.shT;$("#cl-shareask-b",d).textContent=PT.shB;$("#cl-shareask-yes",d).textContent=PT.shY;$("#cl-shareask-no",d).textContent=PT.shN;
+ PENDING={link:linkP,saved:savedP,done:savedD};
+ function finish(replace){if(!PENDING)return;var q=PENDING;PENDING=null;try{if(d.open&&d.close)d.close();else d.removeAttribute("open");}catch(e){}
+  if(replace){P=Object.assign(defProfile(),q.link);P.ev={};DONE={};if(REM&&consented()){ls(LS_P,savable());ls(LS_D,DONE);}setStatus(PT.shRepl);}
+  else{P=Object.assign(defProfile(),q.saved);DONE=q.done||{};dropQuery();setStatus(PT.shKept);}
+  P.ev=P.ev||{};Object.keys(P.ev).forEach(function(k){if(sensEv(k))delete P.ev[k];});P.k=Array.isArray(P.k)?P.k:[];EX=false;
+  $$("[data-preset]").forEach(function(x){x.setAttribute("aria-pressed","false");});fillForm();render();}
+ $("#cl-shareask-yes",d).onclick=function(){finish(true);};$("#cl-shareask-no",d).onclick=function(){finish(false);};
+ d.oncancel=function(e){e.preventDefault();finish(false);};
+ try{if(d.showModal)d.showModal();else d.setAttribute("open","");}catch(e){d.setAttribute("open","");}
+ var nb=$("#cl-shareask-no",d);if(nb)nb.focus();}
 
 /* ---------------- avvio ---------------- */
 function loadJSON(u){return fetch(u,{cache:"no-cache"}).then(function(r){if(!r.ok)throw new Error(r.status);return r.json();});}
@@ -324,14 +368,20 @@ function start(){buildPresets();
   var seen={};DATA=DATA.filter(function(x){if(seen[x.id])return false;seen[x.id]=1;return true;});
   if(r[1]){try{COMUNI=normComuni(r[1]);}catch(e){COMUNI=null;}}
   buildComuni();buildEvents();
-  var tr=null;try{if(String(window.name).indexOf("nostoscal:")===0){tr=JSON.parse(window.name.slice(10));window.name="";}}catch(x){window.name="";}
-   var stored=ls(LS_P);P=fromQS();
-   if(P){EX=false;}else if(tr&&tr.P){P=tr.P;DONE=tr.D||{};EX=!!tr.EX;}else if(stored){P=stored;DONE=ls(LS_D)||{};REM=true;EX=false;}else{P=JSON.parse(JSON.stringify(PRESETS[0].p));EX=true;}
-   if(stored&&!REM&&!tr){REM=true;DONE=ls(LS_D)||DONE;}
+  try{if(String(window.name).indexOf("nostoscal:")===0)window.name="";}catch(x){} // residui di versioni precedenti: solo cancellati, mai letti
+   var OKC=consented(),stored=OKC?ls(LS_P):null;if(OKC&&(!stored||typeof stored!=="object")){OKC=false;stored=null;}
+   LEGACY=hasLegacy();
+   var linkP=fromQS(),ask=null;P=null;
+   if(linkP&&OKC&&stored&&!sameProfile(linkP,stored)){ // punto 3: link condiviso su dispositivo con profilo salvato → conferma
+     P=stored;DONE=ls(LS_D)||{};REM=true;EX=false;ask={link:linkP,saved:stored,done:DONE};}
+   else if(linkP){P=linkP;EX=false;if(OKC&&stored){REM=true;DONE=ls(LS_D)||{};}}
+   else if(OKC&&stored){P=stored;DONE=ls(LS_D)||{};REM=true;EX=false;}
+   else{P=JSON.parse(JSON.stringify(PRESETS[0].p));EX=true;} // punto 1: dati senza consenso esplicito = «Ricordami» spento, non caricati
    var rc=$("#cl-rem");if(rc)rc.checked=REM;
    $$("[data-preset]").forEach(function(x,ix){x.setAttribute("aria-pressed",EX&&ix===0);});
   P=Object.assign(defProfile(),P);P.ev=P.ev||{};Object.keys(P.ev).forEach(function(k){if(sensEv(k))delete P.ev[k];});P.k=Array.isArray(P.k)?P.k:[];
-  fillForm();bind();render();document.body.classList.add("cl-ready");
+  fillForm();bind();render();legacyBox();document.body.classList.add("cl-ready");
+  if(ask)askShare(ask.link,ask.saved,ask.done);
   if(location.hash){var t=document.getElementById(location.hash.slice(1));if(t)setTimeout(function(){t.scrollIntoView();},300);}
  });}
 if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",start);else start();
