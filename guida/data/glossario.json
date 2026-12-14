@@ -1,0 +1,1130 @@
+{
+ "versione": "2026-12-14",
+ "nota": "Spiegazioni orientative redatte da Nostos; fa fede la fonte ufficiale collegata.",
+ "fonti": {
+  "cf_it": {
+   "u": "https://www.agenziaentrate.gov.it/portale/codice-fiscale-e-tessera-sanitaria",
+   "t": "Agenzia delle Entrate · Codice fiscale e tessera sanitaria",
+   "link_verificato": "2026-12-14"
+  },
+  "cf_en": {
+   "u": "https://www.agenziaentrate.gov.it/portale/web/english/nse/individuals/tax-identification-number-for-foreign-citizens",
+   "t": "Agenzia delle Entrate · Tax identification number for foreign citizens",
+   "link_verificato": "2026-12-14"
+  },
+  "ts": {
+   "u": "https://sistemats1.sanita.finanze.it/portale/home",
+   "t": "Sistema Tessera Sanitaria",
+   "link_verificato": "2026-12-14"
+  },
+  "cie": {
+   "u": "https://www.cartaidentita.interno.gov.it/",
+   "t": "Ministero dell'Interno · Carta d'identità elettronica",
+   "link_verificato": "2026-12-14"
+  },
+  "spid": {
+   "u": "https://www.spid.gov.it/",
+   "t": "SPID · Sistema Pubblico di Identità Digitale",
+   "link_verificato": "2026-12-14"
+  },
+  "pec": {
+   "u": "https://www.agid.gov.it/it/piattaforme/posta-elettronica-certificata",
+   "t": "AgID · Posta elettronica certificata",
+   "link_verificato": "2026-12-14"
+  },
+  "cad": {
+   "u": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2005-03-07;82",
+   "t": "D.Lgs. 82/2005, Codice dell'amministrazione digitale (Normattiva)",
+   "link_verificato": "2026-12-14"
+  },
+  "dpr445": {
+   "u": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:2000-12-28;445",
+   "t": "D.P.R. 445/2000, documentazione amministrativa (Normattiva)",
+   "link_verificato": "2026-12-14"
+  },
+  "dpr642": {
+   "u": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1972-10-26;642",
+   "t": "D.P.R. 642/1972, imposta di bollo (Normattiva)",
+   "link_verificato": "2026-12-14"
+  },
+  "ebollo": {
+   "u": "https://www.agenziaentrate.gov.it/portale/schede/pagamenti/attivazione-del-servizio-ebollo-enti-e-pa",
+   "t": "Agenzia delle Entrate · Servizio @e.bollo",
+   "link_verificato": "2026-12-14"
+  },
+  "esteri": {
+   "u": "https://www.esteri.it/it/servizi-opportunita/italiani-all-estero/traduzione-e-legalizzazione-documenti/",
+   "t": "Ministero degli Esteri · Traduzione e legalizzazione documenti",
+   "link_verificato": "2026-12-14"
+  },
+  "mur": {
+   "u": "https://www.mur.gov.it/it/aree-tematiche/universita/equipollenze-equivalenza-ed-equiparazioni-tra-titoli-di-studio/titoli-0",
+   "t": "MUR · Equipollenze ed equivalenze dei titoli",
+   "link_verificato": "2026-12-14"
+  },
+  "visti": {
+   "u": "https://vistoperitalia.esteri.it/",
+   "t": "Ministero degli Esteri · Il visto per l'Italia",
+   "link_verificato": "2026-12-14"
+  },
+  "tui": {
+   "u": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:1998-07-25;286",
+   "t": "D.Lgs. 286/1998, Testo unico immigrazione (Normattiva)",
+   "link_verificato": "2026-12-14"
+  },
+  "ps": {
+   "u": "https://www.poliziadistato.it/articolo/225-Il_rilascio_del_permesso_di_soggiorno/",
+   "t": "Polizia di Stato · Il rilascio del permesso di soggiorno",
+   "link_verificato": "2026-12-14"
+  },
+  "l68": {
+   "u": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:2007-05-28;68",
+   "t": "L. 68/2007, soggiorni di breve durata (Normattiva)",
+   "link_verificato": "2026-12-14"
+  },
+  "portaleimm": {
+   "u": "https://www.portaleimmigrazione.it/",
+   "t": "Portale Immigrazione (kit postale, Sportello Amico)",
+   "link_verificato": "2026-12-14"
+  },
+  "sui": {
+   "u": "https://www.interno.gov.it/it/temi/immigrazione-e-asilo/modalita-dingresso/sportello-unico-limmigrazione",
+   "t": "Ministero dell'Interno · Sportello unico per l'immigrazione",
+   "link_verificato": "2026-12-14"
+  },
+  "dpr223": {
+   "u": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1989-05-30;223",
+   "t": "D.P.R. 223/1989, regolamento anagrafico (Normattiva)",
+   "link_verificato": "2026-12-14"
+  },
+  "anpr": {
+   "u": "https://www.anagrafenazionale.interno.it/",
+   "t": "ANPR · Anagrafe nazionale della popolazione residente",
+   "link_verificato": "2026-12-14"
+  },
+  "dlgs30": {
+   "u": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2007-02-06;30",
+   "t": "D.Lgs. 30/2007, soggiorno dei cittadini UE (Normattiva)",
+   "link_verificato": "2026-12-14"
+  },
+  "ctz": {
+   "u": "https://www.interno.gov.it/it/temi/cittadinanza-e-altri-diritti-civili/cittadinanza",
+   "t": "Ministero dell'Interno · Cittadinanza",
+   "link_verificato": "2026-12-14"
+  },
+  "interno": {
+   "u": "https://www.interno.gov.it/it",
+   "t": "Ministero dell'Interno",
+   "link_verificato": "2026-12-14"
+  },
+  "f24": {
+   "u": "https://www.agenziaentrate.gov.it/portale/web/guest/schede/pagamenti/f24",
+   "t": "Agenzia delle Entrate · Modello F24",
+   "link_verificato": "2026-12-14"
+  },
+  "pagopa": {
+   "u": "https://www.pagopa.gov.it/",
+   "t": "pagoPA",
+   "link_verificato": "2026-12-14"
+  },
+  "io": {
+   "u": "https://ioapp.it/",
+   "t": "App IO",
+   "link_verificato": "2026-12-14"
+  },
+  "precomp": {
+   "u": "https://infoprecompilata.agenziaentrate.gov.it/portale/web/guest",
+   "t": "Agenzia delle Entrate · Dichiarazione precompilata",
+   "link_verificato": "2026-12-14"
+  },
+  "tuir": {
+   "u": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1986-12-22;917",
+   "t": "D.P.R. 917/1986, TUIR (Normattiva)",
+   "link_verificato": "2026-12-14"
+  },
+  "rw": {
+   "u": "https://infoprecompilata.agenziaentrate.gov.it/portale/quadro-rw",
+   "t": "Agenzia delle Entrate · Quadro RW, IVIE e IVAFE",
+   "link_verificato": "2026-12-14"
+  },
+  "piva": {
+   "u": "https://www.agenziaentrate.gov.it/portale/web/guest/schede/istanze/aa9_11-apertura-variazione-chiusura-pf",
+   "t": "Agenzia delle Entrate · Apertura partita IVA persone fisiche (AA9)",
+   "link_verificato": "2026-12-14"
+  },
+  "forf": {
+   "u": "https://www.agenziaentrate.gov.it/portale/regime-forfetario-le-regole-2020-/infogen-regime-forfetario-le-regole-2020-",
+   "t": "Agenzia delle Entrate · Regime forfetario",
+   "link_verificato": "2026-12-14"
+  },
+  "l190": {
+   "u": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:2014-12-23;190",
+   "t": "L. 190/2014 (regime forfetario, commi 54 e ss.) (Normattiva)",
+   "link_verificato": "2026-12-14"
+  },
+  "fattel": {
+   "u": "https://www.agenziaentrate.gov.it/portale/web/guest/aree-tematiche/fatturazione-elettronica",
+   "t": "Agenzia delle Entrate · Fatturazione elettronica",
+   "link_verificato": "2026-12-14"
+  },
+  "inps": {
+   "u": "https://www.inps.it/",
+   "t": "INPS",
+   "link_verificato": "2026-12-14"
+  },
+  "isee": {
+   "u": "https://www.inps.it/it/it/dettaglio-scheda.it.schede-servizio-strumento.schede-servizi.Portale-unico-ISEE.html",
+   "t": "INPS · Portale unico ISEE",
+   "link_verificato": "2026-12-14"
+  },
+  "imu": {
+   "u": "https://www.finanze.gov.it/it/fiscalita/fiscalita-regionale-e-locale/Imposta-municipale-propria-IMU/",
+   "t": "MEF Dipartimento Finanze · IMU",
+   "link_verificato": "2026-12-14"
+  },
+  "tari": {
+   "u": "https://www.finanze.gov.it/it/fiscalita/fiscalita-regionale-e-locale/TARI-Imposta-di-soggiorno-e-altri-tributi-comunali/Tassa-sui-rifiuti-TARI/disciplina-del-tributo/",
+   "t": "MEF Dipartimento Finanze · TARI",
+   "link_verificato": "2026-12-14"
+  },
+  "dpr131": {
+   "u": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1986-04-26;131",
+   "t": "D.P.R. 131/1986, imposta di registro (Normattiva)",
+   "link_verificato": "2026-12-14"
+  },
+  "locaz": {
+   "u": "https://www.agenziaentrate.gov.it/portale/atti-e-contratti-di-locazione",
+   "t": "Agenzia delle Entrate · Atti e contratti di locazione",
+   "link_verificato": "2026-12-14"
+  },
+  "cedolare": {
+   "u": "https://www.agenziaentrate.gov.it/portale/web/guest/schede/fabbricatiterreni/cedolare-secca",
+   "t": "Agenzia delle Entrate · Cedolare secca",
+   "link_verificato": "2026-12-14"
+  },
+  "succ": {
+   "u": "https://www.agenziaentrate.gov.it/portale/schede/dichiarazioni/dichiarazione-di-successione/chi-deve-presentare-la-dichiarazione-di-successione",
+   "t": "Agenzia delle Entrate · Dichiarazione di successione",
+   "link_verificato": "2026-12-14"
+  },
+  "dlgs346": {
+   "u": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:1990-10-31;346",
+   "t": "D.Lgs. 346/1990, imposta di successione (Normattiva)",
+   "link_verificato": "2026-12-14"
+  },
+  "cc": {
+   "u": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262",
+   "t": "Codice civile (Normattiva)",
+   "link_verificato": "2026-12-14"
+  },
+  "notariato": {
+   "u": "https://www.notariato.it/it/guida/",
+   "t": "Consiglio Nazionale del Notariato · Guide per il cittadino",
+   "link_verificato": null
+  },
+  "visura": {
+   "u": "https://www.agenziaentrate.gov.it/portale/web/guest/schede/fabbricatiterreni/visura-catastale",
+   "t": "Agenzia delle Entrate · Visura catastale",
+   "link_verificato": "2026-12-14"
+  },
+  "dlgs192": {
+   "u": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2005-08-19;192",
+   "t": "D.Lgs. 192/2005, prestazione energetica (Normattiva)",
+   "link_verificato": "2026-12-14"
+  },
+  "enea": {
+   "u": "https://www.efficienzaenergetica.enea.it/",
+   "t": "ENEA · Efficienza energetica",
+   "link_verificato": "2026-12-14"
+  },
+  "dpr380": {
+   "u": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:2001-06-06;380",
+   "t": "D.P.R. 380/2001, Testo unico edilizia (Normattiva)",
+   "link_verificato": "2026-12-14"
+  },
+  "l431": {
+   "u": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:1998-12-09;431",
+   "t": "L. 431/1998, locazioni abitative (Normattiva)",
+   "link_verificato": "2026-12-14"
+  },
+  "l392": {
+   "u": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:1978-07-27;392",
+   "t": "L. 392/1978, art. 11 deposito cauzionale (Normattiva)",
+   "link_verificato": "2026-12-14"
+  },
+  "arera": {
+   "u": "https://www.arera.it/consumatori",
+   "t": "ARERA · Per il consumatore",
+   "link_verificato": "2026-12-14"
+  },
+  "rt_sal": {
+   "u": "https://www.regione.toscana.it/salute",
+   "t": "Regione Toscana · Salute",
+   "link_verificato": "2026-12-14"
+  },
+  "usl": {
+   "u": "https://www.uslcentro.toscana.it/",
+   "t": "Azienda USL Toscana centro",
+   "link_verificato": "2026-12-14"
+  },
+  "fse": {
+   "u": "https://www.fascicolosanitario.gov.it/portale/home",
+   "t": "Fascicolo sanitario elettronico",
+   "link_verificato": "2026-12-14"
+  },
+  "nue": {
+   "u": "https://www.regione.toscana.it/emergenza-e-112",
+   "t": "Regione Toscana · Emergenza e 112",
+   "link_verificato": "2026-12-14"
+  },
+  "bolloauto": {
+   "u": "https://www.regione.toscana.it/-/guida-alla-tassa-automobilistica",
+   "t": "Regione Toscana · Guida alla tassa automobilistica",
+   "link_verificato": "2026-12-14"
+  },
+  "cds": {
+   "u": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:1992-04-30;285",
+   "t": "D.Lgs. 285/1992, Codice della strada (Normattiva)",
+   "link_verificato": "2026-12-14"
+  },
+  "portaleauto": {
+   "u": "https://www.ilportaledellautomobilista.it/web/portale-automobilista/home",
+   "t": "Il Portale dell'Automobilista (MIT)",
+   "link_verificato": "2026-12-14"
+  },
+  "patente": {
+   "u": "https://mit.gov.it/conversione-patente-estera",
+   "t": "MIT · Conversione patente estera",
+   "link_verificato": "2026-12-14"
+  },
+  "ztl": {
+   "u": "https://poliziamunicipale.comune.fi.it/come_fare/permessi_ztl.html",
+   "t": "Comune di Firenze, Polizia Municipale · Permessi ZTL",
+   "link_verificato": "2026-12-14"
+  },
+  "ivass": {
+   "u": "https://www.ivass.it/",
+   "t": "IVASS",
+   "link_verificato": "2026-12-14"
+  },
+  "aci": {
+   "u": "https://www.aci.it/",
+   "t": "ACI · PRA",
+   "link_verificato": "2026-12-14"
+  },
+  "poste": {
+   "u": "https://www.poste.it/",
+   "t": "Poste Italiane",
+   "link_verificato": "2026-12-14"
+  }
+ },
+ "termini": [
+  {
+   "id": "codice-fiscale",
+   "t": "Codice fiscale",
+   "c": "doc",
+   "it": "Codice di 16 caratteri che identifica ogni persona davanti al fisco e alla pubblica amministrazione. Serve per affittare, aprire un conto, attivare utenze, iscriversi al medico. Chi arriva dall'estero lo chiede all'Agenzia delle Entrate o al consolato.",
+   "en": "A 16-character code that identifies every person to the tax office and public administration. You need it to rent, open an account, connect utilities or register with a doctor. Newcomers request it from the Revenue Agency (Agenzia delle Entrate) or a consulate.",
+   "s": [
+    "cf_it",
+    "cf_en"
+   ]
+  },
+  {
+   "id": "tessera-sanitaria",
+   "t": "Tessera sanitaria",
+   "c": "salute",
+   "it": "La tessera che riporta il codice fiscale e attesta l'iscrizione al Servizio sanitario. Per chi ne ha diritto, sul retro vale anche come tessera europea (TEAM).",
+   "en": "The card that shows your tax code and proves registration with the National Health Service. For those entitled, its back also works as the European Health Insurance Card (EHIC/TEAM).",
+   "s": [
+    "ts",
+    "cf_it"
+   ]
+  },
+  {
+   "id": "cie",
+   "t": "CIE · Carta d'identità elettronica",
+   "c": "doc",
+   "it": "Documento d'identità con microchip rilasciato dal Comune di residenza. Permette anche di entrare nei servizi online della pubblica amministrazione.",
+   "en": "The chip-based identity card issued by your municipality of residence. It also lets you log in to public-administration online services.",
+   "s": [
+    "cie"
+   ]
+  },
+  {
+   "id": "spid",
+   "t": "SPID",
+   "c": "digitale",
+   "it": "Sistema Pubblico di Identità Digitale: un'unica coppia di credenziali, con secondo fattore, per accedere ai servizi online di enti pubblici e privati aderenti. Si ottiene da uno dei gestori accreditati.",
+   "en": "Italy's Public Digital Identity System: one set of credentials, with a second factor, to access the online services of public bodies and participating companies. You get it from an accredited provider.",
+   "s": [
+    "spid"
+   ]
+  },
+  {
+   "id": "pec",
+   "t": "PEC · Posta elettronica certificata",
+   "c": "digitale",
+   "it": "Una casella email con valore legale: invio e consegna sono certificati, come per una raccomandata con ricevuta di ritorno. Molti uffici e professionisti la usano per le comunicazioni ufficiali.",
+   "en": "An email box with legal value: sending and delivery are certified, like registered mail with return receipt. Many offices and professionals use it for official communications.",
+   "s": [
+    "pec",
+    "cad"
+   ]
+  },
+  {
+   "id": "domicilio-digitale",
+   "t": "Domicilio digitale",
+   "c": "digitale",
+   "it": "L'indirizzo elettronico (di solito una PEC) che una persona o un'impresa indica per ricevere comunicazioni con valore legale dalla pubblica amministrazione.",
+   "en": "The electronic address (usually a PEC) that a person or company designates to receive legally valid communications from the public administration.",
+   "s": [
+    "cad"
+   ]
+  },
+  {
+   "id": "autocertificazione",
+   "t": "Autocertificazione",
+   "c": "doc",
+   "it": "Dichiarazione firmata da Lei che sostituisce molti certificati (residenza, nascita, stato di famiglia) nei rapporti con la pubblica amministrazione. Gli uffici possono controllarla e le dichiarazioni false sono un reato.",
+   "en": "A self-declaration you sign that replaces many certificates (residence, birth, household) when dealing with public offices. Offices may check it, and false statements are a criminal offence.",
+   "s": [
+    "dpr445"
+   ]
+  },
+  {
+   "id": "atto-notorio",
+   "t": "Dichiarazione sostitutiva di atto notorio",
+   "c": "doc",
+   "it": "Dichiarazione con cui Lei attesta, sotto la propria responsabilità, fatti o qualità personali che non risultano da registri pubblici.",
+   "en": "A sworn-style declaration in which you state, under your own responsibility, facts or personal circumstances not recorded in public registers.",
+   "s": [
+    "dpr445"
+   ]
+  },
+  {
+   "id": "marca-da-bollo",
+   "t": "Marca da bollo",
+   "c": "doc",
+   "it": "Il contrassegno che prova il pagamento dell'imposta di bollo su domande, certificati e alcuni atti. Si compra di solito in tabaccheria; alcuni enti accettano il pagamento online.",
+   "en": "The revenue stamp proving payment of stamp duty on applications, certificates and some deeds. It is usually bought at a tobacconist's (tabaccheria); some bodies accept online payment.",
+   "s": [
+    "dpr642",
+    "ebollo"
+   ]
+  },
+  {
+   "id": "apostille",
+   "t": "Apostille",
+   "c": "doc",
+   "it": "Timbro previsto dalla Convenzione dell'Aia del 1961: rende valido un documento pubblico in un altro Paese aderente, senza passare dal consolato.",
+   "en": "A certificate under the 1961 Hague Convention that makes a public document valid in another member country, without consular legalisation.",
+   "s": [
+    "esteri"
+   ]
+  },
+  {
+   "id": "legalizzazione",
+   "t": "Legalizzazione",
+   "c": "doc",
+   "it": "Attestazione ufficiale della firma e della qualifica di chi ha rilasciato un documento straniero. Serve quando il Paese di origine non aderisce all'apostille o ad accordi di esenzione.",
+   "en": "Official certification of the signature and capacity of whoever issued a foreign document. It is needed when the country of origin is not covered by the apostille or by exemption agreements.",
+   "s": [
+    "esteri"
+   ]
+  },
+  {
+   "id": "traduzione-giurata",
+   "t": "Traduzione giurata (asseverata)",
+   "c": "doc",
+   "it": "Traduzione accompagnata dal giuramento del traduttore davanti a un ufficio abilitato. Molti uffici la chiedono per i documenti stranieri.",
+   "en": "A translation accompanied by the translator's sworn statement before an authorised office. Many offices require it for foreign documents.",
+   "s": [
+    "esteri"
+   ]
+  },
+  {
+   "id": "dichiarazione-di-valore",
+   "t": "Dichiarazione di valore",
+   "c": "doc",
+   "it": "Documento della rappresentanza italiana nel Paese in cui è stato preso un titolo di studio: ne descrive valore e livello in quel sistema scolastico.",
+   "en": "A document issued by the Italian mission in the country where a qualification was obtained, describing its value and level in that education system.",
+   "s": [
+    "mur"
+   ]
+  },
+  {
+   "id": "equipollenza",
+   "t": "Equipollenza del titolo di studio",
+   "c": "doc",
+   "it": "Riconoscimento di un titolo estero come equivalente a uno italiano. La procedura cambia secondo lo scopo: proseguire gli studi, partecipare a concorsi, esercitare una professione.",
+   "en": "Recognition of a foreign qualification as equivalent to an Italian one. The procedure depends on the purpose: further study, public competitions or practising a profession.",
+   "s": [
+    "mur"
+   ]
+  },
+  {
+   "id": "visto",
+   "t": "Visto d'ingresso",
+   "c": "soggiorno",
+   "it": "Autorizzazione all'ingresso rilasciata dal consolato italiano per un motivo preciso (lavoro, studio, famiglia, residenza elettiva e altri). È richiesta a molti cittadini extra-UE.",
+   "en": "Entry authorisation issued by an Italian consulate for a specific purpose (work, study, family, elective residence and others). Many non-EU citizens need one.",
+   "s": [
+    "visti",
+    "tui"
+   ]
+  },
+  {
+   "id": "permesso-di-soggiorno",
+   "t": "Permesso di soggiorno",
+   "c": "soggiorno",
+   "it": "Il titolo che permette al cittadino extra-UE di restare in Italia oltre una visita breve. Va richiesto entro 8 giorni lavorativi dall'ingresso; si rinnova prima della scadenza.",
+   "en": "The permit allowing a non-EU citizen to stay in Italy beyond a short visit. It must be requested within 8 working days of arrival and renewed before it expires.",
+   "s": [
+    "tui",
+    "ps"
+   ]
+  },
+  {
+   "id": "permesso-ue-lungo-periodo",
+   "t": "Permesso UE per soggiornanti di lungo periodo",
+   "c": "soggiorno",
+   "it": "Permesso a tempo indeterminato per chi soggiorna regolarmente da almeno cinque anni e ha i requisiti di reddito, alloggio e conoscenza dell'italiano.",
+   "en": "An open-ended permit for those who have lived legally in Italy for at least five years and meet the income, housing and Italian-language requirements.",
+   "s": [
+    "tui"
+   ]
+  },
+  {
+   "id": "dichiarazione-di-presenza",
+   "t": "Dichiarazione di presenza",
+   "c": "soggiorno",
+   "it": "Comunicazione della propria presenza in Italia per soggiorni brevi, fino a tre mesi. Per chi arriva da fuori Schengen vale il timbro sul passaporto alla frontiera.",
+   "en": "Notice of your presence in Italy for short stays of up to three months. For arrivals from outside the Schengen area, the passport stamp at the border counts.",
+   "s": [
+    "l68"
+   ]
+  },
+  {
+   "id": "kit-postale",
+   "t": "Kit postale",
+   "c": "soggiorno",
+   "it": "Il plico disponibile negli uffici postali abilitati (Sportello Amico) con cui si presentano molte domande di permesso di soggiorno.",
+   "en": "The envelope kit available at authorised post offices (Sportello Amico) used to file many residence-permit applications.",
+   "s": [
+    "portaleimm"
+   ]
+  },
+  {
+   "id": "sportello-unico-immigrazione",
+   "t": "Sportello unico per l'immigrazione",
+   "c": "uffici",
+   "it": "Ufficio della Prefettura che gestisce, tra l'altro, i nulla osta per lavoro subordinato e ricongiungimento familiare.",
+   "en": "The Prefecture office that handles, among other things, clearances (nulla osta) for employment and family reunification.",
+   "s": [
+    "sui"
+   ]
+  },
+  {
+   "id": "nulla-osta",
+   "t": "Nulla osta",
+   "c": "soggiorno",
+   "it": "Autorizzazione preliminare di un ufficio che consente di andare avanti con una pratica, per esempio la richiesta del visto.",
+   "en": "A preliminary clearance from an office allowing a procedure to move forward, for example a visa application.",
+   "s": [
+    "sui"
+   ]
+  },
+  {
+   "id": "ricongiungimento-familiare",
+   "t": "Ricongiungimento familiare",
+   "c": "soggiorno",
+   "it": "Procedura con cui lo straniero regolarmente soggiornante si fa raggiungere da alcuni familiari, dimostrando requisiti di reddito e di alloggio.",
+   "en": "The procedure by which a legally resident foreigner brings certain family members to Italy, showing income and housing requirements.",
+   "s": [
+    "tui",
+    "sui"
+   ]
+  },
+  {
+   "id": "residenza-anagrafica",
+   "t": "Residenza anagrafica",
+   "c": "soggiorno",
+   "it": "L'iscrizione nei registri del Comune dove Lei vive abitualmente. Apre la strada a carta d'identità, medico di base e servizi locali. Il Comune verifica che Lei abiti davvero all'indirizzo.",
+   "en": "Registration in the records of the municipality where you habitually live. It unlocks the identity card, a family doctor and local services. The municipality checks that you actually live at the address.",
+   "s": [
+    "dpr223",
+    "anpr"
+   ]
+  },
+  {
+   "id": "attestazione-soggiorno-ue",
+   "t": "Attestazione di soggiorno (cittadini UE)",
+   "c": "soggiorno",
+   "it": "Il documento che il Comune rilascia ai cittadini UE che si iscrivono in anagrafe per soggiorni di oltre tre mesi.",
+   "en": "The document a municipality issues to EU citizens who register as residents for stays longer than three months.",
+   "s": [
+    "dlgs30"
+   ]
+  },
+  {
+   "id": "anpr",
+   "t": "ANPR",
+   "c": "digitale",
+   "it": "Anagrafe nazionale della popolazione residente: l'archivio unico da cui scaricare online i certificati anagrafici con SPID o CIE.",
+   "en": "The national register of residents: the single database from which you can download registry certificates online with SPID or CIE.",
+   "s": [
+    "anpr"
+   ]
+  },
+  {
+   "id": "stato-di-famiglia",
+   "t": "Stato di famiglia",
+   "c": "doc",
+   "it": "Certificato anagrafico che elenca le persone iscritte nello stesso nucleo familiare all'indirizzo di residenza.",
+   "en": "A registry certificate listing the people registered in the same household at the address of residence.",
+   "s": [
+    "anpr",
+    "dpr223"
+   ]
+  },
+  {
+   "id": "cittadinanza",
+   "t": "Cittadinanza italiana",
+   "c": "soggiorno",
+   "it": "Si può chiedere, tra l'altro, dopo un periodo di residenza legale o per matrimonio, con requisiti di anni, reddito e lingua. I requisiti sono cambiati più volte: vanno verificati sulla fonte ufficiale.",
+   "en": "It can be requested, among other routes, after a period of legal residence or through marriage, with requirements on years, income and language. The rules have changed several times: check the official source.",
+   "s": [
+    "ctz"
+   ]
+  },
+  {
+   "id": "questura",
+   "t": "Questura",
+   "c": "uffici",
+   "it": "L'ufficio provinciale della Polizia di Stato. Il suo Ufficio immigrazione rilascia e rinnova i permessi di soggiorno.",
+   "en": "The provincial office of the State Police. Its immigration office issues and renews residence permits.",
+   "s": [
+    "ps"
+   ]
+  },
+  {
+   "id": "prefettura",
+   "t": "Prefettura",
+   "c": "uffici",
+   "it": "L'ufficio territoriale del Governo in ogni provincia. Ospita lo Sportello unico per l'immigrazione.",
+   "en": "The Government's territorial office in each province. It hosts the one-stop immigration desk.",
+   "s": [
+    "interno",
+    "sui"
+   ]
+  },
+  {
+   "id": "agenzia-entrate",
+   "t": "Agenzia delle Entrate",
+   "c": "uffici",
+   "it": "L'ente che gestisce imposte, codice fiscale, partite IVA, registrazione dei contratti e catasto.",
+   "en": "The body that handles taxes, tax codes, VAT numbers, contract registration and the land registry.",
+   "s": [
+    "cf_it"
+   ]
+  },
+  {
+   "id": "f24",
+   "t": "F24",
+   "c": "fisco",
+   "it": "Il modello unico per pagare imposte, contributi e molti tributi locali come l'IMU. Si paga online, in banca o alla posta.",
+   "en": "The single form used to pay taxes, social contributions and many local taxes such as IMU. Pay online, at a bank or at the post office.",
+   "s": [
+    "f24"
+   ]
+  },
+  {
+   "id": "pagopa",
+   "t": "pagoPA",
+   "c": "digitale",
+   "it": "Il sistema nazionale per pagare la pubblica amministrazione con un avviso e un codice: multe, servizi scolastici, tributi locali e altro.",
+   "en": "The national system for paying public bodies with a notice and a code: fines, school services, local taxes and more.",
+   "s": [
+    "pagopa"
+   ]
+  },
+  {
+   "id": "app-io",
+   "t": "App IO",
+   "c": "digitale",
+   "it": "L'app dei servizi pubblici: riceve messaggi e scadenze dagli enti e permette di pagare gli avvisi pagoPA.",
+   "en": "The public-services app: it receives messages and deadlines from public bodies and lets you pay pagoPA notices.",
+   "s": [
+    "io"
+   ]
+  },
+  {
+   "id": "dichiarazione-redditi",
+   "t": "Dichiarazione dei redditi (730 / Redditi PF)",
+   "c": "fisco",
+   "it": "La dichiarazione annuale: il 730 per molti dipendenti e pensionati, il modello Redditi per gli altri. Ogni anno l'Agenzia mette a disposizione la precompilata.",
+   "en": "The annual tax return: form 730 for many employees and pensioners, the Redditi form for others. Each year the Revenue Agency provides a pre-filled version.",
+   "s": [
+    "precomp"
+   ]
+  },
+  {
+   "id": "residenza-fiscale",
+   "t": "Residenza fiscale",
+   "c": "fisco",
+   "it": "Stabilisce dove Lei paga le imposte sul reddito mondiale. La legge italiana usa più criteri (anagrafe, domicilio, residenza, presenza fisica) per la maggior parte dell'anno; le regole sono state riviste di recente. Va valutata con un commercialista.",
+   "en": "It determines where you are taxed on your worldwide income. Italian law uses several tests (registry, domicile, residence, physical presence) for most of the year; the rules were recently revised. Assess it with a tax adviser.",
+   "s": [
+    "tuir"
+   ]
+  },
+  {
+   "id": "quadro-rw",
+   "t": "Quadro RW",
+   "c": "fisco",
+   "it": "La sezione della dichiarazione in cui chi è residente in Italia indica gli investimenti e le attività finanziarie detenuti all'estero, e calcola IVIE e IVAFE.",
+   "en": "The section of the tax return where Italian residents report investments and financial assets held abroad, and calculate IVIE and IVAFE.",
+   "s": [
+    "rw"
+   ]
+  },
+  {
+   "id": "ivie",
+   "t": "IVIE",
+   "c": "fisco",
+   "it": "Imposta sul valore degli immobili situati all'estero posseduti da residenti in Italia.",
+   "en": "Tax on the value of real estate located abroad and owned by Italian residents.",
+   "s": [
+    "rw"
+   ]
+  },
+  {
+   "id": "ivafe",
+   "t": "IVAFE",
+   "c": "fisco",
+   "it": "Imposta sul valore delle attività finanziarie detenute all'estero (conti, titoli) da residenti in Italia.",
+   "en": "Tax on the value of financial assets held abroad (accounts, securities) by Italian residents.",
+   "s": [
+    "rw"
+   ]
+  },
+  {
+   "id": "irpef",
+   "t": "IRPEF",
+   "c": "fisco",
+   "it": "L'imposta sul reddito delle persone fisiche: progressiva a scaglioni, con addizionali regionale e comunale.",
+   "en": "Personal income tax: progressive by brackets, with regional and municipal surcharges.",
+   "s": [
+    "tuir"
+   ]
+  },
+  {
+   "id": "partita-iva",
+   "t": "Partita IVA",
+   "c": "lavoro",
+   "it": "Il numero che identifica chi lavora in proprio o ha un'impresa. Le persone fisiche la aprono con una dichiarazione all'Agenzia delle Entrate (modello AA9).",
+   "en": "The number identifying self-employed people and businesses. Individuals open it with a filing to the Revenue Agency (form AA9).",
+   "s": [
+    "piva"
+   ]
+  },
+  {
+   "id": "regime-forfetario",
+   "t": "Regime forfetario",
+   "c": "lavoro",
+   "it": "Regime fiscale semplificato per piccole partite IVA sotto una soglia di ricavi: un'imposta sostitutiva e meno adempimenti. Soglie e requisiti cambiano: vanno verificati ogni anno con un commercialista.",
+   "en": "A simplified tax regime for small self-employed businesses under a revenue threshold: one substitute tax and fewer formalities. Thresholds and conditions change: check them every year with a tax adviser.",
+   "s": [
+    "forf",
+    "l190"
+   ]
+  },
+  {
+   "id": "fattura-elettronica",
+   "t": "Fattura elettronica e SdI",
+   "c": "lavoro",
+   "it": "In Italia le fatture si emettono in formato elettronico e passano dal Sistema di Interscambio dell'Agenzia delle Entrate.",
+   "en": "In Italy invoices are issued electronically and go through the Revenue Agency's Exchange System (SdI).",
+   "s": [
+    "fattel"
+   ]
+  },
+  {
+   "id": "inps",
+   "t": "INPS",
+   "c": "lavoro",
+   "it": "L'istituto della previdenza sociale: contributi, pensioni, assegni familiari, indennità e ISEE.",
+   "en": "The national social-security institute: contributions, pensions, family allowances, benefits and ISEE.",
+   "s": [
+    "inps"
+   ]
+  },
+  {
+   "id": "isee",
+   "t": "ISEE",
+   "c": "famiglia",
+   "it": "Indicatore della situazione economica della famiglia, calcolato da una dichiarazione (DSU). Serve per tariffe agevolate, servizi scolastici e bonus.",
+   "en": "An indicator of a household's economic situation, calculated from a declaration (DSU). It is used for reduced fees, school services and benefits.",
+   "s": [
+    "isee"
+   ]
+  },
+  {
+   "id": "imu",
+   "t": "IMU",
+   "c": "casa",
+   "it": "L'imposta comunale sugli immobili. Di regola non si paga sull'abitazione principale non di lusso. Le aliquote le decide il Comune; in genere si paga in due rate, a giugno e a dicembre.",
+   "en": "The municipal property tax. As a rule it is not due on a non-luxury main home. The municipality sets the rates; it is usually paid in two instalments, in June and December.",
+   "s": [
+    "imu"
+   ]
+  },
+  {
+   "id": "tari",
+   "t": "TARI",
+   "c": "casa",
+   "it": "La tassa sui rifiuti, dovuta da chi occupa un'abitazione o un locale. Tariffe e scadenze le stabilisce il Comune.",
+   "en": "The waste tax, owed by whoever occupies a home or premises. Rates and due dates are set by the municipality.",
+   "s": [
+    "tari"
+   ]
+  },
+  {
+   "id": "imposta-di-registro",
+   "t": "Imposta di registro",
+   "c": "casa",
+   "it": "L'imposta dovuta quando si registrano atti come una compravendita o un contratto d'affitto.",
+   "en": "The tax due when deeds such as a property sale or a lease are registered.",
+   "s": [
+    "dpr131"
+   ]
+  },
+  {
+   "id": "registrazione-contratto",
+   "t": "Registrazione del contratto d'affitto",
+   "c": "casa",
+   "it": "Il contratto di locazione va registrato all'Agenzia delle Entrate entro 30 giorni, di solito con il modello RLI.",
+   "en": "A lease must be registered with the Revenue Agency within 30 days, usually with form RLI.",
+   "s": [
+    "locaz"
+   ]
+  },
+  {
+   "id": "cedolare-secca",
+   "t": "Cedolare secca",
+   "c": "casa",
+   "it": "Regime facoltativo per chi affitta un'abitazione: un'imposta sostitutiva sul canone al posto dell'IRPEF e delle addizionali, senza imposta di registro e di bollo sul contratto.",
+   "en": "An optional regime for landlords of residential property: a flat substitute tax on rent instead of IRPEF and surcharges, with no registration or stamp duty on the lease.",
+   "s": [
+    "cedolare"
+   ]
+  },
+  {
+   "id": "contratto-4-4",
+   "t": "Contratto 4+4",
+   "c": "casa",
+   "it": "L'affitto abitativo a canone libero: quattro anni, rinnovabili di altri quattro salvo i casi di diniego previsti dalla legge.",
+   "en": "The open-market residential lease: four years, renewable for four more except where the law allows the landlord to refuse.",
+   "s": [
+    "l431"
+   ]
+  },
+  {
+   "id": "canone-concordato",
+   "t": "Canone concordato (3+2)",
+   "c": "casa",
+   "it": "Contratto di tre anni più due con canone nei limiti degli accordi locali tra associazioni di proprietari e inquilini. Può dare vantaggi fiscali.",
+   "en": "A three-plus-two-year lease with rent within local agreements between landlord and tenant associations. It can bring tax advantages.",
+   "s": [
+    "l431"
+   ]
+  },
+  {
+   "id": "deposito-cauzionale",
+   "t": "Deposito cauzionale",
+   "c": "casa",
+   "it": "La somma che l'inquilino versa al proprietario come garanzia. La legge sull'equo canone fissa un massimo di tre mensilità e prevede gli interessi.",
+   "en": "The sum a tenant pays the landlord as security. The fair-rent law sets a maximum of three months' rent and provides for interest.",
+   "s": [
+    "l392"
+   ]
+  },
+  {
+   "id": "compromesso",
+   "t": "Compromesso (contratto preliminare)",
+   "c": "casa",
+   "it": "Il contratto con cui venditore e acquirente si impegnano a firmare la vendita definitiva. Va registrato; se fatto con atto notarile può essere anche trascritto, a tutela dell'acquirente.",
+   "en": "The contract by which seller and buyer commit to signing the final sale. It must be registered; if made before a notary it can also be recorded in the property registers, protecting the buyer.",
+   "s": [
+    "cc",
+    "notariato"
+   ]
+  },
+  {
+   "id": "caparra-confirmatoria",
+   "t": "Caparra confirmatoria",
+   "c": "casa",
+   "it": "La somma versata alla firma come garanzia. Se chi l'ha versata non rispetta l'accordo, l'altra parte la trattiene; se non lo rispetta chi l'ha ricevuta, deve restituire il doppio.",
+   "en": "A sum paid on signing as a guarantee. If the payer backs out, the other party keeps it; if the recipient backs out, they must pay back double.",
+   "s": [
+    "cc"
+   ]
+  },
+  {
+   "id": "rogito",
+   "t": "Rogito",
+   "c": "casa",
+   "it": "L'atto di compravendita firmato davanti al notaio che trasferisce la proprietà. Il notaio ne cura registrazione, trascrizione e voltura catastale.",
+   "en": "The deed of sale signed before a notary that transfers ownership. The notary handles its registration, recording and the land-registry update.",
+   "s": [
+    "notariato",
+    "cc"
+   ]
+  },
+  {
+   "id": "notaio",
+   "t": "Notaio",
+   "c": "casa",
+   "it": "Pubblico ufficiale che redige e controlla gli atti di compravendita e ne garantisce la legalità. Per l'acquisto di una casa è nella pratica indispensabile.",
+   "en": "A public official who drafts and checks property deeds and guarantees their legality. In practice indispensable when buying a home.",
+   "s": [
+    "notariato"
+   ]
+  },
+  {
+   "id": "visura-catastale",
+   "t": "Visura catastale",
+   "c": "casa",
+   "it": "Il documento del Catasto con i dati dell'immobile (identificativi, categoria, rendita) e i suoi intestatari.",
+   "en": "The land-registry extract showing a property's data (identifiers, category, cadastral income) and its registered owners.",
+   "s": [
+    "visura"
+   ]
+  },
+  {
+   "id": "rendita-catastale",
+   "t": "Rendita catastale",
+   "c": "casa",
+   "it": "Il valore attribuito dal Catasto a un immobile: è la base di calcolo per l'IMU e per le imposte sui trasferimenti.",
+   "en": "The value the land registry assigns to a property: the basis for calculating IMU and transfer taxes.",
+   "s": [
+    "visura"
+   ]
+  },
+  {
+   "id": "ape",
+   "t": "APE · Attestato di prestazione energetica",
+   "c": "casa",
+   "it": "Il documento che indica la classe energetica di un immobile. Va messo a disposizione quando si vende o si affitta.",
+   "en": "The certificate showing a property's energy class. It must be provided when selling or renting.",
+   "s": [
+    "dlgs192",
+    "enea"
+   ]
+  },
+  {
+   "id": "conformita-urbanistica",
+   "t": "Conformità urbanistica",
+   "c": "casa",
+   "it": "La corrispondenza tra lo stato reale di un immobile e i titoli edilizi. Le difformità possono bloccare una vendita o richiedere una sanatoria; la verifica la fa un tecnico abilitato.",
+   "en": "Whether a property's actual state matches its building permits. Discrepancies can block a sale or require regularisation; a licensed surveyor checks it.",
+   "s": [
+    "dpr380"
+   ]
+  },
+  {
+   "id": "cila-scia",
+   "t": "CILA e SCIA",
+   "c": "casa",
+   "it": "Comunicazioni e segnalazioni al Comune per i lavori edilizi: la CILA per molti interventi minori, la SCIA per altri. Le presenta un tecnico.",
+   "en": "Notices to the municipality for building works: CILA for many minor works, SCIA for others. A licensed technician files them.",
+   "s": [
+    "dpr380"
+   ]
+  },
+  {
+   "id": "agibilita",
+   "t": "Agibilità",
+   "c": "casa",
+   "it": "L'attestazione, oggi tramite segnalazione certificata, che un edificio rispetta sicurezza, igiene e risparmio energetico.",
+   "en": "Certification, now filed as a certified notice, that a building meets safety, hygiene and energy-efficiency standards.",
+   "s": [
+    "dpr380"
+   ]
+  },
+  {
+   "id": "condominio",
+   "t": "Condominio e amministratore",
+   "c": "casa",
+   "it": "In un edificio con più proprietari le spese comuni si dividono per millesimi. Con più di otto condòmini la nomina dell'amministratore è obbligatoria.",
+   "en": "In a building with several owners, common costs are shared by ownership quotas (millesimi). With more than eight owners, appointing a building manager is mandatory.",
+   "s": [
+    "cc"
+   ]
+  },
+  {
+   "id": "voltura-utenze",
+   "t": "Voltura e subentro delle utenze",
+   "c": "casa",
+   "it": "Il passaggio a proprio nome dei contratti di luce, gas e acqua (voltura) o la riattivazione di un contatore chiuso (subentro).",
+   "en": "Transferring electricity, gas and water contracts into your name (voltura), or reactivating a disconnected meter (subentro).",
+   "s": [
+    "arera"
+   ]
+  },
+  {
+   "id": "dichiarazione-successione",
+   "t": "Dichiarazione di successione",
+   "c": "famiglia",
+   "it": "Dopo un decesso, gli eredi la presentano all'Agenzia delle Entrate, di regola entro 12 mesi, indicando eredi e beni. Serve anche per aggiornare il catasto.",
+   "en": "After a death, the heirs file it with the Revenue Agency, as a rule within 12 months, listing heirs and assets. It is also used to update the land registry.",
+   "s": [
+    "succ",
+    "dlgs346"
+   ]
+  },
+  {
+   "id": "iscrizione-ssn",
+   "t": "Iscrizione al Servizio sanitario",
+   "c": "salute",
+   "it": "Dà diritto al medico di base e alle prestazioni del Servizio sanitario. Per i cittadini stranieri può essere obbligatoria o volontaria, secondo il tipo di soggiorno.",
+   "en": "It entitles you to a family doctor and National Health Service care. For foreign nationals it may be compulsory or voluntary, depending on the type of stay.",
+   "s": [
+    "rt_sal",
+    "tui"
+   ]
+  },
+  {
+   "id": "medico-di-base",
+   "t": "Medico di base e pediatra",
+   "c": "salute",
+   "it": "Il medico di medicina generale che si sceglie con l'iscrizione al Servizio sanitario; prescrive visite ed esami. Per i bambini c'è il pediatra di libera scelta.",
+   "en": "The GP you choose when registering with the health service; they prescribe specialist visits and tests. Children have a family paediatrician.",
+   "s": [
+    "rt_sal"
+   ]
+  },
+  {
+   "id": "guardia-medica",
+   "t": "Guardia medica (continuità assistenziale)",
+   "c": "salute",
+   "it": "Il servizio medico per i problemi non gravi di notte, nei fine settimana e nei festivi, quando il medico di base non c'è. Per le emergenze si chiama il 112.",
+   "en": "The out-of-hours medical service for non-serious problems at night, at weekends and on holidays, when your GP is unavailable. For emergencies call 112.",
+   "s": [
+    "usl"
+   ]
+  },
+  {
+   "id": "cup",
+   "t": "CUP",
+   "c": "salute",
+   "it": "Il Centro unico di prenotazione delle visite e degli esami del Servizio sanitario.",
+   "en": "The central booking system for health-service visits and tests.",
+   "s": [
+    "usl"
+   ]
+  },
+  {
+   "id": "ticket",
+   "t": "Ticket sanitario",
+   "c": "salute",
+   "it": "La quota che si paga per visite, esami e alcuni farmaci del Servizio sanitario. Esistono esenzioni per reddito, età o patologia.",
+   "en": "The co-payment for health-service visits, tests and some medicines. Exemptions exist for income, age or illness.",
+   "s": [
+    "rt_sal"
+   ]
+  },
+  {
+   "id": "fascicolo-sanitario",
+   "t": "Fascicolo sanitario elettronico",
+   "c": "salute",
+   "it": "La raccolta online di referti, ricette e documenti sanitari, consultabile con l'identità digitale.",
+   "en": "The online record of reports, prescriptions and health documents, accessible with your digital identity.",
+   "s": [
+    "fse"
+   ]
+  },
+  {
+   "id": "numero-112",
+   "t": "112",
+   "c": "salute",
+   "it": "Il numero unico europeo per le emergenze: la centrale smista la chiamata a soccorso sanitario, vigili del fuoco o forze dell'ordine.",
+   "en": "The single European emergency number: the call centre routes your call to ambulance, fire brigade or police.",
+   "s": [
+    "nue"
+   ]
+  },
+  {
+   "id": "bollo-auto",
+   "t": "Bollo auto",
+   "c": "auto",
+   "it": "La tassa automobilistica regionale dovuta da chi risulta proprietario del veicolo. In Toscana la gestisce la Regione.",
+   "en": "The regional vehicle tax owed by the registered owner. In Tuscany it is managed by the Region.",
+   "s": [
+    "bolloauto"
+   ]
+  },
+  {
+   "id": "revisione",
+   "t": "Revisione auto",
+   "c": "auto",
+   "it": "Il controllo periodico obbligatorio del veicolo: per le auto la prima dopo quattro anni dall'immatricolazione, poi ogni due anni.",
+   "en": "The mandatory periodic vehicle inspection: for cars, the first after four years from registration, then every two years.",
+   "s": [
+    "cds",
+    "portaleauto"
+   ]
+  },
+  {
+   "id": "conversione-patente",
+   "t": "Conversione della patente",
+   "c": "auto",
+   "it": "Una patente rilasciata fuori dall'UE vale in Italia solo per un periodo limitato dopo la residenza. Si converte se esiste un accordo con il Paese che l'ha rilasciata; altrimenti va rifatto l'esame.",
+   "en": "A licence issued outside the EU is valid in Italy only for a limited period after you become resident. It can be converted if Italy has an agreement with the issuing country; otherwise you must retake the test.",
+   "s": [
+    "patente"
+   ]
+  },
+  {
+   "id": "ztl",
+   "t": "ZTL · Zona a traffico limitato",
+   "c": "auto",
+   "it": "Un'area in cui si entra solo con un permesso; i varchi sono controllati da telecamere. A Firenze i permessi li gestisce il Comune.",
+   "en": "An area you may only enter with a permit; entry points are camera-controlled. In Florence permits are managed by the municipality.",
+   "s": [
+    "ztl"
+   ]
+  },
+  {
+   "id": "rc-auto",
+   "t": "RC auto",
+   "c": "auto",
+   "it": "L'assicurazione di responsabilità civile, obbligatoria per circolare con un veicolo.",
+   "en": "Third-party liability insurance, mandatory to drive a vehicle.",
+   "s": [
+    "ivass"
+   ]
+  },
+  {
+   "id": "pra",
+   "t": "PRA",
+   "c": "auto",
+   "it": "Il Pubblico registro automobilistico, gestito dall'ACI: registra la proprietà dei veicoli e i passaggi.",
+   "en": "The Public Vehicle Register, run by ACI: it records vehicle ownership and transfers.",
+   "s": [
+    "aci"
+   ]
+  },
+  {
+   "id": "raccomandata-ar",
+   "t": "Raccomandata A/R",
+   "c": "uffici",
+   "it": "Lettera con ricevuta di ritorno che prova invio e consegna. È spesso richiesta per disdette e comunicazioni formali.",
+   "en": "Registered letter with return receipt, proving sending and delivery. Often required for cancellations and formal notices.",
+   "s": [
+    "poste"
+   ]
+  }
+ ]
+}
