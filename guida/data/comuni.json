@@ -45,7 +45,7 @@
    "data_verifica": "2026-12-14"
   },
   {
-   "micro_bisogno_id": "tari-iscrizione-firenze",
+   "micro_bisogno_id": "casa-tari-iscrizione",
    "titolo": {
     "it": "TARI a Firenze: iscrizione e rate",
     "en": "Florence TARI waste tax: registration and instalments"
@@ -127,7 +127,7 @@
    "data_verifica": "2026-12-14"
   },
   {
-   "micro_bisogno_id": "questura-firenze-appuntamento-impronte",
+   "micro_bisogno_id": "questura-appuntamento-impronte",
    "titolo": {
     "it": "Permesso di soggiorno: Questura di Firenze",
     "en": "Residence permit: Firenze Questura"
@@ -155,8 +155,8 @@
     "en": "Wood and pellet stoves: winter rules"
    },
    "testo": {
-    "it": "La Regione Toscana fissa ogni anno un «periodo critico» per la qualità dell'aria (1° novembre 2026 – 31 marzo 2027), con il divieto di usare generatori a legna o pellet sotto le 4 stelle se c'è un altro riscaldamento. Il divieto vale nei «comuni critici» elencati dalla Regione (per esempio l'area Piana Lucchese). Se Firenze rientri in un'area con misure aggiuntive: non verificato, controlli la pagina regionale. In ogni caso, per una stufa nuova conviene la classe 4 stelle o superiore (DM 186/2017).",
-    "en": "Tuscany sets an annual air-quality «critical period» (1 Nov 2026 – 31 Mar 2027), banning wood/pellet heaters below 4 stars where another heating system exists. The ban applies in the «critical comuni» listed by the Region (e.g. the Piana Lucchese area). Whether Firenze is in an area with extra measures: not verified, check the regional page. For a new stove, 4 stars or higher is advisable (DM 186/2017)."
+    "it": "La Regione Toscana fissa ogni anno un «periodo critico» per la qualità dell'aria (1° novembre 2026 – 31 marzo 2027), con il divieto di usare generatori a legna o pellet sotto le 4 stelle se c'è un altro riscaldamento. Nella pagina regionale le misure per i «comuni critici» riguardano l'area Piana Lucchese, e Firenze non è nell'elenco. Ordinanze comunali aggiuntive: non verificate. Per una stufa nuova conviene comunque la classe 4 stelle o superiore (DM 186/2017).",
+    "en": "Tuscany sets an annual air-quality «critical period» (1 Nov 2026 – 31 Mar 2027), banning wood/pellet heaters below 4 stars where another heating system exists. On the regional page the «critical comuni» measures cover the Piana Lucchese area, and Firenze is not listed. Extra municipal ordinances: not verified. For a new stove, 4 stars or higher is still advisable (DM 186/2017)."
    },
    "scadenze": [
     "11-01: inizio periodo critico qualità dell'aria",
@@ -168,7 +168,7 @@
      "url": "https://www.regione.toscana.it/-/qualit%C3%A0-dell-aria-periodo-critico"
     }
    ],
-   "verificato": false,
+   "verificato": true,
    "data_verifica": "2026-12-14"
   },
   {
@@ -276,7 +276,7 @@
    "data_verifica": "2026-12-14"
   },
   {
-   "micro_bisogno_id": "iscrizione-nido-infanzia-firenze",
+   "micro_bisogno_id": "iscrizione-nido-infanzia-comunale",
    "titolo": {
     "it": "Nidi comunali a Firenze: quando iscriversi",
     "en": "Florence municipal nurseries: when to apply"
@@ -332,12 +332,12 @@
   {
    "micro_bisogno_id": "ztl-permesso-residenti",
    "titolo": {
-    "it": "ZTL di Lucca: il permesso dentro le Mura",
-    "en": "Lucca ZTL: the permit inside the Walls"
+    "it": "ZTL di Lucca: i permessi dentro le Mura",
+    "en": "Lucca ZTL: permits inside the Walls"
    },
    "testo": {
-    "it": "Nel centro storico di Lucca si entra e si sosta in ZTL solo con un permesso, tranne forze dell'ordine, soccorso e veicoli per disabili con contrassegno. Il permesso permanente (per esempio per i residenti) si chiede sullo Sportello telematico del Comune. Categorie, documenti e costi sono nel Disciplinare 2026: dettagli non verificati in questa scheda.",
-    "en": "In Lucca's historic centre, ZTL entry and parking require a permit, except emergency services and disabled-badge vehicles. Permanent permits (e.g. for residents) are requested on the Comune's online desk. Categories, documents and costs are in the 2026 Rules: details not verified in this card."
+    "it": "Il centro storico di Lucca è diviso in ZTL A, B e C. Il Disciplinare 2026 prevede permessi diversi per chi è residente o dimorante in ciascuna zona (categorie A1, A2 e A3), per chi ha un posto auto privato (A4, A5), per i proprietari non residenti (A6, A9), per gli anziani non autosufficienti (A10, A11), per chi abita nelle zone regolamentate fuori dalle Mura (A12) e per i genitori con figli a scuola in centro (W). Il permesso è una vetrofania adesiva. Rifarla per smarrimento o furto costa 5 €; con auto a noleggio il cambio targa costa 30 €, al massimo 12 volte l'anno. Cambi di targa, residenza, patente o contratto vanno comunicati, altrimenti il permesso decade. Si chiede sullo Sportello telematico.",
+    "en": "Lucca's historic centre is divided into ZTL A, B and C. The 2026 Rules set different permits for residents of each zone (categories A1, A2, A3), private parking-space holders (A4, A5), non-resident owners (A6, A9), dependent elderly people (A10, A11), residents of regulated zones outside the Walls (A12) and parents with children at school in the centre (W). The permit is a windscreen sticker. Replacement after loss or theft costs €5; with rental cars a plate change costs €30, up to 12 times a year. Changes of plate, residence, licence or contract must be reported or the permit lapses. Apply on the online desk."
    },
    "scadenze": [],
    "fonti": [
@@ -360,13 +360,13 @@
     "en": "Resident parking in Lucca"
    },
    "testo": {
-    "it": "Le regole sulla sosta dei residenti nel centro storico sono nel Disciplinare 2026 e nel Piano attuativo della mobilità e della sosta. Tariffe e zone: non verificate qui.",
-    "en": "Resident parking rules in the historic centre are in the 2026 Rules and the centre's mobility and parking plan. Fees and zones: not verified here."
+    "it": "Nel centro di Lucca il permesso dei residenti dipende dalla ZTL di residenza (A1 per la ZTL C, A2 per la B, A3 per la A); per le zone regolamentate fuori dalle Mura c'è la categoria A12. Le regole di sosta per ogni categoria sono nel Disciplinare 2026; le tariffe annuali per categoria: non verificate qui.",
+    "en": "In central Lucca the resident permit depends on your ZTL (A1 for ZTL C, A2 for B, A3 for A); regulated zones outside the Walls have category A12. Parking rules per category are in the 2026 Rules; annual fees per category: not verified here."
    },
    "scadenze": [],
    "fonti": [
     {
-     "titolo": "Comune di Lucca – Disciplinare 2026 (PDF)",
+     "titolo": "Comune di Lucca – Disciplinare ZTL 2026 (PDF)",
      "url": "https://www.comune.lucca.it/app/uploads/2026/03/disciplinare_2026_.pdf"
     },
     {
@@ -374,28 +374,30 @@
      "url": "https://www.comune.lucca.it/documento_pubblico/piano-attuativo-della-mobilita-e-della-sosta-del-centro-storico-di-lucca-2/"
     }
    ],
-   "verificato": false,
+   "verificato": true,
    "data_verifica": "2026-12-14"
   },
   {
-   "micro_bisogno_id": "tari-iscrizione-firenze",
+   "micro_bisogno_id": "casa-tari-iscrizione",
    "titolo": {
     "it": "A Lucca non c'è la TARI: c'è la tariffa corrispettiva",
     "en": "Lucca has no TARI: it uses a pay-as-you-throw tariff"
    },
    "testo": {
-    "it": "Dal 2016 Lucca ha sostituito la TARI con una tariffa corrispettiva (TARIC), calcolata misurando i rifiuti conferiti e gestita da Sistema Ambiente. Le tariffe 2026 sono state approvate con la delibera del Consiglio comunale n. 52 dell'11 giugno 2026. Attivazione dell'utenza e date delle fatture: non verificate qui, le chieda a Sistema Ambiente (0583 343645).",
-    "en": "Since 2016 Lucca has replaced TARI with a pay-as-you-throw tariff (TARIC), based on measured waste and run by Sistema Ambiente. The 2026 tariffs were approved by Council Resolution 52 of 11 June 2026. Account activation and billing dates: not verified here, ask Sistema Ambiente (0583 343645)."
+    "it": "Dal 2016 Lucca ha sostituito la TARI con una tariffa corrispettiva (TARIC), calcolata misurando i rifiuti conferiti e gestita da Sistema Ambiente; le tariffe 2026 sono nella delibera n. 52 dell'11 giugno 2026. L'inizio, la variazione o la cessazione dell'utenza vanno comunicati entro 90 giorni: allo sportello tariffa di Borgo Giannotti, allo sportello online con SPID o CIE, o in videochiamata su appuntamento. Date delle fatture: non verificate.",
+    "en": "Since 2016 Lucca has replaced TARI with a pay-as-you-throw tariff (TARIC), based on measured waste and run by Sistema Ambiente; 2026 tariffs are in Resolution 52 of 11 June 2026. Starting, changing or closing an account must be reported within 90 days: at the Borgo Giannotti tariff desk, at the online desk with SPID or CIE, or by video call by appointment. Billing dates: not verified."
    },
-   "scadenze": [],
+   "scadenze": [
+    "+90 giorni dall'ingresso in casa: denuncia di inizio utenza"
+   ],
    "fonti": [
     {
      "titolo": "Comune di Lucca – Tariffa corrispettiva TARIC",
      "url": "https://www.comune.lucca.it/notizia/tariffa-corrispettiva-taric/"
     },
     {
-     "titolo": "Sistema Ambiente – Tariffa corrispettiva",
-     "url": "https://www.sistemaambientelucca.it/it/tariffe/tariffa-corrispettiva/"
+     "titolo": "Sistema Ambiente – Servizi tariffa",
+     "url": "https://www.sistemaambientelucca.it/it/tariffe/servizi-tariffa/"
     }
    ],
    "verificato": true,
@@ -456,29 +458,29 @@
    "data_verifica": "2026-12-14"
   },
   {
-   "micro_bisogno_id": "questura-firenze-appuntamento-impronte",
+   "micro_bisogno_id": "questura-appuntamento-impronte",
    "titolo": {
     "it": "Permesso di soggiorno: Questura di Lucca",
     "en": "Residence permit: Lucca Questura"
    },
    "testo": {
-    "it": "Per chi vive a Lucca la competente è la Questura di Lucca, Ufficio Immigrazione. La Questura di Lucca usa un sistema di agenda per le richieste di permesso; modalità e orari dettagliati: non verificati qui. Il rinnovo va chiesto prima della scadenza del permesso.",
-    "en": "For residents of Lucca the competent office is the Lucca Questura, Immigration Office. The Lucca Questura uses an appointment agenda for permit applications; detailed procedure and hours: not verified here. Renewal must be requested before the permit expires."
+    "it": "Per chi vive a Lucca la competente è la Questura di Lucca, Ufficio Immigrazione. L'Ufficio Immigrazione è in Via Montanara 30 (tel. 0583 4551), aperto dal lunedì al venerdì 8:30-12:00. Le domande si presentano agli uffici postali (kit) oppure allo sportello su appuntamento chiesto via PEC a dipps143.00p0@pecps.poliziadistato.it; informazioni e appuntamenti per telefono allo 0583 455481, dal lunedì al venerdì 8:30-9:30. Il rinnovo va chiesto prima della scadenza del permesso.",
+    "en": "For residents of Lucca the competent office is the Lucca Questura, Immigration Office. The Immigration Office is at Via Montanara 30 (tel. 0583 4551), open Mon–Fri 8:30–12:00. Applications go through post offices (kit) or at the desk by appointment requested by PEC to dipps143.00p0@pecps.poliziadistato.it; phone info and appointments on 0583 455481, Mon–Fri 8:30–9:30. Renewal must be requested before the permit expires."
    },
    "scadenze": [
     "prima della scadenza del permesso: richiesta di rinnovo"
    ],
    "fonti": [
     {
-     "titolo": "Questura di Lucca – Permesso di soggiorno",
-     "url": "https://questure.poliziadistato.it/it/Lucca/articolo/5730df969e149535203343"
+     "titolo": "Questura di Lucca – Orari e uffici",
+     "url": "https://questure.poliziadistato.it/servizio/orari/5730dc9d1b7c6729153765"
     },
     {
-     "titolo": "Questura di Lucca – Moduli informativi Ufficio Immigrazione",
-     "url": "https://questure.poliziadistato.it/it/Lucca/articolo/760618e2f06da81a404099056"
+     "titolo": "Questura di Lucca – Permesso di soggiorno",
+     "url": "https://questure.poliziadistato.it/it/Lucca/articolo/5730df969e149535203343"
     }
    ],
-   "verificato": false,
+   "verificato": true,
    "data_verifica": "2026-12-14"
   },
   {
@@ -613,7 +615,7 @@
    "data_verifica": "2026-12-14"
   },
   {
-   "micro_bisogno_id": "iscrizione-nido-infanzia-firenze",
+   "micro_bisogno_id": "iscrizione-nido-infanzia-comunale",
    "titolo": {
     "it": "Nidi comunali a Lucca: quando iscriversi",
     "en": "Lucca municipal nurseries: when to apply"
@@ -679,7 +681,7 @@
    "data_verifica": "2026-12-14"
   },
   {
-   "micro_bisogno_id": "tari-iscrizione-firenze",
+   "micro_bisogno_id": "casa-tari-iscrizione",
    "titolo": {
     "it": "TARI a Siena",
     "en": "Siena TARI waste tax"
@@ -757,7 +759,7 @@
    "data_verifica": "2026-12-14"
   },
   {
-   "micro_bisogno_id": "questura-firenze-appuntamento-impronte",
+   "micro_bisogno_id": "questura-appuntamento-impronte",
    "titolo": {
     "it": "Permesso di soggiorno: Questura di Siena",
     "en": "Residence permit: Siena Questura"
@@ -785,8 +787,8 @@
     "en": "Wood and pellet stoves: winter rules"
    },
    "testo": {
-    "it": "La Regione Toscana fissa ogni anno un «periodo critico» per la qualità dell'aria (1° novembre 2026 – 31 marzo 2027), con il divieto di usare generatori a legna o pellet sotto le 4 stelle se c'è un altro riscaldamento. Il divieto vale nei «comuni critici» elencati dalla Regione (per esempio l'area Piana Lucchese). Se Siena rientri in un'area con misure aggiuntive: non verificato, controlli la pagina regionale. In ogni caso, per una stufa nuova conviene la classe 4 stelle o superiore (DM 186/2017).",
-    "en": "Tuscany sets an annual air-quality «critical period» (1 Nov 2026 – 31 Mar 2027), banning wood/pellet heaters below 4 stars where another heating system exists. The ban applies in the «critical comuni» listed by the Region (e.g. the Piana Lucchese area). Whether Siena is in an area with extra measures: not verified, check the regional page. For a new stove, 4 stars or higher is advisable (DM 186/2017)."
+    "it": "La Regione Toscana fissa ogni anno un «periodo critico» per la qualità dell'aria (1° novembre 2026 – 31 marzo 2027), con il divieto di usare generatori a legna o pellet sotto le 4 stelle se c'è un altro riscaldamento. Nella pagina regionale le misure per i «comuni critici» riguardano l'area Piana Lucchese, e Siena non è nell'elenco. Ordinanze comunali aggiuntive: non verificate. Per una stufa nuova conviene comunque la classe 4 stelle o superiore (DM 186/2017).",
+    "en": "Tuscany sets an annual air-quality «critical period» (1 Nov 2026 – 31 Mar 2027), banning wood/pellet heaters below 4 stars where another heating system exists. On the regional page the «critical comuni» measures cover the Piana Lucchese area, and Siena is not listed. Extra municipal ordinances: not verified. For a new stove, 4 stars or higher is still advisable (DM 186/2017)."
    },
    "scadenze": [
     "11-01: inizio periodo critico qualità dell'aria",
@@ -798,7 +800,7 @@
      "url": "https://www.regione.toscana.it/-/qualit%C3%A0-dell-aria-periodo-critico"
     }
    ],
-   "verificato": false,
+   "verificato": true,
    "data_verifica": "2026-12-14"
   },
   {
@@ -906,7 +908,7 @@
    "data_verifica": "2026-12-14"
   },
   {
-   "micro_bisogno_id": "iscrizione-nido-infanzia-firenze",
+   "micro_bisogno_id": "iscrizione-nido-infanzia-comunale",
    "titolo": {
     "it": "Nidi comunali a Siena: tre finestre all'anno",
     "en": "Siena municipal nurseries: three windows a year"
@@ -977,7 +979,7 @@
    "data_verifica": "2026-12-14"
   },
   {
-   "micro_bisogno_id": "tari-iscrizione-firenze",
+   "micro_bisogno_id": "casa-tari-iscrizione",
    "titolo": {
     "it": "TARI a Pisa e l'ecobonus a punti",
     "en": "Pisa TARI and the points-based eco-bonus"
@@ -1062,7 +1064,7 @@
    "data_verifica": "2026-12-14"
   },
   {
-   "micro_bisogno_id": "questura-firenze-appuntamento-impronte",
+   "micro_bisogno_id": "questura-appuntamento-impronte",
    "titolo": {
     "it": "Permesso di soggiorno: Questura di Pisa",
     "en": "Residence permit: Pisa Questura"
@@ -1094,8 +1096,8 @@
     "en": "Wood and pellet stoves: winter rules"
    },
    "testo": {
-    "it": "La Regione Toscana fissa ogni anno un «periodo critico» per la qualità dell'aria (1° novembre 2026 – 31 marzo 2027), con il divieto di usare generatori a legna o pellet sotto le 4 stelle se c'è un altro riscaldamento. Il divieto vale nei «comuni critici» elencati dalla Regione (per esempio l'area Piana Lucchese). Se Pisa rientri in un'area con misure aggiuntive: non verificato, controlli la pagina regionale. In ogni caso, per una stufa nuova conviene la classe 4 stelle o superiore (DM 186/2017).",
-    "en": "Tuscany sets an annual air-quality «critical period» (1 Nov 2026 – 31 Mar 2027), banning wood/pellet heaters below 4 stars where another heating system exists. The ban applies in the «critical comuni» listed by the Region (e.g. the Piana Lucchese area). Whether Pisa is in an area with extra measures: not verified, check the regional page. For a new stove, 4 stars or higher is advisable (DM 186/2017)."
+    "it": "La Regione Toscana fissa ogni anno un «periodo critico» per la qualità dell'aria (1° novembre 2026 – 31 marzo 2027), con il divieto di usare generatori a legna o pellet sotto le 4 stelle se c'è un altro riscaldamento. Nella pagina regionale le misure per i «comuni critici» riguardano l'area Piana Lucchese, e Pisa non è nell'elenco. Ordinanze comunali aggiuntive: non verificate. Per una stufa nuova conviene comunque la classe 4 stelle o superiore (DM 186/2017).",
+    "en": "Tuscany sets an annual air-quality «critical period» (1 Nov 2026 – 31 Mar 2027), banning wood/pellet heaters below 4 stars where another heating system exists. On the regional page the «critical comuni» measures cover the Piana Lucchese area, and Pisa is not listed. Extra municipal ordinances: not verified. For a new stove, 4 stars or higher is still advisable (DM 186/2017)."
    },
    "scadenze": [
     "11-01: inizio periodo critico qualità dell'aria",
@@ -1107,7 +1109,7 @@
      "url": "https://www.regione.toscana.it/-/qualit%C3%A0-dell-aria-periodo-critico"
     }
    ],
-   "verificato": false,
+   "verificato": true,
    "data_verifica": "2026-12-14"
   },
   {
@@ -1211,7 +1213,7 @@
    "data_verifica": "2026-12-14"
   },
   {
-   "micro_bisogno_id": "iscrizione-nido-infanzia-firenze",
+   "micro_bisogno_id": "iscrizione-nido-infanzia-comunale",
    "titolo": {
     "it": "Nidi comunali a Pisa",
     "en": "Pisa municipal nurseries"
@@ -1281,7 +1283,7 @@
    "data_verifica": "2026-12-14"
   },
   {
-   "micro_bisogno_id": "tari-iscrizione-firenze",
+   "micro_bisogno_id": "casa-tari-iscrizione",
    "titolo": {
     "it": "TARI ad Arezzo: due scadenze",
     "en": "Arezzo TARI: two due dates"
@@ -1354,7 +1356,7 @@
    "data_verifica": "2026-12-14"
   },
   {
-   "micro_bisogno_id": "questura-firenze-appuntamento-impronte",
+   "micro_bisogno_id": "questura-appuntamento-impronte",
    "titolo": {
     "it": "Permesso di soggiorno: Questura di Arezzo",
     "en": "Residence permit: Arezzo Questura"
@@ -1386,8 +1388,8 @@
     "en": "Wood and pellet stoves: winter rules"
    },
    "testo": {
-    "it": "La Regione Toscana fissa ogni anno un «periodo critico» per la qualità dell'aria (1° novembre 2026 – 31 marzo 2027), con il divieto di usare generatori a legna o pellet sotto le 4 stelle se c'è un altro riscaldamento. Il divieto vale nei «comuni critici» elencati dalla Regione (per esempio l'area Piana Lucchese). Se Arezzo rientri in un'area con misure aggiuntive: non verificato, controlli la pagina regionale. In ogni caso, per una stufa nuova conviene la classe 4 stelle o superiore (DM 186/2017).",
-    "en": "Tuscany sets an annual air-quality «critical period» (1 Nov 2026 – 31 Mar 2027), banning wood/pellet heaters below 4 stars where another heating system exists. The ban applies in the «critical comuni» listed by the Region (e.g. the Piana Lucchese area). Whether Arezzo is in an area with extra measures: not verified, check the regional page. For a new stove, 4 stars or higher is advisable (DM 186/2017)."
+    "it": "La Regione Toscana fissa ogni anno un «periodo critico» per la qualità dell'aria (1° novembre 2026 – 31 marzo 2027), con il divieto di usare generatori a legna o pellet sotto le 4 stelle se c'è un altro riscaldamento. Nella pagina regionale le misure per i «comuni critici» riguardano l'area Piana Lucchese, e Arezzo non è nell'elenco. Ordinanze comunali aggiuntive: non verificate. Per una stufa nuova conviene comunque la classe 4 stelle o superiore (DM 186/2017).",
+    "en": "Tuscany sets an annual air-quality «critical period» (1 Nov 2026 – 31 Mar 2027), banning wood/pellet heaters below 4 stars where another heating system exists. On the regional page the «critical comuni» measures cover the Piana Lucchese area, and Arezzo is not listed. Extra municipal ordinances: not verified. For a new stove, 4 stars or higher is still advisable (DM 186/2017)."
    },
    "scadenze": [
     "11-01: inizio periodo critico qualità dell'aria",
@@ -1399,7 +1401,7 @@
      "url": "https://www.regione.toscana.it/-/qualit%C3%A0-dell-aria-periodo-critico"
     }
    ],
-   "verificato": false,
+   "verificato": true,
    "data_verifica": "2026-12-14"
   },
   {
@@ -1503,7 +1505,7 @@
    "data_verifica": "2026-12-14"
   },
   {
-   "micro_bisogno_id": "iscrizione-nido-infanzia-firenze",
+   "micro_bisogno_id": "iscrizione-nido-infanzia-comunale",
    "titolo": {
     "it": "Nidi comunali ad Arezzo",
     "en": "Arezzo municipal nurseries"
@@ -1572,22 +1574,28 @@
    "data_verifica": "2026-12-14"
   },
   {
-   "micro_bisogno_id": "tari-iscrizione-firenze",
+   "micro_bisogno_id": "casa-tari-iscrizione",
    "titolo": {
-    "it": "TARI a Greve: dichiarazione entro 90 giorni",
-    "en": "Greve TARI: declaration within 90 days"
+    "it": "Greve: dal 1° gennaio 2027 la tariffa corrispettiva (TARIC)",
+    "en": "Greve: pay-as-you-throw tariff (TARIC) from 1 January 2027"
    },
    "testo": {
-    "it": "A Greve la TARI la accerta e la riscuote Alia per conto del Comune. La dichiarazione va presentata entro 90 giorni dall'inizio del possesso o dell'uso della casa, da ogni variazione che cambia l'importo o dalla cessazione. Date delle rate: non verificate qui.",
-    "en": "In Greve TARI is assessed and collected by Alia on the Comune's behalf. The declaration must be filed within 90 days of starting to own or use the home, of any change affecting the amount, or of closing the account. Instalment dates: not verified here."
+    "it": "Fino al 31 dicembre 2026 a Greve vale la TARI, accertata e riscossa da Alia: la dichiarazione va presentata entro 90 giorni dall'inizio del possesso o dell'uso della casa. Dal 1° gennaio 2027 arriva la Tariffa corrispettiva (TARIC) gestita da Plures, che misura i rifiuti con un TAG elettronico. Il nuovo kit di contenitori e sacchetti va ritirato entro il 31 dicembre 2026: dal 28 settembre al 28 dicembre al Pop Up Alia Store di Via di Colognole 63 (lunedì e venerdì 13:30-18:30, mercoledì e sabato 8:30-13), oppure con consegna gratuita a casa prenotata dall'app AliaEstra.",
+    "en": "Until 31 December 2026 Greve applies TARI, assessed and collected by Alia: declare within 90 days of starting to own or use the home. From 1 January 2027 the pay-as-you-throw tariff (TARIC) run by Plures applies, measuring waste with an electronic TAG. The new bin and bag kit must be collected by 31 December 2026: 28 September–28 December at the Pop Up Alia Store, Via di Colognole 63 (Mon and Fri 13:30–18:30, Wed and Sat 8:30–13), or free home delivery booked via the AliaEstra app."
    },
    "scadenze": [
-    "+90 giorni dall'ingresso in casa: dichiarazione TARI"
+    "+90 giorni dall'ingresso in casa: dichiarazione TARI",
+    "12-31: ritiro kit TARIC (2026)",
+    "01-01: avvio TARIC (2027)"
    ],
    "fonti": [
     {
      "titolo": "Comune di Greve in Chianti – TARI",
      "url": "https://www.comune.greve-in-chianti.fi.it/novita/comunicati/tari-tassa-sui-rifiuti"
+    },
+    {
+     "titolo": "Comune di Greve in Chianti – La Tariffa Corrispettiva arriva a Greve",
+     "url": "https://www.comune.greve-in-chianti.fi.it/novita/notizie/la-tariffa-corrispettiva-arriva-greve-chianti"
     }
    ],
    "verificato": true,
@@ -1600,8 +1608,8 @@
     "en": "Waste in Greve: door-to-door, eco-centres and fines"
    },
    "testo": {
-    "it": "A Greve la raccolta è di Alia: porta a porta o con bidoncini di prossimità a seconda della zona, ritiro ingombranti su appuntamento, raccolta di oli e rifiuti pericolosi domestici. Ingombranti e rifiuti speciali si possono portare anche agli ecocentri Alia. Abbandonare rifiuti costa da 105 a 620 € se pericolosi o ingombranti, da 25 a 150 € negli altri casi.",
-    "en": "In Greve collection is run by Alia: door-to-door or nearby small bins depending on the area, bulky pickup by appointment, collection of household oils and hazardous waste. Bulky and special waste can also go to Alia eco-centres. Dumping costs €105–620 for hazardous or bulky waste, €25–150 otherwise."
+    "it": "A Greve la raccolta è di Alia: porta a porta o con bidoncini di prossimità a seconda della zona, ritiro ingombranti su appuntamento, raccolta di oli e rifiuti pericolosi domestici. Ingombranti e rifiuti speciali si possono portare anche agli ecocentri Alia. Abbandonare rifiuti costa da 105 a 620 € se pericolosi o ingombranti, da 25 a 150 € negli altri casi. Dal 2027 con la TARIC cambiano i colori dei sacchetti: organico marrone, indifferenziato grigio, carta blu, imballaggi/plastica/metalli giallo.",
+    "en": "In Greve collection is run by Alia: door-to-door or nearby small bins depending on the area, bulky pickup by appointment, collection of household oils and hazardous waste. Bulky and special waste can also go to Alia eco-centres. Dumping costs €105–620 for hazardous or bulky waste, €25–150 otherwise. From 2027, with TARIC, bag colours change: organic brown, residual grey, paper blue, packaging/plastic/metal yellow."
    },
    "scadenze": [],
    "fonti": [
@@ -1612,6 +1620,10 @@
     {
      "titolo": "Alia – App Aliapp",
      "url": "https://www.aliaserviziambientali.it/aliapp"
+    },
+    {
+     "titolo": "Comune di Greve in Chianti – La Tariffa Corrispettiva arriva a Greve",
+     "url": "https://www.comune.greve-in-chianti.fi.it/novita/notizie/la-tariffa-corrispettiva-arriva-greve-chianti"
     }
    ],
    "verificato": true,
@@ -1644,7 +1656,7 @@
    "data_verifica": "2026-12-14"
   },
   {
-   "micro_bisogno_id": "questura-firenze-appuntamento-impronte",
+   "micro_bisogno_id": "questura-appuntamento-impronte",
    "titolo": {
     "it": "Permesso di soggiorno: Questura di Firenze",
     "en": "Residence permit: Firenze Questura"
@@ -1672,8 +1684,8 @@
     "en": "Wood and pellet stoves: winter rules"
    },
    "testo": {
-    "it": "La Regione Toscana fissa ogni anno un «periodo critico» per la qualità dell'aria (1° novembre 2026 – 31 marzo 2027), con il divieto di usare generatori a legna o pellet sotto le 4 stelle se c'è un altro riscaldamento. Il divieto vale nei «comuni critici» elencati dalla Regione (per esempio l'area Piana Lucchese). Se Greve in Chianti rientri in un'area con misure aggiuntive: non verificato, controlli la pagina regionale. In ogni caso, per una stufa nuova conviene la classe 4 stelle o superiore (DM 186/2017).",
-    "en": "Tuscany sets an annual air-quality «critical period» (1 Nov 2026 – 31 Mar 2027), banning wood/pellet heaters below 4 stars where another heating system exists. The ban applies in the «critical comuni» listed by the Region (e.g. the Piana Lucchese area). Whether Greve in Chianti is in an area with extra measures: not verified, check the regional page. For a new stove, 4 stars or higher is advisable (DM 186/2017)."
+    "it": "La Regione Toscana fissa ogni anno un «periodo critico» per la qualità dell'aria (1° novembre 2026 – 31 marzo 2027), con il divieto di usare generatori a legna o pellet sotto le 4 stelle se c'è un altro riscaldamento. Nella pagina regionale le misure per i «comuni critici» riguardano l'area Piana Lucchese, e Greve in Chianti non è nell'elenco. Ordinanze comunali aggiuntive: non verificate. Per una stufa nuova conviene comunque la classe 4 stelle o superiore (DM 186/2017).",
+    "en": "Tuscany sets an annual air-quality «critical period» (1 Nov 2026 – 31 Mar 2027), banning wood/pellet heaters below 4 stars where another heating system exists. On the regional page the «critical comuni» measures cover the Piana Lucchese area, and Greve in Chianti is not listed. Extra municipal ordinances: not verified. For a new stove, 4 stars or higher is still advisable (DM 186/2017)."
    },
    "scadenze": [
     "11-01: inizio periodo critico qualità dell'aria",
@@ -1685,7 +1697,7 @@
      "url": "https://www.regione.toscana.it/-/qualit%C3%A0-dell-aria-periodo-critico"
     }
    ],
-   "verificato": false,
+   "verificato": true,
    "data_verifica": "2026-12-14"
   },
   {
@@ -1797,7 +1809,7 @@
    "data_verifica": "2026-12-14"
   },
   {
-   "micro_bisogno_id": "iscrizione-nido-infanzia-firenze",
+   "micro_bisogno_id": "iscrizione-nido-infanzia-comunale",
    "titolo": {
     "it": "Nidi comunali a Greve",
     "en": "Greve municipal nurseries"
@@ -1818,6 +1830,2814 @@
     {
      "titolo": "Comune di Greve in Chianti – Nidi Gratis 2026/2027",
      "url": "https://www.comune.greve-in-chianti.fi.it/novita/notizie/misura-nidi-gratis-2026-2027-bando-le-famiglie-riapertura-dei-termini-la"
+    }
+   ],
+   "verificato": true,
+   "data_verifica": "2026-12-14"
+  }
+ ],
+ "cortona": [
+  {
+   "micro_bisogno_id": "ztl-permesso-residenti",
+   "titolo": {
+    "it": "ZTL di Cortona: rossa e gialla, orari d'estate e d'inverno",
+    "en": "Cortona ZTL: red and yellow zones, summer and winter hours"
+   },
+   "testo": {
+    "it": "Dentro le mura di Cortona ci sono due ZTL. ZTL rossa: dal 1° ottobre al 30 aprile è attiva dalle 10 alle 20, dal 1° maggio al 30 settembre dalle 10 alle 4 di notte. ZTL gialla: d'inverno 11-14 e 17-20, d'estate 10-15 e 16-4. Valgono tutti i giorni, festivi compresi. Quando è attiva possono entrare solo i veicoli autorizzati, anche moto e ciclomotori. Il permesso si chiede al Comune con i moduli della pagina, anche per gli accessi temporanei.",
+    "en": "Inside Cortona's walls there are two ZTLs. Red ZTL: 1 October–30 April active 10:00–20:00, 1 May–30 September 10:00–04:00. Yellow ZTL: winter 11–14 and 17–20, summer 10–15 and 16–04. Every day, holidays included. When active only authorised vehicles may enter, motorbikes and mopeds included. Permits, including temporary access, are requested from the Comune with the forms on its page."
+   },
+   "scadenze": [
+    "05-01: inizio orario estivo ZTL",
+    "10-01: inizio orario invernale ZTL"
+   ],
+   "fonti": [
+    {
+     "titolo": "Comune di Cortona – Accesso ZTL",
+     "url": "https://www.comune.cortona.ar.it/servizi/autorizzazioni/accesso-ztl"
+    }
+   ],
+   "verificato": true,
+   "data_verifica": "2026-12-14"
+  },
+  {
+   "micro_bisogno_id": "sosta-permesso-residenti",
+   "titolo": {
+    "it": "Sosta dei residenti a Cortona",
+    "en": "Resident parking in Cortona"
+   },
+   "testo": {
+    "it": "Il Comune di Cortona prevede agevolazioni per i residenti e i lavoratori del centro storico nei parcheggi a pagamento. Importi e modalità: non verificati (la pagina non si è aperta).",
+    "en": "Cortona offers discounts in paid car parks for historic-centre residents and workers. Amounts and procedure: not verified (the page did not load)."
+   },
+   "scadenze": [],
+   "fonti": [
+    {
+     "titolo": "Comune di Cortona – Agevolazioni residenti e lavoratori del centro storico",
+     "url": "https://www.comune.cortona.ar.it/servizi/mobilita-e-trasporti/agevolazioni-riservate-ai-residenti-e-ai-lavoratori-del-centro-storico-per-i-posteggi-a-pagamento"
+    }
+   ],
+   "verificato": false,
+   "data_verifica": "2026-12-14"
+  },
+  {
+   "micro_bisogno_id": "casa-tari-iscrizione",
+   "titolo": {
+    "it": "TARI a Cortona",
+    "en": "Cortona TARI waste tax"
+   },
+   "testo": {
+    "it": "La TARI è dovuta da chi possiede o usa locali dal giorno in cui inizia l'occupazione, purché la dichiari in tempo; la cessazione va dichiarata. Le tariffe sono approvate ogni anno dal Consiglio comunale e dipendono da superficie e numero di componenti. Termine della dichiarazione e date delle rate: non verificati qui.",
+    "en": "TARI is owed by anyone owning or using premises from the day occupation starts, provided it is declared on time; closing must be declared too. Tariffs are approved yearly by the council and depend on floor area and household size. Declaration deadline and instalment dates: not verified here."
+   },
+   "scadenze": [],
+   "fonti": [
+    {
+     "titolo": "Comune di Cortona – Tassa rifiuti (TARI)",
+     "url": "https://www.comune.cortona.ar.it/servizi/tributi-finanze-e-contravvenzioni/tassa-rifiuti-tari"
+    }
+   ],
+   "verificato": false,
+   "data_verifica": "2026-12-14"
+  },
+  {
+   "micro_bisogno_id": "rifiuti-raccolta-ingombranti",
+   "titolo": {
+    "it": "Rifiuti a Cortona: Sei Toscana",
+    "en": "Waste in Cortona: Sei Toscana"
+   },
+   "testo": {
+    "it": "A Cortona la raccolta è di Sei Toscana. Sulla pagina del comune ci sono la guida alla raccolta, i moduli per la 6Card, per il ritiro di pannolini e pannoloni e per cambiare i contenitori, e gli orari dei centri di raccolta. Gli ingombranti si prenotano gratis al numero verde di Sei Toscana 800 127484 (verificato sulla pagina del Comune di Arezzo, stesso gestore).",
+    "en": "In Cortona collection is run by Sei Toscana. Its Cortona page has the sorting guide, forms for the 6Card, nappy pickup and bin changes, and collection-centre hours. Bulky items are booked free on Sei Toscana's number 800 127484 (verified on Arezzo's page, same operator)."
+   },
+   "scadenze": [],
+   "fonti": [
+    {
+     "titolo": "Sei Toscana – Comune di Cortona, raccolta rifiuti",
+     "url": "https://seitoscana.it/comuni/cortona/raccolta-rifiuti"
+    },
+    {
+     "titolo": "Comune di Arezzo – Raccolta differenziata (numero ingombranti Sei Toscana)",
+     "url": "https://www.comune.arezzo.it/documento-pubblico/raccolta-differenziata"
+    }
+   ],
+   "verificato": true,
+   "data_verifica": "2026-12-14"
+  },
+  {
+   "micro_bisogno_id": "residenza-anagrafica-cittadino-ue",
+   "titolo": {
+    "it": "Chiedere la residenza (anagrafe)",
+    "en": "Registering residence (anagrafe)"
+   },
+   "testo": {
+    "it": "La dichiarazione di residenza va presentata entro 20 giorni dal trasferimento (DPR 223/1989, art. 13) e firmata da tutti i maggiorenni che si trasferiscono. A Cortona il Comune pubblica una guida ai documenti per cittadini UE ed extra UE. Anagrafe: Via Roma 10, tel. 0575 637259 / 637293, demografici@comune.cortona.ar.it, PEC anagrafe@pec.comune.cortona.ar.it; appuntamenti dal sito. I cittadini stranieri devono avere i requisiti per il soggiorno. Seguono i controlli della Polizia Municipale all'indirizzo.",
+    "en": "The residence declaration must be filed within 20 days of moving (DPR 223/1989, art. 13) and signed by every adult moving. Cortona publishes a document guide for EU and non-EU citizens. Registry office: Via Roma 10, tel. 0575 637259 / 637293, demografici@comune.cortona.ar.it, PEC anagrafe@pec.comune.cortona.ar.it; appointments via the website. Foreign citizens must meet the requirements for the right of stay. The local police then check the address."
+   },
+   "scadenze": [
+    "+20 giorni dal trasloco: dichiarazione di residenza"
+   ],
+   "fonti": [
+    {
+     "titolo": "Comune di Cortona – Guida alla documentazione per la residenza",
+     "url": "https://www.comune.cortona.ar.it/amministrazione/documenti-e-dati/documento-tecnico-di-supporto/guida-alla-documentazione-necessaria-per-la-dichiarazione-di-residenza"
+    },
+    {
+     "titolo": "DPR 223/1989, art. 13 – Normattiva",
+     "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:presidente.repubblica:decreto:1989-05-30;223"
+    }
+   ],
+   "verificato": true,
+   "data_verifica": "2026-12-14"
+  },
+  {
+   "micro_bisogno_id": "questura-appuntamento-impronte",
+   "titolo": {
+    "it": "Permesso di soggiorno: Questura di Arezzo",
+    "en": "Residence permit: Arezzo Questura"
+   },
+   "testo": {
+    "it": "Per chi vive a Cortona la competente è la Questura di Arezzo, Ufficio Immigrazione. Dal 10 marzo 2025 la Questura di Arezzo usa la piattaforma PrenotaFacile per alcune tipologie di pratiche (l'elenco è sulla pagina). Il rinnovo va chiesto prima della scadenza del permesso.",
+    "en": "For residents of Cortona the competent office is the Arezzo Questura, Immigration Office. Since 10 March 2025 the Arezzo Questura uses the PrenotaFacile platform for some application types (listed on its page). Renewal must be requested before the permit expires."
+   },
+   "scadenze": [
+    "prima della scadenza del permesso: richiesta di rinnovo"
+   ],
+   "fonti": [
+    {
+     "titolo": "Questura di Arezzo – PrenotaFacile",
+     "url": "https://questure.poliziadistato.it/it/Arezzo/articolo/110467c849099212b627535629"
+    }
+   ],
+   "verificato": true,
+   "data_verifica": "2026-12-14"
+  },
+  {
+   "micro_bisogno_id": "casa-stufe-legna-pellet-regole",
+   "titolo": {
+    "it": "Stufe a legna e pellet: regole d'inverno",
+    "en": "Wood and pellet stoves: winter rules"
+   },
+   "testo": {
+    "it": "La Regione Toscana fissa ogni anno un «periodo critico» per la qualità dell'aria (1° novembre 2026 – 31 marzo 2027), con il divieto di usare generatori a legna o pellet sotto le 4 stelle se c'è un altro riscaldamento. Nella pagina regionale le misure per i «comuni critici» riguardano l'area Piana Lucchese, e Cortona non è nell'elenco. Ordinanze comunali aggiuntive: non verificate. Per una stufa nuova conviene comunque la classe 4 stelle o superiore (DM 186/2017).",
+    "en": "Tuscany sets an annual air-quality «critical period» (1 Nov 2026 – 31 Mar 2027), banning wood/pellet heaters below 4 stars where another heating system exists. On the regional page the «critical comuni» measures cover the Piana Lucchese area, and Cortona is not listed. Extra municipal ordinances: not verified. For a new stove, 4 stars or higher is still advisable (DM 186/2017)."
+   },
+   "scadenze": [
+    "11-01: inizio periodo critico qualità dell'aria",
+    "03-31: fine periodo critico"
+   ],
+   "fonti": [
+    {
+     "titolo": "Regione Toscana – Qualità dell'aria: periodo critico",
+     "url": "https://www.regione.toscana.it/-/qualit%C3%A0-dell-aria-periodo-critico"
+    }
+   ],
+   "verificato": true,
+   "data_verifica": "2026-12-14"
+  },
+  {
+   "micro_bisogno_id": "casa-abbruciamenti-divieto",
+   "titolo": {
+    "it": "Bruciare sfalci e potature: quando è vietato",
+    "en": "Burning garden waste: when it is banned"
+   },
+   "testo": {
+    "it": "In Toscana ci sono due divieti. Per la qualità dell'aria, dal 1° novembre al 31 marzo è vietato bruciare in campo aperto sfalci e potature nei comuni indicati dalla Regione. Per il rischio incendi, il periodo base va dal 1° luglio al 31 agosto, ma la Regione può anticiparlo o prolungarlo: nel 2026 il divieto assoluto è partito il 13 giugno ed è stato prorogato al 13 settembre. In quel periodo sono vietati anche i fuochi, salvo barbecue e bracieri nelle pertinenze delle case. Incendi boschivi: 800 425 425 oppure 112. A Cortona verifichi anche eventuali ordinanze comunali.",
+    "en": "Tuscany has two bans. For air quality, burning cuttings and prunings in the open is banned from 1 November to 31 March in the comuni listed by the Region. For wildfire risk, the base period is 1 July–31 August, but the Region can bring it forward or extend it: in 2026 the total ban started on 13 June and was extended to 13 September. Fires are also banned then, except barbecues and braziers on home grounds. Forest fires: 800 425 425 or 112. In Cortona also check any municipal ordinances."
+   },
+   "scadenze": [
+    "11-01: inizio divieto abbruciamenti (qualità aria)",
+    "03-31: fine divieto (qualità aria)",
+    "07-01: inizio periodo rischio incendi (base, la Regione può anticipare)",
+    "08-31: fine periodo base rischio incendi"
+   ],
+   "fonti": [
+    {
+     "titolo": "Regione Toscana – Qualità dell'aria: divieto di abbruciamenti",
+     "url": "https://www.regione.toscana.it/-/qualit%C3%A0-dell-aria-divieto-di-abbruciamenti"
+    },
+    {
+     "titolo": "Comune di Lucca – Divieto di abbruciamento residui vegetali 2026 (proroga al 13/9)",
+     "url": "https://www.comune.lucca.it/notizia/divieto-di-abbruciamento-di-residui-vegetali-su-tutto-il-territorio-regionale-2/"
+    }
+   ],
+   "verificato": true,
+   "data_verifica": "2026-12-14"
+  },
+  {
+   "micro_bisogno_id": "casa-imu-pagamento",
+   "titolo": {
+    "it": "IMU: quando si paga e dove sono le aliquote",
+    "en": "IMU property tax: due dates and where to find the rates"
+   },
+   "testo": {
+    "it": "Chi possiede un immobile a Cortona (anche se non residente in Italia) paga l'IMU in due rate: acconto entro il 16 giugno e saldo entro il 16 dicembre; si può pagare tutto entro il 16 giugno. La prima casa non di lusso è in genere esente. Le aliquote sono nella delibera comunale, pubblicata anche sul portale del Dipartimento Finanze: qui non riportiamo cifre.  Il calcolo va fatto con un CAF o un commercialista.",
+    "en": "Anyone owning property in Cortona (even if not resident in Italy) pays IMU in two instalments: 16 June and 16 December; it can all be paid by 16 June. A non-luxury main home is generally exempt. Rates are in the municipal resolution, also published on the Finance Department portal: we do not quote figures here.  Have the calculation done by a CAF or an accountant."
+   },
+   "scadenze": [
+    "06-16: acconto IMU",
+    "12-16: saldo IMU"
+   ],
+   "fonti": [
+    {
+     "titolo": "Comune di Cortona – IMU",
+     "url": "https://www.comune.cortona.ar.it/servizi/tributi-finanze-e-contravvenzioni/imposta-municipale-propria-imu"
+    },
+    {
+     "titolo": "Legge 160/2019, art. 1 commi 739-783 (IMU) – Normattiva",
+     "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:2019-12-27;160"
+    },
+    {
+     "titolo": "Dipartimento Finanze – ricerca regolamenti e aliquote IMU",
+     "url": "https://www.finanze.gov.it/it/fiscalita/fiscalita-regionale-e-locale/Imposta-municipale-propria-IMU/Regolamenti-e-aliquote-ricerca/elenchi-generali-aggiornati-quotidianamente/"
+    }
+   ],
+   "verificato": true,
+   "data_verifica": "2026-12-14"
+  },
+  {
+   "micro_bisogno_id": "iscrizione-ssn-extra-ue-obbligatoria-o-volontaria",
+   "titolo": {
+    "it": "Iscrizione al Servizio Sanitario e medico di base",
+    "en": "Registering with the health service and choosing a GP"
+   },
+   "testo": {
+    "it": "A Cortona l'iscrizione al Servizio Sanitario si fa presso l'Azienda USL competente. È l'USL Toscana Sud Est. Per gli extra UE servono permesso di soggiorno (o richiesta o ricevuta di rinnovo), documento d'identità, codice fiscale e autocertificazione di residenza o domicilio. I cittadini extra UE con regolare permesso hanno diritto all'iscrizione (obbligatoria o volontaria a seconda del tipo di permesso); i cittadini UE seguono regole diverse (tessera europea, modelli S1, ecc.). Con l'iscrizione si sceglie il medico di base.",
+    "en": "In Cortona registration with the health service is done at the competent local health authority (USL). It is USL Toscana Sud Est. Non-EU citizens need the residence permit (or application or renewal receipt), ID, tax code and a self-declaration of residence or domicile. Non-EU citizens with a valid permit are entitled to registration (compulsory or voluntary depending on the permit); EU citizens follow different rules (EHIC, S1 forms, etc.). On registration you choose a GP."
+   },
+   "scadenze": [],
+   "fonti": [
+    {
+     "titolo": "USL Toscana Sud Est – Cittadini stranieri extra UE",
+     "url": "https://www.uslsudest.toscana.it/come-fare-per/assistenza-sanitaria-a-cittadini-stranieri/cittadini-stranieri-extra-ue"
+    }
+   ],
+   "verificato": true,
+   "data_verifica": "2026-12-14"
+  },
+  {
+   "micro_bisogno_id": "emergenze-allerte-protezione-civile",
+   "titolo": {
+    "it": "Allerte a Cortona",
+    "en": "Alerts in Cortona"
+   },
+   "testo": {
+    "it": "Le allerte meteo in Toscana sono emesse dal Centro Funzionale Regionale. Un canale di avviso del Comune di Cortona (SMS, app, WhatsApp): non verificato. La Regione ha un piano specifico di prevenzione per Cortona. Emergenze: 112.",
+    "en": "Weather alerts in Tuscany are issued by the Regional Functional Centre. A Cortona municipal alert channel (SMS, app, WhatsApp): not verified. The Region has a specific prevention plan for Cortona. Emergencies: 112."
+   },
+   "scadenze": [],
+   "fonti": [
+    {
+     "titolo": "Regione Toscana – Piano specifico di prevenzione Cortona (PDF)",
+     "url": "https://www.regione.toscana.it/documents/d/guest/piano-specifico-di-prevenzione-cortona-pdf"
+    }
+   ],
+   "verificato": false,
+   "data_verifica": "2026-12-14"
+  },
+  {
+   "micro_bisogno_id": "iscrizione-nido-infanzia-comunale",
+   "titolo": {
+    "it": "Nidi comunali a Cortona",
+    "en": "Cortona municipal nurseries"
+   },
+   "testo": {
+    "it": "Cortona apre ogni anno le iscrizioni ai nidi comunali e aderisce alla misura regionale «Nidi gratis». Date del bando 2026/2027: non verificate su fonte ufficiale.",
+    "en": "Cortona opens municipal nursery enrolment yearly and takes part in the regional «Nidi gratis» scheme. 2026/2027 call dates: not verified on an official source."
+   },
+   "scadenze": [],
+   "fonti": [
+    {
+     "titolo": "Comune di Cortona – Nidi gratis",
+     "url": "https://www.comune.cortona.ar.it/servizi/educazione-e-formazione/nidi-gratis"
+    }
+   ],
+   "verificato": false,
+   "data_verifica": "2026-12-14"
+  }
+ ],
+ "bagni-di-lucca": [
+  {
+   "micro_bisogno_id": "ztl-permesso-residenti",
+   "titolo": {
+    "it": "ZTL e permessi a Bagni di Lucca",
+    "en": "ZTL and permits in Bagni di Lucca"
+   },
+   "testo": {
+    "it": "Regole su ZTL e permessi dei residenti a Bagni di Lucca: non verificate (il sito del Comune non si è aperto ai nostri strumenti). Le chieda alla Polizia Municipale.",
+    "en": "ZTL and resident permit rules in Bagni di Lucca: not verified (the Comune's website could not be read by our tools). Ask the Municipal Police."
+   },
+   "scadenze": [],
+   "fonti": [
+    {
+     "titolo": "Comune di Bagni di Lucca – sito istituzionale",
+     "url": "https://www.comune.bagnidilucca.lu.it/"
+    }
+   ],
+   "verificato": false,
+   "data_verifica": "2026-12-14"
+  },
+  {
+   "micro_bisogno_id": "sosta-permesso-residenti",
+   "titolo": {
+    "it": "Sosta dei residenti a Bagni di Lucca",
+    "en": "Resident parking in Bagni di Lucca"
+   },
+   "testo": {
+    "it": "Regole sulla sosta dei residenti: non verificate.",
+    "en": "Resident parking rules: not verified."
+   },
+   "scadenze": [],
+   "fonti": [
+    {
+     "titolo": "Comune di Bagni di Lucca – sito istituzionale",
+     "url": "https://www.comune.bagnidilucca.lu.it/"
+    }
+   ],
+   "verificato": false,
+   "data_verifica": "2026-12-14"
+  },
+  {
+   "micro_bisogno_id": "casa-tari-iscrizione",
+   "titolo": {
+    "it": "TARI a Bagni di Lucca",
+    "en": "Bagni di Lucca TARI waste tax"
+   },
+   "testo": {
+    "it": "La TARI la gestisce l'Ufficio Tributi del Comune. Termini di dichiarazione e date delle rate: non verificati (pagina non leggibile).",
+    "en": "TARI is handled by the Comune's Tax Office. Declaration terms and instalment dates: not verified (page unreadable)."
+   },
+   "scadenze": [],
+   "fonti": [
+    {
+     "titolo": "Comune di Bagni di Lucca – Ufficio Tributi",
+     "url": "https://www.comune.bagnidilucca.lu.it/it/unita_organizzativa/ufficio-tributi"
+    }
+   ],
+   "verificato": false,
+   "data_verifica": "2026-12-14"
+  },
+  {
+   "micro_bisogno_id": "rifiuti-raccolta-ingombranti",
+   "titolo": {
+    "it": "Rifiuti a Bagni di Lucca: Ascit",
+    "en": "Waste in Bagni di Lucca: Ascit"
+   },
+   "testo": {
+    "it": "A Bagni di Lucca la raccolta è di Ascit, che pubblica il calendario 2026 del comune e gli orari del centro di raccolta «Le Ravacce», con aperture aggiuntive. Le modifiche più recenti hanno riguardato vetro e carta. Ingombranti: modalità non verificate qui.",
+    "en": "In Bagni di Lucca collection is run by Ascit, which publishes the 2026 calendar and the hours of the «Le Ravacce» collection centre, with extra openings. Recent changes concerned glass and paper. Bulky items: procedure not verified here."
+   },
+   "scadenze": [],
+   "fonti": [
+    {
+     "titolo": "Ascit – Calendario 2026 Bagni di Lucca (PDF)",
+     "url": "https://www.ascit.it/wp-content/uploads/2026/01/DEFrev03_2026_Bagni-di-Lucca.pdf-1.pdf"
+    },
+    {
+     "titolo": "Ascit – Bagni di Lucca, novità raccolta e centro di raccolta",
+     "url": "https://www.ascit.it/news/bagni-di-lucca-novita-2025-sul-servizio-di-raccolta-e-orari-centro-di-raccolta/"
+    }
+   ],
+   "verificato": true,
+   "data_verifica": "2026-12-14"
+  },
+  {
+   "micro_bisogno_id": "residenza-anagrafica-cittadino-ue",
+   "titolo": {
+    "it": "Chiedere la residenza (anagrafe)",
+    "en": "Registering residence (anagrafe)"
+   },
+   "testo": {
+    "it": "La dichiarazione di residenza va presentata entro 20 giorni dal trasferimento (DPR 223/1989, art. 13) e firmata da tutti i maggiorenni che si trasferiscono. Modalità di presentazione presso il Comune di Bagni di Lucca: non verificate (sito non leggibile). I cittadini stranieri devono avere i requisiti per il soggiorno. Seguono i controlli della Polizia Municipale all'indirizzo.",
+    "en": "The residence declaration must be filed within 20 days of moving (DPR 223/1989, art. 13) and signed by every adult moving. How to file at the Comune di Bagni di Lucca: not verified (website unreadable). Foreign citizens must meet the requirements for the right of stay. The local police then check the address."
+   },
+   "scadenze": [
+    "+20 giorni dal trasloco: dichiarazione di residenza"
+   ],
+   "fonti": [
+    {
+     "titolo": "Comune di Bagni di Lucca – Anagrafe e stato civile",
+     "url": "https://www.comune.bagnidilucca.lu.it/it/page/112192?fromService=1"
+    },
+    {
+     "titolo": "DPR 223/1989, art. 13 – Normattiva",
+     "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:presidente.repubblica:decreto:1989-05-30;223"
+    }
+   ],
+   "verificato": false,
+   "data_verifica": "2026-12-14"
+  },
+  {
+   "micro_bisogno_id": "questura-appuntamento-impronte",
+   "titolo": {
+    "it": "Permesso di soggiorno: Questura di Lucca",
+    "en": "Residence permit: Lucca Questura"
+   },
+   "testo": {
+    "it": "Per chi vive a Bagni di Lucca la competente è la Questura di Lucca, Ufficio Immigrazione. L'Ufficio Immigrazione è in Via Montanara 30 (tel. 0583 4551), aperto dal lunedì al venerdì 8:30-12:00. Le domande si presentano agli uffici postali (kit) oppure allo sportello su appuntamento chiesto via PEC a dipps143.00p0@pecps.poliziadistato.it; informazioni e appuntamenti per telefono allo 0583 455481, dal lunedì al venerdì 8:30-9:30. Il rinnovo va chiesto prima della scadenza del permesso.",
+    "en": "For residents of Bagni di Lucca the competent office is the Lucca Questura, Immigration Office. The Immigration Office is at Via Montanara 30 (tel. 0583 4551), open Mon–Fri 8:30–12:00. Applications go through post offices (kit) or at the desk by appointment requested by PEC to dipps143.00p0@pecps.poliziadistato.it; phone info and appointments on 0583 455481, Mon–Fri 8:30–9:30. Renewal must be requested before the permit expires."
+   },
+   "scadenze": [
+    "prima della scadenza del permesso: richiesta di rinnovo"
+   ],
+   "fonti": [
+    {
+     "titolo": "Questura di Lucca – Orari e uffici",
+     "url": "https://questure.poliziadistato.it/servizio/orari/5730dc9d1b7c6729153765"
+    }
+   ],
+   "verificato": true,
+   "data_verifica": "2026-12-14"
+  },
+  {
+   "micro_bisogno_id": "casa-stufe-legna-pellet-regole",
+   "titolo": {
+    "it": "Stufe a legna e pellet: regole d'inverno",
+    "en": "Wood and pellet stoves: winter rules"
+   },
+   "testo": {
+    "it": "La Regione Toscana fissa ogni anno un «periodo critico» per la qualità dell'aria (1° novembre 2026 – 31 marzo 2027), con il divieto di usare generatori a legna o pellet sotto le 4 stelle se c'è un altro riscaldamento. Nella pagina regionale le misure per i «comuni critici» riguardano l'area Piana Lucchese, e Bagni di Lucca non è nell'elenco. Ordinanze comunali aggiuntive: non verificate. Per una stufa nuova conviene comunque la classe 4 stelle o superiore (DM 186/2017).",
+    "en": "Tuscany sets an annual air-quality «critical period» (1 Nov 2026 – 31 Mar 2027), banning wood/pellet heaters below 4 stars where another heating system exists. On the regional page the «critical comuni» measures cover the Piana Lucchese area, and Bagni di Lucca is not listed. Extra municipal ordinances: not verified. For a new stove, 4 stars or higher is still advisable (DM 186/2017)."
+   },
+   "scadenze": [
+    "11-01: inizio periodo critico qualità dell'aria",
+    "03-31: fine periodo critico"
+   ],
+   "fonti": [
+    {
+     "titolo": "Regione Toscana – Qualità dell'aria: periodo critico",
+     "url": "https://www.regione.toscana.it/-/qualit%C3%A0-dell-aria-periodo-critico"
+    }
+   ],
+   "verificato": true,
+   "data_verifica": "2026-12-14"
+  },
+  {
+   "micro_bisogno_id": "casa-abbruciamenti-divieto",
+   "titolo": {
+    "it": "Bruciare sfalci e potature: quando è vietato",
+    "en": "Burning garden waste: when it is banned"
+   },
+   "testo": {
+    "it": "In Toscana ci sono due divieti. Per la qualità dell'aria, dal 1° novembre al 31 marzo è vietato bruciare in campo aperto sfalci e potature nei comuni indicati dalla Regione. Per il rischio incendi, il periodo base va dal 1° luglio al 31 agosto, ma la Regione può anticiparlo o prolungarlo: nel 2026 il divieto assoluto è partito il 13 giugno ed è stato prorogato al 13 settembre. In quel periodo sono vietati anche i fuochi, salvo barbecue e bracieri nelle pertinenze delle case. Incendi boschivi: 800 425 425 oppure 112. A Bagni di Lucca verifichi anche eventuali ordinanze comunali.",
+    "en": "Tuscany has two bans. For air quality, burning cuttings and prunings in the open is banned from 1 November to 31 March in the comuni listed by the Region. For wildfire risk, the base period is 1 July–31 August, but the Region can bring it forward or extend it: in 2026 the total ban started on 13 June and was extended to 13 September. Fires are also banned then, except barbecues and braziers on home grounds. Forest fires: 800 425 425 or 112. In Bagni di Lucca also check any municipal ordinances."
+   },
+   "scadenze": [
+    "11-01: inizio divieto abbruciamenti (qualità aria)",
+    "03-31: fine divieto (qualità aria)",
+    "07-01: inizio periodo rischio incendi (base, la Regione può anticipare)",
+    "08-31: fine periodo base rischio incendi"
+   ],
+   "fonti": [
+    {
+     "titolo": "Regione Toscana – Qualità dell'aria: divieto di abbruciamenti",
+     "url": "https://www.regione.toscana.it/-/qualit%C3%A0-dell-aria-divieto-di-abbruciamenti"
+    },
+    {
+     "titolo": "Comune di Lucca – Divieto di abbruciamento residui vegetali 2026 (proroga al 13/9)",
+     "url": "https://www.comune.lucca.it/notizia/divieto-di-abbruciamento-di-residui-vegetali-su-tutto-il-territorio-regionale-2/"
+    }
+   ],
+   "verificato": true,
+   "data_verifica": "2026-12-14"
+  },
+  {
+   "micro_bisogno_id": "casa-imu-pagamento",
+   "titolo": {
+    "it": "IMU: quando si paga e dove sono le aliquote",
+    "en": "IMU property tax: due dates and where to find the rates"
+   },
+   "testo": {
+    "it": "Chi possiede un immobile a Bagni di Lucca (anche se non residente in Italia) paga l'IMU in due rate: acconto entro il 16 giugno e saldo entro il 16 dicembre; si può pagare tutto entro il 16 giugno. La prima casa non di lusso è in genere esente. Le aliquote sono nella delibera comunale, pubblicata anche sul portale del Dipartimento Finanze: qui non riportiamo cifre.  Il calcolo va fatto con un CAF o un commercialista.",
+    "en": "Anyone owning property in Bagni di Lucca (even if not resident in Italy) pays IMU in two instalments: 16 June and 16 December; it can all be paid by 16 June. A non-luxury main home is generally exempt. Rates are in the municipal resolution, also published on the Finance Department portal: we do not quote figures here.  Have the calculation done by a CAF or an accountant."
+   },
+   "scadenze": [
+    "06-16: acconto IMU",
+    "12-16: saldo IMU"
+   ],
+   "fonti": [
+    {
+     "titolo": "Dipartimento Finanze – delibere IMU 2026 Bagni di Lucca (codice A560)",
+     "url": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_imu/risultato.htm?lista=1&r=2&pagina=&cm=O&pr=&DOWNLOAD=Procedi&anno=2026&cc=A560"
+    },
+    {
+     "titolo": "Legge 160/2019, art. 1 commi 739-783 (IMU) – Normattiva",
+     "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:2019-12-27;160"
+    },
+    {
+     "titolo": "Dipartimento Finanze – ricerca regolamenti e aliquote IMU",
+     "url": "https://www.finanze.gov.it/it/fiscalita/fiscalita-regionale-e-locale/Imposta-municipale-propria-IMU/Regolamenti-e-aliquote-ricerca/elenchi-generali-aggiornati-quotidianamente/"
+    }
+   ],
+   "verificato": true,
+   "data_verifica": "2026-12-14"
+  },
+  {
+   "micro_bisogno_id": "iscrizione-ssn-extra-ue-obbligatoria-o-volontaria",
+   "titolo": {
+    "it": "Iscrizione al Servizio Sanitario e medico di base",
+    "en": "Registering with the health service and choosing a GP"
+   },
+   "testo": {
+    "it": "A Bagni di Lucca l'iscrizione al Servizio Sanitario si fa presso l'Azienda USL competente. È l'USL Toscana Nord Ovest, che applica le linee guida regionali (DGRT 1146/2020). I cittadini extra UE con regolare permesso hanno diritto all'iscrizione (obbligatoria o volontaria a seconda del tipo di permesso); i cittadini UE seguono regole diverse (tessera europea, modelli S1, ecc.). Con l'iscrizione si sceglie il medico di base.",
+    "en": "In Bagni di Lucca registration with the health service is done at the competent local health authority (USL). It is USL Toscana Nord Ovest, applying the regional guidelines (DGRT 1146/2020). Non-EU citizens with a valid permit are entitled to registration (compulsory or voluntary depending on the permit); EU citizens follow different rules (EHIC, S1 forms, etc.). On registration you choose a GP."
+   },
+   "scadenze": [],
+   "fonti": [
+    {
+     "titolo": "USL Toscana Nord Ovest – Assistenza sanitaria cittadini stranieri extra UE",
+     "url": "https://www.uslnordovest.toscana.it/index.php?option=com_content&view=article&id=8732&catid=15"
+    }
+   ],
+   "verificato": true,
+   "data_verifica": "2026-12-14"
+  },
+  {
+   "micro_bisogno_id": "emergenze-allerte-protezione-civile",
+   "titolo": {
+    "it": "Allerte a Bagni di Lucca",
+    "en": "Alerts in Bagni di Lucca"
+   },
+   "testo": {
+    "it": "In caso di allerta il Sindaco emette ordinanze (per esempio chiusura delle scuole) pubblicate dal Comune. Un canale di iscrizione agli avvisi: non verificato. L'app regionale «Cittadino informato» è usata da altri comuni della provincia. Emergenze: 112.",
+    "en": "During alerts the Mayor issues ordinances (e.g. school closures) published by the Comune. A sign-up alert channel: not verified. The regional «Cittadino informato» app is used by other comuni in the province. Emergencies: 112."
+   },
+   "scadenze": [],
+   "fonti": [
+    {
+     "titolo": "Comune di Bagni di Lucca – sito istituzionale",
+     "url": "https://www.comune.bagnidilucca.lu.it/"
+    }
+   ],
+   "verificato": false,
+   "data_verifica": "2026-12-14"
+  },
+  {
+   "micro_bisogno_id": "iscrizione-nido-infanzia-comunale",
+   "titolo": {
+    "it": "Nidi a Bagni di Lucca",
+    "en": "Nurseries in Bagni di Lucca"
+   },
+   "testo": {
+    "it": "Servizi per la prima infanzia e iscrizioni: non verificati.",
+    "en": "Early-years services and enrolment: not verified."
+   },
+   "scadenze": [],
+   "fonti": [
+    {
+     "titolo": "Comune di Bagni di Lucca – sito istituzionale",
+     "url": "https://www.comune.bagnidilucca.lu.it/"
+    }
+   ],
+   "verificato": false,
+   "data_verifica": "2026-12-14"
+  }
+ ],
+ "camaiore": [
+  {
+   "micro_bisogno_id": "ztl-permesso-residenti",
+   "titolo": {
+    "it": "Nuova ZTL di Camaiore dal 9 dicembre 2026",
+    "en": "Camaiore's new ZTL from 9 December 2026"
+   },
+   "testo": {
+    "it": "Dal 9 dicembre 2026 nel centro storico di Camaiore sono in vigore un'Area Pedonale Urbana (APU) e una ZTL con varchi elettronici. Orari, categorie di permesso e modalità per i residenti: non verificati su fonte ufficiale (la notizia viene da stampa locale); li chieda al Comune o alla Polizia Municipale.",
+    "en": "Since 9 December 2026 Camaiore's historic centre has a pedestrian area (APU) and a ZTL with electronic gates. Hours, permit categories and resident procedure: not verified on an official source (news from local press); ask the Comune or Municipal Police."
+   },
+   "scadenze": [
+    "12-09: entrata in vigore nuova ZTL (2026)"
+   ],
+   "fonti": [
+    {
+     "titolo": "Versiliatoday – A Camaiore dal 9 dicembre la nuova ZTL (stampa locale)",
+     "url": "https://www.versiliatoday.it/2026/12/05/a-camaiore-dal-9-dicembre-entra-in-vigore-la-nuova-ztl-nel-centro-storico/"
+    }
+   ],
+   "verificato": false,
+   "data_verifica": "2026-12-14"
+  },
+  {
+   "micro_bisogno_id": "sosta-permesso-residenti",
+   "titolo": {
+    "it": "Sosta dei residenti a Camaiore",
+    "en": "Resident parking in Camaiore"
+   },
+   "testo": {
+    "it": "Regole sulla sosta dei residenti (centro e Lido): non verificate.",
+    "en": "Resident parking rules (town and Lido): not verified."
+   },
+   "scadenze": [],
+   "fonti": [
+    {
+     "titolo": "Comune di Camaiore – sito istituzionale",
+     "url": "https://comune.camaiore.lu.it/"
+    }
+   ],
+   "verificato": false,
+   "data_verifica": "2026-12-14"
+  },
+  {
+   "micro_bisogno_id": "casa-tari-iscrizione",
+   "titolo": {
+    "it": "TARI a Camaiore",
+    "en": "Camaiore TARI waste tax"
+   },
+   "testo": {
+    "it": "Termini di dichiarazione e date delle rate TARI: non verificati su fonte ufficiale.",
+    "en": "TARI declaration terms and instalment dates: not verified on an official source."
+   },
+   "scadenze": [],
+   "fonti": [
+    {
+     "titolo": "Comune di Camaiore – sito istituzionale",
+     "url": "https://comune.camaiore.lu.it/"
+    }
+   ],
+   "verificato": false,
+   "data_verifica": "2026-12-14"
+  },
+  {
+   "micro_bisogno_id": "rifiuti-raccolta-ingombranti",
+   "titolo": {
+    "it": "Rifiuti a Camaiore: ERSU, tre zone",
+    "en": "Waste in Camaiore: ERSU, three zones"
+   },
+   "testo": {
+    "it": "A Camaiore la raccolta porta a porta è di ERSU. Il territorio è diviso in tre zone, ognuna con un calendario unico (uno per le case e uno per le attività) e servizio di mattina o di pomeriggio. Quello che non va nel porta a porta si porta ai centri di raccolta, dove non si può conferire l'indifferenziato. Ingombranti: modalità non verificate qui.",
+    "en": "In Camaiore door-to-door collection is run by ERSU. The area is split into three zones, each with one calendar (homes and businesses separately) and morning or afternoon service. What doesn't go door-to-door goes to collection centres, which don't take residual waste. Bulky items: procedure not verified here."
+   },
+   "scadenze": [],
+   "fonti": [
+    {
+     "titolo": "ERSU – Camaiore",
+     "url": "https://ersu.it/territori/camaiore/"
+    }
+   ],
+   "verificato": true,
+   "data_verifica": "2026-12-14"
+  },
+  {
+   "micro_bisogno_id": "residenza-anagrafica-cittadino-ue",
+   "titolo": {
+    "it": "Chiedere la residenza (anagrafe)",
+    "en": "Registering residence (anagrafe)"
+   },
+   "testo": {
+    "it": "La dichiarazione di residenza va presentata entro 20 giorni dal trasferimento (DPR 223/1989, art. 13) e firmata da tutti i maggiorenni che si trasferiscono. A Camaiore si presenta tramite ANPR, allo sportello anagrafe, per email (anagrafe@comune.camaiore.lu.it) o PEC (comune.camaiore@cert.legalmail.it), anche tramite delegato. L'anagrafe registra entro 2 giorni lavorativi e gli accertamenti si chiudono entro 45 giorni. Chi non dichiara rischia una sanzione da 100 a 1.000 € per persona e per anno. I cittadini stranieri devono avere i requisiti per il soggiorno. Seguono i controlli della Polizia Municipale all'indirizzo.",
+    "en": "The residence declaration must be filed within 20 days of moving (DPR 223/1989, art. 13) and signed by every adult moving. In Camaiore file via ANPR, at the registry desk, by email (anagrafe@comune.camaiore.lu.it) or PEC (comune.camaiore@cert.legalmail.it), also through a delegate. The registry records it within 2 working days and checks close within 45 days. Failing to declare risks a €100–1,000 fine per person per year. Foreign citizens must meet the requirements for the right of stay. The local police then check the address."
+   },
+   "scadenze": [
+    "+20 giorni dal trasloco: dichiarazione di residenza"
+   ],
+   "fonti": [
+    {
+     "titolo": "Comune di Camaiore – Dichiarazione di residenza",
+     "url": "https://comune.camaiore.lu.it/servizio/richiesta-dichiarazione-di-cambio-di-residenza/"
+    },
+    {
+     "titolo": "DPR 223/1989, art. 13 – Normattiva",
+     "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:presidente.repubblica:decreto:1989-05-30;223"
+    }
+   ],
+   "verificato": true,
+   "data_verifica": "2026-12-14"
+  },
+  {
+   "micro_bisogno_id": "questura-appuntamento-impronte",
+   "titolo": {
+    "it": "Permesso di soggiorno: Questura di Lucca",
+    "en": "Residence permit: Lucca Questura"
+   },
+   "testo": {
+    "it": "Per chi vive a Camaiore la competente è la Questura di Lucca, Ufficio Immigrazione. L'Ufficio Immigrazione è in Via Montanara 30 (tel. 0583 4551), aperto dal lunedì al venerdì 8:30-12:00. Le domande si presentano agli uffici postali (kit) oppure allo sportello su appuntamento chiesto via PEC a dipps143.00p0@pecps.poliziadistato.it; informazioni e appuntamenti per telefono allo 0583 455481, dal lunedì al venerdì 8:30-9:30. Il rinnovo va chiesto prima della scadenza del permesso.",
+    "en": "For residents of Camaiore the competent office is the Lucca Questura, Immigration Office. The Immigration Office is at Via Montanara 30 (tel. 0583 4551), open Mon–Fri 8:30–12:00. Applications go through post offices (kit) or at the desk by appointment requested by PEC to dipps143.00p0@pecps.poliziadistato.it; phone info and appointments on 0583 455481, Mon–Fri 8:30–9:30. Renewal must be requested before the permit expires."
+   },
+   "scadenze": [
+    "prima della scadenza del permesso: richiesta di rinnovo"
+   ],
+   "fonti": [
+    {
+     "titolo": "Questura di Lucca – Orari e uffici",
+     "url": "https://questure.poliziadistato.it/servizio/orari/5730dc9d1b7c6729153765"
+    }
+   ],
+   "verificato": true,
+   "data_verifica": "2026-12-14"
+  },
+  {
+   "micro_bisogno_id": "casa-stufe-legna-pellet-regole",
+   "titolo": {
+    "it": "Stufe a legna e pellet: regole d'inverno",
+    "en": "Wood and pellet stoves: winter rules"
+   },
+   "testo": {
+    "it": "La Regione Toscana fissa ogni anno un «periodo critico» per la qualità dell'aria (1° novembre 2026 – 31 marzo 2027), con il divieto di usare generatori a legna o pellet sotto le 4 stelle se c'è un altro riscaldamento. Nella pagina regionale le misure per i «comuni critici» riguardano l'area Piana Lucchese, e Camaiore non è nell'elenco. Ordinanze comunali aggiuntive: non verificate. Per una stufa nuova conviene comunque la classe 4 stelle o superiore (DM 186/2017).",
+    "en": "Tuscany sets an annual air-quality «critical period» (1 Nov 2026 – 31 Mar 2027), banning wood/pellet heaters below 4 stars where another heating system exists. On the regional page the «critical comuni» measures cover the Piana Lucchese area, and Camaiore is not listed. Extra municipal ordinances: not verified. For a new stove, 4 stars or higher is still advisable (DM 186/2017)."
+   },
+   "scadenze": [
+    "11-01: inizio periodo critico qualità dell'aria",
+    "03-31: fine periodo critico"
+   ],
+   "fonti": [
+    {
+     "titolo": "Regione Toscana – Qualità dell'aria: periodo critico",
+     "url": "https://www.regione.toscana.it/-/qualit%C3%A0-dell-aria-periodo-critico"
+    }
+   ],
+   "verificato": true,
+   "data_verifica": "2026-12-14"
+  },
+  {
+   "micro_bisogno_id": "casa-abbruciamenti-divieto",
+   "titolo": {
+    "it": "Bruciare sfalci e potature: quando è vietato",
+    "en": "Burning garden waste: when it is banned"
+   },
+   "testo": {
+    "it": "In Toscana ci sono due divieti. Per la qualità dell'aria, dal 1° novembre al 31 marzo è vietato bruciare in campo aperto sfalci e potature nei comuni indicati dalla Regione. Per il rischio incendi, il periodo base va dal 1° luglio al 31 agosto, ma la Regione può anticiparlo o prolungarlo: nel 2026 il divieto assoluto è partito il 13 giugno ed è stato prorogato al 13 settembre. In quel periodo sono vietati anche i fuochi, salvo barbecue e bracieri nelle pertinenze delle case. Incendi boschivi: 800 425 425 oppure 112. A Camaiore verifichi anche eventuali ordinanze comunali.",
+    "en": "Tuscany has two bans. For air quality, burning cuttings and prunings in the open is banned from 1 November to 31 March in the comuni listed by the Region. For wildfire risk, the base period is 1 July–31 August, but the Region can bring it forward or extend it: in 2026 the total ban started on 13 June and was extended to 13 September. Fires are also banned then, except barbecues and braziers on home grounds. Forest fires: 800 425 425 or 112. In Camaiore also check any municipal ordinances."
+   },
+   "scadenze": [
+    "11-01: inizio divieto abbruciamenti (qualità aria)",
+    "03-31: fine divieto (qualità aria)",
+    "07-01: inizio periodo rischio incendi (base, la Regione può anticipare)",
+    "08-31: fine periodo base rischio incendi"
+   ],
+   "fonti": [
+    {
+     "titolo": "Regione Toscana – Qualità dell'aria: divieto di abbruciamenti",
+     "url": "https://www.regione.toscana.it/-/qualit%C3%A0-dell-aria-divieto-di-abbruciamenti"
+    },
+    {
+     "titolo": "Comune di Lucca – Divieto di abbruciamento residui vegetali 2026 (proroga al 13/9)",
+     "url": "https://www.comune.lucca.it/notizia/divieto-di-abbruciamento-di-residui-vegetali-su-tutto-il-territorio-regionale-2/"
+    }
+   ],
+   "verificato": true,
+   "data_verifica": "2026-12-14"
+  },
+  {
+   "micro_bisogno_id": "casa-imu-pagamento",
+   "titolo": {
+    "it": "IMU: quando si paga e dove sono le aliquote",
+    "en": "IMU property tax: due dates and where to find the rates"
+   },
+   "testo": {
+    "it": "Chi possiede un immobile a Camaiore (anche se non residente in Italia) paga l'IMU in due rate: acconto entro il 16 giugno e saldo entro il 16 dicembre; si può pagare tutto entro il 16 giugno. La prima casa non di lusso è in genere esente. Le aliquote sono nella delibera comunale, pubblicata anche sul portale del Dipartimento Finanze: qui non riportiamo cifre.  Il calcolo va fatto con un CAF o un commercialista.",
+    "en": "Anyone owning property in Camaiore (even if not resident in Italy) pays IMU in two instalments: 16 June and 16 December; it can all be paid by 16 June. A non-luxury main home is generally exempt. Rates are in the municipal resolution, also published on the Finance Department portal: we do not quote figures here.  Have the calculation done by a CAF or an accountant."
+   },
+   "scadenze": [
+    "06-16: acconto IMU",
+    "12-16: saldo IMU"
+   ],
+   "fonti": [
+    {
+     "titolo": "Comune di Camaiore – Documenti IMU",
+     "url": "https://comune.camaiore.lu.it/documento_pubblico/documenti-imu/"
+    },
+    {
+     "titolo": "Legge 160/2019, art. 1 commi 739-783 (IMU) – Normattiva",
+     "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:2019-12-27;160"
+    },
+    {
+     "titolo": "Dipartimento Finanze – ricerca regolamenti e aliquote IMU",
+     "url": "https://www.finanze.gov.it/it/fiscalita/fiscalita-regionale-e-locale/Imposta-municipale-propria-IMU/Regolamenti-e-aliquote-ricerca/elenchi-generali-aggiornati-quotidianamente/"
+    }
+   ],
+   "verificato": true,
+   "data_verifica": "2026-12-14"
+  },
+  {
+   "micro_bisogno_id": "iscrizione-ssn-extra-ue-obbligatoria-o-volontaria",
+   "titolo": {
+    "it": "Iscrizione al Servizio Sanitario e medico di base",
+    "en": "Registering with the health service and choosing a GP"
+   },
+   "testo": {
+    "it": "A Camaiore l'iscrizione al Servizio Sanitario si fa presso l'Azienda USL competente. È l'USL Toscana Nord Ovest, che applica le linee guida regionali (DGRT 1146/2020). I cittadini extra UE con regolare permesso hanno diritto all'iscrizione (obbligatoria o volontaria a seconda del tipo di permesso); i cittadini UE seguono regole diverse (tessera europea, modelli S1, ecc.). Con l'iscrizione si sceglie il medico di base.",
+    "en": "In Camaiore registration with the health service is done at the competent local health authority (USL). It is USL Toscana Nord Ovest, applying the regional guidelines (DGRT 1146/2020). Non-EU citizens with a valid permit are entitled to registration (compulsory or voluntary depending on the permit); EU citizens follow different rules (EHIC, S1 forms, etc.). On registration you choose a GP."
+   },
+   "scadenze": [],
+   "fonti": [
+    {
+     "titolo": "USL Toscana Nord Ovest – Assistenza sanitaria cittadini stranieri extra UE",
+     "url": "https://www.uslnordovest.toscana.it/index.php?option=com_content&view=article&id=8732&catid=15"
+    }
+   ],
+   "verificato": true,
+   "data_verifica": "2026-12-14"
+  },
+  {
+   "micro_bisogno_id": "emergenze-allerte-protezione-civile",
+   "titolo": {
+    "it": "Allerte a Camaiore",
+    "en": "Alerts in Camaiore"
+   },
+   "testo": {
+    "it": "Il Comune di Camaiore ha un Servizio di informazione telefonica della Protezione Civile. Numero verde URP 800 015689, centralino 0584 9861. Come iscriversi: non verificato. Emergenze: 112.",
+    "en": "Camaiore runs a Civil Protection telephone information service. URP free number 800 015689, switchboard 0584 9861. How to sign up: not verified. Emergencies: 112."
+   },
+   "scadenze": [],
+   "fonti": [
+    {
+     "titolo": "Comune di Camaiore – Protezione Civile",
+     "url": "https://comune.camaiore.lu.it/amministrazione/unita_organizzativa/protezione-civile/"
+    }
+   ],
+   "verificato": true,
+   "data_verifica": "2026-12-14"
+  },
+  {
+   "micro_bisogno_id": "iscrizione-nido-infanzia-comunale",
+   "titolo": {
+    "it": "Nidi comunali a Camaiore",
+    "en": "Camaiore municipal nurseries"
+   },
+   "testo": {
+    "it": "Per il 2026/2027 le domande per i nidi comunali «Girotondo», «Mafalda» e «Lo Scrigno Magico» andavano presentate dal 1° al 30 aprile 2026. C'è anche la misura «Nidi Gratis» con un bando a parte.",
+    "en": "For 2026/2027, applications for the municipal nurseries «Girotondo», «Mafalda» and «Lo Scrigno Magico» ran 1–30 April 2026. The «Nidi Gratis» scheme has its own call."
+   },
+   "scadenze": [
+    "04-01: apertura iscrizioni nidi (date 2026)",
+    "04-30: chiusura iscrizioni (2026)"
+   ],
+   "fonti": [
+    {
+     "titolo": "Comune di Camaiore – Iscrizioni nidi 2026/2027",
+     "url": "https://comune.camaiore.lu.it/novita/iscrizioni-nidi-dinfanzia-comunali-a-e-2026-2027/"
+    },
+    {
+     "titolo": "Comune di Camaiore – Nidi Gratis 2026/2027",
+     "url": "https://comune.camaiore.lu.it/novita/nidi-gratis-a-e-2026-2027-apertura-termini-per-la-presentazione-delle-domande-da-parte-delle-famiglie/"
+    }
+   ],
+   "verificato": true,
+   "data_verifica": "2026-12-14"
+  }
+ ],
+ "barga": [
+  {
+   "micro_bisogno_id": "ztl-permesso-residenti",
+   "titolo": {
+    "it": "ZTL e permessi a Barga",
+    "en": "ZTL and permits in Barga"
+   },
+   "testo": {
+    "it": "Regole su ZTL e permessi nel centro storico di Barga: non verificate.",
+    "en": "ZTL and permit rules in Barga's historic centre: not verified."
+   },
+   "scadenze": [],
+   "fonti": [
+    {
+     "titolo": "Comune di Barga – sito istituzionale",
+     "url": "https://www.comune.barga.lu.it/"
+    }
+   ],
+   "verificato": false,
+   "data_verifica": "2026-12-14"
+  },
+  {
+   "micro_bisogno_id": "sosta-permesso-residenti",
+   "titolo": {
+    "it": "Sosta dei residenti a Barga",
+    "en": "Resident parking in Barga"
+   },
+   "testo": {
+    "it": "Regole sulla sosta dei residenti: non verificate.",
+    "en": "Resident parking rules: not verified."
+   },
+   "scadenze": [],
+   "fonti": [
+    {
+     "titolo": "Comune di Barga – sito istituzionale",
+     "url": "https://www.comune.barga.lu.it/"
+    }
+   ],
+   "verificato": false,
+   "data_verifica": "2026-12-14"
+  },
+  {
+   "micro_bisogno_id": "casa-tari-iscrizione",
+   "titolo": {
+    "it": "TARI a Barga",
+    "en": "Barga TARI waste tax"
+   },
+   "testo": {
+    "it": "La TARI di Barga è disciplinata dal regolamento comunale. Termini di dichiarazione e date delle rate: non verificati.",
+    "en": "Barga's TARI is governed by a municipal regulation. Declaration terms and instalment dates: not verified."
+   },
+   "scadenze": [],
+   "fonti": [
+    {
+     "titolo": "Comune di Barga – Regolamento TARI",
+     "url": "https://www.comune.barga.lu.it/documento_pubblico/regolamento-per-la-disciplina-della-tassa-sui-rifiuti-tari/"
+    }
+   ],
+   "verificato": false,
+   "data_verifica": "2026-12-14"
+  },
+  {
+   "micro_bisogno_id": "rifiuti-raccolta-ingombranti",
+   "titolo": {
+    "it": "Rifiuti a Barga",
+    "en": "Waste in Barga"
+   },
+   "testo": {
+    "it": "Gestore, calendario e ritiro ingombranti a Barga: non verificati su fonte ufficiale.",
+    "en": "Operator, calendar and bulky pickup in Barga: not verified on an official source."
+   },
+   "scadenze": [],
+   "fonti": [
+    {
+     "titolo": "Comune di Barga – sito istituzionale",
+     "url": "https://www.comune.barga.lu.it/"
+    }
+   ],
+   "verificato": false,
+   "data_verifica": "2026-12-14"
+  },
+  {
+   "micro_bisogno_id": "residenza-anagrafica-cittadino-ue",
+   "titolo": {
+    "it": "Chiedere la residenza (anagrafe)",
+    "en": "Registering residence (anagrafe)"
+   },
+   "testo": {
+    "it": "La dichiarazione di residenza va presentata entro 20 giorni dal trasferimento (DPR 223/1989, art. 13) e firmata da tutti i maggiorenni che si trasferiscono. Modalità di presentazione presso il Comune di Barga: non verificate. I cittadini stranieri devono avere i requisiti per il soggiorno. Seguono i controlli della Polizia Municipale all'indirizzo.",
+    "en": "The residence declaration must be filed within 20 days of moving (DPR 223/1989, art. 13) and signed by every adult moving. How to file at the Comune di Barga: not verified. Foreign citizens must meet the requirements for the right of stay. The local police then check the address."
+   },
+   "scadenze": [
+    "+20 giorni dal trasloco: dichiarazione di residenza"
+   ],
+   "fonti": [
+    {
+     "titolo": "Comune di Barga – sito istituzionale",
+     "url": "https://www.comune.barga.lu.it/"
+    },
+    {
+     "titolo": "DPR 223/1989, art. 13 – Normattiva",
+     "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:presidente.repubblica:decreto:1989-05-30;223"
+    }
+   ],
+   "verificato": false,
+   "data_verifica": "2026-12-14"
+  },
+  {
+   "micro_bisogno_id": "questura-appuntamento-impronte",
+   "titolo": {
+    "it": "Permesso di soggiorno: Questura di Lucca",
+    "en": "Residence permit: Lucca Questura"
+   },
+   "testo": {
+    "it": "Per chi vive a Barga la competente è la Questura di Lucca, Ufficio Immigrazione. L'Ufficio Immigrazione è in Via Montanara 30 (tel. 0583 4551), aperto dal lunedì al venerdì 8:30-12:00. Le domande si presentano agli uffici postali (kit) oppure allo sportello su appuntamento chiesto via PEC a dipps143.00p0@pecps.poliziadistato.it; informazioni e appuntamenti per telefono allo 0583 455481, dal lunedì al venerdì 8:30-9:30. Il rinnovo va chiesto prima della scadenza del permesso.",
+    "en": "For residents of Barga the competent office is the Lucca Questura, Immigration Office. The Immigration Office is at Via Montanara 30 (tel. 0583 4551), open Mon–Fri 8:30–12:00. Applications go through post offices (kit) or at the desk by appointment requested by PEC to dipps143.00p0@pecps.poliziadistato.it; phone info and appointments on 0583 455481, Mon–Fri 8:30–9:30. Renewal must be requested before the permit expires."
+   },
+   "scadenze": [
+    "prima della scadenza del permesso: richiesta di rinnovo"
+   ],
+   "fonti": [
+    {
+     "titolo": "Questura di Lucca – Orari e uffici",
+     "url": "https://questure.poliziadistato.it/servizio/orari/5730dc9d1b7c6729153765"
+    }
+   ],
+   "verificato": true,
+   "data_verifica": "2026-12-14"
+  },
+  {
+   "micro_bisogno_id": "casa-stufe-legna-pellet-regole",
+   "titolo": {
+    "it": "Stufe a legna e pellet: regole d'inverno",
+    "en": "Wood and pellet stoves: winter rules"
+   },
+   "testo": {
+    "it": "La Regione Toscana fissa ogni anno un «periodo critico» per la qualità dell'aria (1° novembre 2026 – 31 marzo 2027), con il divieto di usare generatori a legna o pellet sotto le 4 stelle se c'è un altro riscaldamento. Nella pagina regionale le misure per i «comuni critici» riguardano l'area Piana Lucchese, e Barga non è nell'elenco. Ordinanze comunali aggiuntive: non verificate. Per una stufa nuova conviene comunque la classe 4 stelle o superiore (DM 186/2017).",
+    "en": "Tuscany sets an annual air-quality «critical period» (1 Nov 2026 – 31 Mar 2027), banning wood/pellet heaters below 4 stars where another heating system exists. On the regional page the «critical comuni» measures cover the Piana Lucchese area, and Barga is not listed. Extra municipal ordinances: not verified. For a new stove, 4 stars or higher is still advisable (DM 186/2017)."
+   },
+   "scadenze": [
+    "11-01: inizio periodo critico qualità dell'aria",
+    "03-31: fine periodo critico"
+   ],
+   "fonti": [
+    {
+     "titolo": "Regione Toscana – Qualità dell'aria: periodo critico",
+     "url": "https://www.regione.toscana.it/-/qualit%C3%A0-dell-aria-periodo-critico"
+    }
+   ],
+   "verificato": true,
+   "data_verifica": "2026-12-14"
+  },
+  {
+   "micro_bisogno_id": "casa-abbruciamenti-divieto",
+   "titolo": {
+    "it": "Bruciare sfalci e potature: quando è vietato",
+    "en": "Burning garden waste: when it is banned"
+   },
+   "testo": {
+    "it": "In Toscana ci sono due divieti. Per la qualità dell'aria, dal 1° novembre al 31 marzo è vietato bruciare in campo aperto sfalci e potature nei comuni indicati dalla Regione. Per il rischio incendi, il periodo base va dal 1° luglio al 31 agosto, ma la Regione può anticiparlo o prolungarlo: nel 2026 il divieto assoluto è partito il 13 giugno ed è stato prorogato al 13 settembre. In quel periodo sono vietati anche i fuochi, salvo barbecue e bracieri nelle pertinenze delle case. Incendi boschivi: 800 425 425 oppure 112. A Barga verifichi anche eventuali ordinanze comunali.",
+    "en": "Tuscany has two bans. For air quality, burning cuttings and prunings in the open is banned from 1 November to 31 March in the comuni listed by the Region. For wildfire risk, the base period is 1 July–31 August, but the Region can bring it forward or extend it: in 2026 the total ban started on 13 June and was extended to 13 September. Fires are also banned then, except barbecues and braziers on home grounds. Forest fires: 800 425 425 or 112. In Barga also check any municipal ordinances."
+   },
+   "scadenze": [
+    "11-01: inizio divieto abbruciamenti (qualità aria)",
+    "03-31: fine divieto (qualità aria)",
+    "07-01: inizio periodo rischio incendi (base, la Regione può anticipare)",
+    "08-31: fine periodo base rischio incendi"
+   ],
+   "fonti": [
+    {
+     "titolo": "Regione Toscana – Qualità dell'aria: divieto di abbruciamenti",
+     "url": "https://www.regione.toscana.it/-/qualit%C3%A0-dell-aria-divieto-di-abbruciamenti"
+    },
+    {
+     "titolo": "Comune di Lucca – Divieto di abbruciamento residui vegetali 2026 (proroga al 13/9)",
+     "url": "https://www.comune.lucca.it/notizia/divieto-di-abbruciamento-di-residui-vegetali-su-tutto-il-territorio-regionale-2/"
+    }
+   ],
+   "verificato": true,
+   "data_verifica": "2026-12-14"
+  },
+  {
+   "micro_bisogno_id": "casa-imu-pagamento",
+   "titolo": {
+    "it": "IMU: quando si paga e dove sono le aliquote",
+    "en": "IMU property tax: due dates and where to find the rates"
+   },
+   "testo": {
+    "it": "Chi possiede un immobile a Barga (anche se non residente in Italia) paga l'IMU in due rate: acconto entro il 16 giugno e saldo entro il 16 dicembre; si può pagare tutto entro il 16 giugno. La prima casa non di lusso è in genere esente. Le aliquote sono nella delibera comunale, pubblicata anche sul portale del Dipartimento Finanze: qui non riportiamo cifre. Il Comune ricorda che se il 16 giugno cade di domenica la scadenza slitta al primo giorno non festivo. Il calcolo va fatto con un CAF o un commercialista.",
+    "en": "Anyone owning property in Barga (even if not resident in Italy) pays IMU in two instalments: 16 June and 16 December; it can all be paid by 16 June. A non-luxury main home is generally exempt. Rates are in the municipal resolution, also published on the Finance Department portal: we do not quote figures here. The Comune notes that if 16 June falls on a Sunday the deadline moves to the next working day. Have the calculation done by a CAF or an accountant."
+   },
+   "scadenze": [
+    "06-16: acconto IMU",
+    "12-16: saldo IMU"
+   ],
+   "fonti": [
+    {
+     "titolo": "Comune di Barga – IMU",
+     "url": "https://www.comune.barga.lu.it/articolo_tematico/imu/"
+    },
+    {
+     "titolo": "Legge 160/2019, art. 1 commi 739-783 (IMU) – Normattiva",
+     "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:2019-12-27;160"
+    },
+    {
+     "titolo": "Dipartimento Finanze – ricerca regolamenti e aliquote IMU",
+     "url": "https://www.finanze.gov.it/it/fiscalita/fiscalita-regionale-e-locale/Imposta-municipale-propria-IMU/Regolamenti-e-aliquote-ricerca/elenchi-generali-aggiornati-quotidianamente/"
+    }
+   ],
+   "verificato": true,
+   "data_verifica": "2026-12-14"
+  },
+  {
+   "micro_bisogno_id": "iscrizione-ssn-extra-ue-obbligatoria-o-volontaria",
+   "titolo": {
+    "it": "Iscrizione al Servizio Sanitario e medico di base",
+    "en": "Registering with the health service and choosing a GP"
+   },
+   "testo": {
+    "it": "A Barga l'iscrizione al Servizio Sanitario si fa presso l'Azienda USL competente. È l'USL Toscana Nord Ovest, che applica le linee guida regionali (DGRT 1146/2020). I cittadini extra UE con regolare permesso hanno diritto all'iscrizione (obbligatoria o volontaria a seconda del tipo di permesso); i cittadini UE seguono regole diverse (tessera europea, modelli S1, ecc.). Con l'iscrizione si sceglie il medico di base.",
+    "en": "In Barga registration with the health service is done at the competent local health authority (USL). It is USL Toscana Nord Ovest, applying the regional guidelines (DGRT 1146/2020). Non-EU citizens with a valid permit are entitled to registration (compulsory or voluntary depending on the permit); EU citizens follow different rules (EHIC, S1 forms, etc.). On registration you choose a GP."
+   },
+   "scadenze": [],
+   "fonti": [
+    {
+     "titolo": "USL Toscana Nord Ovest – Assistenza sanitaria cittadini stranieri extra UE",
+     "url": "https://www.uslnordovest.toscana.it/index.php?option=com_content&view=article&id=8732&catid=15"
+    }
+   ],
+   "verificato": true,
+   "data_verifica": "2026-12-14"
+  },
+  {
+   "micro_bisogno_id": "emergenze-allerte-protezione-civile",
+   "titolo": {
+    "it": "Allerte a Barga",
+    "en": "Alerts in Barga"
+   },
+   "testo": {
+    "it": "Con le allerte del Centro Funzionale Regionale il Sindaco di Barga emette ordinanze, per esempio la chiusura delle scuole con l'allerta arancione del 17 novembre 2026, pubblicate sul sito del Comune. Un canale di iscrizione agli avvisi: non verificato. Emergenze: 112.",
+    "en": "Following Regional Functional Centre alerts the Mayor of Barga issues ordinances, e.g. school closures for the orange alert of 17 November 2026, published on the Comune's site. A sign-up alert channel: not verified. Emergencies: 112."
+   },
+   "scadenze": [],
+   "fonti": [
+    {
+     "titolo": "Comune di Barga – Allerta arancione, scuole chiuse 17 novembre",
+     "url": "https://www.comune.barga.lu.it/novita/allerta-meteo-arancione-scuole-chiuse-a-barga-martedi-17-novembre/"
+    }
+   ],
+   "verificato": true,
+   "data_verifica": "2026-12-14"
+  },
+  {
+   "micro_bisogno_id": "iscrizione-nido-infanzia-comunale",
+   "titolo": {
+    "it": "Nido comunale a Barga",
+    "en": "Barga municipal nursery"
+   },
+   "testo": {
+    "it": "Il nido d'infanzia di Barga è aperto da settembre a luglio, dal lunedì al venerdì. La retta si paga dal portale o dall'app «Spazio Scuola», di norma entro il 15 del mese. Finestra di iscrizione: non verificata.",
+    "en": "Barga's nursery is open September to July, Monday to Friday. Fees are paid via the «Spazio Scuola» portal or app, usually by the 15th of the month. Enrolment window: not verified."
+   },
+   "scadenze": [],
+   "fonti": [
+    {
+     "titolo": "Comune di Barga – Iscrizione al Nido d'Infanzia",
+     "url": "https://www.comune.barga.lu.it/servizio/richiedere-iscrizione-allasilo-nido/"
+    }
+   ],
+   "verificato": false,
+   "data_verifica": "2026-12-14"
+  }
+ ],
+ "viareggio": [
+  {
+   "micro_bisogno_id": "ztl-permesso-residenti",
+   "titolo": {
+    "it": "ZTL e aree pedonali a Viareggio",
+    "en": "ZTL and pedestrian areas in Viareggio"
+   },
+   "testo": {
+    "it": "A Viareggio i permessi per varchi e aree pedonali si chiedono sul portale «Permessi Aree Pedonali» del Comune; l'ufficio competente è quello Autorizzazioni della Polizia Locale. Orari e categorie: non verificati (il sito del Comune non si è aperto ai nostri strumenti).",
+    "en": "In Viareggio permits for gates and pedestrian areas are requested on the Comune's «Permessi Aree Pedonali» portal; the Local Police Authorisations office is in charge. Hours and categories: not verified (the Comune's site could not be read by our tools)."
+   },
+   "scadenze": [],
+   "fonti": [
+    {
+     "titolo": "Comune di Viareggio – Portale permessi aree pedonali",
+     "url": "https://permessivarchi.comune.viareggio.lu.it/"
+    },
+    {
+     "titolo": "Comune di Viareggio – Polizia Locale, Autorizzazioni",
+     "url": "https://www.comune.viareggio.lu.it/home/amministrazione/uffici/Ufficio-35.html"
+    }
+   ],
+   "verificato": false,
+   "data_verifica": "2026-12-14"
+  },
+  {
+   "micro_bisogno_id": "sosta-permesso-residenti",
+   "titolo": {
+    "it": "Sosta dei residenti a Viareggio",
+    "en": "Resident parking in Viareggio"
+   },
+   "testo": {
+    "it": "Regole e costi dei permessi di sosta per residenti: non verificati.",
+    "en": "Resident parking permit rules and costs: not verified."
+   },
+   "scadenze": [],
+   "fonti": [
+    {
+     "titolo": "Comune di Viareggio – Ordinanza 175/2025 (PDF)",
+     "url": "https://permessivarchi.comune.viareggio.lu.it/img/documenti/Ordinanza175_25.pdf"
+    }
+   ],
+   "verificato": false,
+   "data_verifica": "2026-12-14"
+  },
+  {
+   "micro_bisogno_id": "casa-tari-iscrizione",
+   "titolo": {
+    "it": "TARI a Viareggio",
+    "en": "Viareggio TARI waste tax"
+   },
+   "testo": {
+    "it": "Termini di dichiarazione e date delle rate TARI: non verificati (pagina del Comune non leggibile). Per il 2026 le tariffe non sono aumentate, secondo la stampa locale.",
+    "en": "TARI declaration terms and instalment dates: not verified (Comune page unreadable). Local press reports no 2026 tariff increase."
+   },
+   "scadenze": [],
+   "fonti": [
+    {
+     "titolo": "Comune di Viareggio – Tassa rifiuti (TARI)",
+     "url": "https://www.comune.viareggio.lu.it/home/amministrazione/documenti/Documento-76.html"
+    }
+   ],
+   "verificato": false,
+   "data_verifica": "2026-12-14"
+  },
+  {
+   "micro_bisogno_id": "rifiuti-raccolta-ingombranti",
+   "titolo": {
+    "it": "Rifiuti a Viareggio: Sea Risorse, zone e calendari",
+    "en": "Waste in Viareggio: Sea Risorse, zones and calendars"
+   },
+   "testo": {
+    "it": "A Viareggio la raccolta porta a porta è di Sea Risorse. Il territorio è diviso in zone delimitate da strade, ferrovia e autostrada, ognuna con il suo calendario. Ingombranti: modalità non verificate qui.",
+    "en": "In Viareggio door-to-door collection is run by Sea Risorse. The area is split into zones bounded by roads, railway and motorway, each with its own calendar. Bulky items: procedure not verified here."
+   },
+   "scadenze": [],
+   "fonti": [
+    {
+     "titolo": "Sea Risorse – Calendari e zone di raccolta",
+     "url": "https://www.searisorse.it/it/raccolta-porta-a-porta/calendari-e-zone-di-raccolta"
+    }
+   ],
+   "verificato": true,
+   "data_verifica": "2026-12-14"
+  },
+  {
+   "micro_bisogno_id": "residenza-anagrafica-cittadino-ue",
+   "titolo": {
+    "it": "Chiedere la residenza (anagrafe)",
+    "en": "Registering residence (anagrafe)"
+   },
+   "testo": {
+    "it": "La dichiarazione di residenza va presentata entro 20 giorni dal trasferimento (DPR 223/1989, art. 13) e firmata da tutti i maggiorenni che si trasferiscono. Modalità di presentazione presso il Comune di Viareggio: non verificate (pagina non leggibile). I cittadini stranieri devono avere i requisiti per il soggiorno. Seguono i controlli della Polizia Municipale all'indirizzo.",
+    "en": "The residence declaration must be filed within 20 days of moving (DPR 223/1989, art. 13) and signed by every adult moving. How to file at the Comune di Viareggio: not verified (page unreadable). Foreign citizens must meet the requirements for the right of stay. The local police then check the address."
+   },
+   "scadenze": [
+    "+20 giorni dal trasloco: dichiarazione di residenza"
+   ],
+   "fonti": [
+    {
+     "titolo": "Comune di Viareggio – Cambio di residenza da fuori Comune",
+     "url": "https://www.comune.viareggio.lu.it/home/amministrazione/documenti/Documento-162.html"
+    },
+    {
+     "titolo": "DPR 223/1989, art. 13 – Normattiva",
+     "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:presidente.repubblica:decreto:1989-05-30;223"
+    }
+   ],
+   "verificato": false,
+   "data_verifica": "2026-12-14"
+  },
+  {
+   "micro_bisogno_id": "questura-appuntamento-impronte",
+   "titolo": {
+    "it": "Permesso di soggiorno: Questura di Lucca",
+    "en": "Residence permit: Lucca Questura"
+   },
+   "testo": {
+    "it": "Per chi vive a Viareggio la competente è la Questura di Lucca, Ufficio Immigrazione. L'Ufficio Immigrazione è in Via Montanara 30 (tel. 0583 4551), aperto dal lunedì al venerdì 8:30-12:00. Le domande si presentano agli uffici postali (kit) oppure allo sportello su appuntamento chiesto via PEC a dipps143.00p0@pecps.poliziadistato.it; informazioni e appuntamenti per telefono allo 0583 455481, dal lunedì al venerdì 8:30-9:30. Il rinnovo va chiesto prima della scadenza del permesso.",
+    "en": "For residents of Viareggio the competent office is the Lucca Questura, Immigration Office. The Immigration Office is at Via Montanara 30 (tel. 0583 4551), open Mon–Fri 8:30–12:00. Applications go through post offices (kit) or at the desk by appointment requested by PEC to dipps143.00p0@pecps.poliziadistato.it; phone info and appointments on 0583 455481, Mon–Fri 8:30–9:30. Renewal must be requested before the permit expires."
+   },
+   "scadenze": [
+    "prima della scadenza del permesso: richiesta di rinnovo"
+   ],
+   "fonti": [
+    {
+     "titolo": "Questura di Lucca – Orari e uffici",
+     "url": "https://questure.poliziadistato.it/servizio/orari/5730dc9d1b7c6729153765"
+    }
+   ],
+   "verificato": true,
+   "data_verifica": "2026-12-14"
+  },
+  {
+   "micro_bisogno_id": "casa-stufe-legna-pellet-regole",
+   "titolo": {
+    "it": "Stufe a legna e pellet: regole d'inverno",
+    "en": "Wood and pellet stoves: winter rules"
+   },
+   "testo": {
+    "it": "La Regione Toscana fissa ogni anno un «periodo critico» per la qualità dell'aria (1° novembre 2026 – 31 marzo 2027), con il divieto di usare generatori a legna o pellet sotto le 4 stelle se c'è un altro riscaldamento. Nella pagina regionale le misure per i «comuni critici» riguardano l'area Piana Lucchese, e Viareggio non è nell'elenco. Ordinanze comunali aggiuntive: non verificate. Per una stufa nuova conviene comunque la classe 4 stelle o superiore (DM 186/2017).",
+    "en": "Tuscany sets an annual air-quality «critical period» (1 Nov 2026 – 31 Mar 2027), banning wood/pellet heaters below 4 stars where another heating system exists. On the regional page the «critical comuni» measures cover the Piana Lucchese area, and Viareggio is not listed. Extra municipal ordinances: not verified. For a new stove, 4 stars or higher is still advisable (DM 186/2017)."
+   },
+   "scadenze": [
+    "11-01: inizio periodo critico qualità dell'aria",
+    "03-31: fine periodo critico"
+   ],
+   "fonti": [
+    {
+     "titolo": "Regione Toscana – Qualità dell'aria: periodo critico",
+     "url": "https://www.regione.toscana.it/-/qualit%C3%A0-dell-aria-periodo-critico"
+    }
+   ],
+   "verificato": true,
+   "data_verifica": "2026-12-14"
+  },
+  {
+   "micro_bisogno_id": "casa-abbruciamenti-divieto",
+   "titolo": {
+    "it": "Bruciare sfalci e potature: quando è vietato",
+    "en": "Burning garden waste: when it is banned"
+   },
+   "testo": {
+    "it": "In Toscana ci sono due divieti. Per la qualità dell'aria, dal 1° novembre al 31 marzo è vietato bruciare in campo aperto sfalci e potature nei comuni indicati dalla Regione. Per il rischio incendi, il periodo base va dal 1° luglio al 31 agosto, ma la Regione può anticiparlo o prolungarlo: nel 2026 il divieto assoluto è partito il 13 giugno ed è stato prorogato al 13 settembre. In quel periodo sono vietati anche i fuochi, salvo barbecue e bracieri nelle pertinenze delle case. Incendi boschivi: 800 425 425 oppure 112. A Viareggio verifichi anche eventuali ordinanze comunali.",
+    "en": "Tuscany has two bans. For air quality, burning cuttings and prunings in the open is banned from 1 November to 31 March in the comuni listed by the Region. For wildfire risk, the base period is 1 July–31 August, but the Region can bring it forward or extend it: in 2026 the total ban started on 13 June and was extended to 13 September. Fires are also banned then, except barbecues and braziers on home grounds. Forest fires: 800 425 425 or 112. In Viareggio also check any municipal ordinances."
+   },
+   "scadenze": [
+    "11-01: inizio divieto abbruciamenti (qualità aria)",
+    "03-31: fine divieto (qualità aria)",
+    "07-01: inizio periodo rischio incendi (base, la Regione può anticipare)",
+    "08-31: fine periodo base rischio incendi"
+   ],
+   "fonti": [
+    {
+     "titolo": "Regione Toscana – Qualità dell'aria: divieto di abbruciamenti",
+     "url": "https://www.regione.toscana.it/-/qualit%C3%A0-dell-aria-divieto-di-abbruciamenti"
+    },
+    {
+     "titolo": "Comune di Lucca – Divieto di abbruciamento residui vegetali 2026 (proroga al 13/9)",
+     "url": "https://www.comune.lucca.it/notizia/divieto-di-abbruciamento-di-residui-vegetali-su-tutto-il-territorio-regionale-2/"
+    }
+   ],
+   "verificato": true,
+   "data_verifica": "2026-12-14"
+  },
+  {
+   "micro_bisogno_id": "casa-imu-pagamento",
+   "titolo": {
+    "it": "IMU: quando si paga e dove sono le aliquote",
+    "en": "IMU property tax: due dates and where to find the rates"
+   },
+   "testo": {
+    "it": "Chi possiede un immobile a Viareggio (anche se non residente in Italia) paga l'IMU in due rate: acconto entro il 16 giugno e saldo entro il 16 dicembre; si può pagare tutto entro il 16 giugno. La prima casa non di lusso è in genere esente. Le aliquote sono nella delibera comunale, pubblicata anche sul portale del Dipartimento Finanze: qui non riportiamo cifre.  Il calcolo va fatto con un CAF o un commercialista.",
+    "en": "Anyone owning property in Viareggio (even if not resident in Italy) pays IMU in two instalments: 16 June and 16 December; it can all be paid by 16 June. A non-luxury main home is generally exempt. Rates are in the municipal resolution, also published on the Finance Department portal: we do not quote figures here.  Have the calculation done by a CAF or an accountant."
+   },
+   "scadenze": [
+    "06-16: acconto IMU",
+    "12-16: saldo IMU"
+   ],
+   "fonti": [
+    {
+     "titolo": "Comune di Viareggio – IMU",
+     "url": "https://www.comune.viareggio.lu.it/home/amministrazione/documenti/Documento-75.html"
+    },
+    {
+     "titolo": "Legge 160/2019, art. 1 commi 739-783 (IMU) – Normattiva",
+     "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:2019-12-27;160"
+    },
+    {
+     "titolo": "Dipartimento Finanze – ricerca regolamenti e aliquote IMU",
+     "url": "https://www.finanze.gov.it/it/fiscalita/fiscalita-regionale-e-locale/Imposta-municipale-propria-IMU/Regolamenti-e-aliquote-ricerca/elenchi-generali-aggiornati-quotidianamente/"
+    }
+   ],
+   "verificato": true,
+   "data_verifica": "2026-12-14"
+  },
+  {
+   "micro_bisogno_id": "iscrizione-ssn-extra-ue-obbligatoria-o-volontaria",
+   "titolo": {
+    "it": "Iscrizione al Servizio Sanitario e medico di base",
+    "en": "Registering with the health service and choosing a GP"
+   },
+   "testo": {
+    "it": "A Viareggio l'iscrizione al Servizio Sanitario si fa presso l'Azienda USL competente. È l'USL Toscana Nord Ovest, che applica le linee guida regionali (DGRT 1146/2020). I cittadini extra UE con regolare permesso hanno diritto all'iscrizione (obbligatoria o volontaria a seconda del tipo di permesso); i cittadini UE seguono regole diverse (tessera europea, modelli S1, ecc.). Con l'iscrizione si sceglie il medico di base.",
+    "en": "In Viareggio registration with the health service is done at the competent local health authority (USL). It is USL Toscana Nord Ovest, applying the regional guidelines (DGRT 1146/2020). Non-EU citizens with a valid permit are entitled to registration (compulsory or voluntary depending on the permit); EU citizens follow different rules (EHIC, S1 forms, etc.). On registration you choose a GP."
+   },
+   "scadenze": [],
+   "fonti": [
+    {
+     "titolo": "USL Toscana Nord Ovest – Assistenza sanitaria cittadini stranieri extra UE",
+     "url": "https://www.uslnordovest.toscana.it/index.php?option=com_content&view=article&id=8732&catid=15"
+    }
+   ],
+   "verificato": true,
+   "data_verifica": "2026-12-14"
+  },
+  {
+   "micro_bisogno_id": "emergenze-allerte-protezione-civile",
+   "titolo": {
+    "it": "Allerte a Viareggio",
+    "en": "Alerts in Viareggio"
+   },
+   "testo": {
+    "it": "Canali di avviso del Comune di Viareggio: non verificati (pagina della Protezione Civile non leggibile). Emergenze: 112.",
+    "en": "Viareggio's alert channels: not verified (Civil Protection page unreadable). Emergencies: 112."
+   },
+   "scadenze": [],
+   "fonti": [
+    {
+     "titolo": "Comune di Viareggio – Protezione Civile",
+     "url": "https://www.comune.viareggio.lu.it/home/amministrazione/uffici/Ufficio-5.html"
+    }
+   ],
+   "verificato": false,
+   "data_verifica": "2026-12-14"
+  },
+  {
+   "micro_bisogno_id": "iscrizione-nido-infanzia-comunale",
+   "titolo": {
+    "it": "Nidi comunali a Viareggio",
+    "en": "Viareggio municipal nurseries"
+   },
+   "testo": {
+    "it": "Il Comune pubblica ogni anno l'informativa sulle iscrizioni (nel 2026 ad aprile). Date esatte: non verificate (documento non leggibile).",
+    "en": "The Comune publishes yearly enrolment information (April in 2026). Exact dates: not verified (document unreadable)."
+   },
+   "scadenze": [],
+   "fonti": [
+    {
+     "titolo": "Comune di Viareggio – Nidi d'infanzia",
+     "url": "https://www.comune.viareggio.lu.it/home/info/argomenti/033.html"
+    }
+   ],
+   "verificato": false,
+   "data_verifica": "2026-12-14"
+  }
+ ],
+ "capannori": [
+  {
+   "micro_bisogno_id": "ztl-permesso-residenti",
+   "titolo": {
+    "it": "ZTL e permessi a Capannori",
+    "en": "ZTL and permits in Capannori"
+   },
+   "testo": {
+    "it": "Sullo Sportello telematico di Capannori c'è la sezione «Permessi ZTL e invalidi»; regole e categorie per i residenti: non verificate.",
+    "en": "Capannori's online desk has a «ZTL and disabled permits» section; resident rules and categories: not verified."
+   },
+   "scadenze": [],
+   "fonti": [
+    {
+     "titolo": "Comune di Capannori – Permessi ZTL e invalidi",
+     "url": "https://sportellotelematico.comune.capannori.lu.it/activity/10083"
+    }
+   ],
+   "verificato": false,
+   "data_verifica": "2026-12-14"
+  },
+  {
+   "micro_bisogno_id": "sosta-permesso-residenti",
+   "titolo": {
+    "it": "Sosta e permessi rosa a Capannori",
+    "en": "Parking and «pink permits» in Capannori"
+   },
+   "testo": {
+    "it": "Il Comune rilascia «permessi rosa» per gli stalli riservati a donne in gravidanza e genitori con bambini piccoli. Permessi di sosta per residenti: non verificati.",
+    "en": "The Comune issues «pink permits» for bays reserved to pregnant women and parents with small children. Resident parking permits: not verified."
+   },
+   "scadenze": [],
+   "fonti": [
+    {
+     "titolo": "Comune di Capannori – Permessi rosa",
+     "url": "https://www.comune.capannori.lu.it/notizia/arrivano-i-permessi-rosa-per-usufruire-degli-stalli-di-sosta-riservati-a-donne-in-stato-di-gravidanza-e-genitori-con-bambini-fi"
+    }
+   ],
+   "verificato": false,
+   "data_verifica": "2026-12-14"
+  },
+  {
+   "micro_bisogno_id": "casa-tari-iscrizione",
+   "titolo": {
+    "it": "Tariffa rifiuti a Capannori",
+    "en": "Capannori waste tariff"
+   },
+   "testo": {
+    "it": "Sullo Sportello telematico si possono chiedere agevolazioni tariffarie per le utenze domestiche. Tipo di tariffa (TARI o corrispettiva), termini e rate: non verificati.",
+    "en": "Household tariff reductions can be requested on the online desk. Tariff type (TARI or pay-as-you-throw), terms and instalments: not verified."
+   },
+   "scadenze": [],
+   "fonti": [
+    {
+     "titolo": "Comune di Capannori – Agevolazioni tariffarie utenze domestiche",
+     "url": "https://sportellotelematico.comune.capannori.lu.it/action%3Ac_b648%3Aagevolazioni.tariffarie.utenze"
+    }
+   ],
+   "verificato": false,
+   "data_verifica": "2026-12-14"
+  },
+  {
+   "micro_bisogno_id": "rifiuti-raccolta-ingombranti",
+   "titolo": {
+    "it": "Rifiuti a Capannori: Ascit e calendari per zona",
+    "en": "Waste in Capannori: Ascit and zone calendars"
+   },
+   "testo": {
+    "it": "A Capannori la raccolta è di Ascit (gruppo Retiambiente), che pubblica i calendari 2026 per zona, per esempio la zona 6, e una brochure informativa. Ascit: tel. 0583 436311. Ingombranti: modalità non verificate qui.",
+    "en": "In Capannori collection is run by Ascit (Retiambiente group), which publishes 2026 calendars by zone (e.g. zone 6) and an information brochure. Ascit: tel. 0583 436311. Bulky items: procedure not verified here."
+   },
+   "scadenze": [],
+   "fonti": [
+    {
+     "titolo": "Ascit – Calendario 2026 Capannori zona 6 (PDF)",
+     "url": "https://www.ascit.it/wp-content/uploads/2025/12/DEF_zona6-Capannori-26.pdf"
+    },
+    {
+     "titolo": "Ascit – Calendario brochure Capannori",
+     "url": "https://www.ascit.it/servizi/scarica-il-calendario-nella-versione-brochure-informativa-capa/"
+    }
+   ],
+   "verificato": true,
+   "data_verifica": "2026-12-14"
+  },
+  {
+   "micro_bisogno_id": "residenza-anagrafica-cittadino-ue",
+   "titolo": {
+    "it": "Chiedere la residenza (anagrafe)",
+    "en": "Registering residence (anagrafe)"
+   },
+   "testo": {
+    "it": "La dichiarazione di residenza va presentata entro 20 giorni dal trasferimento (DPR 223/1989, art. 13) e firmata da tutti i maggiorenni che si trasferiscono. Modalità di presentazione presso il Comune di Capannori: non verificate. I cittadini stranieri devono avere i requisiti per il soggiorno. Seguono i controlli della Polizia Municipale all'indirizzo.",
+    "en": "The residence declaration must be filed within 20 days of moving (DPR 223/1989, art. 13) and signed by every adult moving. How to file at the Comune di Capannori: not verified. Foreign citizens must meet the requirements for the right of stay. The local police then check the address."
+   },
+   "scadenze": [
+    "+20 giorni dal trasloco: dichiarazione di residenza"
+   ],
+   "fonti": [
+    {
+     "titolo": "Comune di Capannori – Sportello telematico",
+     "url": "https://sportellotelematico.comune.capannori.lu.it/"
+    },
+    {
+     "titolo": "DPR 223/1989, art. 13 – Normattiva",
+     "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:presidente.repubblica:decreto:1989-05-30;223"
+    }
+   ],
+   "verificato": false,
+   "data_verifica": "2026-12-14"
+  },
+  {
+   "micro_bisogno_id": "questura-appuntamento-impronte",
+   "titolo": {
+    "it": "Permesso di soggiorno: Questura di Lucca",
+    "en": "Residence permit: Lucca Questura"
+   },
+   "testo": {
+    "it": "Per chi vive a Capannori la competente è la Questura di Lucca, Ufficio Immigrazione. L'Ufficio Immigrazione è in Via Montanara 30 (tel. 0583 4551), aperto dal lunedì al venerdì 8:30-12:00. Le domande si presentano agli uffici postali (kit) oppure allo sportello su appuntamento chiesto via PEC a dipps143.00p0@pecps.poliziadistato.it; informazioni e appuntamenti per telefono allo 0583 455481, dal lunedì al venerdì 8:30-9:30. Il rinnovo va chiesto prima della scadenza del permesso.",
+    "en": "For residents of Capannori the competent office is the Lucca Questura, Immigration Office. The Immigration Office is at Via Montanara 30 (tel. 0583 4551), open Mon–Fri 8:30–12:00. Applications go through post offices (kit) or at the desk by appointment requested by PEC to dipps143.00p0@pecps.poliziadistato.it; phone info and appointments on 0583 455481, Mon–Fri 8:30–9:30. Renewal must be requested before the permit expires."
+   },
+   "scadenze": [
+    "prima della scadenza del permesso: richiesta di rinnovo"
+   ],
+   "fonti": [
+    {
+     "titolo": "Questura di Lucca – Orari e uffici",
+     "url": "https://questure.poliziadistato.it/servizio/orari/5730dc9d1b7c6729153765"
+    }
+   ],
+   "verificato": true,
+   "data_verifica": "2026-12-14"
+  },
+  {
+   "micro_bisogno_id": "casa-stufe-legna-pellet-regole",
+   "titolo": {
+    "it": "Stufe a legna e pellet: regole d'inverno",
+    "en": "Wood and pellet stoves: winter rules"
+   },
+   "testo": {
+    "it": "Dal 1° novembre 2026 al 31 marzo 2027 la Regione Toscana fissa il «periodo critico» per la qualità dell'aria. Nell'area di superamento «Piana Lucchese», che comprende Capannori (zone sotto i 200 m s.l.m.), è vietato usare stufe, camini e generatori a legna o pellet con classe ambientale inferiore a 4 stelle se in casa c'è un altro sistema di riscaldamento. Nello stesso periodo è vietato anche bruciare sfalci e potature. Il Comune può attivare misure urgenti quando l'indice di criticità dell'aria arriva a 2. Prima di comprare o installare una stufa verifichi la classe a stelle (DM 186/2017).",
+    "en": "From 1 November 2026 to 31 March 2027 Tuscany sets an air-quality «critical period». In the «Piana Lucchese» exceedance area, which includes Capannori (areas below 200 m), wood or pellet stoves, fireplaces and heaters below 4-star class may not be used if the home has another heating system. Burning garden waste is also banned in that period. The comune can trigger emergency measures when the air-quality index reaches 2. Before buying a stove, check its star class (DM 186/2017)."
+   },
+   "scadenze": [
+    "11-01: inizio periodo critico qualità dell'aria",
+    "03-31: fine periodo critico"
+   ],
+   "fonti": [
+    {
+     "titolo": "Regione Toscana – Qualità dell'aria: periodo critico",
+     "url": "https://www.regione.toscana.it/-/qualit%C3%A0-dell-aria-periodo-critico"
+    }
+   ],
+   "verificato": true,
+   "data_verifica": "2026-12-14"
+  },
+  {
+   "micro_bisogno_id": "casa-abbruciamenti-divieto",
+   "titolo": {
+    "it": "Bruciare sfalci e potature: quando è vietato",
+    "en": "Burning garden waste: when it is banned"
+   },
+   "testo": {
+    "it": "In Toscana ci sono due divieti. Per la qualità dell'aria, dal 1° novembre al 31 marzo è vietato bruciare in campo aperto sfalci e potature nei comuni indicati dalla Regione. Per il rischio incendi, il periodo base va dal 1° luglio al 31 agosto, ma la Regione può anticiparlo o prolungarlo: nel 2026 il divieto assoluto è partito il 13 giugno ed è stato prorogato al 13 settembre. In quel periodo sono vietati anche i fuochi, salvo barbecue e bracieri nelle pertinenze delle case. Incendi boschivi: 800 425 425 oppure 112. A Capannori verifichi anche eventuali ordinanze comunali.",
+    "en": "Tuscany has two bans. For air quality, burning cuttings and prunings in the open is banned from 1 November to 31 March in the comuni listed by the Region. For wildfire risk, the base period is 1 July–31 August, but the Region can bring it forward or extend it: in 2026 the total ban started on 13 June and was extended to 13 September. Fires are also banned then, except barbecues and braziers on home grounds. Forest fires: 800 425 425 or 112. In Capannori also check any municipal ordinances."
+   },
+   "scadenze": [
+    "11-01: inizio divieto abbruciamenti (qualità aria)",
+    "03-31: fine divieto (qualità aria)",
+    "07-01: inizio periodo rischio incendi (base, la Regione può anticipare)",
+    "08-31: fine periodo base rischio incendi"
+   ],
+   "fonti": [
+    {
+     "titolo": "Regione Toscana – Qualità dell'aria: divieto di abbruciamenti",
+     "url": "https://www.regione.toscana.it/-/qualit%C3%A0-dell-aria-divieto-di-abbruciamenti"
+    },
+    {
+     "titolo": "Comune di Lucca – Divieto di abbruciamento residui vegetali 2026 (proroga al 13/9)",
+     "url": "https://www.comune.lucca.it/notizia/divieto-di-abbruciamento-di-residui-vegetali-su-tutto-il-territorio-regionale-2/"
+    }
+   ],
+   "verificato": true,
+   "data_verifica": "2026-12-14"
+  },
+  {
+   "micro_bisogno_id": "casa-imu-pagamento",
+   "titolo": {
+    "it": "IMU: quando si paga e dove sono le aliquote",
+    "en": "IMU property tax: due dates and where to find the rates"
+   },
+   "testo": {
+    "it": "Chi possiede un immobile a Capannori (anche se non residente in Italia) paga l'IMU in due rate: acconto entro il 16 giugno e saldo entro il 16 dicembre; si può pagare tutto entro il 16 giugno. La prima casa non di lusso è in genere esente. Le aliquote sono nella delibera comunale, pubblicata anche sul portale del Dipartimento Finanze: qui non riportiamo cifre.  Il calcolo va fatto con un CAF o un commercialista.",
+    "en": "Anyone owning property in Capannori (even if not resident in Italy) pays IMU in two instalments: 16 June and 16 December; it can all be paid by 16 June. A non-luxury main home is generally exempt. Rates are in the municipal resolution, also published on the Finance Department portal: we do not quote figures here.  Have the calculation done by a CAF or an accountant."
+   },
+   "scadenze": [
+    "06-16: acconto IMU",
+    "12-16: saldo IMU"
+   ],
+   "fonti": [
+    {
+     "titolo": "Comune di Capannori – Aliquote IMU 2026",
+     "url": "https://www.comune.capannori.lu.it/documento_pubblico/aliquote-imu-anno-2025/"
+    },
+    {
+     "titolo": "Comune di Capannori – Promemoria del contribuente IMU 2026",
+     "url": "https://www.comune.capannori.lu.it/documento_pubblico/promemoria-del-contribuente-imu-2025/"
+    },
+    {
+     "titolo": "Legge 160/2019, art. 1 commi 739-783 (IMU) – Normattiva",
+     "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:2019-12-27;160"
+    },
+    {
+     "titolo": "Dipartimento Finanze – ricerca regolamenti e aliquote IMU",
+     "url": "https://www.finanze.gov.it/it/fiscalita/fiscalita-regionale-e-locale/Imposta-municipale-propria-IMU/Regolamenti-e-aliquote-ricerca/elenchi-generali-aggiornati-quotidianamente/"
+    }
+   ],
+   "verificato": true,
+   "data_verifica": "2026-12-14"
+  },
+  {
+   "micro_bisogno_id": "iscrizione-ssn-extra-ue-obbligatoria-o-volontaria",
+   "titolo": {
+    "it": "Iscrizione al Servizio Sanitario e medico di base",
+    "en": "Registering with the health service and choosing a GP"
+   },
+   "testo": {
+    "it": "A Capannori l'iscrizione al Servizio Sanitario si fa presso l'Azienda USL competente. È l'USL Toscana Nord Ovest, che applica le linee guida regionali (DGRT 1146/2020). I cittadini extra UE con regolare permesso hanno diritto all'iscrizione (obbligatoria o volontaria a seconda del tipo di permesso); i cittadini UE seguono regole diverse (tessera europea, modelli S1, ecc.). Con l'iscrizione si sceglie il medico di base.",
+    "en": "In Capannori registration with the health service is done at the competent local health authority (USL). It is USL Toscana Nord Ovest, applying the regional guidelines (DGRT 1146/2020). Non-EU citizens with a valid permit are entitled to registration (compulsory or voluntary depending on the permit); EU citizens follow different rules (EHIC, S1 forms, etc.). On registration you choose a GP."
+   },
+   "scadenze": [],
+   "fonti": [
+    {
+     "titolo": "USL Toscana Nord Ovest – Assistenza sanitaria cittadini stranieri extra UE",
+     "url": "https://www.uslnordovest.toscana.it/index.php?option=com_content&view=article&id=8732&catid=15"
+    }
+   ],
+   "verificato": true,
+   "data_verifica": "2026-12-14"
+  },
+  {
+   "micro_bisogno_id": "emergenze-allerte-protezione-civile",
+   "titolo": {
+    "it": "Allerte a Capannori",
+    "en": "Alerts in Capannori"
+   },
+   "testo": {
+    "it": "Capannori ha un Piano di protezione civile (approvato nel 2014, aggiornato nel 2016). Canali di avviso ai cittadini: non verificati. Emergenze: 112.",
+    "en": "Capannori has a civil-protection plan (approved 2014, updated 2016). Public alert channels: not verified. Emergencies: 112."
+   },
+   "scadenze": [],
+   "fonti": [
+    {
+     "titolo": "Comune di Capannori – Piano di Protezione Civile",
+     "url": "https://www.comune.capannori.lu.it/documento_pubblico/piano-di-protezione-civile/"
+    }
+   ],
+   "verificato": false,
+   "data_verifica": "2026-12-14"
+  },
+  {
+   "micro_bisogno_id": "iscrizione-nido-infanzia-comunale",
+   "titolo": {
+    "it": "Nidi comunali a Capannori",
+    "en": "Capannori municipal nurseries"
+   },
+   "testo": {
+    "it": "Capannori ha nidi comunali con iscrizione tramite procedimento online e graduatoria pubblicata (2026/2027). Date della finestra di iscrizione: non verificate.",
+    "en": "Capannori has municipal nurseries with online enrolment and a published ranking (2026/2027). Enrolment window dates: not verified."
+   },
+   "scadenze": [],
+   "fonti": [
+    {
+     "titolo": "Comune di Capannori – Asili nido",
+     "url": "https://www.comune.capannori.lu.it/amministrazione/unita_organizzativa/asili-nido/"
+    },
+    {
+     "titolo": "Comune di Capannori – Graduatoria nido 2026-2027",
+     "url": "https://www.comune.capannori.lu.it/documento_pubblico/graduatoria-asilo-nido-comunale-a-e-2026-2027/"
+    }
+   ],
+   "verificato": false,
+   "data_verifica": "2026-12-14"
+  }
+ ],
+ "bagno-a-ripoli": [
+  {
+   "micro_bisogno_id": "ztl-permesso-residenti",
+   "titolo": {
+    "it": "ZTL a Bagno a Ripoli",
+    "en": "ZTL in Bagno a Ripoli"
+   },
+   "testo": {
+    "it": "Una ZTL comunale con permessi per residenti: non verificata.",
+    "en": "A municipal ZTL with resident permits: not verified."
+   },
+   "scadenze": [],
+   "fonti": [
+    {
+     "titolo": "Comune di Bagno a Ripoli – sito istituzionale",
+     "url": "https://www.comune.bagno-a-ripoli.fi.it/"
+    }
+   ],
+   "verificato": false,
+   "data_verifica": "2026-12-14"
+  },
+  {
+   "micro_bisogno_id": "sosta-permesso-residenti",
+   "titolo": {
+    "it": "Sosta a Bagno a Ripoli",
+    "en": "Parking in Bagno a Ripoli"
+   },
+   "testo": {
+    "it": "Permessi di sosta per residenti: non verificati. Sul sito ci sono i servizi per il contrassegno disabili e i passi carrabili.",
+    "en": "Resident parking permits: not verified. The site offers disabled-badge and driveway services."
+   },
+   "scadenze": [],
+   "fonti": [
+    {
+     "titolo": "Comune di Bagno a Ripoli – Contrassegno persone con disabilità",
+     "url": "https://www.comune.bagno-a-ripoli.fi.it/servizi/mobilita-e-trasporti/contrassegno-persone-con-disabilita-circolazione-e-sosta-veicoli"
+    }
+   ],
+   "verificato": false,
+   "data_verifica": "2026-12-14"
+  },
+  {
+   "micro_bisogno_id": "casa-tari-iscrizione",
+   "titolo": {
+    "it": "Bagno a Ripoli: dal 2026 la tariffa corrispettiva (TARIC)",
+    "en": "Bagno a Ripoli: pay-as-you-throw tariff (TARIC) since 2026"
+   },
+   "testo": {
+    "it": "Dal 1° gennaio 2026 a Bagno a Ripoli la TARI è sostituita dalla Tariffa corrispettiva (TARIC), gestita da Plures-Alia, con nuovi colori dei sacchetti e un nuovo calendario. Attivazione dell'utenza e date delle fatture: non verificate qui, le chieda ad Alia.",
+    "en": "Since 1 January 2026 TARI in Bagno a Ripoli has been replaced by the pay-as-you-throw tariff (TARIC), run by Plures-Alia, with new bag colours and a new calendar. Account activation and billing dates: not verified here, ask Alia."
+   },
+   "scadenze": [],
+   "fonti": [
+    {
+     "titolo": "Comune di Bagno a Ripoli – Dal 1° gennaio la Tariffa corrispettiva: vademecum",
+     "url": "https://www.comune.bagno-a-ripoli.fi.it/novita/comunicati/gestione-dei-rifiuti-dal-1deg-gennaio-vigore-la-tariffa-corrispettiva-vademecum-i"
+    }
+   ],
+   "verificato": true,
+   "data_verifica": "2026-12-14"
+  },
+  {
+   "micro_bisogno_id": "rifiuti-raccolta-ingombranti",
+   "titolo": {
+    "it": "Rifiuti a Bagno a Ripoli: porta a porta Alia",
+    "en": "Waste in Bagno a Ripoli: Alia door-to-door"
+   },
+   "testo": {
+    "it": "Con la TARIC la raccolta porta a porta di Alia usa sacchetti con nuovi colori e un nuovo calendario (vedi il vademecum del Comune). L'app Aliapp permette di gestire l'utenza e prenotare gli ingombranti.",
+    "en": "With TARIC, Alia's door-to-door collection uses new bag colours and a new calendar (see the Comune's guide). The Aliapp app manages your account and books bulky pickup."
+   },
+   "scadenze": [],
+   "fonti": [
+    {
+     "titolo": "Comune di Bagno a Ripoli – Vademecum tariffa corrispettiva",
+     "url": "https://www.comune.bagno-a-ripoli.fi.it/novita/comunicati/gestione-dei-rifiuti-dal-1deg-gennaio-vigore-la-tariffa-corrispettiva-vademecum-i"
+    },
+    {
+     "titolo": "Alia – App Aliapp",
+     "url": "https://www.aliaserviziambientali.it/aliapp"
+    }
+   ],
+   "verificato": true,
+   "data_verifica": "2026-12-14"
+  },
+  {
+   "micro_bisogno_id": "residenza-anagrafica-cittadino-ue",
+   "titolo": {
+    "it": "Chiedere la residenza (anagrafe)",
+    "en": "Registering residence (anagrafe)"
+   },
+   "testo": {
+    "it": "La dichiarazione di residenza va presentata entro 20 giorni dal trasferimento (DPR 223/1989, art. 13) e firmata da tutti i maggiorenni che si trasferiscono. Modalità di presentazione presso il Comune di Bagno a Ripoli: vedi la pagina «Residenza» (non verificate in dettaglio). I cittadini stranieri devono avere i requisiti per il soggiorno. Seguono i controlli della Polizia Municipale all'indirizzo.",
+    "en": "The residence declaration must be filed within 20 days of moving (DPR 223/1989, art. 13) and signed by every adult moving. How to file in Bagno a Ripoli: see the «Residenza» page (details not verified). Foreign citizens must meet the requirements for the right of stay. The local police then check the address."
+   },
+   "scadenze": [
+    "+20 giorni dal trasloco: dichiarazione di residenza"
+   ],
+   "fonti": [
+    {
+     "titolo": "Comune di Bagno a Ripoli – Residenza",
+     "url": "https://www.comune.bagno-a-ripoli.fi.it/argomenti/residenza"
+    },
+    {
+     "titolo": "DPR 223/1989, art. 13 – Normattiva",
+     "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:presidente.repubblica:decreto:1989-05-30;223"
+    }
+   ],
+   "verificato": false,
+   "data_verifica": "2026-12-14"
+  },
+  {
+   "micro_bisogno_id": "questura-appuntamento-impronte",
+   "titolo": {
+    "it": "Permesso di soggiorno: Questura di Firenze",
+    "en": "Residence permit: Firenze Questura"
+   },
+   "testo": {
+    "it": "Per chi vive a Bagno a Ripoli la competente è la Questura di Firenze, Ufficio Immigrazione. Per rilascio e rinnovo con il «kit postale» si va in Questura alla data e all'ora comunicate da Poste con lettera o SMS; per le pratiche che non passano dalla posta l'appuntamento si prende sul portale Prenota Facile. Centralino 055 49771. Il rinnovo va chiesto prima della scadenza del permesso.",
+    "en": "For residents of Bagno a Ripoli the competent office is the Firenze Questura, Immigration Office. For issue and renewal via the «postal kit», you go to the Questura on the date and time Poste sends by letter or SMS; for other applications book on the Prenota Facile portal. Switchboard 055 49771. Renewal must be requested before the permit expires."
+   },
+   "scadenze": [
+    "prima della scadenza del permesso: richiesta di rinnovo"
+   ],
+   "fonti": [
+    {
+     "titolo": "Questura di Firenze – Accesso all'Ufficio Immigrazione",
+     "url": "https://questure.poliziadistato.it/it/Firenze/articolo/14445e5509938edeb346777024"
+    }
+   ],
+   "verificato": true,
+   "data_verifica": "2026-12-14"
+  },
+  {
+   "micro_bisogno_id": "casa-stufe-legna-pellet-regole",
+   "titolo": {
+    "it": "Stufe a legna e pellet: regole d'inverno",
+    "en": "Wood and pellet stoves: winter rules"
+   },
+   "testo": {
+    "it": "La Regione Toscana fissa ogni anno un «periodo critico» per la qualità dell'aria (1° novembre 2026 – 31 marzo 2027), con il divieto di usare generatori a legna o pellet sotto le 4 stelle se c'è un altro riscaldamento. Nella pagina regionale le misure per i «comuni critici» riguardano l'area Piana Lucchese, e Bagno a Ripoli non è nell'elenco. Ordinanze comunali aggiuntive: non verificate. Per una stufa nuova conviene comunque la classe 4 stelle o superiore (DM 186/2017).",
+    "en": "Tuscany sets an annual air-quality «critical period» (1 Nov 2026 – 31 Mar 2027), banning wood/pellet heaters below 4 stars where another heating system exists. On the regional page the «critical comuni» measures cover the Piana Lucchese area, and Bagno a Ripoli is not listed. Extra municipal ordinances: not verified. For a new stove, 4 stars or higher is still advisable (DM 186/2017)."
+   },
+   "scadenze": [
+    "11-01: inizio periodo critico qualità dell'aria",
+    "03-31: fine periodo critico"
+   ],
+   "fonti": [
+    {
+     "titolo": "Regione Toscana – Qualità dell'aria: periodo critico",
+     "url": "https://www.regione.toscana.it/-/qualit%C3%A0-dell-aria-periodo-critico"
+    }
+   ],
+   "verificato": true,
+   "data_verifica": "2026-12-14"
+  },
+  {
+   "micro_bisogno_id": "casa-abbruciamenti-divieto",
+   "titolo": {
+    "it": "Bruciare sfalci e potature: quando è vietato",
+    "en": "Burning garden waste: when it is banned"
+   },
+   "testo": {
+    "it": "In Toscana ci sono due divieti. Per la qualità dell'aria, dal 1° novembre al 31 marzo è vietato bruciare in campo aperto sfalci e potature nei comuni indicati dalla Regione. Per il rischio incendi, il periodo base va dal 1° luglio al 31 agosto, ma la Regione può anticiparlo o prolungarlo: nel 2026 il divieto assoluto è partito il 13 giugno ed è stato prorogato al 13 settembre. In quel periodo sono vietati anche i fuochi, salvo barbecue e bracieri nelle pertinenze delle case. Incendi boschivi: 800 425 425 oppure 112. A Bagno a Ripoli verifichi anche eventuali ordinanze comunali.",
+    "en": "Tuscany has two bans. For air quality, burning cuttings and prunings in the open is banned from 1 November to 31 March in the comuni listed by the Region. For wildfire risk, the base period is 1 July–31 August, but the Region can bring it forward or extend it: in 2026 the total ban started on 13 June and was extended to 13 September. Fires are also banned then, except barbecues and braziers on home grounds. Forest fires: 800 425 425 or 112. In Bagno a Ripoli also check any municipal ordinances."
+   },
+   "scadenze": [
+    "11-01: inizio divieto abbruciamenti (qualità aria)",
+    "03-31: fine divieto (qualità aria)",
+    "07-01: inizio periodo rischio incendi (base, la Regione può anticipare)",
+    "08-31: fine periodo base rischio incendi"
+   ],
+   "fonti": [
+    {
+     "titolo": "Regione Toscana – Qualità dell'aria: divieto di abbruciamenti",
+     "url": "https://www.regione.toscana.it/-/qualit%C3%A0-dell-aria-divieto-di-abbruciamenti"
+    },
+    {
+     "titolo": "Comune di Lucca – Divieto di abbruciamento residui vegetali 2026 (proroga al 13/9)",
+     "url": "https://www.comune.lucca.it/notizia/divieto-di-abbruciamento-di-residui-vegetali-su-tutto-il-territorio-regionale-2/"
+    }
+   ],
+   "verificato": true,
+   "data_verifica": "2026-12-14"
+  },
+  {
+   "micro_bisogno_id": "casa-imu-pagamento",
+   "titolo": {
+    "it": "IMU: quando si paga e dove sono le aliquote",
+    "en": "IMU property tax: due dates and where to find the rates"
+   },
+   "testo": {
+    "it": "Chi possiede un immobile a Bagno a Ripoli (anche se non residente in Italia) paga l'IMU in due rate: acconto entro il 16 giugno e saldo entro il 16 dicembre; si può pagare tutto entro il 16 giugno. La prima casa non di lusso è in genere esente. Le aliquote sono nella delibera comunale, pubblicata anche sul portale del Dipartimento Finanze: qui non riportiamo cifre.  Il calcolo va fatto con un CAF o un commercialista.",
+    "en": "Anyone owning property in Bagno a Ripoli (even if not resident in Italy) pays IMU in two instalments: 16 June and 16 December; it can all be paid by 16 June. A non-luxury main home is generally exempt. Rates are in the municipal resolution, also published on the Finance Department portal: we do not quote figures here.  Have the calculation done by a CAF or an accountant."
+   },
+   "scadenze": [
+    "06-16: acconto IMU",
+    "12-16: saldo IMU"
+   ],
+   "fonti": [
+    {
+     "titolo": "Comune di Bagno a Ripoli – IMU 2026",
+     "url": "https://www.comune.bagno-a-ripoli.fi.it/servizi/tributi-finanze-e-contravvenzioni/imu-2026"
+    },
+    {
+     "titolo": "Legge 160/2019, art. 1 commi 739-783 (IMU) – Normattiva",
+     "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:2019-12-27;160"
+    },
+    {
+     "titolo": "Dipartimento Finanze – ricerca regolamenti e aliquote IMU",
+     "url": "https://www.finanze.gov.it/it/fiscalita/fiscalita-regionale-e-locale/Imposta-municipale-propria-IMU/Regolamenti-e-aliquote-ricerca/elenchi-generali-aggiornati-quotidianamente/"
+    }
+   ],
+   "verificato": true,
+   "data_verifica": "2026-12-14"
+  },
+  {
+   "micro_bisogno_id": "iscrizione-ssn-extra-ue-obbligatoria-o-volontaria",
+   "titolo": {
+    "it": "Iscrizione al Servizio Sanitario e medico di base",
+    "en": "Registering with the health service and choosing a GP"
+   },
+   "testo": {
+    "it": "A Bagno a Ripoli l'iscrizione al Servizio Sanitario si fa presso l'Azienda USL competente. È l'USL Toscana Centro: per l'iscrizione allo sportello si prende appuntamento al Distretto più vicino chiamando lo 055 545454; i documenti inviati per email vanno in un unico PDF. I cittadini extra UE con regolare permesso hanno diritto all'iscrizione (obbligatoria o volontaria a seconda del tipo di permesso); i cittadini UE seguono regole diverse (tessera europea, modelli S1, ecc.). Con l'iscrizione si sceglie il medico di base.",
+    "en": "In Bagno a Ripoli registration with the health service is done at the competent local health authority (USL). It is USL Toscana Centro: to register in person, book at the nearest District by calling 055 545454; documents sent by email must be a single PDF. Non-EU citizens with a valid permit are entitled to registration (compulsory or voluntary depending on the permit); EU citizens follow different rules (EHIC, S1 forms, etc.). On registration you choose a GP."
+   },
+   "scadenze": [],
+   "fonti": [
+    {
+     "titolo": "USL Toscana Centro – Iscrizione stranieri al SSN (depliant 2026)",
+     "url": "https://www.uslcentro.toscana.it/attachments/article/49611/tpx_04010_iscrizione_stranieri_ssn_depliant_2026.pdf"
+    }
+   ],
+   "verificato": true,
+   "data_verifica": "2026-12-14"
+  },
+  {
+   "micro_bisogno_id": "emergenze-allerte-protezione-civile",
+   "titolo": {
+    "it": "Allerte a Bagno a Ripoli",
+    "en": "Alerts in Bagno a Ripoli"
+   },
+   "testo": {
+    "it": "Il Comune pubblica allerte e provvedimenti nella sezione «Risposta alle emergenze». Un canale di iscrizione agli avvisi: non verificato. Emergenze: 112.",
+    "en": "The Comune publishes alerts and measures in its «Emergency response» section. A sign-up alert channel: not verified. Emergencies: 112."
+   },
+   "scadenze": [],
+   "fonti": [
+    {
+     "titolo": "Comune di Bagno a Ripoli – Risposta alle emergenze",
+     "url": "https://www.comune.bagno-a-ripoli.fi.it/argomenti/risposta-alle-emergenze"
+    }
+   ],
+   "verificato": false,
+   "data_verifica": "2026-12-14"
+  },
+  {
+   "micro_bisogno_id": "iscrizione-nido-infanzia-comunale",
+   "titolo": {
+    "it": "Nidi comunali a Bagno a Ripoli",
+    "en": "Bagno a Ripoli municipal nurseries"
+   },
+   "testo": {
+    "it": "Per il 2026/2027 le domande erano solo online, dal 17 febbraio al 26 marzo 2026. Assistenza in via Fratelli Orsi 22: lunedì 9-13, martedì e giovedì 14:30-17:30.",
+    "en": "For 2026/2027, applications were online only, 17 February–26 March 2026. Help desk at via Fratelli Orsi 22: Mon 9–13, Tue and Thu 14:30–17:30."
+   },
+   "scadenze": [
+    "02-17: apertura iscrizioni nidi (date 2026)",
+    "03-26: chiusura iscrizioni (2026)"
+   ],
+   "fonti": [
+    {
+     "titolo": "Comune di Bagno a Ripoli – Asilo nido, iscrizioni 2026-2027",
+     "url": "https://www.comune.bagno-a-ripoli.fi.it/novita/notizie/asilo-nido-al-le-iscrizioni-lanno-educativo-2026-2027"
+    }
+   ],
+   "verificato": true,
+   "data_verifica": "2026-12-14"
+  }
+ ],
+ "fiesole": [
+  {
+   "micro_bisogno_id": "ztl-permesso-residenti",
+   "titolo": {
+    "it": "ZTL a Fiesole",
+    "en": "ZTL in Fiesole"
+   },
+   "testo": {
+    "it": "Regole e permessi ZTL a Fiesole: non verificati.",
+    "en": "ZTL rules and permits in Fiesole: not verified."
+   },
+   "scadenze": [],
+   "fonti": [
+    {
+     "titolo": "Comune di Fiesole – sito istituzionale",
+     "url": "https://www.comune.fiesole.fi.it/"
+    }
+   ],
+   "verificato": false,
+   "data_verifica": "2026-12-14"
+  },
+  {
+   "micro_bisogno_id": "sosta-permesso-residenti",
+   "titolo": {
+    "it": "Sosta dei residenti a Fiesole",
+    "en": "Resident parking in Fiesole"
+   },
+   "testo": {
+    "it": "Regole sulla sosta dei residenti: non verificate.",
+    "en": "Resident parking rules: not verified."
+   },
+   "scadenze": [],
+   "fonti": [
+    {
+     "titolo": "Comune di Fiesole – sito istituzionale",
+     "url": "https://www.comune.fiesole.fi.it/"
+    }
+   ],
+   "verificato": false,
+   "data_verifica": "2026-12-14"
+  },
+  {
+   "micro_bisogno_id": "casa-tari-iscrizione",
+   "titolo": {
+    "it": "TARI a Fiesole",
+    "en": "Fiesole TARI waste tax"
+   },
+   "testo": {
+    "it": "Fiesole è nel territorio servito da Alia. Tipo di tariffa, termini e date delle rate: non verificati su fonte ufficiale.",
+    "en": "Fiesole is in Alia's service area. Tariff type, terms and instalment dates: not verified on an official source."
+   },
+   "scadenze": [],
+   "fonti": [
+    {
+     "titolo": "Comune di Fiesole – sito istituzionale",
+     "url": "https://www.comune.fiesole.fi.it/"
+    }
+   ],
+   "verificato": false,
+   "data_verifica": "2026-12-14"
+  },
+  {
+   "micro_bisogno_id": "rifiuti-raccolta-ingombranti",
+   "titolo": {
+    "it": "Rifiuti a Fiesole",
+    "en": "Waste in Fiesole"
+   },
+   "testo": {
+    "it": "A Fiesole la raccolta è porta a porta con Alia (fonte non istituzionale); calendario e ingombranti si gestiscono con l'app Aliapp. Calendario per zona: non verificato.",
+    "en": "Fiesole has door-to-door collection by Alia (non-institutional source); calendar and bulky items via the Aliapp app. Zone calendar: not verified."
+   },
+   "scadenze": [],
+   "fonti": [
+    {
+     "titolo": "Alia – App Aliapp",
+     "url": "https://www.aliaserviziambientali.it/aliapp"
+    }
+   ],
+   "verificato": false,
+   "data_verifica": "2026-12-14"
+  },
+  {
+   "micro_bisogno_id": "residenza-anagrafica-cittadino-ue",
+   "titolo": {
+    "it": "Chiedere la residenza (anagrafe)",
+    "en": "Registering residence (anagrafe)"
+   },
+   "testo": {
+    "it": "La dichiarazione di residenza va presentata entro 20 giorni dal trasferimento (DPR 223/1989, art. 13) e firmata da tutti i maggiorenni che si trasferiscono. A Fiesole si presenta via PEC a comune.fiesole@postacert.toscana.it, con tutti i documenti in un unico PDF e una PEC per ogni richiesta (la pagina del Comune è contraddittoria sull'invio da email normale: usi la PEC); per raccomandata o a mano all'Ufficio Protocollo (Piazza Mino 26); online su ANPR con SPID o CIE. Conviene allegare patenti e libretti dei veicoli. Le domande incomplete non sono accolte. I cittadini stranieri devono avere i requisiti per il soggiorno. Seguono i controlli della Polizia Municipale all'indirizzo.",
+    "en": "The residence declaration must be filed within 20 days of moving (DPR 223/1989, art. 13) and signed by every adult moving. In Fiesole file by PEC to comune.fiesole@postacert.toscana.it, with all documents in one PDF and one PEC per request (the Comune's page is contradictory about ordinary email: use PEC); by registered mail or by hand at the Protocol Office (Piazza Mino 26); online on ANPR with SPID or CIE. Attach driving licences and vehicle papers. Incomplete applications are rejected. Foreign citizens must meet the requirements for the right of stay. The local police then check the address."
+   },
+   "scadenze": [
+    "+20 giorni dal trasloco: dichiarazione di residenza"
+   ],
+   "fonti": [
+    {
+     "titolo": "Comune di Fiesole – Residenza: informazioni e modulistica",
+     "url": "https://www.comune.fiesole.fi.it/servizi/anagrafe-e-stato-civile/residenza-tutte-le-informazioni-e-la-modulistica"
+    },
+    {
+     "titolo": "DPR 223/1989, art. 13 – Normattiva",
+     "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:presidente.repubblica:decreto:1989-05-30;223"
+    }
+   ],
+   "verificato": true,
+   "data_verifica": "2026-12-14"
+  },
+  {
+   "micro_bisogno_id": "questura-appuntamento-impronte",
+   "titolo": {
+    "it": "Permesso di soggiorno: Questura di Firenze",
+    "en": "Residence permit: Firenze Questura"
+   },
+   "testo": {
+    "it": "Per chi vive a Fiesole la competente è la Questura di Firenze, Ufficio Immigrazione. Per rilascio e rinnovo con il «kit postale» si va in Questura alla data e all'ora comunicate da Poste con lettera o SMS; per le pratiche che non passano dalla posta l'appuntamento si prende sul portale Prenota Facile. Centralino 055 49771. Il rinnovo va chiesto prima della scadenza del permesso.",
+    "en": "For residents of Fiesole the competent office is the Firenze Questura, Immigration Office. For issue and renewal via the «postal kit», you go to the Questura on the date and time Poste sends by letter or SMS; for other applications book on the Prenota Facile portal. Switchboard 055 49771. Renewal must be requested before the permit expires."
+   },
+   "scadenze": [
+    "prima della scadenza del permesso: richiesta di rinnovo"
+   ],
+   "fonti": [
+    {
+     "titolo": "Questura di Firenze – Accesso all'Ufficio Immigrazione",
+     "url": "https://questure.poliziadistato.it/it/Firenze/articolo/14445e5509938edeb346777024"
+    }
+   ],
+   "verificato": true,
+   "data_verifica": "2026-12-14"
+  },
+  {
+   "micro_bisogno_id": "casa-stufe-legna-pellet-regole",
+   "titolo": {
+    "it": "Stufe a legna e pellet: regole d'inverno",
+    "en": "Wood and pellet stoves: winter rules"
+   },
+   "testo": {
+    "it": "La Regione Toscana fissa ogni anno un «periodo critico» per la qualità dell'aria (1° novembre 2026 – 31 marzo 2027), con il divieto di usare generatori a legna o pellet sotto le 4 stelle se c'è un altro riscaldamento. Nella pagina regionale le misure per i «comuni critici» riguardano l'area Piana Lucchese, e Fiesole non è nell'elenco. Ordinanze comunali aggiuntive: non verificate. Per una stufa nuova conviene comunque la classe 4 stelle o superiore (DM 186/2017).",
+    "en": "Tuscany sets an annual air-quality «critical period» (1 Nov 2026 – 31 Mar 2027), banning wood/pellet heaters below 4 stars where another heating system exists. On the regional page the «critical comuni» measures cover the Piana Lucchese area, and Fiesole is not listed. Extra municipal ordinances: not verified. For a new stove, 4 stars or higher is still advisable (DM 186/2017)."
+   },
+   "scadenze": [
+    "11-01: inizio periodo critico qualità dell'aria",
+    "03-31: fine periodo critico"
+   ],
+   "fonti": [
+    {
+     "titolo": "Regione Toscana – Qualità dell'aria: periodo critico",
+     "url": "https://www.regione.toscana.it/-/qualit%C3%A0-dell-aria-periodo-critico"
+    }
+   ],
+   "verificato": true,
+   "data_verifica": "2026-12-14"
+  },
+  {
+   "micro_bisogno_id": "casa-abbruciamenti-divieto",
+   "titolo": {
+    "it": "Bruciare sfalci e potature: quando è vietato",
+    "en": "Burning garden waste: when it is banned"
+   },
+   "testo": {
+    "it": "In Toscana ci sono due divieti. Per la qualità dell'aria, dal 1° novembre al 31 marzo è vietato bruciare in campo aperto sfalci e potature nei comuni indicati dalla Regione. Per il rischio incendi, il periodo base va dal 1° luglio al 31 agosto, ma la Regione può anticiparlo o prolungarlo: nel 2026 il divieto assoluto è partito il 13 giugno ed è stato prorogato al 13 settembre. In quel periodo sono vietati anche i fuochi, salvo barbecue e bracieri nelle pertinenze delle case. Incendi boschivi: 800 425 425 oppure 112. A Fiesole verifichi anche eventuali ordinanze comunali.",
+    "en": "Tuscany has two bans. For air quality, burning cuttings and prunings in the open is banned from 1 November to 31 March in the comuni listed by the Region. For wildfire risk, the base period is 1 July–31 August, but the Region can bring it forward or extend it: in 2026 the total ban started on 13 June and was extended to 13 September. Fires are also banned then, except barbecues and braziers on home grounds. Forest fires: 800 425 425 or 112. In Fiesole also check any municipal ordinances."
+   },
+   "scadenze": [
+    "11-01: inizio divieto abbruciamenti (qualità aria)",
+    "03-31: fine divieto (qualità aria)",
+    "07-01: inizio periodo rischio incendi (base, la Regione può anticipare)",
+    "08-31: fine periodo base rischio incendi"
+   ],
+   "fonti": [
+    {
+     "titolo": "Regione Toscana – Qualità dell'aria: divieto di abbruciamenti",
+     "url": "https://www.regione.toscana.it/-/qualit%C3%A0-dell-aria-divieto-di-abbruciamenti"
+    },
+    {
+     "titolo": "Comune di Lucca – Divieto di abbruciamento residui vegetali 2026 (proroga al 13/9)",
+     "url": "https://www.comune.lucca.it/notizia/divieto-di-abbruciamento-di-residui-vegetali-su-tutto-il-territorio-regionale-2/"
+    }
+   ],
+   "verificato": true,
+   "data_verifica": "2026-12-14"
+  },
+  {
+   "micro_bisogno_id": "casa-imu-pagamento",
+   "titolo": {
+    "it": "IMU: quando si paga e dove sono le aliquote",
+    "en": "IMU property tax: due dates and where to find the rates"
+   },
+   "testo": {
+    "it": "Chi possiede un immobile a Fiesole (anche se non residente in Italia) paga l'IMU in due rate: acconto entro il 16 giugno e saldo entro il 16 dicembre; si può pagare tutto entro il 16 giugno. La prima casa non di lusso è in genere esente. Le aliquote sono nella delibera comunale, pubblicata anche sul portale del Dipartimento Finanze: qui non riportiamo cifre. La pagina IMU 2026 del Comune di Fiesole non è stata verificata: cerchi la delibera sul portale del Dipartimento Finanze. Il calcolo va fatto con un CAF o un commercialista.",
+    "en": "Anyone owning property in Fiesole (even if not resident in Italy) pays IMU in two instalments: 16 June and 16 December; it can all be paid by 16 June. A non-luxury main home is generally exempt. Rates are in the municipal resolution, also published on the Finance Department portal: we do not quote figures here. Fiesole's 2026 IMU page was not verified: look up the resolution on the Finance Department portal. Have the calculation done by a CAF or an accountant."
+   },
+   "scadenze": [
+    "06-16: acconto IMU",
+    "12-16: saldo IMU"
+   ],
+   "fonti": [
+    {
+     "titolo": "Legge 160/2019, art. 1 commi 739-783 (IMU) – Normattiva",
+     "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:2019-12-27;160"
+    },
+    {
+     "titolo": "Dipartimento Finanze – ricerca regolamenti e aliquote IMU",
+     "url": "https://www.finanze.gov.it/it/fiscalita/fiscalita-regionale-e-locale/Imposta-municipale-propria-IMU/Regolamenti-e-aliquote-ricerca/elenchi-generali-aggiornati-quotidianamente/"
+    }
+   ],
+   "verificato": false,
+   "data_verifica": "2026-12-14"
+  },
+  {
+   "micro_bisogno_id": "iscrizione-ssn-extra-ue-obbligatoria-o-volontaria",
+   "titolo": {
+    "it": "Iscrizione al Servizio Sanitario e medico di base",
+    "en": "Registering with the health service and choosing a GP"
+   },
+   "testo": {
+    "it": "A Fiesole l'iscrizione al Servizio Sanitario si fa presso l'Azienda USL competente. È l'USL Toscana Centro: per l'iscrizione allo sportello si prende appuntamento al Distretto più vicino chiamando lo 055 545454; i documenti inviati per email vanno in un unico PDF. I cittadini extra UE con regolare permesso hanno diritto all'iscrizione (obbligatoria o volontaria a seconda del tipo di permesso); i cittadini UE seguono regole diverse (tessera europea, modelli S1, ecc.). Con l'iscrizione si sceglie il medico di base.",
+    "en": "In Fiesole registration with the health service is done at the competent local health authority (USL). It is USL Toscana Centro: to register in person, book at the nearest District by calling 055 545454; documents sent by email must be a single PDF. Non-EU citizens with a valid permit are entitled to registration (compulsory or voluntary depending on the permit); EU citizens follow different rules (EHIC, S1 forms, etc.). On registration you choose a GP."
+   },
+   "scadenze": [],
+   "fonti": [
+    {
+     "titolo": "USL Toscana Centro – Iscrizione stranieri al SSN (depliant 2026)",
+     "url": "https://www.uslcentro.toscana.it/attachments/article/49611/tpx_04010_iscrizione_stranieri_ssn_depliant_2026.pdf"
+    }
+   ],
+   "verificato": true,
+   "data_verifica": "2026-12-14"
+  },
+  {
+   "micro_bisogno_id": "emergenze-allerte-protezione-civile",
+   "titolo": {
+    "it": "Allerte a Fiesole",
+    "en": "Alerts in Fiesole"
+   },
+   "testo": {
+    "it": "Canali di avviso del Comune di Fiesole: non verificati. Emergenze: 112.",
+    "en": "Fiesole's alert channels: not verified. Emergencies: 112."
+   },
+   "scadenze": [],
+   "fonti": [
+    {
+     "titolo": "Comune di Fiesole – sito istituzionale",
+     "url": "https://www.comune.fiesole.fi.it/"
+    }
+   ],
+   "verificato": false,
+   "data_verifica": "2026-12-14"
+  },
+  {
+   "micro_bisogno_id": "iscrizione-nido-infanzia-comunale",
+   "titolo": {
+    "it": "Nidi comunali a Fiesole",
+    "en": "Fiesole municipal nurseries"
+   },
+   "testo": {
+    "it": "Date di iscrizione ai nidi comunali di Fiesole: non verificate su fonte ufficiale.",
+    "en": "Fiesole municipal nursery enrolment dates: not verified on an official source."
+   },
+   "scadenze": [],
+   "fonti": [
+    {
+     "titolo": "Comune di Fiesole – sito istituzionale",
+     "url": "https://www.comune.fiesole.fi.it/"
+    }
+   ],
+   "verificato": false,
+   "data_verifica": "2026-12-14"
+  }
+ ],
+ "san-casciano-in-val-di-pesa": [
+  {
+   "micro_bisogno_id": "ztl-permesso-residenti",
+   "titolo": {
+    "it": "ZTL di San Casciano: strade e fasce orarie",
+    "en": "San Casciano ZTL: streets and time windows"
+   },
+   "testo": {
+    "it": "La ZTL del capoluogo comprende tra l'altro Via IV Novembre (1° tratto), Piazza Pierozzi, Via Roma, Via Guarducci, Via Machiavelli, Via Morrocchesi (1° tratto) e Viale San Francesco. Per carico e scarico l'accesso è consentito dalle 6:00 alle 9:30 (sosta fino alle 10:00) e dalle 18:30 alle 19:15 (fino alle 19:30). I permessi si chiedono al Comune indicando targa e motivo.",
+    "en": "The town ZTL includes Via IV Novembre (1st stretch), Piazza Pierozzi, Via Roma, Via Guarducci, Via Machiavelli, Via Morrocchesi (1st stretch) and Viale San Francesco. For loading, access is allowed 6:00–9:30 (stay until 10:00) and 18:30–19:15 (until 19:30). Permits are requested from the Comune stating plate and reason."
+   },
+   "scadenze": [],
+   "fonti": [
+    {
+     "titolo": "Comune di San Casciano – Accesso e sosta ZTL",
+     "url": "https://www.comune.san-casciano-val-di-pesa.fi.it/servizi/mobilita-e-trasporti/accesso-e-sosta-zona-traffico-limitato-nel-centro-storico-del"
+    }
+   ],
+   "verificato": true,
+   "data_verifica": "2026-12-14"
+  },
+  {
+   "micro_bisogno_id": "sosta-permesso-residenti",
+   "titolo": {
+    "it": "Sosta gratis per i residenti con contrassegno",
+    "en": "Free parking for residents with a pass"
+   },
+   "testo": {
+    "it": "I residenti nelle strade della ZTL e in quelle con stalli a pagamento non pagano la sosta se espongono bene in vista sul cruscotto il contrassegno rilasciato dal Comune.",
+    "en": "Residents of ZTL streets and of streets with paid bays don't pay for parking if they clearly display the Comune's pass on the dashboard."
+   },
+   "scadenze": [],
+   "fonti": [
+    {
+     "titolo": "Comune di San Casciano – Accesso e sosta ZTL",
+     "url": "https://www.comune.san-casciano-val-di-pesa.fi.it/servizi/mobilita-e-trasporti/accesso-e-sosta-zona-traffico-limitato-nel-centro-storico-del"
+    }
+   ],
+   "verificato": true,
+   "data_verifica": "2026-12-14"
+  },
+  {
+   "micro_bisogno_id": "casa-tari-iscrizione",
+   "titolo": {
+    "it": "TARI a San Casciano: tre rate",
+    "en": "San Casciano TARI: three instalments"
+   },
+   "testo": {
+    "it": "La TARI la accerta e la riscuote Alia per conto del Comune. La dichiarazione va presentata entro 90 giorni dall'inizio del possesso o dell'uso dei locali, da una variazione o dalla cessazione. Si paga in tre rate: 16 luglio (1° acconto, 35%), 16 settembre (2° acconto, 35%) e 2 dicembre (saldo). Le tariffe 2026 sono nella delibera n. 76/2026.",
+    "en": "TARI is assessed and collected by Alia for the Comune. Declare within 90 days of starting to own or use premises, of a change, or of closing. Paid in three instalments: 16 July (1st advance, 35%), 16 September (2nd advance, 35%) and 2 December (balance). 2026 tariffs are in Resolution 76/2026."
+   },
+   "scadenze": [
+    "+90 giorni dall'ingresso in casa: dichiarazione TARI",
+    "07-16: 1° acconto TARI",
+    "09-16: 2° acconto TARI",
+    "12-02: saldo TARI"
+   ],
+   "fonti": [
+    {
+     "titolo": "Comune di San Casciano – TARI",
+     "url": "https://www.comune.san-casciano-val-di-pesa.fi.it/servizi/tributi-finanze-e-contravvenzioni/tari-tassa-sui-rifiuti"
+    },
+    {
+     "titolo": "Comune di San Casciano – Delibera 76/2026 tariffe TARI (PDF)",
+     "url": "https://www.comune.san-casciano-val-di-pesa.fi.it/system/files/2026-07/Delibera-n-76-2026-Approvazione-tariffe-TARI.pdf"
+    }
+   ],
+   "verificato": true,
+   "data_verifica": "2026-12-14"
+  },
+  {
+   "micro_bisogno_id": "rifiuti-raccolta-ingombranti",
+   "titolo": {
+    "it": "Rifiuti a San Casciano: Alia",
+    "en": "Waste in San Casciano: Alia"
+   },
+   "testo": {
+    "it": "La raccolta è di Alia; il servizio è disciplinato dal regolamento comunale del 16/04/2026. Calendario e ingombranti si gestiscono con l'app Aliapp. Passaggio alla tariffa corrispettiva: annunciato da Alia, data non verificata.",
+    "en": "Collection is run by Alia under the municipal regulation of 16/04/2026. Calendar and bulky items via the Aliapp app. Switch to pay-as-you-throw: announced by Alia, date not verified."
+   },
+   "scadenze": [],
+   "fonti": [
+    {
+     "titolo": "Comune di San Casciano – Regolamento gestione rifiuti urbani",
+     "url": "https://www.comune.san-casciano-val-di-pesa.fi.it/amministrazione/documenti-e-dati/atto-normativo/regolamento-servizio-integrato-gestione-rifiuti"
+    },
+    {
+     "titolo": "Alia – App Aliapp",
+     "url": "https://www.aliaserviziambientali.it/aliapp"
+    }
+   ],
+   "verificato": false,
+   "data_verifica": "2026-12-14"
+  },
+  {
+   "micro_bisogno_id": "residenza-anagrafica-cittadino-ue",
+   "titolo": {
+    "it": "Chiedere la residenza (anagrafe)",
+    "en": "Registering residence (anagrafe)"
+   },
+   "testo": {
+    "it": "La dichiarazione di residenza va presentata entro 20 giorni dal trasferimento (DPR 223/1989, art. 13) e firmata da tutti i maggiorenni che si trasferiscono. A San Casciano si presenta di persona all'anagrafe su appuntamento (055 8256300) oppure con le altre modalità indicate dal Comune. I cittadini stranieri devono avere i requisiti per il soggiorno. Seguono i controlli della Polizia Municipale all'indirizzo.",
+    "en": "The residence declaration must be filed within 20 days of moving (DPR 223/1989, art. 13) and signed by every adult moving. In San Casciano file in person at the registry by appointment (055 8256300) or by the other methods listed by the Comune. Foreign citizens must meet the requirements for the right of stay. The local police then check the address."
+   },
+   "scadenze": [
+    "+20 giorni dal trasloco: dichiarazione di residenza"
+   ],
+   "fonti": [
+    {
+     "titolo": "Comune di San Casciano – Cambio di residenza",
+     "url": "https://www.comune.san-casciano-val-di-pesa.fi.it/servizi/anagrafe-e-stato-civile/cambio-di-residenza"
+    },
+    {
+     "titolo": "DPR 223/1989, art. 13 – Normattiva",
+     "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:presidente.repubblica:decreto:1989-05-30;223"
+    }
+   ],
+   "verificato": true,
+   "data_verifica": "2026-12-14"
+  },
+  {
+   "micro_bisogno_id": "questura-appuntamento-impronte",
+   "titolo": {
+    "it": "Permesso di soggiorno: Questura di Firenze",
+    "en": "Residence permit: Firenze Questura"
+   },
+   "testo": {
+    "it": "Per chi vive a San Casciano in Val di Pesa la competente è la Questura di Firenze, Ufficio Immigrazione. Per rilascio e rinnovo con il «kit postale» si va in Questura alla data e all'ora comunicate da Poste con lettera o SMS; per le pratiche che non passano dalla posta l'appuntamento si prende sul portale Prenota Facile. Centralino 055 49771. Il rinnovo va chiesto prima della scadenza del permesso.",
+    "en": "For residents of San Casciano in Val di Pesa the competent office is the Firenze Questura, Immigration Office. For issue and renewal via the «postal kit», you go to the Questura on the date and time Poste sends by letter or SMS; for other applications book on the Prenota Facile portal. Switchboard 055 49771. Renewal must be requested before the permit expires."
+   },
+   "scadenze": [
+    "prima della scadenza del permesso: richiesta di rinnovo"
+   ],
+   "fonti": [
+    {
+     "titolo": "Questura di Firenze – Accesso all'Ufficio Immigrazione",
+     "url": "https://questure.poliziadistato.it/it/Firenze/articolo/14445e5509938edeb346777024"
+    }
+   ],
+   "verificato": true,
+   "data_verifica": "2026-12-14"
+  },
+  {
+   "micro_bisogno_id": "casa-stufe-legna-pellet-regole",
+   "titolo": {
+    "it": "Stufe a legna e pellet: regole d'inverno",
+    "en": "Wood and pellet stoves: winter rules"
+   },
+   "testo": {
+    "it": "La Regione Toscana fissa ogni anno un «periodo critico» per la qualità dell'aria (1° novembre 2026 – 31 marzo 2027), con il divieto di usare generatori a legna o pellet sotto le 4 stelle se c'è un altro riscaldamento. Nella pagina regionale le misure per i «comuni critici» riguardano l'area Piana Lucchese, e San Casciano in Val di Pesa non è nell'elenco. Ordinanze comunali aggiuntive: non verificate. Per una stufa nuova conviene comunque la classe 4 stelle o superiore (DM 186/2017).",
+    "en": "Tuscany sets an annual air-quality «critical period» (1 Nov 2026 – 31 Mar 2027), banning wood/pellet heaters below 4 stars where another heating system exists. On the regional page the «critical comuni» measures cover the Piana Lucchese area, and San Casciano in Val di Pesa is not listed. Extra municipal ordinances: not verified. For a new stove, 4 stars or higher is still advisable (DM 186/2017)."
+   },
+   "scadenze": [
+    "11-01: inizio periodo critico qualità dell'aria",
+    "03-31: fine periodo critico"
+   ],
+   "fonti": [
+    {
+     "titolo": "Regione Toscana – Qualità dell'aria: periodo critico",
+     "url": "https://www.regione.toscana.it/-/qualit%C3%A0-dell-aria-periodo-critico"
+    }
+   ],
+   "verificato": true,
+   "data_verifica": "2026-12-14"
+  },
+  {
+   "micro_bisogno_id": "casa-abbruciamenti-divieto",
+   "titolo": {
+    "it": "Bruciare sfalci e potature: quando è vietato",
+    "en": "Burning garden waste: when it is banned"
+   },
+   "testo": {
+    "it": "In Toscana ci sono due divieti. Per la qualità dell'aria, dal 1° novembre al 31 marzo è vietato bruciare in campo aperto sfalci e potature nei comuni indicati dalla Regione. Per il rischio incendi, il periodo base va dal 1° luglio al 31 agosto, ma la Regione può anticiparlo o prolungarlo: nel 2026 il divieto assoluto è partito il 13 giugno ed è stato prorogato al 13 settembre. In quel periodo sono vietati anche i fuochi, salvo barbecue e bracieri nelle pertinenze delle case. Incendi boschivi: 800 425 425 oppure 112. A San Casciano in Val di Pesa verifichi anche eventuali ordinanze comunali.",
+    "en": "Tuscany has two bans. For air quality, burning cuttings and prunings in the open is banned from 1 November to 31 March in the comuni listed by the Region. For wildfire risk, the base period is 1 July–31 August, but the Region can bring it forward or extend it: in 2026 the total ban started on 13 June and was extended to 13 September. Fires are also banned then, except barbecues and braziers on home grounds. Forest fires: 800 425 425 or 112. In San Casciano in Val di Pesa also check any municipal ordinances."
+   },
+   "scadenze": [
+    "11-01: inizio divieto abbruciamenti (qualità aria)",
+    "03-31: fine divieto (qualità aria)",
+    "07-01: inizio periodo rischio incendi (base, la Regione può anticipare)",
+    "08-31: fine periodo base rischio incendi"
+   ],
+   "fonti": [
+    {
+     "titolo": "Regione Toscana – Qualità dell'aria: divieto di abbruciamenti",
+     "url": "https://www.regione.toscana.it/-/qualit%C3%A0-dell-aria-divieto-di-abbruciamenti"
+    },
+    {
+     "titolo": "Comune di Lucca – Divieto di abbruciamento residui vegetali 2026 (proroga al 13/9)",
+     "url": "https://www.comune.lucca.it/notizia/divieto-di-abbruciamento-di-residui-vegetali-su-tutto-il-territorio-regionale-2/"
+    }
+   ],
+   "verificato": true,
+   "data_verifica": "2026-12-14"
+  },
+  {
+   "micro_bisogno_id": "casa-imu-pagamento",
+   "titolo": {
+    "it": "IMU: quando si paga e dove sono le aliquote",
+    "en": "IMU property tax: due dates and where to find the rates"
+   },
+   "testo": {
+    "it": "Chi possiede un immobile a San Casciano in Val di Pesa (anche se non residente in Italia) paga l'IMU in due rate: acconto entro il 16 giugno e saldo entro il 16 dicembre; si può pagare tutto entro il 16 giugno. La prima casa non di lusso è in genere esente. Le aliquote sono nella delibera comunale, pubblicata anche sul portale del Dipartimento Finanze: qui non riportiamo cifre.  Il calcolo va fatto con un CAF o un commercialista.",
+    "en": "Anyone owning property in San Casciano in Val di Pesa (even if not resident in Italy) pays IMU in two instalments: 16 June and 16 December; it can all be paid by 16 June. A non-luxury main home is generally exempt. Rates are in the municipal resolution, also published on the Finance Department portal: we do not quote figures here.  Have the calculation done by a CAF or an accountant."
+   },
+   "scadenze": [
+    "06-16: acconto IMU",
+    "12-16: saldo IMU"
+   ],
+   "fonti": [
+    {
+     "titolo": "Comune di San Casciano – IMU",
+     "url": "https://www.comune.san-casciano-val-di-pesa.fi.it/servizi/tributi-finanze-e-contravvenzioni/imu-imposta-municipale-propria"
+    },
+    {
+     "titolo": "Comune di San Casciano – Volantino aliquote IMU 2026 (PDF)",
+     "url": "https://www.comune.san-casciano-val-di-pesa.fi.it/system/files/2026-05/VOLANTINO-Aliquote-IMU-2026.pdf"
+    },
+    {
+     "titolo": "Legge 160/2019, art. 1 commi 739-783 (IMU) – Normattiva",
+     "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:2019-12-27;160"
+    },
+    {
+     "titolo": "Dipartimento Finanze – ricerca regolamenti e aliquote IMU",
+     "url": "https://www.finanze.gov.it/it/fiscalita/fiscalita-regionale-e-locale/Imposta-municipale-propria-IMU/Regolamenti-e-aliquote-ricerca/elenchi-generali-aggiornati-quotidianamente/"
+    }
+   ],
+   "verificato": true,
+   "data_verifica": "2026-12-14"
+  },
+  {
+   "micro_bisogno_id": "iscrizione-ssn-extra-ue-obbligatoria-o-volontaria",
+   "titolo": {
+    "it": "Iscrizione al Servizio Sanitario e medico di base",
+    "en": "Registering with the health service and choosing a GP"
+   },
+   "testo": {
+    "it": "A San Casciano in Val di Pesa l'iscrizione al Servizio Sanitario si fa presso l'Azienda USL competente. È l'USL Toscana Centro: per l'iscrizione allo sportello si prende appuntamento al Distretto più vicino chiamando lo 055 545454; i documenti inviati per email vanno in un unico PDF. I cittadini extra UE con regolare permesso hanno diritto all'iscrizione (obbligatoria o volontaria a seconda del tipo di permesso); i cittadini UE seguono regole diverse (tessera europea, modelli S1, ecc.). Con l'iscrizione si sceglie il medico di base.",
+    "en": "In San Casciano in Val di Pesa registration with the health service is done at the competent local health authority (USL). It is USL Toscana Centro: to register in person, book at the nearest District by calling 055 545454; documents sent by email must be a single PDF. Non-EU citizens with a valid permit are entitled to registration (compulsory or voluntary depending on the permit); EU citizens follow different rules (EHIC, S1 forms, etc.). On registration you choose a GP."
+   },
+   "scadenze": [],
+   "fonti": [
+    {
+     "titolo": "USL Toscana Centro – Iscrizione stranieri al SSN (depliant 2026)",
+     "url": "https://www.uslcentro.toscana.it/attachments/article/49611/tpx_04010_iscrizione_stranieri_ssn_depliant_2026.pdf"
+    }
+   ],
+   "verificato": true,
+   "data_verifica": "2026-12-14"
+  },
+  {
+   "micro_bisogno_id": "emergenze-allerte-protezione-civile",
+   "titolo": {
+    "it": "Allerte a San Casciano",
+    "en": "Alerts in San Casciano"
+   },
+   "testo": {
+    "it": "Il Comune ha approvato il Piano comunale di protezione civile e ha un Ufficio Protezione civile. Canali di avviso ai cittadini: non verificati. Emergenze: 112.",
+    "en": "The Comune has approved its civil-protection plan and runs a Civil Protection office. Public alert channels: not verified. Emergencies: 112."
+   },
+   "scadenze": [],
+   "fonti": [
+    {
+     "titolo": "Comune di San Casciano – Approvazione Piano comunale di Protezione Civile",
+     "url": "https://www.comune.san-casciano-val-di-pesa.fi.it/novita/avvisi/approvazione-piano-comunale-di-protezione-civile"
+    }
+   ],
+   "verificato": false,
+   "data_verifica": "2026-12-14"
+  },
+  {
+   "micro_bisogno_id": "iscrizione-nido-infanzia-comunale",
+   "titolo": {
+    "it": "Nidi comunali a San Casciano",
+    "en": "San Casciano municipal nurseries"
+   },
+   "testo": {
+    "it": "Per il 2026/2027 le iscrizioni erano dal 10 marzo al 10 aprile 2026, solo online con SPID o CIE. Per chi arriva dopo c'è la domanda fuori termine.",
+    "en": "For 2026/2027 enrolment ran 10 March–10 April 2026, online only with SPID or CIE. Late arrivals can file an out-of-term application."
+   },
+   "scadenze": [
+    "03-10: apertura iscrizioni nidi (date 2026)",
+    "04-10: chiusura iscrizioni (2026)"
+   ],
+   "fonti": [
+    {
+     "titolo": "Comune di San Casciano – Bando iscrizione asilo nido 2026-2027",
+     "url": "https://www.comune.san-casciano-val-di-pesa.fi.it/novita/avvisi/bando-iscrizione-asilo-nido-2026-2027"
+    },
+    {
+     "titolo": "Comune di San Casciano – Domande fuori termine",
+     "url": "https://www.comune.san-casciano-val-di-pesa.fi.it/servizi/educazione-e-formazione/presentazione-domande-fuori-termine-la-frequenza-presso-gli-asili"
+    }
+   ],
+   "verificato": true,
+   "data_verifica": "2026-12-14"
+  }
+ ],
+ "grosseto": [
+  {
+   "micro_bisogno_id": "ztl-permesso-residenti",
+   "titolo": {
+    "it": "ZTL di Grosseto: autorizzazione per residenti",
+    "en": "Grosseto ZTL: resident authorisation"
+   },
+   "testo": {
+    "it": "I residenti chiedono il rilascio, l'aggiornamento o il rinnovo dell'autorizzazione ZTL con il modulo del Comune o sullo Sportello telematico. Orari e costi: non verificati qui.",
+    "en": "Residents apply for issue, update or renewal of the ZTL authorisation with the Comune's form or on the online desk. Hours and costs: not verified here."
+   },
+   "scadenze": [],
+   "fonti": [
+    {
+     "titolo": "Comune di Grosseto – Richiesta autorizzazione residenti in ZTL",
+     "url": "https://www.comune.grosseto.it/documento_pubblico/richiesta-di-autorizzazione-per-residenti-in-ztl/"
+    },
+    {
+     "titolo": "Comune di Grosseto – Permesso ZTL (Sportello telematico)",
+     "url": "https://sportellotelematico.comune.grosseto.it/action%3As_italia%3Azona.traffico.limitato"
+    }
+   ],
+   "verificato": true,
+   "data_verifica": "2026-12-14"
+  },
+  {
+   "micro_bisogno_id": "sosta-permesso-residenti",
+   "titolo": {
+    "it": "Contrassegno sosta residenti a Grosseto",
+    "en": "Grosseto resident parking pass"
+   },
+   "testo": {
+    "it": "Il contrassegno permette di sostare negli spazi riservati ai residenti del proprio ambito. Se ne può chiedere uno per residente (per un altro veicolo lo chiede un altro componente), e non possono essere più delle patenti presenti in famiglia. Si chiede sullo Sportello telematico.",
+    "en": "The pass allows parking in resident bays in your area. One per resident (another household member applies for a second car), and no more than the household's driving licences. Apply on the online desk."
+   },
+   "scadenze": [],
+   "fonti": [
+    {
+     "titolo": "Comune di Grosseto – Contrassegno sosta residenti",
+     "url": "https://sportellotelematico.comune.grosseto.it/action%3As_italia%3Apass.parcheggio.residenti"
+    }
+   ],
+   "verificato": true,
+   "data_verifica": "2026-12-14"
+  },
+  {
+   "micro_bisogno_id": "casa-tari-iscrizione",
+   "titolo": {
+    "it": "TARI a Grosseto: acconto a giugno, saldo a dicembre",
+    "en": "Grosseto TARI: advance in June, balance in December"
+   },
+   "testo": {
+    "it": "Nel 2026 l'acconto TARI è stato pagato a giugno, calcolato sulle tariffe dell'anno prima, e il saldo con conguaglio scadeva il 1° dicembre 2026. Le tariffe 2026 sono state approvate con la delibera del Consiglio comunale n. 89 del 31/07/2026. Gli avvisi arrivano a casa.",
+    "en": "In 2026 the TARI advance was paid in June, based on last year's tariffs, and the balance was due 1 December 2026. 2026 tariffs were approved by Council Resolution 89 of 31/07/2026. Notices are mailed home."
+   },
+   "scadenze": [
+    "06: acconto TARI (giugno, data esatta sull'avviso)",
+    "12-01: saldo TARI (2026)"
+   ],
+   "fonti": [
+    {
+     "titolo": "Comune di Grosseto – TARI 2026, avvisi del saldo",
+     "url": "https://www.comune.grosseto.it/notizia/tari-2026-in-arrivo-gli-avvisi-di-pagamento-del-saldo/"
+    }
+   ],
+   "verificato": true,
+   "data_verifica": "2026-12-14"
+  },
+  {
+   "micro_bisogno_id": "rifiuti-raccolta-ingombranti",
+   "titolo": {
+    "it": "Rifiuti a Grosseto: Sei Toscana",
+    "en": "Waste in Grosseto: Sei Toscana"
+   },
+   "testo": {
+    "it": "A Grosseto la raccolta è di Sei Toscana: sulla pagina del comune ci sono la guida alla raccolta, i moduli per la 6Card e per cambiare i contenitori, i calendari degli sfalci e la raccolta degli aghi di pino a Marina e Principina. Ingombranti gratis al numero verde 800 127484 (verificato sulla pagina del Comune di Arezzo, stesso gestore).",
+    "en": "In Grosseto collection is run by Sei Toscana: its page has the sorting guide, 6Card and bin forms, garden-waste calendars and pine-needle collection in Marina and Principina. Free bulky pickup on 800 127484 (verified on Arezzo's page, same operator)."
+   },
+   "scadenze": [],
+   "fonti": [
+    {
+     "titolo": "Sei Toscana – Comune di Grosseto, raccolta rifiuti",
+     "url": "https://seitoscana.it/comuni/grosseto/raccolta-rifiuti"
+    }
+   ],
+   "verificato": true,
+   "data_verifica": "2026-12-14"
+  },
+  {
+   "micro_bisogno_id": "residenza-anagrafica-cittadino-ue",
+   "titolo": {
+    "it": "Chiedere la residenza (anagrafe)",
+    "en": "Registering residence (anagrafe)"
+   },
+   "testo": {
+    "it": "La dichiarazione di residenza va presentata entro 20 giorni dal trasferimento (DPR 223/1989, art. 13) e firmata da tutti i maggiorenni che si trasferiscono. A Grosseto la dichiarazione si fa sullo Sportello telematico; gli appuntamenti dell'anagrafe si prenotano solo online sul portale del Ministero dell'Interno. I cittadini stranieri devono avere i requisiti per il soggiorno. Seguono i controlli della Polizia Municipale all'indirizzo.",
+    "en": "The residence declaration must be filed within 20 days of moving (DPR 223/1989, art. 13) and signed by every adult moving. In Grosseto the declaration is filed on the online desk; registry appointments are booked only online on the Interior Ministry portal. Foreign citizens must meet the requirements for the right of stay. The local police then check the address."
+   },
+   "scadenze": [
+    "+20 giorni dal trasloco: dichiarazione di residenza"
+   ],
+   "fonti": [
+    {
+     "titolo": "Comune di Grosseto – Dichiarazione di cambio abitazione o residenza",
+     "url": "https://sportellotelematico.comune.grosseto.it/procedure%3Ac_e202%3Acambio.abitazione.residenza%3Bdichiarazione"
+    },
+    {
+     "titolo": "Comune di Grosseto – Appuntamenti Servizi demografici online",
+     "url": "https://www.comune.grosseto.it/notizia/dal-1-giugno-gli-appuntamenti-dei-servizi-demografici-si-prendono-on-line/"
+    },
+    {
+     "titolo": "DPR 223/1989, art. 13 – Normattiva",
+     "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:presidente.repubblica:decreto:1989-05-30;223"
+    }
+   ],
+   "verificato": true,
+   "data_verifica": "2026-12-14"
+  },
+  {
+   "micro_bisogno_id": "questura-appuntamento-impronte",
+   "titolo": {
+    "it": "Permesso di soggiorno: Questura di Grosseto",
+    "en": "Residence permit: Grosseto Questura"
+   },
+   "testo": {
+    "it": "Per chi vive a Grosseto la competente è la Questura di Grosseto, Ufficio Immigrazione. Dal 10 marzo 2025 la Questura di Grosseto usa il portale PrenotaFacile per alcune tipologie di permesso (l'elenco è sulla pagina). Il rinnovo va chiesto prima della scadenza del permesso.",
+    "en": "For residents of Grosseto the competent office is the Grosseto Questura, Immigration Office. Since 10 March 2025 the Grosseto Questura uses PrenotaFacile for some permit types (listed on its page). Renewal must be requested before the permit expires."
+   },
+   "scadenze": [
+    "prima della scadenza del permesso: richiesta di rinnovo"
+   ],
+   "fonti": [
+    {
+     "titolo": "Questura di Grosseto – Ufficio Immigrazione, novità",
+     "url": "https://questure.poliziadistato.it/it/Grosseto/articolo/331667c83d692c350841236629"
+    }
+   ],
+   "verificato": true,
+   "data_verifica": "2026-12-14"
+  },
+  {
+   "micro_bisogno_id": "casa-stufe-legna-pellet-regole",
+   "titolo": {
+    "it": "Stufe a legna e pellet: regole d'inverno",
+    "en": "Wood and pellet stoves: winter rules"
+   },
+   "testo": {
+    "it": "La Regione Toscana fissa ogni anno un «periodo critico» per la qualità dell'aria (1° novembre 2026 – 31 marzo 2027), con il divieto di usare generatori a legna o pellet sotto le 4 stelle se c'è un altro riscaldamento. Nella pagina regionale le misure per i «comuni critici» riguardano l'area Piana Lucchese, e Grosseto non è nell'elenco. Ordinanze comunali aggiuntive: non verificate. Per una stufa nuova conviene comunque la classe 4 stelle o superiore (DM 186/2017).",
+    "en": "Tuscany sets an annual air-quality «critical period» (1 Nov 2026 – 31 Mar 2027), banning wood/pellet heaters below 4 stars where another heating system exists. On the regional page the «critical comuni» measures cover the Piana Lucchese area, and Grosseto is not listed. Extra municipal ordinances: not verified. For a new stove, 4 stars or higher is still advisable (DM 186/2017)."
+   },
+   "scadenze": [
+    "11-01: inizio periodo critico qualità dell'aria",
+    "03-31: fine periodo critico"
+   ],
+   "fonti": [
+    {
+     "titolo": "Regione Toscana – Qualità dell'aria: periodo critico",
+     "url": "https://www.regione.toscana.it/-/qualit%C3%A0-dell-aria-periodo-critico"
+    }
+   ],
+   "verificato": true,
+   "data_verifica": "2026-12-14"
+  },
+  {
+   "micro_bisogno_id": "casa-abbruciamenti-divieto",
+   "titolo": {
+    "it": "Bruciare sfalci e potature: quando è vietato",
+    "en": "Burning garden waste: when it is banned"
+   },
+   "testo": {
+    "it": "In Toscana ci sono due divieti. Per la qualità dell'aria, dal 1° novembre al 31 marzo è vietato bruciare in campo aperto sfalci e potature nei comuni indicati dalla Regione. Per il rischio incendi, il periodo base va dal 1° luglio al 31 agosto, ma la Regione può anticiparlo o prolungarlo: nel 2026 il divieto assoluto è partito il 13 giugno ed è stato prorogato al 13 settembre. In quel periodo sono vietati anche i fuochi, salvo barbecue e bracieri nelle pertinenze delle case. Incendi boschivi: 800 425 425 oppure 112. A Grosseto verifichi anche eventuali ordinanze comunali.",
+    "en": "Tuscany has two bans. For air quality, burning cuttings and prunings in the open is banned from 1 November to 31 March in the comuni listed by the Region. For wildfire risk, the base period is 1 July–31 August, but the Region can bring it forward or extend it: in 2026 the total ban started on 13 June and was extended to 13 September. Fires are also banned then, except barbecues and braziers on home grounds. Forest fires: 800 425 425 or 112. In Grosseto also check any municipal ordinances."
+   },
+   "scadenze": [
+    "11-01: inizio divieto abbruciamenti (qualità aria)",
+    "03-31: fine divieto (qualità aria)",
+    "07-01: inizio periodo rischio incendi (base, la Regione può anticipare)",
+    "08-31: fine periodo base rischio incendi"
+   ],
+   "fonti": [
+    {
+     "titolo": "Regione Toscana – Qualità dell'aria: divieto di abbruciamenti",
+     "url": "https://www.regione.toscana.it/-/qualit%C3%A0-dell-aria-divieto-di-abbruciamenti"
+    },
+    {
+     "titolo": "Comune di Lucca – Divieto di abbruciamento residui vegetali 2026 (proroga al 13/9)",
+     "url": "https://www.comune.lucca.it/notizia/divieto-di-abbruciamento-di-residui-vegetali-su-tutto-il-territorio-regionale-2/"
+    }
+   ],
+   "verificato": true,
+   "data_verifica": "2026-12-14"
+  },
+  {
+   "micro_bisogno_id": "casa-imu-pagamento",
+   "titolo": {
+    "it": "IMU: quando si paga e dove sono le aliquote",
+    "en": "IMU property tax: due dates and where to find the rates"
+   },
+   "testo": {
+    "it": "Chi possiede un immobile a Grosseto (anche se non residente in Italia) paga l'IMU in due rate: acconto entro il 16 giugno e saldo entro il 16 dicembre; si può pagare tutto entro il 16 giugno. La prima casa non di lusso è in genere esente. Le aliquote sono nella delibera comunale, pubblicata anche sul portale del Dipartimento Finanze: qui non riportiamo cifre.  Il calcolo va fatto con un CAF o un commercialista.",
+    "en": "Anyone owning property in Grosseto (even if not resident in Italy) pays IMU in two instalments: 16 June and 16 December; it can all be paid by 16 June. A non-luxury main home is generally exempt. Rates are in the municipal resolution, also published on the Finance Department portal: we do not quote figures here.  Have the calculation done by a CAF or an accountant."
+   },
+   "scadenze": [
+    "06-16: acconto IMU",
+    "12-16: saldo IMU"
+   ],
+   "fonti": [
+    {
+     "titolo": "Comune di Grosseto – Prospetto aliquote IMU 2026 (Delibera 104 del 23/12/2025)",
+     "url": "https://www.comune.grosseto.it/documento_pubblico/prospetto-aliquote-imu-2026-delibera-n-104-del-23-12-2025/"
+    },
+    {
+     "titolo": "Legge 160/2019, art. 1 commi 739-783 (IMU) – Normattiva",
+     "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:2019-12-27;160"
+    },
+    {
+     "titolo": "Dipartimento Finanze – ricerca regolamenti e aliquote IMU",
+     "url": "https://www.finanze.gov.it/it/fiscalita/fiscalita-regionale-e-locale/Imposta-municipale-propria-IMU/Regolamenti-e-aliquote-ricerca/elenchi-generali-aggiornati-quotidianamente/"
+    }
+   ],
+   "verificato": true,
+   "data_verifica": "2026-12-14"
+  },
+  {
+   "micro_bisogno_id": "iscrizione-ssn-extra-ue-obbligatoria-o-volontaria",
+   "titolo": {
+    "it": "Iscrizione al Servizio Sanitario e medico di base",
+    "en": "Registering with the health service and choosing a GP"
+   },
+   "testo": {
+    "it": "A Grosseto l'iscrizione al Servizio Sanitario si fa presso l'Azienda USL competente. È l'USL Toscana Sud Est. Per gli extra UE servono permesso di soggiorno (o richiesta o ricevuta di rinnovo), documento d'identità, codice fiscale e autocertificazione di residenza o domicilio. I cittadini extra UE con regolare permesso hanno diritto all'iscrizione (obbligatoria o volontaria a seconda del tipo di permesso); i cittadini UE seguono regole diverse (tessera europea, modelli S1, ecc.). Con l'iscrizione si sceglie il medico di base.",
+    "en": "In Grosseto registration with the health service is done at the competent local health authority (USL). It is USL Toscana Sud Est. Non-EU citizens need the residence permit (or application or renewal receipt), ID, tax code and a self-declaration of residence or domicile. Non-EU citizens with a valid permit are entitled to registration (compulsory or voluntary depending on the permit); EU citizens follow different rules (EHIC, S1 forms, etc.). On registration you choose a GP."
+   },
+   "scadenze": [],
+   "fonti": [
+    {
+     "titolo": "USL Toscana Sud Est – Cittadini stranieri extra UE",
+     "url": "https://www.uslsudest.toscana.it/come-fare-per/assistenza-sanitaria-a-cittadini-stranieri/cittadini-stranieri-extra-ue"
+    }
+   ],
+   "verificato": true,
+   "data_verifica": "2026-12-14"
+  },
+  {
+   "micro_bisogno_id": "emergenze-allerte-protezione-civile",
+   "titolo": {
+    "it": "Allerte a Grosseto",
+    "en": "Alerts in Grosseto"
+   },
+   "testo": {
+    "it": "Il Comune ha un servizio di Protezione Civile con procedure operative di emergenza pubblicate. Canali di avviso a cui iscriversi: non verificati. Numero verde del Comune 800 019431. Emergenze: 112.",
+    "en": "The Comune runs a Civil Protection service with published emergency procedures. Sign-up alert channels: not verified. Comune free number 800 019431. Emergencies: 112."
+   },
+   "scadenze": [],
+   "fonti": [
+    {
+     "titolo": "Comune di Grosseto – Protezione Civile",
+     "url": "https://www.comune.grosseto.it/amministrazione/unita_organizzativa/protezione-civile/"
+    }
+   ],
+   "verificato": false,
+   "data_verifica": "2026-12-14"
+  },
+  {
+   "micro_bisogno_id": "iscrizione-nido-infanzia-comunale",
+   "titolo": {
+    "it": "Nidi comunali a Grosseto",
+    "en": "Grosseto municipal nurseries"
+   },
+   "testo": {
+    "it": "Per il 2026/2027 il bando era per i nati dal 1° gennaio 2024 al 31 maggio 2026: domande online dal 1° aprile al 30 aprile 2026 per medi e grandi, fino al 4 giugno 2026 per i piccoli.",
+    "en": "For 2026/2027 the call covered children born 1 January 2024–31 May 2026: online applications 1–30 April 2026 for middle and older groups, until 4 June 2026 for babies."
+   },
+   "scadenze": [
+    "04-01: apertura iscrizioni nidi (date 2026)",
+    "04-30: chiusura medi e grandi (2026)",
+    "06-04: chiusura piccoli (2026)"
+   ],
+   "fonti": [
+    {
+     "titolo": "Comune di Grosseto – Bando ammissione nidi 2026/2027",
+     "url": "https://www.comune.grosseto.it/documento_pubblico/bando-di-ammissione-ai-nidi-dinfanzia-comunali-a-e-2026-2027/"
     }
    ],
    "verificato": true,
