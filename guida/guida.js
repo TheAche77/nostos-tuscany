@@ -4,7 +4,7 @@ var D=document,H=D.documentElement;
 var CFG={};try{CFG=JSON.parse(D.getElementById("g-cfg").textContent)}catch(e){}
 var UI=CFG.ui||{},LANG=CFG.lang||"it",CL=(LANG==="it"||LANG==="en")?LANG:"en",ROOT=CFG.root||"";
 function esc(s){return String(s==null?"":s).replace(/[&<>"']/g,function(c){return{"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]})}
-function tx(o){if(o==null)return"";if(typeof o==="string")return o;return o[CL]||o.it||o.en||""}
+function tx(o){if(o==null)return"";if(typeof o==="string")return o;return o[LANG]||o[CL]||o.it||o.en||""}
 function norm(s){return String(s||"").toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g,"").replace(/[’']/g," ")}
 function u(k){return UI[k]||k}
 /* menu */
@@ -17,9 +17,11 @@ initCounts();
 /* data */
 function isPublic(x){if(!x||!x.id||!x.titolo)return false;if(x.livello&&x.livello!=="pubblico")return false;if(x.stato==="ritirata")return false;return true}
 function getJSON(p){return fetch(p,{cache:"no-cache"}).then(function(r){if(!r.ok)throw new Error(r.status);return r.json()})}
-function loadItems(){return getJSON(ROOT+"data/micro-bisogni.json").then(function(d){var a=Array.isArray(d)?d:(d.items||d.micro_bisogni||[]);return a.filter(isPublic)})}
+var TRAD=new Set(CFG.trad||[]);
+function withTrad(a){if(!TRAD.size)return a;return getJSON(ROOT+"data/traduzioni.json").then(function(t){var m=(t&&t.items)||{};a.forEach(function(x){var e=m[x.id],l=e&&e[LANG];if(!l||!TRAD.has(x.id))return;function ov(k,v){if(!v)return;var o=x[k];o=(o&&typeof o==="object")?o:(o?{it:o}:{});o[LANG]=v;x[k]=o}ov("titolo",l.titolo);ov("sintesi",l.sintesi);ov("perche_non_lo_sai",l.perche)});return a}).catch(function(){return a})}
+function loadItems(){return getJSON(ROOT+"data/micro-bisogni.json").then(function(d){var a=Array.isArray(d)?d:(d.items||d.micro_bisogni||[]);return withTrad(a.filter(isPublic))})}
 var STATIC=new Set(CFG.statici||[]);
-function href(id){var sub=CL==="it"?"":"en/";if(STATIC.has(id))return ROOT+sub+encodeURIComponent(id)+".html";return ROOT+sub+"scheda.html?id="+encodeURIComponent(id)}
+function href(id){var sub=CL==="it"?"":"en/";if(STATIC.has(id)&&TRAD.has(id))return ROOT+LANG+"/"+encodeURIComponent(id)+".html";if(STATIC.has(id))return ROOT+sub+encodeURIComponent(id)+".html";return ROOT+sub+"scheda.html?id="+encodeURIComponent(id)}
 function score(x){return (x.priorita||0)*100+(x.dolore||0)*10+(x.frequenza||0)}
 function phaseName(f){return (CFG.fasi||{})[f]||("#"+f)}
 function profName(p){return (CFG.profili||{})[p]||p}
@@ -108,7 +110,7 @@ function comuni(x){var box=D.getElementById("g-comuni");if(!box)return;getJSON(R
   if(Array.isArray(d))d.forEach(function(c){var nome=tx(c.comune||c.nome||"");(c.note||c.schede||c.voci||[]).forEach(function(n){take(nome,n)});take(nome,c)});
   else Object.keys(d).forEach(function(k){var v=d[k];if(Array.isArray(v))v.forEach(function(n){take(cname(k),n)});else if(v&&typeof v==="object")(v.note||v.schede||v.voci||[]).forEach(function(n){take(tx(v.nome||"")||cname(k),n)})});
   if(!notes.length)return;
-  box.innerHTML='<h2 class="g-h2">'+esc(u("comuni"))+'</h2><p class="g-note" style="margin:-6px 0 14px">'+esc(u("comuni_txt"))+'</p><div class="g-comuni">'+notes.map(function(o,i){var n=o.n,t=tx(n.testo||n.nota||n.sintesi||""),tt=tx(n.titolo||"");var fs=(n.fonti||[]).map(function(f){return typeof f==="string"?{url:f,titolo:f}:f}).filter(function(f){return f&&f.url});var sc=(n.scadenze||[]).map(function(s){return typeof s==="string"?s:tx(s.testo||s.titolo||"")+(s.data?" ("+s.data+")":"")}).filter(Boolean);
+  box.innerHTML='<h2 class="g-h2">'+esc(u("comuni"))+'</h2><p class="g-note" style="margin:-6px 0 14px">'+esc(u("comuni_txt")+(UI.comuni_en?" "+UI.comuni_en:""))+'</p><div class="g-comuni">'+notes.map(function(o,i){var n=o.n,t=tx(n.testo||n.nota||n.sintesi||""),tt=tx(n.titolo||"");var fs=(n.fonti||[]).map(function(f){return typeof f==="string"?{url:f,titolo:f}:f}).filter(function(f){return f&&f.url});var sc=(n.scadenze||[]).map(function(s){return typeof s==="string"?s:tx(s.testo||s.titolo||"")+(s.data?" ("+s.data+")":"")}).filter(Boolean);
    return"<details"+(i===0?" open":"")+"><summary>"+esc(o.c)+(tt?" · "+esc(tt):"")+"</summary>"+(t?"<p>"+esc(t)+"</p>":"")+(sc.length?"<p><b>"+esc(u("scadenze"))+":</b> "+sc.map(esc).join(" · ")+"</p>":"")+(fs.length?'<ol class="g-ol">'+fs.map(function(f){return'<li><span><a href="'+esc(f.url)+'" target="_blank" rel="noopener">'+esc(f.titolo||f.url)+"</a></span></li>"}).join("")+"</ol>":"")+'<p style="margin:0 0 12px">'+(n.verificato?'<span class="g-badge ok">'+esc(u("verificato_il"))+" "+esc(fmtD(n.data_verifica))+"</span>":'<span class="g-badge nv">'+esc(u("nonverificato"))+"</span>")+"</p></details>"}).join("")+"</div>"}).catch(function(){})}
 /* scheda statica: solo note comunali */
 function schedaStatic(){var s=D.getElementById("g-static");if(s)comuni({id:s.getAttribute("data-id")})}
