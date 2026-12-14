@@ -17,6 +17,7 @@
 .g-badge.ok{background:#DDE7D6;color:#24401F}
 .g-badge.pro{background:#2F3B2F;color:#F6EFE4}
 .g-badge.tr{background:#FFF3C9;color:#5B4A00}
+.g-badge.tr{white-space:normal;border-radius:12px}
 /* journey map */
 .g-mapwrap{overflow-x:auto;-webkit-overflow-scrolling:touch;margin:26px -6px 0;padding:0 6px;scrollbar-width:thin}
 .g-map{min-width:760px;width:100%;height:auto;display:block}
