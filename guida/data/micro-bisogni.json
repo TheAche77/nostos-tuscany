@@ -1,5 +1,93 @@
 [
  {
+  "id": "costo-vita-firenze-casa",
+  "fase": 1,
+  "fase_nome": "Prima di decidere",
+  "categoria": "Costo della vita",
+  "titolo": {
+   "it": "Firenze: quanto costa davvero una casa",
+   "en": "Florence: what a home really costs"
+  },
+  "sintesi": {
+   "it": "Per stimare prezzi e affitti per zona di Firenze la fonte pubblica sono le quotazioni OMI dell'Agenzia delle Entrate, aggiornate ogni semestre.",
+   "en": "For prices and rents by Florence area the public source is the Revenue Agency's OMI quotations, updated every six months."
+  },
+  "perche_non_lo_sai": {
+   "it": "Gli annunci online mostrano prezzi richiesti, non quelli reali: senza un riferimento pubblico si sbaglia il budget.",
+   "en": "Online listings show asking prices, not real ones: without a public benchmark the budget goes wrong."
+  },
+  "profili": [
+   "tutti"
+  ],
+  "comune_specifico": true,
+  "trigger": {
+   "tipo": "sempre"
+  },
+  "priorita": 5,
+  "dolore": 4,
+  "frequenza": 5,
+  "servizio_nostos": "check-2027",
+  "partner_categoria": null,
+  "professionista_obbligatorio": false,
+  "fonti": [
+   {
+    "titolo": "Agenzia delle Entrate – Quotazioni immobiliari OMI",
+    "url": "https://www.agenziaentrate.gov.it/portale/schede/fabbricatiterreni/omi/banche-dati/quotazioni-immobiliari"
+   }
+  ],
+  "verificato": true,
+  "data_verifica": "2026-12-14",
+  "tipo_fonte": "ente-pubblico",
+  "riverifica_entro": "2027-06-14",
+  "stato": "verificata",
+  "livello": "pubblico"
+ },
+ {
+  "id": "fibra-copertura-indirizzo",
+  "fase": 1,
+  "fase_nome": "Prima di decidere",
+  "categoria": "Internet",
+  "titolo": {
+   "it": "Fibra: verificare la copertura dell'indirizzo prima di firmare",
+   "en": "Fibre: check address coverage before signing"
+  },
+  "sintesi": {
+   "it": "La mappa pubblica della banda ultralarga mostra la copertura per indirizzo; va controllata prima di affittare o comprare, soprattutto in campagna.",
+   "en": "The public ultra-broadband map shows coverage by address; check it before renting or buying, especially in the countryside."
+  },
+  "perche_non_lo_sai": {
+   "it": "Per chi lavora da remoto la connessione è vitale, e molti casali hanno solo linee lente o radio.",
+   "en": "For remote workers connectivity is vital, and many farmhouses have only slow or radio links."
+  },
+  "profili": [
+   "dipendente-remoto",
+   "partita-iva",
+   "casale-campagna"
+  ],
+  "comune_specifico": false,
+  "trigger": {
+   "tipo": "sempre"
+  },
+  "priorita": 5,
+  "dolore": 5,
+  "frequenza": 4,
+  "servizio_nostos": "check-2027",
+  "partner_categoria": null,
+  "professionista_obbligatorio": false,
+  "fonti": [
+   {
+    "titolo": "Infratel / Dipartimento trasformazione digitale – Mappa banda ultralarga",
+    "url": "https://bandaultralarga.italia.it/en/map/"
+   }
+  ],
+  "verificato": true,
+  "data_verifica": "2026-12-14",
+  "tipo_fonte": "ente-pubblico",
+  "riverifica_entro": "2027-06-14",
+  "stato": "verificata",
+  "livello": "pubblico"
+ },
+ {
   "id": "ue-o-extra-ue-cosa-cambia",
   "fase": 1,
   "fase_nome": "Prima di decidere",
@@ -200,6 +288,93 @@
   "kb_ref": "KB-CF-02"
  },
  {
+  "id": "costo-vita-chianti",
+  "fase": 1,
+  "fase_nome": "Prima di decidere",
+  "categoria": "Costo della vita",
+  "titolo": {
+   "it": "Chianti: prezzi delle case e costi nascosti",
+   "en": "Chianti: house prices and hidden costs"
+  },
+  "sintesi": {
+   "it": "Anche per i comuni del Chianti le quotazioni OMI danno un intervallo pubblico di prezzi e affitti per zona; a questo si aggiungono auto, riscaldamento e manutenzione.",
+   "en": "For Chianti towns too OMI quotations give a public range of prices and rents by area; add car, heating and upkeep."
+  },
+  "perche_non_lo_sai": {
+   "it": "In campagna l'auto diventa indispensabile per ogni commissione, e gasolio, pellet o GPL pesano sul bilancio del «mese tipo».",
+   "en": "In the countryside a car becomes essential for every errand, and diesel, pellets or LPG weigh on the typical monthly budget."
+  },
+  "profili": [
+   "casale-campagna",
+   "casa-proprieta"
+  ],
+  "comune_specifico": true,
+  "trigger": {
+   "tipo": "sempre"
+  },
+  "priorita": 4,
+  "dolore": 3,
+  "frequenza": 3,
+  "servizio_nostos": "check-2027",
+  "partner_categoria": null,
+  "professionista_obbligatorio": false,
+  "fonti": [
+   {
+    "titolo": "Agenzia delle Entrate – Quotazioni immobiliari OMI",
+    "url": "https://www.agenziaentrate.gov.it/portale/schede/fabbricatiterreni/omi/banche-dati/quotazioni-immobiliari"
+   }
+  ],
+  "verificato": true,
+  "data_verifica": "2026-12-14",
+  "tipo_fonte": "ente-pubblico",
+  "riverifica_entro": "2027-06-14",
+  "stato": "verificata",
+  "livello": "pubblico"
+ },
+ {
+  "id": "scuola-in-chiaro-qualita-scuole",
+  "fase": 1,
+  "fase_nome": "Prima di decidere",
+  "categoria": "Scuole",
+  "titolo": {
+   "it": "Scegliere zona e scuola: i dati di «Scuola in chiaro»",
+   "en": "Choosing area and school: «Scuola in chiaro» data"
+  },
+  "sintesi": {
+   "it": "Il portale del Ministero dell'istruzione permette di cercare le scuole statali e paritarie per zona e consultarne dati e offerta formativa.",
+   "en": "The Education Ministry portal lets you search state and recognised private schools by area and view their data and curriculum."
+  },
+  "perche_non_lo_sai": {
+   "it": "La scuola pubblica si sceglie anche in base alla zona di residenza: la casa va cercata pensando alla scuola, non il contrario.",
+   "en": "State schools depend partly on where you live: look for the home with the school in mind, not the other way round."
+  },
+  "profili": [
+   "famiglia-figli"
+  ],
+  "comune_specifico": false,
+  "trigger": {
+   "tipo": "sempre"
+  },
+  "priorita": 4,
+  "dolore": 3,
+  "frequenza": 3,
+  "servizio_nostos": "check-2027",
+  "partner_categoria": null,
+  "professionista_obbligatorio": false,
+  "fonti": [
+   {
+    "titolo": "MIM – Scuola in chiaro",
+    "url": "https://cercalatuascuola.istruzione.it/"
+   }
+  ],
+  "verificato": true,
+  "data_verifica": "2026-12-14",
+  "tipo_fonte": "ente-pubblico",
+  "riverifica_entro": "2027-06-14",
+  "stato": "verificata",
+  "livello": "pubblico"
+ },
+ {
   "id": "straniero-puo-comprare-casa-reciprocita",
   "fase": 1,
   "fase_nome": "Prima di decidere",
@@ -341,6 +516,277 @@
   "stato": "verificata",
   "livello": "pubblico",
   "kb_ref": "KB-CIT-02"
+ },
+ {
+  "id": "costo-vita-maremma",
+  "fase": 1,
+  "fase_nome": "Prima di decidere",
+  "categoria": "Costo della vita",
+  "titolo": {
+   "it": "Maremma: prezzi, distanze e servizi",
+   "en": "Maremma: prices, distances and services"
+  },
+  "sintesi": {
+   "it": "Le quotazioni OMI permettono di confrontare la Maremma con Firenze e il Chianti; i tempi di viaggio verso ospedali, scuole e aeroporti vanno pesati insieme al prezzo.",
+   "en": "OMI quotations let you compare Maremma with Florence and Chianti; travel times to hospitals, schools and airports must be weighed with price."
+  },
+  "perche_non_lo_sai": {
+   "it": "Prezzi più bassi si accompagnano a distanze lunghe da ospedali e scuole internazionali, che pesano nel tempo.",
+   "en": "Lower prices come with long distances to hospitals and international schools, which add up over time."
+  },
+  "profili": [
+   "casale-campagna",
+   "pensionato"
+  ],
+  "comune_specifico": true,
+  "trigger": {
+   "tipo": "sempre"
+  },
+  "priorita": 3,
+  "dolore": 3,
+  "frequenza": 3,
+  "servizio_nostos": "check-2027",
+  "partner_categoria": null,
+  "professionista_obbligatorio": false,
+  "fonti": [
+   {
+    "titolo": "Agenzia delle Entrate – Quotazioni immobiliari OMI",
+    "url": "https://www.agenziaentrate.gov.it/portale/schede/fabbricatiterreni/omi/banche-dati/quotazioni-immobiliari"
+   }
+  ],
+  "verificato": true,
+  "data_verifica": "2026-12-14",
+  "tipo_fonte": "ente-pubblico",
+  "riverifica_entro": "2027-06-14",
+  "stato": "verificata",
+  "livello": "pubblico"
+ },
+ {
+  "id": "costo-vita-versilia",
+  "fase": 1,
+  "fase_nome": "Prima di decidere",
+  "categoria": "Costo della vita",
+  "titolo": {
+   "it": "Versilia: mare, stagionalità e prezzi",
+   "en": "Versilia: seaside, seasonality and prices"
+  },
+  "sintesi": {
+   "it": "Per Versilia e costa le quotazioni OMI aiutano a leggere i prezzi; la stagionalità cambia molto affitti e servizi tra estate e inverno.",
+   "en": "For Versilia and the coast OMI quotations help read prices; seasonality changes rents and services a lot between summer and winter."
+  },
+  "perche_non_lo_sai": {
+   "it": "D'inverno molte località di mare si svuotano e chiudono negozi e ristoranti: chi le ha viste solo d'estate non se lo aspetta.",
+   "en": "In winter many seaside towns empty and shops close: those who saw them only in summer don't expect it."
+  },
+  "profili": [
+   "tutti"
+  ],
+  "comune_specifico": true,
+  "trigger": {
+   "tipo": "sempre"
+  },
+  "priorita": 3,
+  "dolore": 3,
+  "frequenza": 3,
+  "servizio_nostos": "check-2027",
+  "partner_categoria": null,
+  "professionista_obbligatorio": false,
+  "fonti": [
+   {
+    "titolo": "Agenzia delle Entrate – Quotazioni immobiliari OMI",
+    "url": "https://www.agenziaentrate.gov.it/portale/schede/fabbricatiterreni/omi/banche-dati/quotazioni-immobiliari"
+   }
+  ],
+  "verificato": true,
+  "data_verifica": "2026-12-14",
+  "tipo_fonte": "ente-pubblico",
+  "riverifica_entro": "2027-06-14",
+  "stato": "verificata",
+  "livello": "pubblico"
+ },
+ {
+  "id": "imposta-soggiorno-firenze-prova-un-mese",
+  "fase": 1,
+  "fase_nome": "Prima di decidere",
+  "categoria": "Prova",
+  "titolo": {
+   "it": "«Provi a viverci un mese»: affitto breve e imposta di soggiorno",
+   "en": "«Try living here for a month»: short let and tourist tax"
+  },
+  "sintesi": {
+   "it": "Chi soggiorna in una struttura o in un affitto breve a Firenze paga l'imposta di soggiorno per notte, fino a un numero massimo di notti fissato dal Comune.",
+   "en": "Guests in accommodation or short lets in Florence pay a per-night tourist tax, up to a maximum number of nights set by the municipality."
+  },
+  "perche_non_lo_sai": {
+   "it": "Il mese di prova costa più del previsto tra tassa di soggiorno e affitti brevi stagionali.",
+   "en": "The trial month costs more than expected between tourist tax and seasonal short-let prices."
+  },
+  "profili": [
+   "tutti"
+  ],
+  "comune_specifico": true,
+  "trigger": {
+   "tipo": "dopo_arrivo",
+   "giorni_dopo_arrivo": -30,
+   "anticipo_giorni": 30
+  },
+  "priorita": 3,
+  "dolore": 2,
+  "frequenza": 3,
+  "servizio_nostos": "check-2027",
+  "partner_categoria": null,
+  "professionista_obbligatorio": false,
+  "fonti": [
+   {
+    "titolo": "Comune di Firenze – Imposta di soggiorno",
+    "url": "https://www.comune.firenze.it/imposta-di-soggiorno-informati"
+   }
+  ],
+  "verificato": true,
+  "data_verifica": "2026-12-14",
+  "tipo_fonte": "comune",
+  "riverifica_entro": "2027-06-14",
+  "stato": "verificata",
+  "livello": "pubblico"
+ },
+ {
+  "id": "microclima-toscana",
+  "fase": 1,
+  "fase_nome": "Prima di decidere",
+  "categoria": "Clima",
+  "titolo": {
+   "it": "Microclima: inverni umidi e estati calde",
+   "en": "Microclimate: damp winters and hot summers"
+  },
+  "sintesi": {
+   "it": "Il Consorzio LaMMA della Regione Toscana pubblica dati e bollettini meteo-climatici: tra costa, colline e conca fiorentina temperature e umidità cambiano molto. (Non verificato: da confermare sulla fonte ufficiale.)",
+   "en": "Tuscany's LaMMA consortium publishes weather and climate data: between coast, hills and the Florence basin temperature and humidity vary greatly. (Not verified: to be confirmed on the official source.)"
+  },
+  "perche_non_lo_sai": {
+   "it": "Le case di pietra sono fresche d'estate ma umide e fredde d'inverno, e a Firenze l'estate è afosa: nessuno lo dice nelle foto.",
+   "en": "Stone houses are cool in summer but damp and cold in winter, and Florence summers are muggy: photos never show it."
+  },
+  "profili": [
+   "tutti"
+  ],
+  "comune_specifico": false,
+  "trigger": {
+   "tipo": "sempre"
+  },
+  "priorita": 3,
+  "dolore": 3,
+  "frequenza": 4,
+  "servizio_nostos": "check-2027",
+  "partner_categoria": null,
+  "professionista_obbligatorio": false,
+  "fonti": [
+   {
+    "titolo": "Consorzio LaMMA – Chi siamo",
+    "url": "http://www.lamma.toscana.it/en/chi-siamo"
+   }
+  ],
+  "verificato": false,
+  "data_verifica": "2026-12-14",
+  "tipo_fonte": "ente-pubblico",
+  "riverifica_entro": "2027-06-14",
+  "stato": "bozza",
+  "livello": "pubblico"
+ },
+ {
+  "id": "rischio-sismico-comune",
+  "fase": 1,
+  "fase_nome": "Prima di decidere",
+  "categoria": "Rischi",
+  "titolo": {
+   "it": "Il rischio sismico del Comune dove sceglie casa",
+   "en": "Seismic risk in the town where you buy"
+  },
+  "sintesi": {
+   "it": "Ogni Comune italiano ha una classificazione sismica (zone da 1 a 4) pubblicata dalla Protezione civile: incide su costruzioni, ristrutturazioni e assicurazioni.",
+   "en": "Every Italian municipality has a seismic classification (zones 1 to 4) published by Civil Protection: it affects building, renovation and insurance."
+  },
+  "perche_non_lo_sai": {
+   "it": "Chi arriva non associa la Toscana ai terremoti, ma la classificazione cambia da comune a comune e va guardata prima di comprare.",
+   "en": "Newcomers don't associate Tuscany with earthquakes, but the classification varies by town and should be checked before buying."
+  },
+  "profili": [
+   "casa-proprieta",
+   "casale-campagna"
+  ],
+  "comune_specifico": true,
+  "trigger": {
+   "tipo": "sempre"
+  },
+  "priorita": 3,
+  "dolore": 3,
+  "frequenza": 2,
+  "servizio_nostos": "check-2027",
+  "partner_categoria": null,
+  "professionista_obbligatorio": false,
+  "fonti": [
+   {
+    "titolo": "Protezione civile – Classificazione sismica",
+    "url": "https://rischi.protezionecivile.gov.it/it/approfondimento/classificazione-sismica/"
+   }
+  ],
+  "verificato": true,
+  "data_verifica": "2026-12-14",
+  "tipo_fonte": "ente-pubblico",
+  "riverifica_entro": "2027-06-14",
+  "stato": "verificata",
+  "livello": "pubblico"
+ },
+ {
+  "id": "aeroporto-firenze-tramvia",
+  "fase": 1,
+  "fase_nome": "Prima di decidere",
+  "categoria": "Trasporti",
+  "titolo": {
+   "it": "Come arrivo in centro a Firenze dall'aeroporto di Peretola con la tramvia?",
+   "en": "How do I get to central Florence from Peretola airport by tram?"
+  },
+  "sintesi": {
+   "it": "Con la linea T2 della tramvia, che collega l'aeroporto di Peretola con il centro di Firenze in circa 20 minuti. La fermata «Peretola Aeroporto» è a circa 2 minuti a piedi dagli arrivi e dalle partenze.",
+   "en": "Take tramway line T2, which links Peretola airport with the centre of Florence in about 20 minutes. The «Peretola Aeroporto» stop is about a 2-minute walk from arrivals and departures."
+  },
+  "perche_non_lo_sai": {
+   "it": "Dall'aeroporto di Firenze la tramvia porta in centro senza taxi, ma molti non lo sanno all'arrivo.",
+   "en": "From Florence airport the tram reaches the centre without a taxi, but many don't know on arrival."
+  },
+  "profili": [
+   "tutti"
+  ],
+  "comune_specifico": false,
+  "trigger": {
+   "tipo": "sempre"
+  },
+  "priorita": 2,
+  "dolore": 1,
+  "frequenza": 3,
+  "servizio_nostos": null,
+  "partner_categoria": null,
+  "professionista_obbligatorio": false,
+  "fonti": [
+   {
+    "titolo": "GEST (tramvia di Firenze) – Aeroporto",
+    "url": "https://www.gestramvia.it/aeroporto/"
+   },
+   {
+    "titolo": "GEST – Biglietti",
+    "url": "https://www.gestramvia.it/biglietti/"
+   },
+   {
+    "titolo": "GEST – Servizi",
+    "url": "https://www.gestramvia.it/servizi/"
+   }
+  ],
+  "verificato": true,
+  "data_verifica": "2026-12-14",
+  "tipo_fonte": "ente-pubblico",
+  "riverifica_entro": "2027-06-14",
+  "stato": "verificata",
+  "livello": "pubblico",
+  "kb_ref": "KB-TRA-04"
  },
  {
   "id": "apostille-legalizzazione-documenti",
@@ -1132,7 +1578,7 @@
   "kb_ref": "KB-VIT-01"
  },
  {
-  "id": "questura-firenze-appuntamento-impronte",
+  "id": "questura-appuntamento-impronte",
   "fase": 2,
   "fase_nome": "Entrare in regola",
   "categoria": "Permesso di soggiorno",
@@ -1179,7 +1625,10 @@
   "riverifica_entro": "2027-06-14",
   "stato": "bozza",
   "livello": "pubblico",
-  "kb_ref": "KB-PER-04"
+  "kb_ref": "KB-PER-04",
+  "alias": [
+   "questura-firenze-appuntamento-impronte"
+  ]
  },
  {
   "id": "traduzione-giurata",
@@ -1320,6 +1769,51 @@
   "kb_ref": "KB-DOC-05"
  },
  {
+  "id": "anagrafe-animali-toscana-microchip",
+  "fase": 2,
+  "fase_nome": "Entrare in regola",
+  "categoria": "Animali",
+  "titolo": {
+   "it": "Iscrivere cane o gatto all'anagrafe regionale",
+   "en": "Registering your dog or cat in the regional registry"
+  },
+  "sintesi": {
+   "it": "In Toscana i cani vanno identificati con microchip e iscritti all'anagrafe degli animali d'affezione; il cambio di residenza va comunicato.",
+   "en": "In Tuscany dogs must be microchipped and registered in the pet registry; a change of residence must be reported."
+  },
+  "perche_non_lo_sai": {
+   "it": "Il microchip estero non basta: l'animale va registrato anche nell'anagrafe toscana.",
+   "en": "A foreign microchip isn't enough: the pet must also be entered in the Tuscan registry."
+  },
+  "profili": [
+   "animali"
+  ],
+  "comune_specifico": false,
+  "trigger": {
+   "tipo": "dopo_arrivo",
+   "giorni_dopo_arrivo": 30,
+   "anticipo_giorni": 10
+  },
+  "priorita": 3,
+  "dolore": 2,
+  "frequenza": 3,
+  "servizio_nostos": "concierge",
+  "partner_categoria": "veterinario",
+  "professionista_obbligatorio": false,
+  "fonti": [
+   {
+    "titolo": "Regione Toscana – Anagrafe animali d'affezione",
+    "url": "https://www.regione.toscana.it/anagrafe-animali-d-affezione"
+   }
+  ],
+  "verificato": true,
+  "data_verifica": "2026-12-14",
+  "tipo_fonte": "ente-pubblico",
+  "riverifica_entro": "2027-06-14",
+  "stato": "verificata",
+  "livello": "pubblico"
+ },
+ {
   "id": "coniuge-straniero-di-cittadino-italiano",
   "fase": 2,
   "fase_nome": "Entrare in regola",
@@ -1363,6 +1857,52 @@
   "stato": "bozza",
   "livello": "pubblico",
   "kb_ref": "KB-PER-11"
+ },
+ {
+  "id": "dichiarazione-di-valore-titolo",
+  "fase": 2,
+  "fase_nome": "Entrare in regola",
+  "categoria": "Documenti",
+  "titolo": {
+   "it": "Dichiarazione di valore del titolo di studio",
+   "en": "Declaration of value of your qualification"
+  },
+  "sintesi": {
+   "it": "Per iscriversi all'università o per alcuni riconoscimenti serve la dichiarazione di valore, rilasciata dalla rappresentanza diplomatica italiana nel Paese del titolo, o un attestato equivalente.",
+   "en": "University enrolment and some recognitions require a declaration of value, issued by the Italian diplomatic mission in the country of the qualification, or an equivalent statement."
+  },
+  "perche_non_lo_sai": {
+   "it": "Si chiede nel Paese d'origine: dall'Italia diventa lungo e complicato.",
+   "en": "It's issued in the home country: from Italy it becomes slow and complicated."
+  },
+  "profili": [
+   "tutti",
+   "studente"
+  ],
+  "comune_specifico": false,
+  "trigger": {
+   "tipo": "dopo_arrivo",
+   "giorni_dopo_arrivo": -60,
+   "anticipo_giorni": 60
+  },
+  "priorita": 3,
+  "dolore": 3,
+  "frequenza": 2,
+  "servizio_nostos": "trasferimento-2027",
+  "partner_categoria": "traduttore",
+  "professionista_obbligatorio": false,
+  "fonti": [
+   {
+    "titolo": "MIM – Dichiarazione di valore",
+    "url": "https://www.mim.gov.it/dichiarazione-di-valore1"
+   }
+  ],
+  "verificato": true,
+  "data_verifica": "2026-12-14",
+  "tipo_fonte": "ente-pubblico",
+  "riverifica_entro": "2027-06-14",
+  "stato": "verificata",
+  "livello": "pubblico"
  },
  {
   "id": "patente-ue-conversione",
@@ -1646,6 +2186,62 @@
   "kb_ref": "KB-RES-14"
  },
  {
+  "id": "dichiarazione-730-scadenza",
+  "fase": 3,
+  "fase_nome": "Fisco e patrimonio",
+  "categoria": "Fisco",
+  "titolo": {
+   "it": "Dichiarazione dei redditi: il 730 entro il 30 settembre",
+   "en": "Tax return: Form 730 by 30 September"
+  },
+  "sintesi": {
+   "it": "La dichiarazione precompilata è disponibile in primavera; il 730 si presenta entro il 30 settembre, il modello Redditi persone fisiche online entro il 31 ottobre.",
+   "en": "The pre-filled return is available in spring; Form 730 is due by 30 September, the Redditi PF form online by 31 October."
+  },
+  "perche_non_lo_sai": {
+   "it": "Il primo anno da residente fiscale arriva la prima dichiarazione italiana, con redditi e beni esteri da indicare: è facile non sapere nemmeno di doverla fare.",
+   "en": "The first year as tax resident brings the first Italian return, with foreign income and assets to report: it's easy not to know you must file at all."
+  },
+  "profili": [
+   "tutti"
+  ],
+  "comune_specifico": false,
+  "trigger": {
+   "tipo": "data_annuale",
+   "data": "09-30",
+   "anticipo_giorni": 45
+  },
+  "trigger_extra": [
+   {
+    "tipo": "data_annuale",
+    "data": "10-31",
+    "anticipo_giorni": 45
+   }
+  ],
+  "priorita": 5,
+  "dolore": 4,
+  "frequenza": 5,
+  "servizio_nostos": "essenziale-plus",
+  "partner_categoria": "commercialista",
+  "professionista_obbligatorio": true,
+  "fonti": [
+   {
+    "titolo": "Agenzia delle Entrate – Precompilata, scadenze",
+    "url": "https://infoprecompilata.agenziaentrate.gov.it/portale/scadenze"
+   },
+   {
+    "titolo": "Agenzia delle Entrate – Quando e come presentare il 730/2026",
+    "url": "https://www.agenziaentrate.gov.it/portale/quando-e-come-presentare-il-730-2026-cittadini"
+   }
+  ],
+  "verificato": true,
+  "data_verifica": "2026-12-14",
+  "tipo_fonte": "ente-pubblico",
+  "riverifica_entro": "2027-06-14",
+  "stato": "verificata",
+  "livello": "pubblico"
+ },
+ {
   "id": "flat-tax-neo-residenti",
   "fase": 3,
   "fase_nome": "Fisco e patrimonio",
@@ -1655,8 +2251,8 @@
    "en": "How does the substitute tax for new residents work (the €300,000 flat tax)?"
   },
   "sintesi": {
-   "it": "Chi trasferisce la residenza fiscale in Italia dopo il 1° gennaio 2026 può optare per un'imposta sostitutiva forfettaria di 300.000 € l'anno (prima 200.000 €) sui redditi prodotti all'estero; per i familiari che aderiscono sono 50.000 € (prima 25.000 €). (Non verificato: da confermare sulla fonte ufficiale.)",
-   "en": "People who move their tax residence to Italy after 1 January 2026 can opt for a flat substitute tax of €300,000 a year (previously €200,000) on foreign-source income; €50,000 (previously €25,000) for each family member who joins. (Not verified: to be confirmed on the official source.)"
+   "it": "Chi trasferisce la residenza fiscale in Italia dal 1° gennaio 2026 può optare per un'imposta sostitutiva forfettaria di 300.000 € l'anno sui redditi prodotti all'estero; per ogni familiare che aderisce sono 50.000 €. Per chi si è trasferito prima, l'importo dipende dalla data: 200.000 € (+25.000 € a familiare) per i trasferimenti successivi al 10 agosto…",
+   "en": "People who move their tax residence to Italy from 1 January 2026 can opt for a flat substitute tax of €300,000 a year on foreign-source income; €50,000 for each family member who joins. For those who moved earlier, the amount depends on the date: €200,000 (+€25,000 per family member) for moves after 10 August 2024 and up to 31 December 2025; €100,000…"
   },
   "perche_non_lo_sai": {
    "it": "L'opzione si esercita nella prima dichiarazione utile: chi aspetta un anno può perderla per quel periodo.",
@@ -1679,13 +2275,37 @@
    {
     "titolo": "Agenzia delle Entrate (Fisco Oggi) – Regime agevolato dei neo residenti, importi maggiorati (6/2/2026)",
     "url": "https://www.fiscooggi.it/portale/-/regime-agevolato-dei-neo-residenti-maggiorati-gli-importi-forfettari"
+   },
+   {
+    "titolo": "Agenzia delle Entrate (Fisco Oggi) – Regime agevolato dei neo residenti, importi maggiorati (6/2/2026)",
+    "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2026-06-19;117:1~art246"
+   },
+   {
+    "titolo": "Agenzia delle Entrate (Fisco Oggi) – Regime agevolato dei neo residenti, importi maggiorati (6/2/2026)",
+    "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2026-06-19;117:1~art376"
+   },
+   {
+    "titolo": "Agenzia delle Entrate (Fisco Oggi) – Regime agevolato dei neo residenti, importi maggiorati (6/2/2026)",
+    "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2026-06-19;117:1~art377"
+   },
+   {
+    "titolo": "Agenzia delle Entrate (Fisco Oggi) – Regime agevolato dei neo residenti, importi maggiorati (6/2/2026)",
+    "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:2025-12-30;199~art1"
+   },
+   {
+    "titolo": "Agenzia delle Entrate (Fisco Oggi) – Regime agevolato dei neo residenti, importi maggiorati (6/2/2026)",
+    "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legge:2024-08-09;113~art2"
+   },
+   {
+    "titolo": "Agenzia delle Entrate (Fisco Oggi) – Regime agevolato dei neo residenti, importi maggiorati (6/2/2026)",
+    "url": "https://www.gazzettaufficiale.it/eli/gu/2016/12/21/297/so/57/sg/pdf"
    }
   ],
-  "verificato": false,
+  "verificato": true,
   "data_verifica": "2026-12-14",
   "tipo_fonte": "ente-pubblico",
   "riverifica_entro": "2027-06-14",
-  "stato": "bozza",
+  "stato": "verificata",
   "livello": "pubblico",
   "kb_ref": "KB-TAX-04"
  },
@@ -1736,6 +2356,52 @@
   "kb_ref": "KB-TAX-02"
  },
  {
+  "id": "quadro-rw-beni-esteri",
+  "fase": 3,
+  "fase_nome": "Fisco e patrimonio",
+  "categoria": "Fisco",
+  "titolo": {
+   "it": "Quadro RW: dichiarare conti, investimenti e case all'estero",
+   "en": "Form RW: reporting foreign accounts, investments and homes"
+  },
+  "sintesi": {
+   "it": "Il residente fiscale in Italia deve indicare nel quadro RW della dichiarazione le attività finanziarie e gli immobili detenuti all'estero.",
+   "en": "Italian tax residents must report foreign financial assets and real estate in section RW of their return."
+  },
+  "perche_non_lo_sai": {
+   "it": "Il conto corrente rimasto nel Paese d'origine sembra «normale», ma per il fisco italiano va dichiarato ogni anno.",
+   "en": "The bank account left in your home country looks «normal», but Italian tax rules require reporting it every year."
+  },
+  "profili": [
+   "tutti",
+   "patrimonio"
+  ],
+  "comune_specifico": false,
+  "trigger": {
+   "tipo": "data_annuale",
+   "data": "10-31",
+   "anticipo_giorni": 45
+  },
+  "priorita": 5,
+  "dolore": 4,
+  "frequenza": 4,
+  "servizio_nostos": "essenziale-plus",
+  "partner_categoria": "commercialista",
+  "professionista_obbligatorio": true,
+  "fonti": [
+   {
+    "titolo": "Agenzia delle Entrate – Quadro RW",
+    "url": "https://infoprecompilata.agenziaentrate.gov.it/portale/quadro-rw"
+   }
+  ],
+  "verificato": true,
+  "data_verifica": "2026-12-14",
+  "tipo_fonte": "ente-pubblico",
+  "riverifica_entro": "2027-06-14",
+  "stato": "verificata",
+  "livello": "pubblico"
+ },
+ {
   "id": "regime-impatriati",
   "fase": 3,
   "fase_nome": "Fisco e patrimonio",
@@ -1775,14 +2441,30 @@
     "url": "https://def.finanze.it/DocTribFrontend/executePrintArticolo.do?articolo=Articolo+5&codiceOrdinamento=0000000000000050000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000&id=%7BE12E75F1-08F0-419E-B896-5435658FCB09%7D"
    },
    {
-    "titolo": "Agenzia delle Entrate – Risposta a interpello n. 82/2026",
+    "titolo": "MEF Dipartimento Finanze (DEF) – D.Lgs. 209/2023, art. 5 (impatriati)",
     "url": "https://www.agenziaentrate.gov.it/portale/documents/20143/9761612/Risposta+n.+82_2026/15959ef8-1432-3a70-8af0-beb4d6b9b795"
+   },
+   {
+    "titolo": "MEF Dipartimento Finanze (DEF) – D.Lgs. 209/2023, art. 5 (impatriati)",
+    "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2026-06-19;117:1~art225"
+   },
+   {
+    "titolo": "MEF Dipartimento Finanze (DEF) – D.Lgs. 209/2023, art. 5 (impatriati)",
+    "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2026-06-19;117:1~art246"
+   },
+   {
+    "titolo": "MEF Dipartimento Finanze (DEF) – D.Lgs. 209/2023, art. 5 (impatriati)",
+    "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2026-06-19;117:1~art376"
+   },
+   {
+    "titolo": "MEF Dipartimento Finanze (DEF) – D.Lgs. 209/2023, art. 5 (impatriati)",
+    "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:2025-09-23;132~art22"
    }
   ],
   "verificato": true,
   "data_verifica": "2026-12-14",
-  "tipo_fonte": "altro",
-  "riverifica_entro": "2027-03-14",
+  "tipo_fonte": "ente-pubblico",
+  "riverifica_entro": "2027-06-14",
   "stato": "verificata",
   "livello": "pubblico",
   "kb_ref": "KB-TAX-03"
@@ -1801,8 +2483,8 @@
    "en": "It exists, but it does not apply in Tuscany: the 7% flat tax on foreign income for nine years applies only to those who move their residence to municipalities of up to 30,000 inhabitants in Sicily, Calabria, Sardinia, Campania, Basilicata, Abruzzo, Molise and Puglia, or in the 2009 and 2016 earthquake areas."
   },
   "perche_non_lo_sai": {
-   "it": "Vale solo in alcuni comuni piccoli del Sud e di poche zone del Centro: in Toscana va verificato comune per comune.",
-   "en": "It applies only in some small towns in the South and a few central areas: in Tuscany it must be checked town by town."
+   "it": "Molti lo leggono sui giornali esteri come «Italia al 7%», ma vale solo nei comuni fino a 30.000 abitanti di alcune regioni del Sud e delle aree del sisma: in Toscana no.",
+   "en": "Foreign press calls it «Italy at 7%», but it applies only in towns up to 30,000 inhabitants in some southern regions and earthquake areas: not in Tuscany."
   },
   "profili": [
    "pensionato"
@@ -1821,6 +2503,14 @@
    {
     "titolo": "Agenzia delle Entrate – Regime opzionale per i pensionati esteri: che cos'è (agg. 8/5/2026)",
     "url": "https://www.agenziaentrate.gov.it/portale/schede/agevolazioni/regime-opzionale-per-i-pensionati-esteri-che-cose"
+   },
+   {
+    "titolo": "Normattiva – D.Lgs. 117/2026, Testo unico imposte sui redditi, art. 247 (testo vigente dal 7/8/2026)",
+    "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2026-06-19;117:1~art247"
+   },
+   {
+    "titolo": "Gazzetta Ufficiale – D.Lgs. 141/2026, art. 2, lett. ss) (30.000 abitanti nell'art. 247)",
+    "url": "https://www.gazzettaufficiale.it/eli/gu/2026/08/06/181/so/28/sg/pdf"
    }
   ],
   "verificato": true,
@@ -1867,6 +2557,18 @@
    {
     "titolo": "Agenzia delle Entrate – Circolare 20/E del 4/11/2024 (comunicato stampa: residenza fiscale)",
     "url": "https://www.agenziaentrate.gov.it/portale/documents/20143/6521409/045_Com.+st.+Circolare+residenza+fiscale+04.11.24/3a0b0a1e-f55f-a11d-eae5-682b9c8bb92c"
+   },
+   {
+    "titolo": "Agenzia delle Entrate – Circolare 20/E del 4/11/2024 (comunicato stampa: residenza fiscale)",
+    "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2026-06-19;117:1~art2"
+   },
+   {
+    "titolo": "Agenzia delle Entrate – Circolare 20/E del 4/11/2024 (comunicato stampa: residenza fiscale)",
+    "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2026-06-19;117:1~art376"
+   },
+   {
+    "titolo": "Agenzia delle Entrate – Circolare 20/E del 4/11/2024 (comunicato stampa: residenza fiscale)",
+    "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2026-06-19;117:1~art377"
    }
   ],
   "verificato": true,
@@ -1876,6 +2578,100 @@
   "stato": "verificata",
   "livello": "pubblico",
   "kb_ref": "KB-TAX-01"
+ },
+ {
+  "id": "convenzioni-doppia-imposizione",
+  "fase": 3,
+  "fase_nome": "Fisco e patrimonio",
+  "categoria": "Fisco",
+  "titolo": {
+   "it": "Convenzioni contro le doppie imposizioni",
+   "en": "Double taxation treaties"
+  },
+  "sintesi": {
+   "it": "L'Italia ha convenzioni con molti Paesi che stabiliscono dove si paga l'imposta su stipendi, pensioni, dividendi e immobili e come si recupera quella pagata all'estero.",
+   "en": "Italy has treaties with many countries setting where tax is due on salaries, pensions, dividends and property and how to recover tax paid abroad."
+  },
+  "perche_non_lo_sai": {
+   "it": "Senza conoscere la convenzione del proprio Paese si rischia di pagare due volte o di perdere il credito d'imposta.",
+   "en": "Without knowing your country's treaty you risk paying twice or losing the tax credit."
+  },
+  "profili": [
+   "tutti",
+   "pensionato",
+   "dipendente-remoto",
+   "patrimonio"
+  ],
+  "comune_specifico": false,
+  "trigger": {
+   "tipo": "dopo_arrivo",
+   "giorni_dopo_arrivo": 0,
+   "anticipo_giorni": 90
+  },
+  "priorita": 4,
+  "dolore": 4,
+  "frequenza": 3,
+  "servizio_nostos": "essenziale-plus",
+  "partner_categoria": "commercialista",
+  "professionista_obbligatorio": true,
+  "fonti": [
+   {
+    "titolo": "MEF – Convenzioni per evitare le doppie imposizioni",
+    "url": "https://www.finanze.gov.it/it/Fiscalita-dellUnione-europea-e-internazionale/convenzioni-e-accordi/convenzioni-per-evitare-le-doppie-imposizioni/"
+   }
+  ],
+  "verificato": true,
+  "data_verifica": "2026-12-14",
+  "tipo_fonte": "ente-pubblico",
+  "riverifica_entro": "2027-06-14",
+  "stato": "verificata",
+  "livello": "pubblico"
+ },
+ {
+  "id": "ivafe-attivita-finanziarie-estero",
+  "fase": 3,
+  "fase_nome": "Fisco e patrimonio",
+  "categoria": "Fisco",
+  "titolo": {
+   "it": "IVAFE: l'imposta sui conti e investimenti all'estero",
+   "en": "IVAFE: tax on foreign accounts and investments"
+  },
+  "sintesi": {
+   "it": "I residenti che detengono attività finanziarie all'estero pagano l'IVAFE, si versa con le stesse scadenze del saldo IRPEF.",
+   "en": "Residents holding financial assets abroad pay IVAFE, due on the same dates as the income-tax balance."
+  },
+  "perche_non_lo_sai": {
+   "it": "È l'equivalente del bollo sui conti italiani, ma per quelli esteri nessuna banca lo trattiene: va calcolato e pagato da sé.",
+   "en": "It mirrors the stamp duty on Italian accounts, but no foreign bank withholds it: you must calculate and pay it yourself."
+  },
+  "profili": [
+   "patrimonio",
+   "tutti"
+  ],
+  "comune_specifico": false,
+  "trigger": {
+   "tipo": "data_annuale",
+   "data": "06-30",
+   "anticipo_giorni": 30
+  },
+  "priorita": 4,
+  "dolore": 3,
+  "frequenza": 4,
+  "servizio_nostos": "essenziale-plus",
+  "partner_categoria": "commercialista",
+  "professionista_obbligatorio": true,
+  "fonti": [
+   {
+    "titolo": "Agenzia delle Entrate – Cos'è l'IVAFE",
+    "url": "https://www.agenziaentrate.gov.it/portale/schede/pagamenti/imposta-valore-att-estero-ivafe/cosa-ivafe"
+   }
+  ],
+  "verificato": true,
+  "data_verifica": "2026-12-14",
+  "tipo_fonte": "ente-pubblico",
+  "riverifica_entro": "2027-06-14",
+  "stato": "verificata",
+  "livello": "pubblico"
  },
  {
   "id": "ivie-casa-estero",
@@ -1923,6 +2719,60 @@
   "stato": "verificata",
   "livello": "pubblico",
   "kb_ref": "KB-TAX-07"
+ },
+ {
+  "id": "casa-imu-pagamento",
+  "fase": 4,
+  "fase_nome": "Casa",
+  "categoria": "Casa",
+  "titolo": {
+   "it": "IMU: acconto il 16 giugno, saldo il 16 dicembre",
+   "en": "IMU property tax: 16 June and 16 December"
+  },
+  "sintesi": {
+   "it": "Chi possiede un immobile diverso dall'abitazione principale (o un'abitazione di lusso) paga l'IMU in due rate: acconto entro il 16 giugno, saldo entro il 16 dicembre. Le aliquote le decide il Comune.",
+   "en": "Owners of property other than the main home (or a luxury main home) pay IMU in two instalments: by 16 June and by 16 December. Rates are set by each municipality."
+  },
+  "perche_non_lo_sai": {
+   "it": "Nessuno manda un bollettino: il calcolo e il pagamento con F24 spettano al proprietario, anche se vive all'estero.",
+   "en": "No bill arrives: calculating and paying by F24 is the owner's job, even when living abroad."
+  },
+  "profili": [
+   "casa-proprieta",
+   "casale-campagna",
+   "patrimonio"
+  ],
+  "comune_specifico": true,
+  "trigger": {
+   "tipo": "data_annuale",
+   "data": "06-16",
+   "anticipo_giorni": 21
+  },
+  "trigger_extra": [
+   {
+    "tipo": "data_annuale",
+    "data": "12-16",
+    "anticipo_giorni": 21
+   }
+  ],
+  "priorita": 5,
+  "dolore": 4,
+  "frequenza": 5,
+  "servizio_nostos": "essenziale",
+  "partner_categoria": "commercialista",
+  "professionista_obbligatorio": false,
+  "fonti": [
+   {
+    "titolo": "MEF Dipartimento Finanze – IMU, versamenti",
+    "url": "https://www.finanze.gov.it/it/fiscalita/fiscalita-regionale-e-locale/Imposta-municipale-propria-IMU/disciplina-del-tributo/versamenti/"
+   }
+  ],
+  "verificato": true,
+  "data_verifica": "2026-12-14",
+  "tipo_fonte": "ente-pubblico",
+  "riverifica_entro": "2027-06-14",
+  "stato": "verificata",
+  "livello": "pubblico"
  },
  {
   "id": "imposte-acquisto-casa",
@@ -1973,6 +2823,101 @@
   "stato": "verificata",
   "livello": "pubblico",
   "kb_ref": "KB-CAS-03"
+ },
+ {
+  "id": "casa-abbruciamenti-divieto",
+  "fase": 4,
+  "fase_nome": "Casa",
+  "categoria": "Casale",
+  "titolo": {
+   "it": "Bruciare sterpaglie: divieti nel periodo a rischio incendi",
+   "en": "Burning garden waste: bans in the fire-risk season"
+  },
+  "sintesi": {
+   "it": "In Toscana l'abbruciamento di residui vegetali è regolato dalla legge forestale e vietato nel periodo a rischio incendi fissato dalla Regione.",
+   "en": "In Tuscany burning plant waste is governed by forestry law and banned during the fire-risk period set by the Region."
+  },
+  "perche_non_lo_sai": {
+   "it": "Con un casale e un uliveto si pensa di poter bruciare le potature come in campagna: d'estate è vietato e le sanzioni sono pesanti.",
+   "en": "With a farmhouse and olive grove people assume they can burn prunings as country folk do: in summer it's banned and fines are heavy."
+  },
+  "profili": [
+   "casale-campagna"
+  ],
+  "comune_specifico": false,
+  "trigger": {
+   "tipo": "data_annuale",
+   "data": "07-01",
+   "anticipo_giorni": 14
+  },
+  "priorita": 4,
+  "dolore": 3,
+  "frequenza": 4,
+  "servizio_nostos": "casa-custodita",
+  "partner_categoria": null,
+  "professionista_obbligatorio": false,
+  "fonti": [
+   {
+    "titolo": "Regione Toscana – Prevenire gli incendi: le norme",
+    "url": "https://www.regione.toscana.it/-/prevenire-gli-incendi-le-norme"
+   }
+  ],
+  "verificato": true,
+  "data_verifica": "2026-12-14",
+  "tipo_fonte": "ente-pubblico",
+  "riverifica_entro": "2027-06-14",
+  "stato": "verificata",
+  "livello": "pubblico"
+ },
+ {
+  "id": "casa-tari-iscrizione",
+  "fase": 4,
+  "fase_nome": "Casa",
+  "categoria": "Casa",
+  "titolo": {
+   "it": "Come funziona la tassa sui rifiuti (TARI) quando prendo casa a Firenze?",
+   "en": "How does the waste tax (TARI) work when I rent a home in Florence?"
+  },
+  "sintesi": {
+   "it": "La TARI è dovuta da chiunque possieda o detenga immobili che possono produrre rifiuti. Chi si trasferisce, diventa proprietario (anche senza residenza), lascia la casa o cambia la superficie deve comunicarlo entro 60 giorni ad Alia Spa.",
+   "en": "TARI is due by anyone who owns or holds premises that can produce waste. Anyone who moves in, becomes an owner (even without residence), leaves the home or changes its floor area must report it within 60 days to Alia Spa."
+  },
+  "perche_non_lo_sai": {
+   "it": "La TARI va dichiarata dall'occupante, anche in affitto: se non lo fa arriva l'accertamento con sanzioni.",
+   "en": "TARI must be declared by the occupant, tenants included: otherwise an assessment with penalties follows."
+  },
+  "profili": [
+   "casa-affitto",
+   "casa-proprieta"
+  ],
+  "comune_specifico": true,
+  "trigger": {
+   "tipo": "evento",
+   "evento": "nuova-casa",
+   "anticipo_giorni": 0
+  },
+  "priorita": 4,
+  "dolore": 3,
+  "frequenza": 4,
+  "servizio_nostos": "essenziale",
+  "partner_categoria": null,
+  "professionista_obbligatorio": false,
+  "fonti": [
+   {
+    "titolo": "Comune di Firenze – TARI (tassa sui rifiuti)",
+    "url": "https://www.comune.firenze.it/servizi/tributi-finanze-e-contravvenzioni/tari-tassa-sui-rifiuti"
+   }
+  ],
+  "verificato": true,
+  "data_verifica": "2026-12-14",
+  "tipo_fonte": "comune",
+  "riverifica_entro": "2027-06-14",
+  "stato": "verificata",
+  "livello": "pubblico",
+  "kb_ref": "KB-VIT-03",
+  "alias": [
+   "tari-iscrizione-firenze"
+  ]
  },
  {
   "id": "durata-contratti-4-4-3-2-transitorio",
@@ -2076,6 +3021,52 @@
   "kb_ref": "KB-CAS-05"
  },
  {
+  "id": "preliminare-registrazione-30-giorni",
+  "fase": 4,
+  "fase_nome": "Casa",
+  "categoria": "Acquisto casa",
+  "titolo": {
+   "it": "Il compromesso va registrato entro 30 giorni",
+   "en": "The preliminary contract must be registered within 30 days"
+  },
+  "sintesi": {
+   "it": "Il contratto preliminare di compravendita (compromesso) va registrato all'Agenzia delle Entrate entro 30 giorni dalla sottoscrizione, con imposta di registro e bollo.",
+   "en": "The preliminary sale contract must be registered with the Revenue Agency within 30 days of signing, paying registration and stamp duty."
+  },
+  "perche_non_lo_sai": {
+   "it": "Firmato il compromesso molti credono che resti tutto fermo fino al notaio: invece c'è un adempimento con costi e scadenza.",
+   "en": "After signing many assume nothing happens until the notary: in fact there is a filing with costs and a deadline."
+  },
+  "profili": [
+   "casa-proprieta",
+   "casale-campagna"
+  ],
+  "comune_specifico": false,
+  "trigger": {
+   "tipo": "evento",
+   "evento": "firma-compromesso",
+   "anticipo_giorni": 0
+  },
+  "priorita": 4,
+  "dolore": 4,
+  "frequenza": 2,
+  "servizio_nostos": "essenziale-plus",
+  "partner_categoria": "notaio",
+  "professionista_obbligatorio": true,
+  "fonti": [
+   {
+    "titolo": "Agenzia delle Entrate – Contratto preliminare di compravendita",
+    "url": "https://www.agenziaentrate.gov.it/portale/contratto-preliminare-di-compravendita/infogen-contratto-preliminare-di-compravendita-professionisti"
+   }
+  ],
+  "verificato": true,
+  "data_verifica": "2026-12-14",
+  "tipo_fonte": "ente-pubblico",
+  "riverifica_entro": "2027-06-14",
+  "stato": "verificata",
+  "livello": "pubblico"
+ },
+ {
   "id": "registrazione-contratto-affitto-30-giorni",
   "fase": 4,
   "fase_nome": "Casa",
@@ -2122,21 +3113,67 @@
   "kb_ref": "KB-CAS-01"
  },
  {
-  "id": "tari-iscrizione-firenze",
+  "id": "utenze-luce-gas-bolletta",
   "fase": 4,
   "fase_nome": "Casa",
   "categoria": "Casa",
   "titolo": {
-   "it": "Come funziona la tassa sui rifiuti (TARI) quando prendo casa a Firenze?",
-   "en": "How does the waste tax (TARI) work when I rent a home in Florence?"
+   "it": "Luce e gas: attivare il contratto e leggere la bolletta",
+   "en": "Electricity and gas: activating contracts and reading the bill"
   },
   "sintesi": {
-   "it": "La TARI è dovuta da chiunque possieda o detenga immobili che possono produrre rifiuti. Chi si trasferisce, diventa proprietario (anche senza residenza), lascia la casa o cambia la superficie deve comunicarlo entro 60 giorni ad Alia Spa.",
-   "en": "TARI is due by anyone who owns or holds premises that can produce waste. Anyone who moves in, becomes an owner (even without residence), leaves the home or changes its floor area must report it within 60 days to Alia Spa."
+   "it": "Per luce e gas si sceglie un fornitore sul mercato libero; l'Autorità ARERA spiega come leggere la bolletta e confrontare le offerte.",
+   "en": "For electricity and gas you choose a supplier on the free market; the regulator ARERA explains how to read bills and compare offers."
   },
   "perche_non_lo_sai": {
-   "it": "La TARI va dichiarata dall'occupante, anche in affitto: se non lo fa arriva l'accertamento con sanzioni.",
-   "en": "TARI must be declared by the occupant, tenants included: otherwise an assessment with penalties follows."
+   "it": "Volture, subentri e codici POD/PDR rallentano l'ingresso in casa: senza saperlo si resta giorni senza gas.",
+   "en": "Transfers, takeovers and POD/PDR codes slow moving in: unaware, you can be days without gas."
+  },
+  "profili": [
+   "casa-affitto",
+   "casa-proprieta"
+  ],
+  "comune_specifico": false,
+  "trigger": {
+   "tipo": "evento",
+   "evento": "nuova-casa",
+   "anticipo_giorni": 14
+  },
+  "priorita": 4,
+  "dolore": 3,
+  "frequenza": 4,
+  "servizio_nostos": "concierge",
+  "partner_categoria": null,
+  "professionista_obbligatorio": false,
+  "fonti": [
+   {
+    "titolo": "ARERA – La bolletta",
+    "url": "https://www.arera.it/bolletta"
+   }
+  ],
+  "verificato": true,
+  "data_verifica": "2026-12-14",
+  "tipo_fonte": "ente-pubblico",
+  "riverifica_entro": "2027-06-14",
+  "stato": "verificata",
+  "livello": "pubblico"
+ },
+ {
+  "id": "acqua-contratto-publiacqua",
+  "fase": 4,
+  "fase_nome": "Casa",
+  "categoria": "Casa",
+  "titolo": {
+   "it": "Acqua: voltura o nuovo contratto",
+   "en": "Water: transfer or new contract"
+  },
+  "sintesi": {
+   "it": "Nell'area fiorentina il servizio idrico è gestito da Publiacqua: voltura o nuovo contratto si chiedono con i documenti indicati dal gestore.",
+   "en": "In the Florence area water is run by Publiacqua: transfers or new contracts require the documents listed by the operator."
+  },
+  "perche_non_lo_sai": {
+   "it": "Il gestore cambia da zona a zona, e in campagna l'acqua può arrivare da pozzo e non dalla rete.",
+   "en": "The operator varies by area, and in the countryside water may come from a well, not the mains."
   },
   "profili": [
    "casa-affitto",
@@ -2146,27 +3183,26 @@
   "trigger": {
    "tipo": "evento",
    "evento": "nuova-casa",
-   "anticipo_giorni": 0
+   "anticipo_giorni": 14
   },
-  "priorita": 4,
-  "dolore": 3,
-  "frequenza": 4,
-  "servizio_nostos": "essenziale",
+  "priorita": 3,
+  "dolore": 2,
+  "frequenza": 3,
+  "servizio_nostos": "concierge",
   "partner_categoria": null,
   "professionista_obbligatorio": false,
   "fonti": [
    {
-    "titolo": "Comune di Firenze – TARI (tassa sui rifiuti)",
-    "url": "https://www.comune.firenze.it/servizi/tributi-finanze-e-contravvenzioni/tari-tassa-sui-rifiuti"
+    "titolo": "Publiacqua – Documenti necessari",
+    "url": "https://www.publiacqua.it/documenti-necessari-per"
    }
   ],
   "verificato": true,
   "data_verifica": "2026-12-14",
-  "tipo_fonte": "comune",
+  "tipo_fonte": "ente-pubblico",
   "riverifica_entro": "2027-06-14",
   "stato": "verificata",
-  "livello": "pubblico",
-  "kb_ref": "KB-VIT-03"
+  "livello": "pubblico"
  },
  {
   "id": "affitti-brevi-casa-propria",
@@ -2403,6 +3439,52 @@
   "stato": "verificata",
   "livello": "pubblico",
   "kb_ref": "KB-CAS-10"
+ },
+ {
+  "id": "riscaldamento-periodo-accensione",
+  "fase": 4,
+  "fase_nome": "Casa",
+  "categoria": "Casa",
+  "titolo": {
+   "it": "Quando si può accendere il riscaldamento",
+   "en": "When heating may be switched on"
+  },
+  "sintesi": {
+   "it": "I periodi di accensione degli impianti termici dipendono dalla zona climatica: in zona D vanno dal 1° novembre al 15 aprile, per 12 ore al giorno (DPR 74/2013, art. 4).",
+   "en": "Heating periods depend on the climate zone: in zone D they run from 1 November to 15 April, 12 hours a day (DPR 74/2013, art. 4)."
+  },
+  "perche_non_lo_sai": {
+   "it": "Chi arriva da Paesi con riscaldamento libero scopre in condominio che ci sono date e orari fissati per legge.",
+   "en": "Those used to unrestricted heating discover that in apartment blocks dates and hours are set by law."
+  },
+  "profili": [
+   "casa-affitto",
+   "casa-proprieta"
+  ],
+  "comune_specifico": true,
+  "trigger": {
+   "tipo": "data_annuale",
+   "data": "11-01",
+   "anticipo_giorni": 15
+  },
+  "priorita": 3,
+  "dolore": 2,
+  "frequenza": 5,
+  "servizio_nostos": "essenziale",
+  "partner_categoria": null,
+  "professionista_obbligatorio": false,
+  "fonti": [
+   {
+    "titolo": "Normattiva – DPR 74/2013, art. 4",
+    "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:2013-04-16;74~art4"
+   }
+  ],
+  "verificato": true,
+  "data_verifica": "2026-12-14",
+  "tipo_fonte": "legge",
+  "riverifica_entro": "2027-12-14",
+  "stato": "verificata",
+  "livello": "pubblico"
  },
  {
   "id": "emergenza-112",
@@ -2659,6 +3741,51 @@
   "kb_ref": "KB-SSN-07"
  },
  {
+  "id": "farmaci-nomi-diversi-aifa",
+  "fase": 5,
+  "fase_nome": "Salute",
+  "categoria": "Sanità",
+  "titolo": {
+   "it": "Il mio farmaco in Italia si chiama in un altro modo",
+   "en": "My medicine has a different name in Italy"
+  },
+  "sintesi": {
+   "it": "La banca dati dei farmaci dell'AIFA permette di cercare medicinali per principio attivo e vedere i nomi commerciali italiani.",
+   "en": "AIFA's medicines database lets you search by active ingredient and see Italian brand names."
+  },
+  "perche_non_lo_sai": {
+   "it": "Lo stesso principio attivo ha marchi e dosaggi diversi: senza saperlo si rischia di restare senza terapia.",
+   "en": "The same active ingredient has different brands and doses: unaware, you may run out of therapy."
+  },
+  "profili": [
+   "tutti"
+  ],
+  "comune_specifico": false,
+  "trigger": {
+   "tipo": "dopo_arrivo",
+   "giorni_dopo_arrivo": -14,
+   "anticipo_giorni": 14
+  },
+  "priorita": 4,
+  "dolore": 4,
+  "frequenza": 3,
+  "servizio_nostos": "essenziale",
+  "partner_categoria": "medico",
+  "professionista_obbligatorio": true,
+  "fonti": [
+   {
+    "titolo": "AIFA – Trova farmaco",
+    "url": "https://www.aifa.gov.it/trova-farmaco"
+   }
+  ],
+  "verificato": true,
+  "data_verifica": "2026-12-14",
+  "tipo_fonte": "ente-pubblico",
+  "riverifica_entro": "2027-06-14",
+  "stato": "verificata",
+  "livello": "pubblico"
+ },
+ {
   "id": "guardia-medica-116117",
   "fase": 5,
   "fase_nome": "Salute",
@@ -2799,6 +3926,51 @@
   "kb_ref": "KB-SSN-09"
  },
  {
+  "id": "fascicolo-sanitario-elettronico",
+  "fase": 5,
+  "fase_nome": "Salute",
+  "categoria": "Sanità",
+  "titolo": {
+   "it": "Il Fascicolo sanitario elettronico",
+   "en": "The electronic health record"
+  },
+  "sintesi": {
+   "it": "In Toscana il Fascicolo sanitario elettronico raccoglie referti, ricette e vaccinazioni ed è accessibile online con SPID o CIE.",
+   "en": "In Tuscany the electronic health record holds reports, prescriptions and vaccinations, accessible online with SPID or CIE."
+  },
+  "perche_non_lo_sai": {
+   "it": "I referti non arrivano più su carta: senza attivare il fascicolo e un'identità digitale non si vedono.",
+   "en": "Reports no longer come on paper: without activating the record and a digital ID you can't see them."
+  },
+  "profili": [
+   "tutti"
+  ],
+  "comune_specifico": false,
+  "trigger": {
+   "tipo": "dopo_arrivo",
+   "giorni_dopo_arrivo": 45,
+   "anticipo_giorni": 0
+  },
+  "priorita": 3,
+  "dolore": 2,
+  "frequenza": 4,
+  "servizio_nostos": "essenziale",
+  "partner_categoria": null,
+  "professionista_obbligatorio": false,
+  "fonti": [
+   {
+    "titolo": "Regione Toscana – Fascicolo sanitario elettronico",
+    "url": "https://www.regione.toscana.it/fascicolo-sanitario-elettronico"
+   }
+  ],
+  "verificato": true,
+  "data_verifica": "2026-12-14",
+  "tipo_fonte": "ente-pubblico",
+  "riverifica_entro": "2027-06-14",
+  "stato": "verificata",
+  "livello": "pubblico"
+ },
+ {
   "id": "tessera-sanitaria-arrivo",
   "fase": 5,
   "fase_nome": "Salute",
@@ -2895,6 +4067,50 @@
   "kb_ref": "KB-SSN-04"
  },
  {
+  "id": "esenzione-ticket-reddito",
+  "fase": 5,
+  "fase_nome": "Salute",
+  "categoria": "Sanità",
+  "titolo": {
+   "it": "Esenzione dal ticket per reddito",
+   "en": "Exemption from health charges by income"
+  },
+  "sintesi": {
+   "it": "La Regione Toscana prevede esenzioni dal ticket per reddito e condizioni particolari, da autocertificare e rinnovare.",
+   "en": "Tuscany grants exemptions from health charges based on income and specific conditions, to be self-certified and renewed."
+  },
+  "perche_non_lo_sai": {
+   "it": "L'esenzione non è automatica e va rinnovata: chi non lo fa paga ticket che non doveva.",
+   "en": "The exemption isn't automatic and must be renewed: those who don't pay charges they didn't owe."
+  },
+  "profili": [
+   "pensionato",
+   "famiglia-figli"
+  ],
+  "comune_specifico": false,
+  "trigger": {
+   "tipo": "sempre"
+  },
+  "priorita": 2,
+  "dolore": 2,
+  "frequenza": 2,
+  "servizio_nostos": "essenziale",
+  "partner_categoria": null,
+  "professionista_obbligatorio": false,
+  "fonti": [
+   {
+    "titolo": "Regione Toscana – Domande frequenti sull'esenzione dal ticket per reddito",
+    "url": "https://www.regione.toscana.it/-/domande-frequenti-sull-esenzione-dal-ticket-per-reddito"
+   }
+  ],
+  "verificato": true,
+  "data_verifica": "2026-12-14",
+  "tipo_fonte": "ente-pubblico",
+  "riverifica_entro": "2027-06-14",
+  "stato": "verificata",
+  "livello": "pubblico"
+ },
+ {
   "id": "assegno-unico-figli",
   "fase": 6,
   "fase_nome": "Famiglia",
@@ -2980,6 +4196,14 @@
    {
     "titolo": "MIM – Iscrizioni a.s. 2026/27 (13 gennaio–14 febbraio 2026)",
     "url": "https://www.mim.gov.it/-/scuola-dal-13-gennaio-al-14-febbraio-aperte-le-iscrizioni-per-l-anno-scolastico-2026-2027"
+   },
+   {
+    "titolo": "Normattiva – DPR 394/1999, art. 45 (testo vigente)",
+    "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:presidente.repubblica:decreto:1999-08-31;394~art45"
+   },
+   {
+    "titolo": "Normattiva – D.L. 170/2026, art. 13 (convertito dalla L. 219/2026)",
+    "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legge:2026-09-30;170~art13"
    }
   ],
   "verificato": true,
@@ -3000,8 +4224,8 @@
    "en": "My child studied abroad: which class will they join and what documents are needed?"
   },
   "sintesi": {
-   "it": "Se è soggetto all'obbligo scolastico viene iscritto alla classe corrispondente all'età anagrafica, salvo diversa delibera del collegio dei docenti che tiene conto dell'ordinamento di provenienza, delle competenze accertate e del titolo posseduto.",
-   "en": "If subject to compulsory schooling the pupil is enrolled in the class matching their age, unless the teachers' board decides otherwise, taking into account the school system of origin, the assessed skills and the qualification held."
+   "it": "Se è soggetto all'obbligo di istruzione viene iscritto alla classe individuata dal collegio dei docenti, con propria delibera, che tiene conto dell'ordinamento di studi del Paese di provenienza, delle competenze accertate, del corso di studi seguito e del titolo posseduto.",
+   "en": "If subject to compulsory education, the pupil is enrolled in the class identified by the teachers' board, by its own resolution, which takes into account the school system of the country of origin, the assessed skills, the course of study followed and the qualification held."
   },
   "perche_non_lo_sai": {
    "it": "La classe si decide sull'età e sul percorso precedente: pagelle e certificati vanno tradotti prima di partire.",
@@ -3026,6 +4250,14 @@
    {
     "titolo": "MIM – Studenti stranieri: inserimento nelle scuole italiane",
     "url": "https://www.mim.gov.it/ricerca-tag/-/asset_publisher/oHKi7zkjcLkW/content/studenti-stranieri-inserimento-nelle-scuole-italiane-"
+   },
+   {
+    "titolo": "Normattiva – DPR 394/1999, art. 45 (testo vigente)",
+    "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:presidente.repubblica:decreto:1999-08-31;394~art45"
+   },
+   {
+    "titolo": "Normattiva – D.L. 170/2026, art. 13 (convertito dalla L. 219/2026)",
+    "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legge:2026-09-30;170~art13"
    }
   ],
   "verificato": true,
@@ -3076,6 +4308,10 @@
    {
     "titolo": "MIM – Studenti stranieri: inserimento nelle scuole italiane",
     "url": "https://www.mim.gov.it/ricerca-tag/-/asset_publisher/oHKi7zkjcLkW/content/studenti-stranieri-inserimento-nelle-scuole-italiane-"
+   },
+   {
+    "titolo": "Normattiva – D.L. 170/2026, art. 12 (convertito dalla L. 219/2026)",
+    "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legge:2026-09-30;170~art12"
    }
   ],
   "verificato": true,
@@ -3087,7 +4323,7 @@
   "kb_ref": "KB-SCU-04"
  },
  {
-  "id": "iscrizione-nido-infanzia-firenze",
+  "id": "iscrizione-nido-infanzia-comunale",
   "fase": 6,
   "fase_nome": "Famiglia",
   "categoria": "Famiglia",
@@ -3134,7 +4370,53 @@
   "riverifica_entro": "2027-06-14",
   "stato": "verificata",
   "livello": "pubblico",
-  "kb_ref": "KB-FAM-02"
+  "kb_ref": "KB-FAM-02",
+  "alias": [
+   "iscrizione-nido-infanzia-firenze"
+  ]
+ },
+ {
+  "id": "libretto-famiglia-babysitter",
+  "fase": 6,
+  "fase_nome": "Famiglia",
+  "categoria": "Famiglia",
+  "titolo": {
+   "it": "Pagare una babysitter occasionale: il Libretto Famiglia",
+   "en": "Paying an occasional babysitter: the Family Booklet"
+  },
+  "sintesi": {
+   "it": "Per lavori occasionali in casa (babysitting, pulizie, ripetizioni) le famiglie possono usare il Libretto Famiglia dell'INPS, entro limiti annui.",
+   "en": "For occasional household work (babysitting, cleaning, tutoring) families can use INPS's Family Booklet, within yearly limits."
+  },
+  "perche_non_lo_sai": {
+   "it": "Pagare in contanti la ragazza che tiene i bambini sembra normale, ma esiste uno strumento legale semplice che pochi conoscono.",
+   "en": "Paying the babysitter cash seems normal, but a simple legal tool exists that few know."
+  },
+  "profili": [
+   "famiglia-figli"
+  ],
+  "comune_specifico": false,
+  "trigger": {
+   "tipo": "sempre"
+  },
+  "priorita": 3,
+  "dolore": 2,
+  "frequenza": 3,
+  "servizio_nostos": "famiglia",
+  "partner_categoria": null,
+  "professionista_obbligatorio": false,
+  "fonti": [
+   {
+    "titolo": "INPS – Libretto Famiglia",
+    "url": "https://www.inps.it/it/it/dettaglio-scheda.it.schede-servizio-strumento.schede-aree-tematiche.prestazioni-di-lavoro-occasionale-libretto-famiglia-51098.prestazioni-di-lavoro-occasionale-libretto-famiglia.html"
+   }
+  ],
+  "verificato": true,
+  "data_verifica": "2026-12-14",
+  "tipo_fonte": "ente-pubblico",
+  "riverifica_entro": "2027-06-14",
+  "stato": "verificata",
+  "livello": "pubblico"
  },
  {
   "id": "obbligo-scolastico-eta",
@@ -3183,6 +4465,50 @@
   "stato": "verificata",
   "livello": "pubblico",
   "kb_ref": "KB-SCU-03"
+ },
+ {
+  "id": "bambini-biglietto-bus-tram",
+  "fase": 6,
+  "fase_nome": "Famiglia",
+  "categoria": "Trasporti",
+  "titolo": {
+   "it": "I bambini pagano il biglietto su bus e tram in Toscana?",
+   "en": "Do children pay for bus and tram tickets in Tuscany?"
+  },
+  "sintesi": {
+   "it": "No: il bambino o la bambina viaggia gratis fino al compimento dell'undicesimo anno di età, se è accompagnato da un genitore o da chi ne fa le veci.",
+   "en": "No: children travel free until their eleventh birthday, if accompanied by a parent or a person acting in the parent's place."
+  },
+  "perche_non_lo_sai": {
+   "it": "Il limite di età per viaggiare gratis non è uguale ovunque: conviene saperlo prima del controllo.",
+   "en": "The age limit for free travel isn't the same everywhere: better know it before an inspection."
+  },
+  "profili": [
+   "famiglia-figli"
+  ],
+  "comune_specifico": false,
+  "trigger": {
+   "tipo": "sempre"
+  },
+  "priorita": 2,
+  "dolore": 1,
+  "frequenza": 4,
+  "servizio_nostos": null,
+  "partner_categoria": null,
+  "professionista_obbligatorio": false,
+  "fonti": [
+   {
+    "titolo": "Autolinee Toscane – Trasporto bambini",
+    "url": "https://www.at-bus.it/it/trasporto-bambini"
+   }
+  ],
+  "verificato": true,
+  "data_verifica": "2026-12-14",
+  "tipo_fonte": "ente-pubblico",
+  "riverifica_entro": "2027-06-14",
+  "stato": "verificata",
+  "livello": "pubblico",
+  "kb_ref": "KB-TRA-03"
  },
  {
   "id": "convivenza-di-fatto",
@@ -3312,6 +4638,26 @@
    {
     "titolo": "Agenzia delle Entrate – Regime forfetario: che cos'è (agg. 21/7/2026)",
     "url": "https://www.agenziaentrate.gov.it/portale/regime-forfetario-le-regole-2020-/infogen-regime-forfetario-le-regole-2020-professionisti"
+   },
+   {
+    "titolo": "Agenzia delle Entrate – Regime forfetario: che cos'è (agg. 21/7/2026)",
+    "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2026-06-19;117:1~art232"
+   },
+   {
+    "titolo": "Agenzia delle Entrate – Regime forfetario: che cos'è (agg. 21/7/2026)",
+    "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2026-06-19;117:1~art233"
+   },
+   {
+    "titolo": "Agenzia delle Entrate – Regime forfetario: che cos'è (agg. 21/7/2026)",
+    "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2026-06-19;117:1~art235"
+   },
+   {
+    "titolo": "Agenzia delle Entrate – Regime forfetario: che cos'è (agg. 21/7/2026)",
+    "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2026-06-19;117:1~art238"
+   },
+   {
+    "titolo": "Agenzia delle Entrate – Regime forfetario: che cos'è (agg. 21/7/2026)",
+    "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:2025-12-30;199~art1"
    }
   ],
   "verificato": true,
@@ -3369,6 +4715,70 @@
   "stato": "verificata",
   "livello": "pubblico",
   "kb_ref": "KB-LAV-03"
+ },
+ {
+  "id": "colf-contributi-trimestrali",
+  "fase": 7,
+  "fase_nome": "Lavoro e impresa",
+  "categoria": "Personale domestico",
+  "titolo": {
+   "it": "Contributi della colf: scadenze trimestrali INPS",
+   "en": "Domestic worker contributions: quarterly INPS deadlines"
+  },
+  "sintesi": {
+   "it": "Il datore di lavoro domestico versa i contributi all'INPS ogni trimestre, con scadenze ad aprile, luglio, ottobre e gennaio.",
+   "en": "Domestic employers pay INPS contributions every quarter, due in April, July, October and January."
+  },
+  "perche_non_lo_sai": {
+   "it": "Chi assume una colf o una babysitter diventa datore di lavoro, con scadenze che nessuno ricorda al posto suo.",
+   "en": "Hiring a cleaner or babysitter makes you an employer, with deadlines nobody remembers for you."
+  },
+  "profili": [
+   "famiglia-figli",
+   "pensionato",
+   "patrimonio"
+  ],
+  "comune_specifico": false,
+  "trigger": {
+   "tipo": "data_annuale",
+   "data": "01-10",
+   "anticipo_giorni": 10
+  },
+  "trigger_extra": [
+   {
+    "tipo": "data_annuale",
+    "data": "04-10",
+    "anticipo_giorni": 10
+   },
+   {
+    "tipo": "data_annuale",
+    "data": "07-10",
+    "anticipo_giorni": 10
+   },
+   {
+    "tipo": "data_annuale",
+    "data": "10-10",
+    "anticipo_giorni": 10
+   }
+  ],
+  "priorita": 4,
+  "dolore": 3,
+  "frequenza": 4,
+  "servizio_nostos": "famiglia",
+  "partner_categoria": "commercialista",
+  "professionista_obbligatorio": false,
+  "fonti": [
+   {
+    "titolo": "INPS – Pagamento dei contributi al lavoratore domestico",
+    "url": "https://www.inps.it/it/it/dettaglio-scheda.it.schede-servizio-strumento.schede-servizi.50061.pagamento-dei-contributi-al-lavoratore-domestico.html"
+   }
+  ],
+  "verificato": true,
+  "data_verifica": "2026-12-14",
+  "tipo_fonte": "ente-pubblico",
+  "riverifica_entro": "2027-06-14",
+  "stato": "verificata",
+  "livello": "pubblico"
  },
  {
   "id": "extra-ue-lavoro-autonomo-attivita",
@@ -4031,6 +5441,391 @@
   "kb_ref": "KB-AUT-03"
  },
  {
+  "id": "bollo-auto-toscana",
+  "fase": 9,
+  "fase_nome": "Micro-bisogni quotidiani",
+  "categoria": "Auto",
+  "titolo": {
+   "it": "Bollo auto in Toscana: scadenza e pagamento",
+   "en": "Car tax in Tuscany: due date and payment"
+  },
+  "sintesi": {
+   "it": "La tassa automobilistica si paga alla Regione di residenza; in Toscana la Regione pubblica la guida su scadenze, importi ed esenzioni.",
+   "en": "Vehicle tax is paid to the region of residence; Tuscany publishes a guide to due dates, amounts and exemptions."
+  },
+  "perche_non_lo_sai": {
+   "it": "Con l'auto immatricolata in Italia il bollo arriva ogni anno senza avviso garantito: dimenticarlo porta sanzioni e interessi.",
+   "en": "Once the car is registered in Italy the tax recurs yearly with no guaranteed reminder: forgetting it brings penalties and interest."
+  },
+  "profili": [
+   "auto"
+  ],
+  "comune_specifico": false,
+  "trigger": {
+   "tipo": "evento",
+   "evento": "scadenza-bollo",
+   "anticipo_giorni": 30
+  },
+  "priorita": 4,
+  "dolore": 3,
+  "frequenza": 5,
+  "servizio_nostos": "essenziale",
+  "partner_categoria": null,
+  "professionista_obbligatorio": false,
+  "fonti": [
+   {
+    "titolo": "Regione Toscana – Guida alla tassa automobilistica",
+    "url": "https://www.regione.toscana.it/-/guida-alla-tassa-automobilistica"
+   }
+  ],
+  "verificato": true,
+  "data_verifica": "2026-12-14",
+  "tipo_fonte": "ente-pubblico",
+  "riverifica_entro": "2027-06-14",
+  "stato": "verificata",
+  "livello": "pubblico"
+ },
+ {
+  "id": "emergenze-allerte-protezione-civile",
+  "fase": 9,
+  "fase_nome": "Micro-bisogni quotidiani",
+  "categoria": "Rischi",
+  "titolo": {
+   "it": "Allerte meteo in Toscana: dove guardarle",
+   "en": "Weather alerts in Tuscany: where to check"
+  },
+  "sintesi": {
+   "it": "Il Centro funzionale della Regione Toscana emette le allerte per idrogeologico, temporali, vento, neve e ghiaccio con codici colore.",
+   "en": "The Tuscan Functional Centre issues colour-coded alerts for floods, storms, wind, snow and ice."
+  },
+  "perche_non_lo_sai": {
+   "it": "Con allerta arancione o rossa i Comuni possono chiudere scuole e parchi la sera prima: chi non segue i canali locali lo scopre al cancello.",
+   "en": "With orange or red alerts towns may close schools and parks the night before: those not following local channels find out at the gate."
+  },
+  "profili": [
+   "tutti"
+  ],
+  "comune_specifico": false,
+  "trigger": {
+   "tipo": "sempre"
+  },
+  "priorita": 4,
+  "dolore": 3,
+  "frequenza": 4,
+  "servizio_nostos": "essenziale",
+  "partner_categoria": null,
+  "professionista_obbligatorio": false,
+  "fonti": [
+   {
+    "titolo": "Centro funzionale Regione Toscana – Allerta meteo",
+    "url": "https://www.cfr.toscana.it/index.php?IDS=8&IDSS=50"
+   }
+  ],
+  "verificato": true,
+  "data_verifica": "2026-12-14",
+  "tipo_fonte": "ente-pubblico",
+  "riverifica_entro": "2027-06-14",
+  "stato": "verificata",
+  "livello": "pubblico"
+ },
+ {
+  "id": "multe-pagamento-ridotto-5-giorni",
+  "fase": 9,
+  "fase_nome": "Micro-bisogni quotidiani",
+  "categoria": "Auto",
+  "titolo": {
+   "it": "Multe: sconto del 30% se paga entro 5 giorni",
+   "en": "Fines: 30% discount if paid within 5 days"
+  },
+  "sintesi": {
+   "it": "Per molte violazioni del Codice della strada, se si paga entro 5 giorni dalla contestazione o notifica la sanzione è ridotta del 30% (art. 202).",
+   "en": "For many Highway Code offences, paying within 5 days of notice reduces the fine by 30% (art. 202)."
+  },
+  "perche_non_lo_sai": {
+   "it": "Le multe ZTL arrivano per posta mesi dopo, spesso a nome del noleggiatore o del proprietario, e i giorni per lo sconto passano in fretta.",
+   "en": "ZTL fines arrive by post months later, often via the rental firm or owner, and the discount window closes fast."
+  },
+  "profili": [
+   "auto"
+  ],
+  "comune_specifico": false,
+  "trigger": {
+   "tipo": "evento",
+   "evento": "notifica-multa",
+   "anticipo_giorni": 0
+  },
+  "priorita": 4,
+  "dolore": 4,
+  "frequenza": 4,
+  "servizio_nostos": "concierge",
+  "partner_categoria": null,
+  "professionista_obbligatorio": false,
+  "fonti": [
+   {
+    "titolo": "Normattiva – Codice della strada, art. 202",
+    "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:1992-04-30;285~art202"
+   }
+  ],
+  "verificato": true,
+  "data_verifica": "2026-12-14",
+  "tipo_fonte": "legge",
+  "riverifica_entro": "2027-12-14",
+  "stato": "verificata",
+  "livello": "pubblico"
+ },
+ {
+  "id": "pneumatici-invernali-15-novembre",
+  "fase": 9,
+  "fase_nome": "Micro-bisogni quotidiani",
+  "categoria": "Auto",
+  "titolo": {
+   "it": "Gomme invernali o catene dal 15 novembre",
+   "en": "Winter tyres or chains from 15 November"
+  },
+  "sintesi": {
+   "it": "Su molte strade, con apposita ordinanza o segnaletica, dal 15 novembre al 15 aprile si circola con pneumatici invernali o catene a bordo. (Non verificato: da confermare sulla fonte ufficiale.)",
+   "en": "On many roads, by order or signage, from 15 November to 15 April you must use winter tyres or carry chains. (Not verified: to be confirmed on the official source.)"
+  },
+  "perche_non_lo_sai": {
+   "it": "Chi arriva da Paesi caldi o da città senza neve non immagina che anche in Toscana l'obbligo valga su strade e autostrade.",
+   "en": "Those from warm countries or snow-free cities don't expect the rule to apply on Tuscan roads and motorways too."
+  },
+  "profili": [
+   "auto"
+  ],
+  "comune_specifico": false,
+  "trigger": {
+   "tipo": "data_annuale",
+   "data": "11-15",
+   "anticipo_giorni": 30
+  },
+  "trigger_extra": [
+   {
+    "tipo": "data_annuale",
+    "data": "04-15",
+    "anticipo_giorni": 15
+   }
+  ],
+  "priorita": 4,
+  "dolore": 3,
+  "frequenza": 5,
+  "servizio_nostos": "concierge",
+  "partner_categoria": "agenzia-pratiche-auto",
+  "professionista_obbligatorio": false,
+  "fonti": [
+   {
+    "titolo": "Polizia di Stato – Dal 15 novembre scatta l'obbligo degli pneumatici invernali",
+    "url": "https://www.poliziadistato.it/articolo/dal-15-novembre-scatta-l-obbligo-degli-pneumatici-invernali"
+   }
+  ],
+  "verificato": false,
+  "data_verifica": "2026-12-14",
+  "tipo_fonte": "ente-pubblico",
+  "riverifica_entro": "2027-06-14",
+  "stato": "bozza",
+  "livello": "pubblico"
+ },
+ {
+  "id": "revisione-auto-scadenza",
+  "fase": 9,
+  "fase_nome": "Micro-bisogni quotidiani",
+  "categoria": "Auto",
+  "titolo": {
+   "it": "Revisione dell'auto: dopo 4 anni, poi ogni 2",
+   "en": "Vehicle inspection: after 4 years, then every 2"
+  },
+  "sintesi": {
+   "it": "Le auto si revisionano la prima volta dopo quattro anni dall'immatricolazione e poi ogni due anni (Codice della strada, art. 80).",
+   "en": "Cars are inspected first four years after registration and then every two years (Highway Code, art. 80)."
+  },
+  "perche_non_lo_sai": {
+   "it": "Per un'auto importata la scadenza dipende dalla prima immatricolazione all'estero: può essere già scaduta all'arrivo.",
+   "en": "For an imported car the date depends on first registration abroad: it may already be overdue on arrival."
+  },
+  "profili": [
+   "auto"
+  ],
+  "comune_specifico": false,
+  "trigger": {
+   "tipo": "evento",
+   "evento": "scadenza-revisione",
+   "anticipo_giorni": 30
+  },
+  "priorita": 4,
+  "dolore": 3,
+  "frequenza": 4,
+  "servizio_nostos": "concierge",
+  "partner_categoria": "agenzia-pratiche-auto",
+  "professionista_obbligatorio": false,
+  "fonti": [
+   {
+    "titolo": "Normattiva – Codice della strada, art. 80",
+    "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:1992-04-30;285~art80"
+   }
+  ],
+  "verificato": true,
+  "data_verifica": "2026-12-14",
+  "tipo_fonte": "legge",
+  "riverifica_entro": "2027-12-14",
+  "stato": "verificata",
+  "livello": "pubblico"
+ },
+ {
+  "id": "scudo-verde-firenze",
+  "fase": 9,
+  "fase_nome": "Micro-bisogni quotidiani",
+  "categoria": "Mobilità",
+  "titolo": {
+   "it": "Cos'è lo Scudo Verde di Firenze e quali auto non possono circolare?",
+   "en": "What is Florence's «Scudo Verde» and which cars cannot drive there?"
+  },
+  "sintesi": {
+   "it": "Lo Scudo Verde è la zona a basse emissioni che circonda Firenze: è attivo tutti i giorni, 24 ore su 24, e vieta la circolazione ai veicoli più inquinanti. Dal 1° dicembre 2026, per esempio, non possono circolare le auto a benzina Euro 0-1 e quelle diesel Euro 0-1-2.",
+   "en": "The Scudo Verde is the low-emission zone surrounding Florence: it is active every day, 24 hours a day, and bans the most polluting vehicles. From 1 December 2026, for example, petrol cars rated Euro 0-1 and diesel cars rated Euro 0-1-2 cannot drive there."
+  },
+  "perche_non_lo_sai": {
+   "it": "Lo Scudo Verde limita le auto più inquinanti in quasi tutta la città: l'auto importata può non essere ammessa.",
+   "en": "The Green Shield restricts the most polluting cars across most of the city: an imported car may not be allowed."
+  },
+  "profili": [
+   "auto"
+  ],
+  "comune_specifico": true,
+  "trigger": {
+   "tipo": "sempre"
+  },
+  "priorita": 4,
+  "dolore": 4,
+  "frequenza": 3,
+  "servizio_nostos": "concierge",
+  "partner_categoria": null,
+  "professionista_obbligatorio": false,
+  "fonti": [
+   {
+    "titolo": "Servizi alla Strada (per conto del Comune di Firenze) – Scudo Verde (pagina aggiornata al 25/11/2026)",
+    "url": "https://www.serviziallastrada.it/servizi-al-cittadino/autorizzazioni-circolazione-ztl-e-sosta-zcs-dei-veicoli/scudo-verde"
+   }
+  ],
+  "verificato": true,
+  "data_verifica": "2026-12-14",
+  "tipo_fonte": "comune",
+  "riverifica_entro": "2027-06-14",
+  "stato": "verificata",
+  "livello": "pubblico",
+  "kb_ref": "KB-TRA-09"
+ },
+ {
+  "id": "ztl-firenze-orari",
+  "fase": 9,
+  "fase_nome": "Micro-bisogni quotidiani",
+  "categoria": "Mobilità",
+  "titolo": {
+   "it": "Quando è attiva la ZTL del centro di Firenze?",
+   "en": "When is Florence's city-centre limited-traffic zone (ZTL) active?"
+  },
+  "sintesi": {
+   "it": "Nei settori A, B e O del centro la ZTL è attiva dal lunedì al venerdì dalle 7:30 alle 20:00 e il sabato dalle 7:30 alle 16:00. Dal primo giovedì di aprile alla prima domenica di ottobre c'è anche la ZTL notturna estiva, estesa a tutti e cinque i settori (A, B, O, F e G).",
+   "en": "In sectors A, B and O of the centre the ZTL is active Monday to Friday from 7:30 to 20:00 and on Saturday from 7:30 to 16:00. From the first Thursday of April to the first Sunday of October there is also a summer night ZTL, extended to all five sectors (A, B, O, F and G)."
+  },
+  "perche_non_lo_sai": {
+   "it": "Gli orari della ZTL cambiano tra estate e inverno e di notte: entrare all'ora sbagliata costa una multa per ogni varco.",
+   "en": "ZTL hours change between summer and winter and at night: entering at the wrong time costs a fine per gate."
+  },
+  "profili": [
+   "auto"
+  ],
+  "comune_specifico": true,
+  "trigger": {
+   "tipo": "sempre"
+  },
+  "priorita": 4,
+  "dolore": 4,
+  "frequenza": 4,
+  "servizio_nostos": "concierge",
+  "partner_categoria": null,
+  "professionista_obbligatorio": false,
+  "fonti": [
+   {
+    "titolo": "Servizi alla Strada (per conto del Comune di Firenze) – ZTL",
+    "url": "https://www.serviziallastrada.it/servizi-al-cittadino/autorizzazioni-circolazione-ztl-e-sosta-zcs-dei-veicoli/ztl"
+   },
+   {
+    "titolo": "Comune di Firenze – Zona a Traffico Limitato (ZTL) (pagina con dati del 2022)",
+    "url": "https://mobilita.comune.fi.it/muoversi/muoversi/ztl.html"
+   },
+   {
+    "titolo": "Comune di Firenze – Disciplinare ZTL (PDF)",
+    "url": "https://www.serviziallastrada.it/disciplinari/ztl/Disciplinare_ZTL.pdf"
+   }
+  ],
+  "verificato": true,
+  "data_verifica": "2026-12-14",
+  "tipo_fonte": "comune",
+  "riverifica_entro": "2027-06-14",
+  "stato": "verificata",
+  "livello": "pubblico",
+  "kb_ref": "KB-TRA-05"
+ },
+ {
+  "id": "ztl-permesso-residenti",
+  "fase": 9,
+  "fase_nome": "Micro-bisogni quotidiani",
+  "categoria": "Mobilità",
+  "titolo": {
+   "it": "Abito nel centro storico di Firenze: come ottengo il permesso ZTL da residente o da domiciliato?",
+   "en": "I live in Florence's historic centre: how do I get a ZTL permit as a resident or domiciled person?"
+  },
+  "sintesi": {
+   "it": "Chiedendo un contrassegno ZTL a Servizi alla Strada, online sulla piattaforma servizionline.serviziallastrada.it oppure allo sportello. Ci sono contrassegni per residenti e per domiciliati nella ZTL.",
+   "en": "By applying for a ZTL permit from Servizi alla Strada, online on the servizionline.serviziallastrada.it platform or at the counter. There are permits for residents and for people domiciled in the ZTL."
+  },
+  "perche_non_lo_sai": {
+   "it": "Il permesso da residente non arriva con la residenza: va chiesto, e serve l'auto intestata o in uso documentato.",
+   "en": "The resident permit doesn't come with residence: it must be requested, and the car must be registered to you or documented."
+  },
+  "profili": [
+   "auto",
+   "casa-affitto",
+   "casa-proprieta"
+  ],
+  "comune_specifico": true,
+  "trigger": {
+   "tipo": "evento",
+   "evento": "residenza-ottenuta",
+   "anticipo_giorni": 0
+  },
+  "priorita": 4,
+  "dolore": 4,
+  "frequenza": 4,
+  "servizio_nostos": "concierge",
+  "partner_categoria": null,
+  "professionista_obbligatorio": false,
+  "fonti": [
+   {
+    "titolo": "Servizi alla Strada (per conto del Comune di Firenze) – Contrassegni online ZTL",
+    "url": "https://www.serviziallastrada.it/contrassegni-online-ztl"
+   },
+   {
+    "titolo": "Servizi alla Strada – ZTL",
+    "url": "https://www.serviziallastrada.it/servizi-al-cittadino/autorizzazioni-circolazione-ztl-e-sosta-zcs-dei-veicoli/ztl"
+   },
+   {
+    "titolo": "Servizi alla Strada – Prospetto somme dovute per rilascio autorizzazioni ZTL (PDF)",
+    "url": "https://www.serviziallastrada.it/disciplinari/ztl/Somme+dovute+per+accesso+ZTL+-+2018.pdf"
+   }
+  ],
+  "verificato": true,
+  "data_verifica": "2026-12-14",
+  "tipo_fonte": "comune",
+  "riverifica_entro": "2027-06-14",
+  "stato": "verificata",
+  "livello": "pubblico",
+  "kb_ref": "KB-TRA-07",
+  "alias": [
+   "ztl-firenze-permessi"
+  ]
+ },
+ {
   "id": "auto-targa-estera-non-residente",
   "fase": 9,
   "fase_nome": "Micro-bisogni quotidiani",
@@ -4073,6 +5868,112 @@
   "stato": "bozza",
   "livello": "pubblico",
   "kb_ref": "KB-AUT-02"
+ },
+ {
+  "id": "biglietto-bus-tram-firenze",
+  "fase": 9,
+  "fase_nome": "Micro-bisogni quotidiani",
+  "categoria": "Trasporti",
+  "titolo": {
+   "it": "Quanto costa il biglietto di bus e tram a Firenze e quanto tempo vale?",
+   "en": "How much is a bus and tram ticket in Florence and how long is it valid?"
+  },
+  "sintesi": {
+   "it": "Il biglietto urbano di Firenze costa 2,00 € e vale 90 minuti dalla convalida. Vale su autobus urbani e tramvia e, nella città di Firenze, anche sui treni regionali.",
+   "en": "The Florence urban ticket costs €2.00 and is valid for 90 minutes from validation. It is valid on urban buses and the tramway and, within the city of Florence, also on regional trains."
+  },
+  "perche_non_lo_sai": {
+   "it": "Il biglietto va comprato prima di salire o con carta contactless a bordo: le regole cambiano tra città e operatori.",
+   "en": "Tickets must be bought before boarding or by contactless card on board: rules vary between cities and operators."
+  },
+  "profili": [
+   "tutti"
+  ],
+  "comune_specifico": true,
+  "trigger": {
+   "tipo": "sempre"
+  },
+  "priorita": 3,
+  "dolore": 2,
+  "frequenza": 5,
+  "servizio_nostos": null,
+  "partner_categoria": null,
+  "professionista_obbligatorio": false,
+  "fonti": [
+   {
+    "titolo": "Autolinee Toscane – Tariffe",
+    "url": "https://www.at-bus.it/it/ticket"
+   },
+   {
+    "titolo": "Autolinee Toscane – Biglietto urbano capoluogo",
+    "url": "https://www.at-bus.it/it/ticket/biglietti-urbani/biglietto-urbano-capoluogo"
+   },
+   {
+    "titolo": "Autolinee Toscane – Nuove tariffe AT 2026 (PDF, valide dal 1/8/2026)",
+    "url": "https://files.at-bus.it/s3fs-public/documents/Nuove%20tariffe%20AT%202026.pdf"
+   },
+   {
+    "titolo": "GEST (tramvia di Firenze) – Biglietti",
+    "url": "https://www.gestramvia.it/biglietti/"
+   }
+  ],
+  "verificato": true,
+  "data_verifica": "2026-12-14",
+  "tipo_fonte": "ente-pubblico",
+  "riverifica_entro": "2027-06-14",
+  "stato": "verificata",
+  "livello": "pubblico",
+  "kb_ref": "KB-TRA-01"
+ },
+ {
+  "id": "caccia-stagione-vicino-casa",
+  "fase": 9,
+  "fase_nome": "Micro-bisogni quotidiani",
+  "categoria": "Campagna",
+  "titolo": {
+   "it": "La stagione di caccia vicino casa",
+   "en": "Hunting season near your home"
+  },
+  "sintesi": {
+   "it": "In Toscana la caccia si svolge secondo il calendario venatorio regionale, di norma da settembre a gennaio, anche su terreni privati non recintati.",
+   "en": "In Tuscany hunting follows the regional calendar, usually September to January, including on unfenced private land."
+  },
+  "perche_non_lo_sai": {
+   "it": "Chi compra un casale non sa che i cacciatori possono entrare nei fondi non chiusi: spari all'alba e cani in giardino sono una sorpresa.",
+   "en": "Farmhouse buyers don't know hunters may enter unenclosed land: dawn gunshots and dogs in the garden come as a surprise."
+  },
+  "profili": [
+   "casale-campagna",
+   "animali"
+  ],
+  "comune_specifico": false,
+  "trigger": {
+   "tipo": "data_annuale",
+   "data": "09-15",
+   "anticipo_giorni": 21
+  },
+  "priorita": 3,
+  "dolore": 3,
+  "frequenza": 4,
+  "servizio_nostos": "casa-custodita",
+  "partner_categoria": null,
+  "professionista_obbligatorio": false,
+  "fonti": [
+   {
+    "titolo": "Regione Toscana – Calendario venatorio 2026-2027",
+    "url": "https://www.regione.toscana.it/documents/d/guest/versione-stampabile-calendario-venatorio-26-27-pdf"
+   },
+   {
+    "titolo": "Normattiva – Codice civile, art. 842",
+    "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262:2~art842"
+   }
+  ],
+  "verificato": true,
+  "data_verifica": "2026-12-14",
+  "tipo_fonte": "ente-pubblico",
+  "riverifica_entro": "2027-06-14",
+  "stato": "verificata",
+  "livello": "pubblico"
  },
  {
   "id": "canone-rai",
@@ -4126,6 +6027,54 @@
   "kb_ref": "KB-VIT-04"
  },
  {
+  "id": "convalida-biglietto-sanzioni",
+  "fase": 9,
+  "fase_nome": "Micro-bisogni quotidiani",
+  "categoria": "Trasporti",
+  "titolo": {
+   "it": "Devo convalidare il biglietto su bus e tram a Firenze? Cosa rischio se non lo faccio?",
+   "en": "Do I need to validate my ticket on buses and trams in Florence? What happens if I do not?"
+  },
+  "sintesi": {
+   "it": "Sì: il biglietto va convalidato o attivato alla salita a bordo. Se viaggia senza biglietto valido o con un biglietto non convalidato, sui servizi urbani la sanzione minima è di 40,00 € più 3,00 € (il costo del biglietto a bordo), se paga entro 15 giorni.",
+   "en": "Yes: the ticket must be validated or activated when you board. If you travel without a valid ticket, or with a ticket that has not been validated, on urban services the minimum fine is €40.00 plus €3.00 (the on-board ticket price) if you pay within 15 days."
+  },
+  "perche_non_lo_sai": {
+   "it": "Un biglietto comprato ma non convalidato vale come senza biglietto: la multa arriva lo stesso.",
+   "en": "A ticket bought but not validated counts as no ticket: the fine applies anyway."
+  },
+  "profili": [
+   "tutti"
+  ],
+  "comune_specifico": false,
+  "trigger": {
+   "tipo": "sempre"
+  },
+  "priorita": 3,
+  "dolore": 3,
+  "frequenza": 4,
+  "servizio_nostos": null,
+  "partner_categoria": null,
+  "professionista_obbligatorio": false,
+  "fonti": [
+   {
+    "titolo": "Autolinee Toscane – Regole di viaggio",
+    "url": "https://www.at-bus.it/it/regole-viaggio"
+   },
+   {
+    "titolo": "Autolinee Toscane – Sanzioni (importi nella tabella pubblicata nella pagina)",
+    "url": "https://www.at-bus.it/it/sanzioni"
+   }
+  ],
+  "verificato": true,
+  "data_verifica": "2026-12-14",
+  "tipo_fonte": "ente-pubblico",
+  "riverifica_entro": "2027-06-14",
+  "stato": "verificata",
+  "livello": "pubblico",
+  "kb_ref": "KB-TRA-02"
+ },
+ {
   "id": "limite-contanti",
   "fase": 9,
   "fase_nome": "Micro-bisogni quotidiani",
@@ -4135,8 +6084,8 @@
    "en": "Can I pay in cash in Italy? What is the limit?"
   },
   "sintesi": {
-   "it": "Il trasferimento di denaro contante tra soggetti diversi è vietato quando il valore, anche con più pagamenti artificiosamente frazionati, è pari o superiore alla soglia di legge: il testo consolidato su Normattiva indica 5.000 € dal 1° gennaio 2023 (il comma 1 parla di 3.000 €, richiamando la soglia di base).",
-   "en": "Cash transfers between different parties are prohibited when the value, even through several artificially split payments, equals or exceeds the legal threshold: the consolidated text on Normattiva indicates €5,000 from 1 January 2023 (paragraph 1 mentions €3,000, referring to the base threshold)."
+   "it": "Nel 2026 il limite è di 5.000 €: è vietato trasferire denaro contante tra soggetti diversi per importi pari o superiori a 5.000 € (si può pagare fino a 4.999,99 €), anche se il pagamento è frazionato artificiosamente. Il limite vale dal 1° gennaio 2023 (art.",
+   "en": "In 2026 the limit is €5,000: transferring cash between different parties is prohibited for amounts equal to or above €5,000 (you may pay up to €4,999.99), even if the payment is artificially split. The limit has applied since 1 January 2023 (article 49, paragraphs 1 and 3-bis, of Legislative Decree 231/2007)."
   },
   "perche_non_lo_sai": {
    "it": "C'è un limite ai pagamenti in contanti tra privati: anche l'affitto o la caparra vanno tracciati.",
@@ -4159,6 +6108,18 @@
    {
     "titolo": "Normattiva – D.Lgs. 231/2007, art. 49 (limitazioni all'uso del contante)",
     "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2007-11-21;231~art49"
+   },
+   {
+    "titolo": "Normattiva – D.Lgs. 231/2007, art. 63 (sanzioni)",
+    "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2007-11-21;231~art63"
+   },
+   {
+    "titolo": "Normattiva – D.L. 16/2012, art. 3 (limite per turisti stranieri; testo vigente 2026)",
+    "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legge:2012-03-02;16~art3"
+   },
+   {
+    "titolo": "Gazzetta Ufficiale – D.Lgs. 141/2026, testo unico adempimenti e accertamento (art. 87, applicabile dal 1/1/2027)",
+    "url": "https://www.gazzettaufficiale.it/eli/gu/2026/08/06/181/so/28/sg/pdf"
    }
   ],
   "verificato": true,
@@ -4168,6 +6129,114 @@
   "stato": "verificata",
   "livello": "pubblico",
   "kb_ref": "KB-BAN-03"
+ },
+ {
+  "id": "multe-ricorso-prefetto-giudice-pace",
+  "fase": 9,
+  "fase_nome": "Micro-bisogni quotidiani",
+  "categoria": "Auto",
+  "titolo": {
+   "it": "Contestare una multa: Prefetto o Giudice di pace",
+   "en": "Contesting a fine: Prefect or Justice of the Peace"
+  },
+  "sintesi": {
+   "it": "Contro un verbale si può ricorrere al Prefetto entro 60 giorni o al Giudice di pace entro 30 giorni dalla notifica (artt. 203 e 204-bis CdS).",
+   "en": "A fine can be appealed to the Prefect within 60 days or to the Justice of the Peace within 30 days of notice (arts. 203 and 204-bis)."
+  },
+  "perche_non_lo_sai": {
+   "it": "Chi non legge bene l'italiano lascia scadere i termini senza sapere che il verbale poteva essere contestato.",
+   "en": "Those not fluent in Italian let deadlines lapse without knowing the fine could be challenged."
+  },
+  "profili": [
+   "auto"
+  ],
+  "comune_specifico": false,
+  "trigger": {
+   "tipo": "evento",
+   "evento": "notifica-multa",
+   "anticipo_giorni": 0
+  },
+  "priorita": 3,
+  "dolore": 3,
+  "frequenza": 2,
+  "servizio_nostos": "concierge",
+  "partner_categoria": "avvocato",
+  "professionista_obbligatorio": false,
+  "fonti": [
+   {
+    "titolo": "Normattiva – Codice della strada, art. 203",
+    "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:1992-04-30;285~art203"
+   },
+   {
+    "titolo": "Normattiva – Codice della strada, art. 204-bis",
+    "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:1992-04-30;285~art204bis"
+   }
+  ],
+  "verificato": true,
+  "data_verifica": "2026-12-14",
+  "tipo_fonte": "legge",
+  "riverifica_entro": "2027-12-14",
+  "stato": "verificata",
+  "livello": "pubblico"
+ },
+ {
+  "id": "ospiti-permesso-ztl-temporaneo",
+  "fase": 9,
+  "fase_nome": "Micro-bisogni quotidiani",
+  "categoria": "Mobilità",
+  "titolo": {
+   "it": "Posso entrare in auto nella ZTL di Firenze senza permesso da residente? Quanto costa un permesso giornaliero?",
+   "en": "Can I drive into Florence's ZTL without a residents' permit? How much is a daily permit?"
+  },
+  "sintesi": {
+   "it": "Sì, con un permesso giornaliero, per veicoli sotto i 35 quintali. Il permesso «solo transito» costa 5 €; quello «transito e sosta» (che consente anche la sosta negli spazi per residenti) costa 15 €.",
+   "en": "Yes, with a daily permit, for vehicles under 35 quintals (3.5 tonnes). The «transit only» permit costs €5; the «transit and parking» permit (which also allows parking in residents' spaces) costs €15."
+  },
+  "perche_non_lo_sai": {
+   "it": "Parenti e amici in visita con l'auto prendono multe nella ZTL: esistono permessi temporanei, ma vanno chiesti prima.",
+   "en": "Visiting friends and relatives driving in get ZTL fines: temporary permits exist, but must be requested in advance."
+  },
+  "profili": [
+   "auto",
+   "tutti"
+  ],
+  "comune_specifico": true,
+  "trigger": {
+   "tipo": "evento",
+   "evento": "arrivo-ospiti",
+   "anticipo_giorni": 3
+  },
+  "priorita": 3,
+  "dolore": 3,
+  "frequenza": 3,
+  "servizio_nostos": "concierge",
+  "partner_categoria": null,
+  "professionista_obbligatorio": false,
+  "fonti": [
+   {
+    "titolo": "Servizi alla Strada (per conto del Comune di Firenze) – Accessi temporanei ZTL",
+    "url": "https://www.serviziallastrada.it/servizi-al-turista/accessi-temporanei-ztl"
+   },
+   {
+    "titolo": "Servizi alla Strada – Contrassegni online ZTL",
+    "url": "https://www.serviziallastrada.it/contrassegni-online-ztl"
+   },
+   {
+    "titolo": "Servizi alla Strada – FAQ",
+    "url": "https://www.serviziallastrada.it/faq"
+   },
+   {
+    "titolo": "Servizi alla Strada – Prospetto somme dovute per rilascio autorizzazioni ZTL (PDF)",
+    "url": "https://www.serviziallastrada.it/disciplinari/ztl/Somme+dovute+per+accesso+ZTL+-+2018.pdf"
+   }
+  ],
+  "verificato": true,
+  "data_verifica": "2026-12-14",
+  "tipo_fonte": "comune",
+  "riverifica_entro": "2027-06-14",
+  "stato": "verificata",
+  "livello": "pubblico",
+  "kb_ref": "KB-TRA-06"
  },
  {
   "id": "patente-italiana-durata-rinnovo",
@@ -4216,6 +6285,105 @@
   "kb_ref": "KB-PAT-03"
  },
  {
+  "id": "scioperi-calendario",
+  "fase": 9,
+  "fase_nome": "Micro-bisogni quotidiani",
+  "categoria": "Vita quotidiana",
+  "titolo": {
+   "it": "Scioperi di treni, bus e servizi: dove vederli prima",
+   "en": "Train, bus and service strikes: where to see them in advance"
+  },
+  "sintesi": {
+   "it": "Gli scioperi nei servizi pubblici essenziali vanno preannunciati e la Commissione di garanzia ne pubblica il calendario.",
+   "en": "Strikes in essential public services must be announced in advance and the Guarantee Commission publishes the calendar."
+  },
+  "perche_non_lo_sai": {
+   "it": "Lo sciopero dei treni o della scuola è annunciato giorni prima, ma solo su canali italiani che l'expat non segue.",
+   "en": "Train or school strikes are announced days ahead, but only on Italian channels expats don't follow."
+  },
+  "profili": [
+   "tutti"
+  ],
+  "comune_specifico": false,
+  "trigger": {
+   "tipo": "sempre"
+  },
+  "priorita": 3,
+  "dolore": 3,
+  "frequenza": 4,
+  "servizio_nostos": "essenziale",
+  "partner_categoria": null,
+  "professionista_obbligatorio": false,
+  "fonti": [
+   {
+    "titolo": "Commissione di garanzia sciopero – Calendario",
+    "url": "https://commissionegaranziasciopero.it/node/13"
+   },
+   {
+    "titolo": "Normattiva – L. 146/1990, art. 2",
+    "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:1990-06-12;146~art2"
+   }
+  ],
+  "verificato": true,
+  "data_verifica": "2026-12-14",
+  "tipo_fonte": "ente-pubblico",
+  "riverifica_entro": "2027-06-14",
+  "stato": "verificata",
+  "livello": "pubblico"
+ },
+ {
+  "id": "bus-extraurbani-tariffe-agevolazioni",
+  "fase": 9,
+  "fase_nome": "Micro-bisogni quotidiani",
+  "categoria": "Trasporti",
+  "titolo": {
+   "it": "Quanto costano i biglietti dei bus extraurbani in Toscana e ci sono sconti per chi risiede qui?",
+   "en": "How much are extra-urban bus tickets in Tuscany, and are there discounts for residents?"
+  },
+  "sintesi": {
+   "it": "Il prezzo dipende dalla distanza. Dal 1° agosto 2026 il biglietto extraurbano di corsa semplice va da 2,00 € (fino a 10 km) a 11,90 € (90-100 km).",
+   "en": "The price depends on distance. From 1 August 2026 a single extra-urban ticket ranges from €2.00 (up to 10 km) to €11.90 (90-100 km)."
+  },
+  "perche_non_lo_sai": {
+   "it": "Per chi vive fuori città gli abbonamenti e le agevolazioni per residenti cambiano molto il costo mensile.",
+   "en": "For those living outside town, passes and resident discounts change monthly costs a lot."
+  },
+  "profili": [
+   "tutti"
+  ],
+  "comune_specifico": false,
+  "trigger": {
+   "tipo": "sempre"
+  },
+  "priorita": 2,
+  "dolore": 2,
+  "frequenza": 3,
+  "servizio_nostos": null,
+  "partner_categoria": null,
+  "professionista_obbligatorio": false,
+  "fonti": [
+   {
+    "titolo": "Autolinee Toscane – Nuove tariffe AT 2026 (PDF, valide dal 1/8/2026)",
+    "url": "https://files.at-bus.it/s3fs-public/documents/Nuove%20tariffe%20AT%202026.pdf"
+   },
+   {
+    "titolo": "Autolinee Toscane – Agevolazioni",
+    "url": "https://www.at-bus.it/it/compra/agevolazioni"
+   },
+   {
+    "titolo": "Autolinee Toscane – Tariffe",
+    "url": "https://www.at-bus.it/it/ticket"
+   }
+  ],
+  "verificato": true,
+  "data_verifica": "2026-12-14",
+  "tipo_fonte": "ente-pubblico",
+  "riverifica_entro": "2027-06-14",
+  "stato": "verificata",
+  "livello": "pubblico",
+  "kb_ref": "KB-TRA-10"
+ },
+ {
   "id": "diritto-di-recesso-acquisti",
   "fase": 9,
   "fase_nome": "Micro-bisogni quotidiani",
@@ -4258,6 +6426,355 @@
   "stato": "verificata",
   "livello": "pubblico",
   "kb_ref": "KB-VIT-05"
+ },
+ {
+  "id": "festivita-nazionali-e-ponti",
+  "fase": 9,
+  "fase_nome": "Micro-bisogni quotidiani",
+  "categoria": "Vita quotidiana",
+  "titolo": {
+   "it": "Festività nazionali e «ponti»",
+   "en": "Public holidays and «bridges»"
+  },
+  "sintesi": {
+   "it": "Le festività civili e religiose italiane sono fissate per legge; in quei giorni uffici e molti negozi sono chiusi, e quando cadono vicino al weekend si fa il «ponte».",
+   "en": "Italian civil and religious holidays are set by law; offices and many shops close, and when they fall near a weekend people take a «bridge»."
+  },
+  "perche_non_lo_sai": {
+   "it": "Il 25 aprile, il 1° maggio, il 2 giugno, Ferragosto e l'8 dicembre bloccano pratiche e consegne: chi pianifica un trasloco lo scopre tardi.",
+   "en": "25 April, 1 May, 2 June, Ferragosto and 8 December stall paperwork and deliveries: those planning a move find out late."
+  },
+  "profili": [
+   "tutti"
+  ],
+  "comune_specifico": false,
+  "trigger": {
+   "tipo": "data_annuale",
+   "data": "04-25",
+   "anticipo_giorni": 7
+  },
+  "trigger_extra": [
+   {
+    "tipo": "data_annuale",
+    "data": "05-01",
+    "anticipo_giorni": 7
+   },
+   {
+    "tipo": "data_annuale",
+    "data": "06-02",
+    "anticipo_giorni": 7
+   },
+   {
+    "tipo": "data_annuale",
+    "data": "08-15",
+    "anticipo_giorni": 14
+   },
+   {
+    "tipo": "data_annuale",
+    "data": "11-01",
+    "anticipo_giorni": 7
+   },
+   {
+    "tipo": "data_annuale",
+    "data": "12-08",
+    "anticipo_giorni": 7
+   }
+  ],
+  "priorita": 2,
+  "dolore": 2,
+  "frequenza": 5,
+  "servizio_nostos": null,
+  "partner_categoria": null,
+  "professionista_obbligatorio": false,
+  "fonti": [
+   {
+    "titolo": "Normattiva – L. 260/1949 (ricorrenze festive)",
+    "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:1949-05-27;260~art2"
+   }
+  ],
+  "verificato": true,
+  "data_verifica": "2026-12-14",
+  "tipo_fonte": "legge",
+  "riverifica_entro": "2027-12-14",
+  "stato": "verificata",
+  "livello": "pubblico"
+ },
+ {
+  "id": "hotel-in-ztl-arrivo-in-auto",
+  "fase": 9,
+  "fase_nome": "Micro-bisogni quotidiani",
+  "categoria": "Mobilità",
+  "titolo": {
+   "it": "Dormo in un hotel o B&B dentro la ZTL di Firenze: posso arrivare in auto?",
+   "en": "I am staying in a hotel or B&B inside Florence's ZTL: can I arrive by car?"
+  },
+  "sintesi": {
+   "it": "Sì: se la struttura ricettiva (hotel, pensione, B&B) ha sede nella ZTL, è la struttura stessa a registrare la targa della sua auto nella «lista bianca», così il passaggio non viene multato.",
+   "en": "Yes: if the accommodation (hotel, guesthouse, B&B) is located in the ZTL, the accommodation itself registers your car's number plate on the «whitelist», so that the passage is not fined."
+  },
+  "perche_non_lo_sai": {
+   "it": "Anche chi dorme in un hotel dentro la ZTL deve farsi registrare la targa dalla struttura, altrimenti scatta la multa.",
+   "en": "Even hotel guests inside the ZTL must have the hotel register their plate, or a fine follows."
+  },
+  "profili": [
+   "auto"
+  ],
+  "comune_specifico": true,
+  "trigger": {
+   "tipo": "sempre"
+  },
+  "priorita": 2,
+  "dolore": 3,
+  "frequenza": 2,
+  "servizio_nostos": "concierge",
+  "partner_categoria": null,
+  "professionista_obbligatorio": false,
+  "fonti": [
+   {
+    "titolo": "Comune di Firenze – Disciplinare ZTL, scheda 4.2 «Strutture ricettive» (PDF, pubblicato da Servizi alla Strada)",
+    "url": "https://www.serviziallastrada.it/disciplinari/ztl/Disciplinare_ZTL.pdf"
+   },
+   {
+    "titolo": "Servizi alla Strada – Prospetto somme dovute per rilascio autorizzazioni ZTL (PDF)",
+    "url": "https://www.serviziallastrada.it/disciplinari/ztl/Somme+dovute+per+accesso+ZTL+-+2018.pdf"
+   }
+  ],
+  "verificato": true,
+  "data_verifica": "2026-12-14",
+  "tipo_fonte": "comune",
+  "riverifica_entro": "2027-06-14",
+  "stato": "verificata",
+  "livello": "pubblico",
+  "kb_ref": "KB-TRA-08"
+ },
+ {
+  "id": "zanzara-tigre-prevenzione",
+  "fase": 9,
+  "fase_nome": "Micro-bisogni quotidiani",
+  "categoria": "Salute",
+  "titolo": {
+   "it": "Zanzara tigre: cosa fare in casa e in giardino",
+   "en": "Tiger mosquito: what to do at home and in the garden"
+  },
+  "sintesi": {
+   "it": "La Regione Toscana indica come prevenire la zanzara tigre eliminando i ristagni d'acqua e cosa fare contro le malattie che può trasmettere.",
+   "en": "Tuscany explains how to prevent tiger mosquitoes by removing standing water and what to do about the diseases they can carry."
+  },
+  "perche_non_lo_sai": {
+   "it": "Punge di giorno e si riproduce nei sottovasi: in Toscana molti Comuni hanno ordinanze che obbligano anche i privati.",
+   "en": "It bites by day and breeds in plant saucers: many Tuscan towns have orders that bind private households too."
+  },
+  "profili": [
+   "tutti"
+  ],
+  "comune_specifico": false,
+  "trigger": {
+   "tipo": "data_annuale",
+   "data": "04-15",
+   "anticipo_giorni": 14
+  },
+  "priorita": 2,
+  "dolore": 2,
+  "frequenza": 4,
+  "servizio_nostos": null,
+  "partner_categoria": null,
+  "professionista_obbligatorio": false,
+  "fonti": [
+   {
+    "titolo": "Regione Toscana – Zanzara tigre",
+    "url": "https://www.regione.toscana.it/-/zanzara-tigre-aedes-albopictus-"
+   }
+  ],
+  "verificato": true,
+  "data_verifica": "2026-12-14",
+  "tipo_fonte": "ente-pubblico",
+  "riverifica_entro": "2027-06-14",
+  "stato": "verificata",
+  "livello": "pubblico"
+ },
+ {
+  "id": "patrono-firenze-24-giugno",
+  "fase": 9,
+  "fase_nome": "Micro-bisogni quotidiani",
+  "categoria": "Vita quotidiana",
+  "titolo": {
+   "it": "24 giugno: San Giovanni, festa a Firenze",
+   "en": "24 June: St John's Day, holiday in Florence"
+  },
+  "sintesi": {
+   "it": "Il 24 giugno, festa del patrono San Giovanni, a Firenze uffici comunali e molte attività sono chiusi. Ogni Comune ha il suo patrono. (Non verificato: da confermare sulla fonte ufficiale.)",
+   "en": "On 24 June, feast of the patron St John, municipal offices and many businesses close in Florence. Every town has its own patron. (Not verified: to be confirmed on the official source.)"
+  },
+  "perche_non_lo_sai": {
+   "it": "Il patrono cambia da comune a comune e non compare nei calendari internazionali.",
+   "en": "The patron's day varies by town and doesn't appear in international calendars."
+  },
+  "profili": [
+   "tutti"
+  ],
+  "comune_specifico": true,
+  "trigger": {
+   "tipo": "data_annuale",
+   "data": "06-24",
+   "anticipo_giorni": 7
+  },
+  "priorita": 1,
+  "dolore": 1,
+  "frequenza": 3,
+  "servizio_nostos": null,
+  "partner_categoria": null,
+  "professionista_obbligatorio": false,
+  "fonti": [
+   {
+    "titolo": "Comune di Firenze – Festa di San Giovanni (pagina non individuata)",
+    "url": "https://www.comune.firenze.it/"
+   }
+  ],
+  "verificato": false,
+  "data_verifica": "2026-12-14",
+  "tipo_fonte": "comune",
+  "riverifica_entro": "2027-06-14",
+  "stato": "bozza",
+  "livello": "pubblico"
+ },
+ {
+  "id": "saldi-invernali-toscana",
+  "fase": 9,
+  "fase_nome": "Micro-bisogni quotidiani",
+  "categoria": "Vita quotidiana",
+  "titolo": {
+   "it": "Saldi invernali in Toscana: quando partono",
+   "en": "Winter sales in Tuscany: when they start"
+  },
+  "sintesi": {
+   "it": "La Regione Toscana fissa le date dei saldi: per l'inverno 2027 partono il 5 gennaio.",
+   "en": "Tuscany sets the sales dates: for winter 2027 they start on 5 January."
+  },
+  "perche_non_lo_sai": {
+   "it": "I saldi in Italia hanno date regionali fisse e prima i negozi non possono fare sconti di fine stagione.",
+   "en": "Italian sales have fixed regional dates and before them shops can't run end-of-season discounts."
+  },
+  "profili": [
+   "tutti"
+  ],
+  "comune_specifico": false,
+  "trigger": {
+   "tipo": "data_annuale",
+   "data": "01-05",
+   "anticipo_giorni": 7
+  },
+  "priorita": 1,
+  "dolore": 1,
+  "frequenza": 3,
+  "servizio_nostos": null,
+  "partner_categoria": null,
+  "professionista_obbligatorio": false,
+  "fonti": [
+   {
+    "titolo": "Toscana Notizie / intoscana – Saldi invernali 2027",
+    "url": "https://www.intoscana.it/it/saldi-invernali-2027-in-toscana-si-parte-il-5-gennaio-due-mesi-di-sconti-nei-negozi/"
+   }
+  ],
+  "verificato": true,
+  "data_verifica": "2026-12-14",
+  "tipo_fonte": "ente-pubblico",
+  "riverifica_entro": "2027-06-14",
+  "stato": "verificata",
+  "livello": "pubblico"
+ },
+ {
+  "id": "tram-bici-cane-bagagli",
+  "fase": 9,
+  "fase_nome": "Micro-bisogni quotidiani",
+  "categoria": "Trasporti",
+  "titolo": {
+   "it": "Posso portare la bicicletta, il cane o i bagagli sul tram di Firenze?",
+   "en": "Can I take a bicycle, a dog or luggage on the Florence tram?"
+  },
+  "sintesi": {
+   "it": "Sì, con regole precise. La bicicletta e il monopattino si possono portare solo sui tram segnalati e in certi orari.",
+   "en": "Yes, with specific rules. Bicycles and scooters may only be taken on marked trams and at certain times."
+  },
+  "perche_non_lo_sai": {
+   "it": "Bici, cani e bagagli hanno regole precise sul tram: meglio saperle prima di salire.",
+   "en": "Bikes, dogs and luggage follow specific tram rules: better know them before boarding."
+  },
+  "profili": [
+   "animali",
+   "tutti"
+  ],
+  "comune_specifico": false,
+  "trigger": {
+   "tipo": "sempre"
+  },
+  "priorita": 1,
+  "dolore": 1,
+  "frequenza": 2,
+  "servizio_nostos": null,
+  "partner_categoria": null,
+  "professionista_obbligatorio": false,
+  "fonti": [
+   {
+    "titolo": "GEST (tramvia di Firenze) – Servizi",
+    "url": "https://www.gestramvia.it/servizi/"
+   },
+   {
+    "titolo": "GEST – Aeroporto",
+    "url": "https://www.gestramvia.it/aeroporto/"
+   }
+  ],
+  "verificato": true,
+  "data_verifica": "2026-12-14",
+  "tipo_fonte": "ente-pubblico",
+  "riverifica_entro": "2027-06-14",
+  "stato": "verificata",
+  "livello": "pubblico",
+  "kb_ref": "KB-TRA-11"
+ },
+ {
+  "id": "corsi-italiano-cpia",
+  "fase": 10,
+  "fase_nome": "Integrazione e solitudine",
+  "categoria": "Lingua",
+  "titolo": {
+   "it": "Corsi di italiano gratuiti per stranieri (CPIA)",
+   "en": "Free Italian courses for foreigners (CPIA)"
+  },
+  "sintesi": {
+   "it": "I Centri provinciali per l'istruzione degli adulti (CPIA) organizzano corsi di italiano per stranieri, anche utili per il test A2 e l'accordo di integrazione. (Non verificato: da confermare sulla fonte ufficiale.)",
+   "en": "Adult education centres (CPIA) run Italian courses for foreigners, also useful for the A2 test and the integration agreement. (Not verified: to be confirmed on the official source.)"
+  },
+  "perche_non_lo_sai": {
+   "it": "Esistono corsi pubblici gratuiti, ma le iscrizioni si aprono in periodi precisi e i posti finiscono.",
+   "en": "Free public courses exist, but enrolment opens at set times and places run out."
+  },
+  "profili": [
+   "tutti"
+  ],
+  "comune_specifico": false,
+  "trigger": {
+   "tipo": "data_annuale",
+   "data": "09-01",
+   "anticipo_giorni": 21
+  },
+  "priorita": 4,
+  "dolore": 3,
+  "frequenza": 4,
+  "servizio_nostos": "essenziale",
+  "partner_categoria": null,
+  "professionista_obbligatorio": false,
+  "fonti": [
+   {
+    "titolo": "CPIA 1 Firenze",
+    "url": "https://www.cpia1firenze.edu.it/"
+   }
+  ],
+  "verificato": false,
+  "data_verifica": "2026-12-14",
+  "tipo_fonte": "ente-pubblico",
+  "riverifica_entro": "2027-06-14",
+  "stato": "bozza",
+  "livello": "pubblico"
  },
  {
   "id": "test-italiano-lungo-periodo",
@@ -4505,6 +7022,52 @@
   "stato": "verificata",
   "livello": "pubblico",
   "kb_ref": "KB-PER-15"
+ },
+ {
+  "id": "successione-dichiarazione-12-mesi",
+  "fase": 11,
+  "fase_nome": "Grandi eventi della vita",
+  "categoria": "Patrimonio",
+  "titolo": {
+   "it": "Successione: la dichiarazione entro 12 mesi",
+   "en": "Inheritance: the declaration within 12 months"
+  },
+  "sintesi": {
+   "it": "Gli eredi presentano la dichiarazione di successione all'Agenzia delle Entrate entro 12 mesi dall'apertura della successione (di norma la data del decesso).",
+   "en": "Heirs file the inheritance declaration with the Revenue Agency within 12 months of the opening of the estate (usually the date of death)."
+  },
+  "perche_non_lo_sai": {
+   "it": "Nel lutto nessuno pensa alle scadenze fiscali, e con beni in più Paesi le pratiche si moltiplicano.",
+   "en": "In grief nobody thinks of tax deadlines, and assets in several countries multiply the paperwork."
+  },
+  "profili": [
+   "tutti",
+   "patrimonio"
+  ],
+  "comune_specifico": false,
+  "trigger": {
+   "tipo": "evento",
+   "evento": "lutto",
+   "anticipo_giorni": 0
+  },
+  "priorita": 4,
+  "dolore": 5,
+  "frequenza": 1,
+  "servizio_nostos": "patrimonio",
+  "partner_categoria": "notaio",
+  "professionista_obbligatorio": true,
+  "fonti": [
+   {
+    "titolo": "Agenzia delle Entrate – Dichiarazione di successione (carta dei servizi)",
+    "url": "https://www.agenziaentrate.gov.it/portale/agenzia/amministrazione-trasparente/servizi-erogati/carta-servizi/i-nostri-servizi/area-dichiarazioni-fiscali/dichiarazione-di-successione"
+   }
+  ],
+  "verificato": true,
+  "data_verifica": "2026-12-14",
+  "tipo_fonte": "ente-pubblico",
+  "riverifica_entro": "2027-06-14",
+  "stato": "verificata",
+  "livello": "pubblico"
  },
  {
   "id": "disoccupazione-naspi",
