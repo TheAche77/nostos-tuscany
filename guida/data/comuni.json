@@ -45,7 +45,7 @@
    "data_verifica": "2026-12-14"
   },
   {
-   "micro_bisogno_id": "casa-tari-iscrizione",
+   "micro_bisogno_id": "tari-iscrizione-firenze",
    "titolo": {
     "it": "TARI a Firenze: iscrizione e rate",
     "en": "Florence TARI waste tax: registration and instalments"
@@ -101,7 +101,7 @@
    "data_verifica": "2026-12-14"
   },
   {
-   "micro_bisogno_id": "anagrafe-residenza",
+   "micro_bisogno_id": "residenza-anagrafica-cittadino-ue",
    "titolo": {
     "it": "Chiedere la residenza (anagrafe)",
     "en": "Registering residence (anagrafe)"
@@ -127,7 +127,7 @@
    "data_verifica": "2026-12-14"
   },
   {
-   "micro_bisogno_id": "permesso-soggiorno-questura",
+   "micro_bisogno_id": "questura-firenze-appuntamento-impronte",
    "titolo": {
     "it": "Permesso di soggiorno: Questura di Firenze",
     "en": "Residence permit: Firenze Questura"
@@ -236,7 +236,7 @@
    "data_verifica": "2026-12-14"
   },
   {
-   "micro_bisogno_id": "salute-iscrizione-ssn",
+   "micro_bisogno_id": "iscrizione-ssn-extra-ue-obbligatoria-o-volontaria",
    "titolo": {
     "it": "Iscrizione al Servizio Sanitario e medico di base",
     "en": "Registering with the health service and choosing a GP"
@@ -276,7 +276,7 @@
    "data_verifica": "2026-12-14"
   },
   {
-   "micro_bisogno_id": "famiglia-nido-iscrizione",
+   "micro_bisogno_id": "iscrizione-nido-infanzia-firenze",
    "titolo": {
     "it": "Nidi comunali a Firenze: quando iscriversi",
     "en": "Florence municipal nurseries: when to apply"
@@ -304,7 +304,7 @@
    "data_verifica": "2026-12-14"
   },
   {
-   "micro_bisogno_id": "casa-affitti-brevi-regole",
+   "micro_bisogno_id": "affitti-brevi-casa-propria",
    "titolo": {
     "it": "Affitti brevi a Firenze: lo stop nel centro",
     "en": "Short-term rentals in Florence: the city-centre stop"
@@ -378,7 +378,7 @@
    "data_verifica": "2026-12-14"
   },
   {
-   "micro_bisogno_id": "casa-tari-iscrizione",
+   "micro_bisogno_id": "tari-iscrizione-firenze",
    "titolo": {
     "it": "A Lucca non c'è la TARI: c'è la tariffa corrispettiva",
     "en": "Lucca has no TARI: it uses a pay-as-you-throw tariff"
@@ -426,7 +426,7 @@
    "data_verifica": "2026-12-14"
   },
   {
-   "micro_bisogno_id": "anagrafe-residenza",
+   "micro_bisogno_id": "residenza-anagrafica-cittadino-ue",
    "titolo": {
     "it": "Chiedere la residenza (anagrafe)",
     "en": "Registering residence (anagrafe)"
@@ -456,7 +456,7 @@
    "data_verifica": "2026-12-14"
   },
   {
-   "micro_bisogno_id": "permesso-soggiorno-questura",
+   "micro_bisogno_id": "questura-firenze-appuntamento-impronte",
    "titolo": {
     "it": "Permesso di soggiorno: Questura di Lucca",
     "en": "Residence permit: Lucca Questura"
@@ -569,7 +569,7 @@
    "data_verifica": "2026-12-14"
   },
   {
-   "micro_bisogno_id": "salute-iscrizione-ssn",
+   "micro_bisogno_id": "iscrizione-ssn-extra-ue-obbligatoria-o-volontaria",
    "titolo": {
     "it": "Iscrizione al Servizio Sanitario e medico di base",
     "en": "Registering with the health service and choosing a GP"
@@ -613,7 +613,7 @@
    "data_verifica": "2026-12-14"
   },
   {
-   "micro_bisogno_id": "famiglia-nido-iscrizione",
+   "micro_bisogno_id": "iscrizione-nido-infanzia-firenze",
    "titolo": {
     "it": "Nidi comunali a Lucca: quando iscriversi",
     "en": "Lucca municipal nurseries: when to apply"
@@ -679,7 +679,7 @@
    "data_verifica": "2026-12-14"
   },
   {
-   "micro_bisogno_id": "casa-tari-iscrizione",
+   "micro_bisogno_id": "tari-iscrizione-firenze",
    "titolo": {
     "it": "TARI a Siena",
     "en": "Siena TARI waste tax"
@@ -727,7 +727,7 @@
    "data_verifica": "2026-12-14"
   },
   {
-   "micro_bisogno_id": "anagrafe-residenza",
+   "micro_bisogno_id": "residenza-anagrafica-cittadino-ue",
    "titolo": {
     "it": "Chiedere la residenza (anagrafe)",
     "en": "Registering residence (anagrafe)"
@@ -757,7 +757,7 @@
    "data_verifica": "2026-12-14"
   },
   {
-   "micro_bisogno_id": "permesso-soggiorno-questura",
+   "micro_bisogno_id": "questura-firenze-appuntamento-impronte",
    "titolo": {
     "it": "Permesso di soggiorno: Questura di Siena",
     "en": "Residence permit: Siena Questura"
@@ -862,7 +862,7 @@
    "data_verifica": "2026-12-14"
   },
   {
-   "micro_bisogno_id": "salute-iscrizione-ssn",
+   "micro_bisogno_id": "iscrizione-ssn-extra-ue-obbligatoria-o-volontaria",
    "titolo": {
     "it": "Iscrizione al Servizio Sanitario e medico di base",
     "en": "Registering with the health service and choosing a GP"
@@ -906,7 +906,7 @@
    "data_verifica": "2026-12-14"
   },
   {
-   "micro_bisogno_id": "famiglia-nido-iscrizione",
+   "micro_bisogno_id": "iscrizione-nido-infanzia-firenze",
    "titolo": {
     "it": "Nidi comunali a Siena: tre finestre all'anno",
     "en": "Siena municipal nurseries: three windows a year"
@@ -977,7 +977,7 @@
    "data_verifica": "2026-12-14"
   },
   {
-   "micro_bisogno_id": "casa-tari-iscrizione",
+   "micro_bisogno_id": "tari-iscrizione-firenze",
    "titolo": {
     "it": "TARI a Pisa e l'ecobonus a punti",
     "en": "Pisa TARI and the points-based eco-bonus"
@@ -1032,7 +1032,7 @@
    "data_verifica": "2026-12-14"
   },
   {
-   "micro_bisogno_id": "anagrafe-residenza",
+   "micro_bisogno_id": "residenza-anagrafica-cittadino-ue",
    "titolo": {
     "it": "Chiedere la residenza (anagrafe)",
     "en": "Registering residence (anagrafe)"
@@ -1062,7 +1062,7 @@
    "data_verifica": "2026-12-14"
   },
   {
-   "micro_bisogno_id": "permesso-soggiorno-questura",
+   "micro_bisogno_id": "questura-firenze-appuntamento-impronte",
    "titolo": {
     "it": "Permesso di soggiorno: Questura di Pisa",
     "en": "Residence permit: Pisa Questura"
@@ -1167,7 +1167,7 @@
    "data_verifica": "2026-12-14"
   },
   {
-   "micro_bisogno_id": "salute-iscrizione-ssn",
+   "micro_bisogno_id": "iscrizione-ssn-extra-ue-obbligatoria-o-volontaria",
    "titolo": {
     "it": "Iscrizione al Servizio Sanitario e medico di base",
     "en": "Registering with the health service and choosing a GP"
@@ -1211,7 +1211,7 @@
    "data_verifica": "2026-12-14"
   },
   {
-   "micro_bisogno_id": "famiglia-nido-iscrizione",
+   "micro_bisogno_id": "iscrizione-nido-infanzia-firenze",
    "titolo": {
     "it": "Nidi comunali a Pisa",
     "en": "Pisa municipal nurseries"
@@ -1281,7 +1281,7 @@
    "data_verifica": "2026-12-14"
   },
   {
-   "micro_bisogno_id": "casa-tari-iscrizione",
+   "micro_bisogno_id": "tari-iscrizione-firenze",
    "titolo": {
     "it": "TARI ad Arezzo: due scadenze",
     "en": "Arezzo TARI: two due dates"
@@ -1324,7 +1324,7 @@
    "data_verifica": "2026-12-14"
   },
   {
-   "micro_bisogno_id": "anagrafe-residenza",
+   "micro_bisogno_id": "residenza-anagrafica-cittadino-ue",
    "titolo": {
     "it": "Chiedere la residenza (anagrafe)",
     "en": "Registering residence (anagrafe)"
@@ -1354,7 +1354,7 @@
    "data_verifica": "2026-12-14"
   },
   {
-   "micro_bisogno_id": "permesso-soggiorno-questura",
+   "micro_bisogno_id": "questura-firenze-appuntamento-impronte",
    "titolo": {
     "it": "Permesso di soggiorno: Questura di Arezzo",
     "en": "Residence permit: Arezzo Questura"
@@ -1463,7 +1463,7 @@
    "data_verifica": "2026-12-14"
   },
   {
-   "micro_bisogno_id": "salute-iscrizione-ssn",
+   "micro_bisogno_id": "iscrizione-ssn-extra-ue-obbligatoria-o-volontaria",
    "titolo": {
     "it": "Iscrizione al Servizio Sanitario e medico di base",
     "en": "Registering with the health service and choosing a GP"
@@ -1503,7 +1503,7 @@
    "data_verifica": "2026-12-14"
   },
   {
-   "micro_bisogno_id": "famiglia-nido-iscrizione",
+   "micro_bisogno_id": "iscrizione-nido-infanzia-firenze",
    "titolo": {
     "it": "Nidi comunali ad Arezzo",
     "en": "Arezzo municipal nurseries"
@@ -1572,7 +1572,7 @@
    "data_verifica": "2026-12-14"
   },
   {
-   "micro_bisogno_id": "casa-tari-iscrizione",
+   "micro_bisogno_id": "tari-iscrizione-firenze",
    "titolo": {
     "it": "TARI a Greve: dichiarazione entro 90 giorni",
     "en": "Greve TARI: declaration within 90 days"
@@ -1618,7 +1618,7 @@
    "data_verifica": "2026-12-14"
   },
   {
-   "micro_bisogno_id": "anagrafe-residenza",
+   "micro_bisogno_id": "residenza-anagrafica-cittadino-ue",
    "titolo": {
     "it": "Chiedere la residenza (anagrafe)",
     "en": "Registering residence (anagrafe)"
@@ -1644,7 +1644,7 @@
    "data_verifica": "2026-12-14"
   },
   {
-   "micro_bisogno_id": "permesso-soggiorno-questura",
+   "micro_bisogno_id": "questura-firenze-appuntamento-impronte",
    "titolo": {
     "it": "Permesso di soggiorno: Questura di Firenze",
     "en": "Residence permit: Firenze Questura"
@@ -1753,7 +1753,7 @@
    "data_verifica": "2026-12-14"
   },
   {
-   "micro_bisogno_id": "salute-iscrizione-ssn",
+   "micro_bisogno_id": "iscrizione-ssn-extra-ue-obbligatoria-o-volontaria",
    "titolo": {
     "it": "Iscrizione al Servizio Sanitario e medico di base",
     "en": "Registering with the health service and choosing a GP"
@@ -1797,7 +1797,7 @@
    "data_verifica": "2026-12-14"
   },
   {
-   "micro_bisogno_id": "famiglia-nido-iscrizione",
+   "micro_bisogno_id": "iscrizione-nido-infanzia-firenze",
    "titolo": {
     "it": "Nidi comunali a Greve",
     "en": "Greve municipal nurseries"
