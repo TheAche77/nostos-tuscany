@@ -1,4 +1,6 @@
 /* Nostos · Guida gratuita — script unico (hub, scheda, glossario). Nessuna richiesta esterna. */
+/* parti dinamiche (guida/assets/guida-dinamica.*): caricate solo su hub e schede; sorgente in nostos-hq/docs/03_SITO/sito-dinamico */
+(function(){var d=document;if(!d.getElementById("g-results")&&!d.getElementById("g-static")&&!d.getElementById("g-scheda"))return;var s=d.currentScript,b=s&&s.src?s.src:location.href;var c=d.createElement("link");c.rel="stylesheet";c.href=new URL("assets/guida-dinamica.css",b).href;d.head.appendChild(c);var j=d.createElement("script");j.src=new URL("assets/guida-dinamica.js",b).href;j.async=true;d.head.appendChild(j)})();
 (function(){"use strict";
 var D=document,H=D.documentElement;
 var CFG={};try{CFG=JSON.parse(D.getElementById("g-cfg").textContent)}catch(e){}
