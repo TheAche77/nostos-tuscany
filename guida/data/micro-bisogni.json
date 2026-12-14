@@ -44,7 +44,8 @@
   "verifica_metodo": {
    "it": "Fonte ufficiale collegata, controllata in automatico il 2026-12-14. Non ancora riletta da un professionista.",
    "en": "Official source linked, automatically checked on 2026-12-14. Not yet reviewed by a professional."
-  }
+  },
+  "termine_legale": false
  },
  {
   "id": "fibra-copertura-indirizzo",
@@ -93,7 +94,8 @@
   "verifica_metodo": {
    "it": "Fonte ufficiale collegata, controllata in automatico il 2026-12-14. Non ancora riletta da un professionista.",
    "en": "Official source linked, automatically checked on 2026-12-14. Not yet reviewed by a professional."
-  }
+  },
+  "termine_legale": false
  },
  {
   "id": "soggiorno-breve-regola-90-180",
@@ -140,7 +142,8 @@
   "verifica_metodo": {
    "it": "Fonte ufficiale collegata, controllata in automatico il 2026-12-14. Non ancora riletta da un professionista.",
    "en": "Official source linked, automatically checked on 2026-12-14. Not yet reviewed by a professional."
-  }
+  },
+  "termine_legale": false
  },
  {
   "id": "ue-o-extra-ue-cosa-cambia",
@@ -196,7 +199,8 @@
   "verifica_metodo": {
    "it": "Fonte ufficiale collegata, controllata in automatico il 2026-12-14. Non ancora riletta da un professionista.",
    "en": "Official source linked, automatically checked on 2026-12-14. Not yet reviewed by a professional."
-  }
+  },
+  "termine_legale": false
  },
  {
   "id": "visto-nomadi-digitali",
@@ -246,7 +250,8 @@
   "verifica_metodo": {
    "it": "Fonte ufficiale collegata, controllata in automatico il 2026-12-14. Non ancora riletta da un professionista.",
    "en": "Official source linked, automatically checked on 2026-12-14. Not yet reviewed by a professional."
-  }
+  },
+  "termine_legale": false
  },
  {
   "id": "visto-residenza-elettiva",
@@ -304,7 +309,8 @@
   "verifica_metodo": {
    "it": "Fonte ufficiale collegata, controllata in automatico il 2026-12-14. Non ancora riletta da un professionista.",
    "en": "Official source linked, automatically checked on 2026-12-14. Not yet reviewed by a professional."
-  }
+  },
+  "termine_legale": false
  },
  {
   "id": "budget-trasloco-internazionale",
@@ -409,7 +415,8 @@
   "verifica_metodo": {
    "it": "Fonte ufficiale collegata, controllata in automatico il 2026-12-14. Non ancora riletta da un professionista.",
    "en": "Official source linked, automatically checked on 2026-12-14. Not yet reviewed by a professional."
-  }
+  },
+  "termine_legale": false
  },
  {
   "id": "costo-vita-chianti",
@@ -457,7 +464,8 @@
   "verifica_metodo": {
    "it": "Fonte ufficiale collegata, controllata in automatico il 2026-12-14. Non ancora riletta da un professionista.",
    "en": "Official source linked, automatically checked on 2026-12-14. Not yet reviewed by a professional."
-  }
+  },
+  "termine_legale": false
  },
  {
   "id": "passaporto-validita-visto",
@@ -558,7 +566,8 @@
   "verifica_metodo": {
    "it": "Non verificato: nessuna fonte ufficiale confermata in automatico. Non riletta da un professionista.",
    "en": "Not verified: no official source automatically confirmed. Not reviewed by a professional."
-  }
+  },
+  "termine_legale": false
  },
  {
   "id": "scuola-in-chiaro-qualita-scuole",
@@ -605,7 +614,8 @@
   "verifica_metodo": {
    "it": "Fonte ufficiale collegata, controllata in automatico il 2026-12-14. Non ancora riletta da un professionista.",
    "en": "Official source linked, automatically checked on 2026-12-14. Not yet reviewed by a professional."
-  }
+  },
+  "termine_legale": false
  },
  {
   "id": "straniero-puo-comprare-casa-reciprocita",
@@ -654,7 +664,8 @@
   "verifica_metodo": {
    "it": "Fonte ufficiale collegata, controllata in automatico il 2026-12-14. Non ancora riletta da un professionista.",
    "en": "Official source linked, automatically checked on 2026-12-14. Not yet reviewed by a professional."
-  }
+  },
+  "termine_legale": false
  },
  {
   "id": "trasloco-mobili-franchigia-doganale",
@@ -762,7 +773,8 @@
   "verifica_metodo": {
    "it": "Fonte ufficiale collegata, controllata in automatico il 2026-12-14. Non ancora riletta da un professionista.",
    "en": "Official source linked, automatically checked on 2026-12-14. Not yet reviewed by a professional."
-  }
+  },
+  "termine_legale": false
  },
  {
   "id": "visto-lavoro-subordinato-flussi",
@@ -813,7 +825,8 @@
   "verifica_metodo": {
    "it": "Fonte ufficiale collegata, controllata in automatico il 2026-12-14. Non ancora riletta da un professionista.",
    "en": "Official source linked, automatically checked on 2026-12-14. Not yet reviewed by a professional."
-  }
+  },
+  "termine_legale": false
  },
  {
   "id": "assicurazione-auto-costi-italia",
@@ -914,7 +927,8 @@
   "verifica_metodo": {
    "it": "Fonte ufficiale collegata, controllata in automatico il 2026-12-14. Non ancora riletta da un professionista.",
    "en": "Official source linked, automatically checked on 2026-12-14. Not yet reviewed by a professional."
-  }
+  },
+  "termine_legale": false
  },
  {
   "id": "comunita-internazionali-per-zona",
@@ -960,7 +974,8 @@
   "verifica_metodo": {
    "it": "Non verificato: nessuna fonte ufficiale confermata in automatico. Non riletta da un professionista.",
    "en": "Not verified: no official source automatically confirmed. Not reviewed by a professional."
-  }
+  },
+  "termine_legale": false
  },
  {
   "id": "costo-vita-maremma",
@@ -1008,7 +1023,8 @@
   "verifica_metodo": {
    "it": "Fonte ufficiale collegata, controllata in automatico il 2026-12-14. Non ancora riletta da un professionista.",
    "en": "Official source linked, automatically checked on 2026-12-14. Not yet reviewed by a professional."
-  }
+  },
+  "termine_legale": false
  },
  {
   "id": "costo-vita-versilia",
@@ -1055,7 +1071,8 @@
   "verifica_metodo": {
    "it": "Fonte ufficiale collegata, controllata in automatico il 2026-12-14. Non ancora riletta da un professionista.",
    "en": "Official source linked, automatically checked on 2026-12-14. Not yet reviewed by a professional."
-  }
+  },
+  "termine_legale": false
  },
  {
   "id": "imposta-soggiorno-firenze-prova-un-mese",
@@ -1213,7 +1230,8 @@
   "verifica_metodo": {
    "it": "Non verificato: nessuna fonte ufficiale confermata in automatico. Non riletta da un professionista.",
    "en": "Not verified: no official source automatically confirmed. Not reviewed by a professional."
-  }
+  },
+  "termine_legale": false
  },
  {
   "id": "rischio-sismico-comune",
@@ -1261,7 +1279,8 @@
   "verifica_metodo": {
    "it": "Fonte ufficiale collegata, controllata in automatico il 2026-12-14. Non ancora riletta da un professionista.",
    "en": "Official source linked, automatically checked on 2026-12-14. Not yet reviewed by a professional."
-  }
+  },
+  "termine_legale": false
  },
  {
   "id": "sicurezza-quartieri",
@@ -1307,7 +1326,8 @@
   "verifica_metodo": {
    "it": "Non verificato: nessuna fonte ufficiale confermata in automatico. Non riletta da un professionista.",
    "en": "Not verified: no official source automatically confirmed. Not reviewed by a professional."
-  }
+  },
+  "termine_legale": false
  },
  {
   "id": "visto-startup",
@@ -1355,7 +1375,8 @@
   "verifica_metodo": {
    "it": "Fonte ufficiale collegata, controllata in automatico il 2026-12-14. Non ancora riletta da un professionista.",
    "en": "Official source linked, automatically checked on 2026-12-14. Not yet reviewed by a professional."
-  }
+  },
+  "termine_legale": false
  },
  {
   "id": "aeroporto-firenze-tramvia",
@@ -1411,7 +1432,8 @@
   "verifica_metodo": {
    "it": "Fonte ufficiale collegata, controllata in automatico il 2026-12-14. Non ancora riletta da un professionista.",
    "en": "Official source linked, automatically checked on 2026-12-14. Not yet reviewed by a professional."
-  }
+  },
+  "termine_legale": false
  },
  {
   "id": "fuso-orario-lavoro-remoto",
@@ -1458,7 +1480,8 @@
   "verifica_metodo": {
    "it": "Non verificato: nessuna fonte ufficiale confermata in automatico. Non riletta da un professionista.",
    "en": "Not verified: no official source automatically confirmed. Not reviewed by a professional."
-  }
+  },
+  "termine_legale": false
  },
  {
   "id": "apostille-legalizzazione-documenti",
@@ -1805,8 +1828,8 @@
    "en": "How do I register my residence in Florence as a non-EU citizen?"
   },
   "sintesi": {
-   "it": "Con un permesso di soggiorno valido (o scaduto con ricevuta postale del rinnovo) presenta la dichiarazione di cambio di residenza al Comune di Firenze: online sul portale ANPR con SPID, CIE o CNS, oppure per PEC/e-mail. Il servizio è gratuito.",
-   "en": "With a valid residence permit (or an expired one plus the postal receipt for the renewal application) you file the change-of-residence declaration with the Municipality of Florence: online through the ANPR portal with SPID, CIE or CNS, or by PEC/e-mail. The service is free."
+   "it": "Con un permesso di soggiorno valido (o con la ricevuta postale della richiesta di rinnovo) presenta la dichiarazione di cambio di residenza al Comune di Firenze: online sul portale ANPR con SPID, CIE o CNS, oppure per PEC/e-mail. Il servizio è gratuito.",
+   "en": "With a valid residence permit (or the postal receipt for the renewal request, even if the permit has passed its expiry date) you file the change-of-residence declaration with the Municipality of Florence: online through the ANPR portal with SPID, CIE or CNS, or by PEC/e-mail. The service is free."
   },
   "perche_non_lo_sai": {
    "it": "Il permesso non basta: senza residenza anagrafica medico di base, carta d'identità e molti servizi restano bloccati.",
@@ -1960,7 +1983,8 @@
   "verifica_metodo": {
    "it": "Fonte ufficiale collegata, controllata in automatico il 2026-12-14. Non ancora riletta da un professionista.",
    "en": "Official source linked, automatically checked on 2026-12-14. Not yet reviewed by a professional."
-  }
+  },
+  "termine_legale": false
  },
  {
   "id": "rinnovo-permesso-90-giorni-prima",
@@ -2066,7 +2090,8 @@
   "verifica_metodo": {
    "it": "Fonte ufficiale collegata, controllata in automatico il 2026-12-14. Non ancora riletta da un professionista.",
    "en": "Official source linked, automatically checked on 2026-12-14. Not yet reviewed by a professional."
-  }
+  },
+  "termine_legale": false
  },
  {
   "id": "carta-blu-ue",
@@ -2119,7 +2144,8 @@
   "verifica_metodo": {
    "it": "Fonte ufficiale collegata, controllata in automatico il 2026-12-14. Non ancora riletta da un professionista.",
    "en": "Official source linked, automatically checked on 2026-12-14. Not yet reviewed by a professional."
-  }
+  },
+  "termine_legale": false
  },
  {
   "id": "cittadino-ue-requisiti-oltre-tre-mesi",
@@ -2750,8 +2776,8 @@
    "en": "Can I travel with the Post Office receipt while waiting for my permit?"
   },
   "sintesi": {
-   "it": "La Polizia di Stato indica che la ricevuta delle Poste, insieme all'originale del permesso scaduto (o al visto d'ingresso, se è il primo rilascio), consente di tornare nel Paese d'origine. Per altri Paesi e per l'area Schengen non ci sono indicazioni sulla pagina.",
-   "en": "The State Police state that the Post Office receipt, together with the original of the expired permit (or the entry visa, for a first issue), allows you to return to your country of origin. The page gives no indication about other countries or the Schengen area."
+   "it": "La Polizia di Stato indica che la ricevuta delle Poste, insieme all'originale del permesso da rinnovare (o al visto d'ingresso, se è il primo rilascio), consente di tornare nel Paese d'origine. Per altri Paesi e per l'area Schengen non ci sono indicazioni sulla pagina.",
+   "en": "The State Police state that the Post Office receipt, together with the original of the permit being renewed (or the entry visa, for a first issue), allows you to return to your country of origin. The page gives no indication about other countries or the Schengen area."
   },
   "perche_non_lo_sai": {
    "it": "Con la sola ricevuta si può viaggiare solo a certe condizioni e senza transitare da altri Paesi Schengen: è una trappola frequente.",
@@ -2951,7 +2977,8 @@
   "verifica_metodo": {
    "it": "Fonte ufficiale collegata, controllata in automatico il 2026-12-14. Non ancora riletta da un professionista.",
    "en": "Official source linked, automatically checked on 2026-12-14. Not yet reviewed by a professional."
-  }
+  },
+  "termine_legale": false
  },
  {
   "id": "dichiarazione-di-valore-titolo",
@@ -3055,7 +3082,8 @@
   "verifica_metodo": {
    "it": "Fonte ufficiale collegata, controllata in automatico il 2026-12-14. Non ancora riletta da un professionista.",
    "en": "Official source linked, automatically checked on 2026-12-14. Not yet reviewed by a professional."
-  }
+  },
+  "termine_legale": false
  },
  {
   "id": "permesso-di-soggiorno-costi",
@@ -3166,7 +3194,8 @@
   "verifica_metodo": {
    "it": "Fonte ufficiale collegata, controllata in automatico il 2026-12-14. Non ancora riletta da un professionista.",
    "en": "Official source linked, automatically checked on 2026-12-14. Not yet reviewed by a professional."
-  }
+  },
+  "termine_legale": false
  },
  {
   "id": "residenza-tempi-e-controllo-vigili",
@@ -3273,7 +3302,8 @@
   "verifica_metodo": {
    "it": "Fonte ufficiale collegata, controllata in automatico il 2026-12-14. Non ancora riletta da un professionista.",
    "en": "Official source linked, automatically checked on 2026-12-14. Not yet reviewed by a professional."
-  }
+  },
+  "termine_legale": false
  },
  {
   "id": "cittadino-ue-meno-di-tre-mesi",
@@ -3325,7 +3355,8 @@
   "verifica_metodo": {
    "it": "Fonte ufficiale collegata, controllata in automatico il 2026-12-14. Non ancora riletta da un professionista.",
    "en": "Official source linked, automatically checked on 2026-12-14. Not yet reviewed by a professional."
-  }
+  },
+  "termine_legale": false
  },
  {
   "id": "residenza-senza-indirizzo-stabile",
@@ -3373,7 +3404,8 @@
   "verifica_metodo": {
    "it": "Fonte ufficiale collegata, controllata in automatico il 2026-12-14. Non ancora riletta da un professionista.",
    "en": "Official source linked, automatically checked on 2026-12-14. Not yet reviewed by a professional."
-  }
+  },
+  "termine_legale": false
  },
  {
   "id": "dichiarazione-730-scadenza",
@@ -3506,7 +3538,8 @@
   "verifica_metodo": {
    "it": "Fonte ufficiale collegata, controllata in automatico il 2026-12-14. Non ancora riletta da un professionista.",
    "en": "Official source linked, automatically checked on 2026-12-14. Not yet reviewed by a professional."
-  }
+  },
+  "termine_legale": false
  },
  {
   "id": "irpef-saldo-primo-acconto-30-giugno",
@@ -3859,7 +3892,8 @@
   "verifica_metodo": {
    "it": "Fonte ufficiale collegata, controllata in automatico il 2026-12-14. Non ancora riletta da un professionista.",
    "en": "Official source linked, automatically checked on 2026-12-14. Not yet reviewed by a professional."
-  }
+  },
+  "termine_legale": false
  },
  {
   "id": "residenza-fiscale-183-giorni",
@@ -4360,7 +4394,8 @@
   "verifica_metodo": {
    "it": "Fonte ufficiale collegata, controllata in automatico il 2026-12-14. Non ancora riletta da un professionista.",
    "en": "Official source linked, automatically checked on 2026-12-14. Not yet reviewed by a professional."
-  }
+  },
+  "termine_legale": false
  },
  {
   "id": "addizionali-regionale-comunale",
@@ -4469,7 +4504,8 @@
   "verifica_metodo": {
    "it": "Non verificato: nessuna fonte ufficiale confermata in automatico. Non riletta da un professionista.",
    "en": "Not verified: no official source automatically confirmed. Not reviewed by a professional."
-  }
+  },
+  "termine_legale": false
  },
  {
   "id": "detrazione-affitto-inquilini",
@@ -4569,7 +4605,8 @@
   "verifica_metodo": {
    "it": "Non verificato: nessuna fonte ufficiale confermata in automatico. Non riletta da un professionista.",
    "en": "Not verified: no official source automatically confirmed. Not reviewed by a professional."
-  }
+  },
+  "termine_legale": false
  },
  {
   "id": "agevolazione-prima-casa-residenza-18-mesi",
@@ -5627,7 +5664,8 @@
   "verifica_metodo": {
    "it": "Fonte ufficiale collegata, controllata in automatico il 2026-12-14. Non ancora riletta da un professionista.",
    "en": "Official source linked, automatically checked on 2026-12-14. Not yet reviewed by a professional."
-  }
+  },
+  "termine_legale": false
  },
  {
   "id": "allarme-sicurezza-casa",
@@ -5675,7 +5713,8 @@
   "verifica_metodo": {
    "it": "Non verificato: nessuna fonte ufficiale confermata in automatico. Non riletta da un professionista.",
    "en": "Not verified: no official source automatically confirmed. Not reviewed by a professional."
-  }
+  },
+  "termine_legale": false
  },
  {
   "id": "ape-attestato-prestazione-energetica",
@@ -6060,7 +6099,8 @@
   "verifica_metodo": {
    "it": "Fonte ufficiale collegata, controllata in automatico il 2026-12-14. Non ancora riletta da un professionista.",
    "en": "Official source linked, automatically checked on 2026-12-14. Not yet reviewed by a professional."
-  }
+  },
+  "termine_legale": false
  },
  {
   "id": "cessione-fabbricato-ospitalita-48-ore",
@@ -6323,7 +6363,8 @@
   "verifica_metodo": {
    "it": "Non verificato: nessuna fonte ufficiale confermata in automatico. Non riletta da un professionista.",
    "en": "Not verified: no official source automatically confirmed. Not reviewed by a professional."
-  }
+  },
+  "termine_legale": false
  },
  {
   "id": "pozzo-acque-sotterranee",
@@ -6426,7 +6467,8 @@
   "verifica_metodo": {
    "it": "Fonte ufficiale collegata, controllata in automatico il 2026-12-14. Non ancora riletta da un professionista.",
    "en": "Official source linked, automatically checked on 2026-12-14. Not yet reviewed by a professional."
-  }
+  },
+  "termine_legale": false
  },
  {
   "id": "revisione-caldaia-camino-pulizia",
@@ -6686,7 +6728,8 @@
   "verifica_metodo": {
    "it": "Non verificato: nessuna fonte ufficiale confermata in automatico. Non riletta da un professionista.",
    "en": "Not verified: no official source automatically confirmed. Not reviewed by a professional."
-  }
+  },
+  "termine_legale": false
  },
  {
   "id": "cinghiali-danni-fauna",
@@ -6733,7 +6776,8 @@
   "verifica_metodo": {
    "it": "Non verificato: nessuna fonte ufficiale confermata in automatico. Non riletta da un professionista.",
    "en": "Not verified: no official source automatically confirmed. Not reviewed by a professional."
-  }
+  },
+  "termine_legale": false
  },
  {
   "id": "imposta-registro-annuale-affitto",
@@ -6839,7 +6883,8 @@
   "verifica_metodo": {
    "it": "Fonte ufficiale collegata, controllata in automatico il 2026-12-14. Non ancora riletta da un professionista.",
    "en": "Official source linked, automatically checked on 2026-12-14. Not yet reviewed by a professional."
-  }
+  },
+  "termine_legale": false
  },
  {
   "id": "iscrizione-ssn-cittadino-ue",
@@ -7240,7 +7285,8 @@
   "verifica_metodo": {
    "it": "Fonte ufficiale collegata, controllata in automatico il 2026-12-14. Non ancora riletta da un professionista.",
    "en": "Official source linked, automatically checked on 2026-12-14. Not yet reviewed by a professional."
-  }
+  },
+  "termine_legale": false
  },
  {
   "id": "medici-dentisti-lingua-inglese",
@@ -7345,7 +7391,8 @@
   "verifica_metodo": {
    "it": "Fonte ufficiale collegata, controllata in automatico il 2026-12-14. Non ancora riletta da un professionista.",
    "en": "Official source linked, automatically checked on 2026-12-14. Not yet reviewed by a professional."
-  }
+  },
+  "termine_legale": false
  },
  {
   "id": "pronto-soccorso-ticket",
@@ -7397,7 +7444,8 @@
   "verifica_metodo": {
    "it": "Fonte ufficiale collegata, controllata in automatico il 2026-12-14. Non ancora riletta da un professionista.",
    "en": "Official source linked, automatically checked on 2026-12-14. Not yet reviewed by a professional."
-  }
+  },
+  "termine_legale": false
  },
  {
   "id": "salute-mentale-servizi-pubblici",
@@ -7554,7 +7602,8 @@
   "verifica_metodo": {
    "it": "Fonte ufficiale collegata, controllata in automatico il 2026-12-14. Non ancora riletta da un professionista.",
    "en": "Official source linked, automatically checked on 2026-12-14. Not yet reviewed by a professional."
-  }
+  },
+  "termine_legale": false
  },
  {
   "id": "dentista-privato-costi",
@@ -7653,7 +7702,8 @@
   "verifica_metodo": {
    "it": "Non verificato: nessuna fonte ufficiale confermata in automatico. Non riletta da un professionista.",
    "en": "Not verified: no official source automatically confirmed. Not reviewed by a professional."
-  }
+  },
+  "termine_legale": false
  },
  {
   "id": "fascicolo-sanitario-elettronico",
@@ -7754,7 +7804,8 @@
   "verifica_metodo": {
    "it": "Fonte ufficiale collegata, controllata in automatico il 2026-12-14. Non ancora riletta da un professionista.",
    "en": "Official source linked, automatically checked on 2026-12-14. Not yet reviewed by a professional."
-  }
+  },
+  "termine_legale": false
  },
  {
   "id": "tessera-sanitaria-arrivo",
@@ -7916,7 +7967,8 @@
   "verifica_metodo": {
    "it": "Fonte ufficiale collegata, controllata in automatico il 2026-12-14. Non ancora riletta da un professionista.",
    "en": "Official source linked, automatically checked on 2026-12-14. Not yet reviewed by a professional."
-  }
+  },
+  "termine_legale": false
  },
  {
   "id": "guardia-medica-turistica",
@@ -8017,7 +8069,8 @@
   "verifica_metodo": {
    "it": "Fonte ufficiale collegata, controllata in automatico il 2026-12-14. Non ancora riletta da un professionista.",
    "en": "Official source linked, automatically checked on 2026-12-14. Not yet reviewed by a professional."
-  }
+  },
+  "termine_legale": false
  },
  {
   "id": "assegno-unico-figli",
@@ -8473,7 +8526,8 @@
   "verifica_metodo": {
    "it": "Fonte ufficiale collegata, controllata in automatico il 2026-12-14. Non ancora riletta da un professionista.",
    "en": "Official source linked, automatically checked on 2026-12-14. Not yet reviewed by a professional."
-  }
+  },
+  "termine_legale": false
  },
  {
   "id": "iscrizione-nido-infanzia-comunale",
@@ -8802,7 +8856,8 @@
   "verifica_metodo": {
    "it": "Fonte ufficiale collegata, controllata in automatico il 2026-12-14. Non ancora riletta da un professionista.",
    "en": "Official source linked, automatically checked on 2026-12-14. Not yet reviewed by a professional."
-  }
+  },
+  "termine_legale": false
  },
  {
   "id": "mensa-scolastica-iscrizione",
@@ -8908,7 +8963,8 @@
   "verifica_metodo": {
    "it": "Fonte ufficiale collegata, controllata in automatico il 2026-12-14. Non ancora riletta da un professionista.",
    "en": "Official source linked, automatically checked on 2026-12-14. Not yet reviewed by a professional."
-  }
+  },
+  "termine_legale": false
  },
  {
   "id": "partner-lavoro-centri-impiego-toscana",
@@ -9120,7 +9176,8 @@
   "verifica_metodo": {
    "it": "Fonte ufficiale collegata, controllata in automatico il 2026-12-14. Non ancora riletta da un professionista.",
    "en": "Official source linked, automatically checked on 2026-12-14. Not yet reviewed by a professional."
-  }
+  },
+  "termine_legale": false
  },
  {
   "id": "convivenza-di-fatto",
@@ -9168,7 +9225,8 @@
   "verifica_metodo": {
    "it": "Fonte ufficiale collegata, controllata in automatico il 2026-12-14. Non ancora riletta da un professionista.",
    "en": "Official source linked, automatically checked on 2026-12-14. Not yet reviewed by a professional."
-  }
+  },
+  "termine_legale": false
  },
  {
   "id": "aprire-partita-iva",
@@ -9345,7 +9403,8 @@
   "verifica_metodo": {
    "it": "Fonte ufficiale collegata, controllata in automatico il 2026-12-14. Non ancora riletta da un professionista.",
    "en": "Official source linked, automatically checked on 2026-12-14. Not yet reviewed by a professional."
-  }
+  },
+  "termine_legale": false
  },
  {
   "id": "assumere-colf-badante",
@@ -9357,8 +9416,8 @@
    "en": "How do I hire a foreign housekeeper or carer?"
   },
   "sintesi": {
-   "it": "Il lavoratore straniero può essere assunto anche se non iscritto alle liste di collocamento, purché abbia codice fiscale, documento d'identità e permesso di soggiorno valido (o, se scaduto, la ricevuta postale del rinnovo). La comunicazione di assunzione all'INPS è sempre obbligatoria.",
-   "en": "A foreign worker may be hired even if not registered in the job lists, provided they hold a tax code, an ID document and a valid residence permit (or, if expired, the postal receipt of renewal). Notification of hiring to INPS is always compulsory."
+   "it": "Il lavoratore straniero può essere assunto anche se non iscritto alle liste di collocamento, purché abbia codice fiscale, documento d'identità e permesso di soggiorno valido (o, in caso di rinnovo, la ricevuta postale della richiesta). La comunicazione di assunzione all'INPS è sempre obbligatoria.",
+   "en": "A foreign worker may be hired even if not registered in the job lists, provided they hold a tax code, an ID document and a valid residence permit (or, in case of renewal, the postal receipt of the request). Notification of hiring to INPS is always compulsory."
   },
   "perche_non_lo_sai": {
    "it": "Anche una colf a poche ore va assunta e comunicata all'INPS il giorno prima: il lavoro in nero espone a sanzioni.",
@@ -9566,7 +9625,8 @@
   "verifica_metodo": {
    "it": "Fonte ufficiale collegata, controllata in automatico il 2026-12-14. Non ancora riletta da un professionista.",
    "en": "Official source linked, automatically checked on 2026-12-14. Not yet reviewed by a professional."
-  }
+  },
+  "termine_legale": false
  },
  {
   "id": "extra-ue-lavoro-autonomo-attivita",
@@ -9616,7 +9676,8 @@
   "verifica_metodo": {
    "it": "Fonte ufficiale collegata, controllata in automatico il 2026-12-14. Non ancora riletta da un professionista.",
    "en": "Official source linked, automatically checked on 2026-12-14. Not yet reviewed by a professional."
-  }
+  },
+  "termine_legale": false
  },
  {
   "id": "fatturazione-elettronica",
@@ -9881,7 +9942,8 @@
   "verifica_metodo": {
    "it": "Non verificato: nessuna fonte ufficiale confermata in automatico. Non riletta da un professionista.",
    "en": "Not verified: no official source automatically confirmed. Not reviewed by a professional."
-  }
+  },
+  "termine_legale": false
  },
  {
   "id": "contratto-tempo-determinato-durata",
@@ -9929,7 +9991,8 @@
   "verifica_metodo": {
    "it": "Fonte ufficiale collegata, controllata in automatico il 2026-12-14. Non ancora riletta da un professionista.",
    "en": "Official source linked, automatically checked on 2026-12-14. Not yet reviewed by a professional."
-  }
+  },
+  "termine_legale": false
  },
  {
   "id": "coworking-lavoro-remoto",
@@ -10035,7 +10098,8 @@
   "verifica_metodo": {
    "it": "Fonte ufficiale collegata, controllata in automatico il 2026-12-14. Non ancora riletta da un professionista.",
    "en": "Official source linked, automatically checked on 2026-12-14. Not yet reviewed by a professional."
-  }
+  },
+  "termine_legale": false
  },
  {
   "id": "tfr-liquidazione",
@@ -10083,7 +10147,8 @@
   "verifica_metodo": {
    "it": "Fonte ufficiale collegata, controllata in automatico il 2026-12-14. Non ancora riletta da un professionista.",
    "en": "Official source linked, automatically checked on 2026-12-14. Not yet reviewed by a professional."
-  }
+  },
+  "termine_legale": false
  },
  {
   "id": "tredicesima-dicembre",
@@ -10308,7 +10373,8 @@
   "verifica_metodo": {
    "it": "Non verificato: nessuna fonte ufficiale confermata in automatico. Non riletta da un professionista.",
    "en": "Not verified: no official source automatically confirmed. Not reviewed by a professional."
-  }
+  },
+  "termine_legale": false
  },
  {
   "id": "sim-italiana-codice-fiscale",
@@ -10810,7 +10876,8 @@
   "verifica_metodo": {
    "it": "Fonte ufficiale collegata, controllata in automatico il 2026-12-14. Non ancora riletta da un professionista.",
    "en": "Official source linked, automatically checked on 2026-12-14. Not yet reviewed by a professional."
-  }
+  },
+  "termine_legale": false
  },
  {
   "id": "isee-precompilato-inps",
@@ -10969,7 +11036,8 @@
   "verifica_metodo": {
    "it": "Fonte ufficiale collegata, controllata in automatico il 2026-12-14. Non ancora riletta da un professionista.",
    "en": "Official source linked, automatically checked on 2026-12-14. Not yet reviewed by a professional."
-  }
+  },
+  "termine_legale": false
  },
  {
   "id": "pagopa-pagare-avvisi",
@@ -11016,7 +11084,8 @@
   "verifica_metodo": {
    "it": "Fonte ufficiale collegata, controllata in automatico il 2026-12-14. Non ancora riletta da un professionista.",
    "en": "Official source linked, automatically checked on 2026-12-14. Not yet reviewed by a professional."
-  }
+  },
+  "termine_legale": false
  },
  {
   "id": "pec-posta-certificata",
@@ -11291,7 +11360,8 @@
   "verifica_metodo": {
    "it": "Fonte ufficiale collegata, controllata in automatico il 2026-12-14. Non ancora riletta da un professionista.",
    "en": "Official source linked, automatically checked on 2026-12-14. Not yet reviewed by a professional."
-  }
+  },
+  "termine_legale": false
  },
  {
   "id": "caf-patronato-glossario",
@@ -11337,7 +11407,8 @@
   "verifica_metodo": {
    "it": "Non verificato: nessuna fonte ufficiale confermata in automatico. Non riletta da un professionista.",
    "en": "Not verified: no official source automatically confirmed. Not reviewed by a professional."
-  }
+  },
+  "termine_legale": false
  },
  {
   "id": "conto-di-base-gratuito",
@@ -11385,7 +11456,8 @@
   "verifica_metodo": {
    "it": "Fonte ufficiale collegata, controllata in automatico il 2026-12-14. Non ancora riletta da un professionista.",
    "en": "Official source linked, automatically checked on 2026-12-14. Not yet reviewed by a professional."
-  }
+  },
+  "termine_legale": false
  },
  {
   "id": "correggere-dati-anagrafe",
@@ -11433,7 +11505,8 @@
   "verifica_metodo": {
    "it": "Fonte ufficiale collegata, controllata in automatico il 2026-12-14. Non ancora riletta da un professionista.",
    "en": "Official source linked, automatically checked on 2026-12-14. Not yet reviewed by a professional."
-  }
+  },
+  "termine_legale": false
  },
  {
   "id": "delega-glossario",
@@ -11479,7 +11552,8 @@
   "verifica_metodo": {
    "it": "Non verificato: nessuna fonte ufficiale confermata in automatico. Non riletta da un professionista.",
    "en": "Not verified: no official source automatically confirmed. Not reviewed by a professional."
-  }
+  },
+  "termine_legale": false
  },
  {
   "id": "domicilio-digitale-inad",
@@ -11526,7 +11600,8 @@
   "verifica_metodo": {
    "it": "Fonte ufficiale collegata, controllata in automatico il 2026-12-14. Non ancora riletta da un professionista.",
    "en": "Official source linked, automatically checked on 2026-12-14. Not yet reviewed by a professional."
-  }
+  },
+  "termine_legale": false
  },
  {
   "id": "casellario-giudiziale-carichi-pendenti",
@@ -11574,7 +11649,8 @@
   "verifica_metodo": {
    "it": "Fonte ufficiale collegata, controllata in automatico il 2026-12-14. Non ancora riletta da un professionista.",
    "en": "Official source linked, automatically checked on 2026-12-14. Not yet reviewed by a professional."
-  }
+  },
+  "termine_legale": false
  },
  {
   "id": "assicurazione-auto-obbligatoria",
@@ -11730,7 +11806,8 @@
   "verifica_metodo": {
    "it": "Fonte ufficiale collegata, controllata in automatico il 2026-12-14. Non ancora riletta da un professionista.",
    "en": "Official source linked, automatically checked on 2026-12-14. Not yet reviewed by a professional."
-  }
+  },
+  "termine_legale": false
  },
  {
   "id": "multe-pagamento-ridotto-5-giorni",
@@ -11939,7 +12016,8 @@
   "verifica_metodo": {
    "it": "Fonte ufficiale collegata, controllata in automatico il 2026-12-14. Non ancora riletta da un professionista.",
    "en": "Official source linked, automatically checked on 2026-12-14. Not yet reviewed by a professional."
-  }
+  },
+  "termine_legale": false
  },
  {
   "id": "seggiolini-dispositivo-antiabbandono",
@@ -12106,7 +12184,8 @@
   "verifica_metodo": {
    "it": "Fonte ufficiale collegata, controllata in automatico il 2026-12-14. Non ancora riletta da un professionista.",
    "en": "Official source linked, automatically checked on 2026-12-14. Not yet reviewed by a professional."
-  }
+  },
+  "termine_legale": false
  },
  {
   "id": "ztl-permesso-residenti",
@@ -12222,7 +12301,8 @@
   "verifica_metodo": {
    "it": "Fonte ufficiale collegata, controllata in automatico il 2026-12-14. Non ancora riletta da un professionista.",
    "en": "Official source linked, automatically checked on 2026-12-14. Not yet reviewed by a professional."
-  }
+  },
+  "termine_legale": false
  },
  {
   "id": "biglietto-bus-tram-firenze",
@@ -12282,7 +12362,8 @@
   "verifica_metodo": {
    "it": "Fonte ufficiale collegata, controllata in automatico il 2026-12-14. Non ancora riletta da un professionista.",
    "en": "Official source linked, automatically checked on 2026-12-14. Not yet reviewed by a professional."
-  }
+  },
+  "termine_legale": false
  },
  {
   "id": "caccia-stagione-vicino-casa",
@@ -12449,7 +12530,8 @@
   "verifica_metodo": {
    "it": "Fonte ufficiale collegata, controllata in automatico il 2026-12-14. Non ancora riletta da un professionista.",
    "en": "Official source linked, automatically checked on 2026-12-14. Not yet reviewed by a professional."
-  }
+  },
+  "termine_legale": false
  },
  {
   "id": "incendi-boschivi-segnalazione",
@@ -12563,7 +12645,8 @@
   "verifica_metodo": {
    "it": "Fonte ufficiale collegata, controllata in automatico il 2026-12-14. Non ancora riletta da un professionista.",
    "en": "Official source linked, automatically checked on 2026-12-14. Not yet reviewed by a professional."
-  }
+  },
+  "termine_legale": false
  },
  {
   "id": "multe-ricorso-prefetto-giudice-pace",
@@ -12753,8 +12836,8 @@
    "en": "I bought a used car: how do I register the transfer of ownership?"
   },
   "sintesi": {
-   "it": "L'acquirente chiede la trascrizione del passaggio di proprietà al PRA, presso uno sportello PRA con appuntamento online. Servono la targa, l'istanza unificata e i documenti di identità; per l'acquirente extra-UE residente in Italia, anche il permesso di soggiorno in corso di validità (o la ricevuta se scaduto).",
-   "en": "The buyer asks the PRA (Public Vehicle Register) to record the transfer at a PRA counter, by online appointment. You need the plate number, the unified application and ID documents; a non-EU buyer resident in Italy also needs a valid residence permit (or the receipt if expired)."
+   "it": "L'acquirente chiede la trascrizione del passaggio di proprietà al PRA, presso uno sportello PRA con appuntamento online. Servono la targa, l'istanza unificata e i documenti di identità; per l'acquirente extra-UE residente in Italia, anche il permesso di soggiorno in corso di validità (o la ricevuta della richiesta di rinnovo).",
+   "en": "The buyer asks the PRA (Public Vehicle Register) to record the transfer at a PRA counter, by online appointment. You need the plate number, the unified application and ID documents; a non-EU buyer resident in Italy also needs a valid residence permit (or the renewal request receipt)."
   },
   "perche_non_lo_sai": {
    "it": "Chi compra tra privati spesso crede che bastino atto e consegna delle chiavi: finché non si trascrive, le pratiche restano a nome del venditore.",
@@ -12788,7 +12871,8 @@
   "verifica_metodo": {
    "it": "Fonte ufficiale collegata, controllata in automatico il 2026-12-14. Non ancora riletta da un professionista.",
    "en": "Official source linked, automatically checked on 2026-12-14. Not yet reviewed by a professional."
-  }
+  },
+  "termine_legale": false
  },
  {
   "id": "patente-italiana-durata-rinnovo",
@@ -13004,7 +13088,8 @@
   "verifica_metodo": {
    "it": "Fonte ufficiale collegata, controllata in automatico il 2026-12-14. Non ancora riletta da un professionista.",
    "en": "Official source linked, automatically checked on 2026-12-14. Not yet reviewed by a professional."
-  }
+  },
+  "termine_legale": false
  },
  {
   "id": "bus-extraurbani-tariffe-agevolazioni",
@@ -13060,7 +13145,8 @@
   "verifica_metodo": {
    "it": "Fonte ufficiale collegata, controllata in automatico il 2026-12-14. Non ancora riletta da un professionista.",
    "en": "Official source linked, automatically checked on 2026-12-14. Not yet reviewed by a professional."
-  }
+  },
+  "termine_legale": false
  },
  {
   "id": "cani-regole-comunali",
@@ -13161,7 +13247,8 @@
   "verifica_metodo": {
    "it": "Fonte ufficiale collegata, controllata in automatico il 2026-12-14. Non ancora riletta da un professionista.",
    "en": "Official source linked, automatically checked on 2026-12-14. Not yet reviewed by a professional."
-  }
+  },
+  "termine_legale": false
  },
  {
   "id": "festivita-nazionali-e-ponti",
@@ -13299,7 +13386,8 @@
   "verifica_metodo": {
    "it": "Fonte ufficiale collegata, controllata in automatico il 2026-12-14. Non ancora riletta da un professionista.",
    "en": "Official source linked, automatically checked on 2026-12-14. Not yet reviewed by a professional."
-  }
+  },
+  "termine_legale": false
  },
  {
   "id": "monopattini-regole",
@@ -13347,7 +13435,8 @@
   "verifica_metodo": {
    "it": "Fonte ufficiale collegata, controllata in automatico il 2026-12-14. Non ancora riletta da un professionista.",
    "en": "Official source linked, automatically checked on 2026-12-14. Not yet reviewed by a professional."
-  }
+  },
+  "termine_legale": false
  },
  {
   "id": "orari-negozi-pausa-pranzo",
@@ -13664,7 +13753,8 @@
   "verifica_metodo": {
    "it": "Non verificato: nessuna fonte ufficiale confermata in automatico. Non riletta da un professionista.",
    "en": "Not verified: no official source automatically confirmed. Not reviewed by a professional."
-  }
+  },
+  "termine_legale": false
  },
  {
   "id": "galateo-caffe-cena-mance",
@@ -14035,7 +14125,8 @@
   "verifica_metodo": {
    "it": "Fonte ufficiale collegata, controllata in automatico il 2026-12-14. Non ancora riletta da un professionista.",
    "en": "Official source linked, automatically checked on 2026-12-14. Not yet reviewed by a professional."
-  }
+  },
+  "termine_legale": false
  },
  {
   "id": "corsi-italiano-cpia",
@@ -14242,7 +14333,8 @@
   "verifica_metodo": {
    "it": "Fonte ufficiale collegata, controllata in automatico il 2026-12-14. Non ancora riletta da un professionista.",
    "en": "Official source linked, automatically checked on 2026-12-14. Not yet reviewed by a professional."
-  }
+  },
+  "termine_legale": false
  },
  {
   "id": "corsi-universita-stranieri-siena",
@@ -14402,7 +14494,8 @@
   "verifica_metodo": {
    "it": "Fonte ufficiale collegata, controllata in automatico il 2026-12-14. Non ancora riletta da un professionista.",
    "en": "Official source linked, automatically checked on 2026-12-14. Not yet reviewed by a professional."
-  }
+  },
+  "termine_legale": false
  },
  {
   "id": "biblioteche-comunali-iscrizione",
@@ -15052,7 +15145,8 @@
   "verifica_metodo": {
    "it": "Fonte ufficiale collegata, controllata in automatico il 2026-12-14. Non ancora riletta da un professionista.",
    "en": "Official source linked, automatically checked on 2026-12-14. Not yet reviewed by a professional."
-  }
+  },
+  "termine_legale": false
  },
  {
   "id": "percorso-nascita-toscana",
@@ -15817,7 +15911,8 @@
   "verifica_metodo": {
    "it": "Fonte ufficiale collegata, controllata in automatico il 2026-12-14. Non ancora riletta da un professionista.",
    "en": "Official source linked, automatically checked on 2026-12-14. Not yet reviewed by a professional."
-  }
+  },
+  "termine_legale": false
  },
  {
   "id": "rimpatrio-salma-estero",
@@ -16084,7 +16179,8 @@
   "verifica_metodo": {
    "it": "Fonte ufficiale collegata, controllata in automatico il 2026-12-14. Non ancora riletta da un professionista.",
    "en": "Official source linked, automatically checked on 2026-12-14. Not yet reviewed by a professional."
-  }
+  },
+  "termine_legale": false
  },
  {
   "id": "ue-iscrizione-anagrafica-tempo-indeterminato",
