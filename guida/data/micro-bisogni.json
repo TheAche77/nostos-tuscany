@@ -1589,9 +1589,10 @@
   "kb_ref": "KB-AUT-01",
   "termine_legale": true,
   "verifica_metodo": {
-   "it": "Fonte ufficiale collegata, controllata in automatico il 2026-12-15. Non ancora riletta da un professionista.",
-   "en": "Official source linked, automatically checked on 2026-12-15. Not yet reviewed by a professional."
-  }
+   "it": "Verificata sulla fonte ufficiale il 2026-12-15. Non ancora riletta da un professionista.",
+   "en": "Verified against the official source on 2026-12-15. Not yet reviewed by a professional."
+  },
+  "verifica_tipo": "manuale"
  },
  {
   "id": "codice-fiscale-appena-arrivato",
@@ -4232,7 +4233,7 @@
   "data_verifica": "2026-12-15",
   "tipo_fonte": "ente-pubblico",
   "riverifica_entro": "2027-06-15",
-  "stato": "bozza",
+  "stato": "pubblicata",
   "livello": "pubblico",
   "termine_legale": false,
   "nota_trigger": {
@@ -4240,8 +4241,8 @@
    "en": "Indicative timing (Nostos estimate): not a legal deadline."
   },
   "verifica_metodo": {
-   "it": "Fonte ufficiale collegata, controllata in automatico il 2026-12-15. Non ancora riletta da un professionista.",
-   "en": "Official source linked, automatically checked on 2026-12-15. Not yet reviewed by a professional."
+   "it": "Verificata sulla fonte ufficiale il 2026-12-15. Non ancora riletta da un professionista.",
+   "en": "Verified against the official source on 2026-12-15. Not yet reviewed by a professional."
   },
   "traduzioni": {
    "en": {
@@ -4256,7 +4257,8 @@
    "nl": {
     "stato": "da_rivedere"
    }
-  }
+  },
+  "verifica_tipo": "manuale"
  },
  {
   "id": "seconda-casa-imu-non-residenti",
@@ -5010,7 +5012,7 @@
   "data_verifica": "2026-12-15",
   "tipo_fonte": "legge",
   "riverifica_entro": "2027-12-15",
-  "stato": "bozza",
+  "stato": "pubblicata",
   "livello": "pubblico",
   "termine_legale": false,
   "nota_trigger": {
@@ -5018,8 +5020,8 @@
    "en": "Indicative timing (Nostos estimate): not a legal deadline."
   },
   "verifica_metodo": {
-   "it": "Fonte ufficiale collegata, controllata in automatico il 2026-12-15. Non ancora riletta da un professionista.",
-   "en": "Official source linked, automatically checked on 2026-12-15. Not yet reviewed by a professional."
+   "it": "Verificata sulla fonte ufficiale il 2026-12-15. Non ancora riletta da un professionista.",
+   "en": "Verified against the official source on 2026-12-15. Not yet reviewed by a professional."
   },
   "traduzioni": {
    "en": {
@@ -5034,7 +5036,8 @@
    "nl": {
     "stato": "da_rivedere"
    }
-  }
+  },
+  "verifica_tipo": "manuale"
  },
  {
   "id": "caparra-confirmatoria",
@@ -17191,12 +17194,12 @@
   "data_verifica": "2026-12-15",
   "tipo_fonte": "legge",
   "riverifica_entro": "2027-12-15",
-  "stato": "bozza",
+  "stato": "pubblicata",
   "livello": "pubblico",
   "termine_legale": true,
   "verifica_metodo": {
-   "it": "Fonte ufficiale collegata, controllata in automatico il 2026-12-15. Non ancora riletta da un professionista.",
-   "en": "Official source linked, automatically checked on 2026-12-15. Not yet reviewed by a professional."
+   "it": "Verificata sulla fonte ufficiale il 2026-12-15. Non ancora riletta da un professionista.",
+   "en": "Verified against the official source on 2026-12-15. Not yet reviewed by a professional."
   },
   "traduzioni": {
    "en": {
@@ -17212,7 +17215,8 @@
     "stato": "da_rivedere"
    }
   },
-  "origine": "valore-aggiunto-2026-12-15"
+  "origine": "valore-aggiunto-2026-12-15",
+  "verifica_tipo": "manuale"
  },
  {
   "id": "patente-uk-ue-dopo-residenza",
@@ -17260,12 +17264,12 @@
   "data_verifica": "2026-12-15",
   "tipo_fonte": "ente-pubblico",
   "riverifica_entro": "2027-06-15",
-  "stato": "bozza",
+  "stato": "pubblicata",
   "livello": "pubblico",
   "termine_legale": false,
   "verifica_metodo": {
-   "it": "Fonte ufficiale collegata, controllata in automatico il 2026-12-15. Non ancora riletta da un professionista.",
-   "en": "Official source linked, automatically checked on 2026-12-15. Not yet reviewed by a professional."
+   "it": "Verificata sulla fonte ufficiale il 2026-12-15. Non ancora riletta da un professionista.",
+   "en": "Verified against the official source on 2026-12-15. Not yet reviewed by a professional."
   },
   "traduzioni": {
    "en": {
@@ -17285,7 +17289,8 @@
   "nota_trigger": {
    "it": "Momento indicativo (stima Nostos): non è una scadenza di legge.",
    "en": "Indicative timing (Nostos estimate): not a legal deadline."
-  }
+  },
+  "verifica_tipo": "manuale"
  },
  {
   "id": "ssn-iscrizione-volontaria-anno-solare",
@@ -17334,12 +17339,12 @@
   "data_verifica": "2026-12-15",
   "tipo_fonte": "ente-pubblico",
   "riverifica_entro": "2027-06-15",
-  "stato": "bozza",
+  "stato": "pubblicata",
   "livello": "pubblico",
   "termine_legale": false,
   "verifica_metodo": {
-   "it": "Fonte ufficiale collegata, controllata in automatico il 2026-12-15. Non ancora riletta da un professionista.",
-   "en": "Official source linked, automatically checked on 2026-12-15. Not yet reviewed by a professional."
+   "it": "Verificata sulla fonte ufficiale il 2026-12-15. Non ancora riletta da un professionista.",
+   "en": "Verified against the official source on 2026-12-15. Not yet reviewed by a professional."
   },
   "traduzioni": {
    "en": {
@@ -17355,7 +17360,8 @@
     "stato": "da_rivedere"
    }
   },
-  "origine": "valore-aggiunto-2026-12-15"
+  "origine": "valore-aggiunto-2026-12-15",
+  "verifica_tipo": "manuale"
  },
  {
   "id": "beni-esteri-primo-anno-rw-ivafe-ivie",
@@ -17411,12 +17417,12 @@
   "data_verifica": "2026-12-15",
   "tipo_fonte": "ente-pubblico",
   "riverifica_entro": "2027-06-15",
-  "stato": "bozza",
+  "stato": "pubblicata",
   "livello": "pubblico",
   "termine_legale": true,
   "verifica_metodo": {
-   "it": "Fonte ufficiale collegata, controllata in automatico il 2026-12-15. Non ancora riletta da un professionista.",
-   "en": "Official source linked, automatically checked on 2026-12-15. Not yet reviewed by a professional."
+   "it": "Verificata sulla fonte ufficiale il 2026-12-15. Non ancora riletta da un professionista.",
+   "en": "Verified against the official source on 2026-12-15. Not yet reviewed by a professional."
   },
   "traduzioni": {
    "en": {
@@ -17432,7 +17438,8 @@
     "stato": "da_rivedere"
    }
   },
-  "origine": "valore-aggiunto-2026-12-15"
+  "origine": "valore-aggiunto-2026-12-15",
+  "verifica_tipo": "manuale"
  },
  {
   "id": "britannici-arrivati-dopo-2021",
@@ -17478,12 +17485,12 @@
   "data_verifica": "2026-12-15",
   "tipo_fonte": "ente-pubblico",
   "riverifica_entro": "2027-06-15",
-  "stato": "bozza",
+  "stato": "pubblicata",
   "livello": "pubblico",
   "termine_legale": false,
   "verifica_metodo": {
-   "it": "Fonte ufficiale collegata, controllata in automatico il 2026-12-15. Non ancora riletta da un professionista.",
-   "en": "Official source linked, automatically checked on 2026-12-15. Not yet reviewed by a professional."
+   "it": "Verificata sulla fonte ufficiale il 2026-12-15. Non ancora riletta da un professionista.",
+   "en": "Verified against the official source on 2026-12-15. Not yet reviewed by a professional."
   },
   "traduzioni": {
    "en": {
@@ -17499,7 +17506,8 @@
     "stato": "da_rivedere"
    }
   },
-  "origine": "valore-aggiunto-2026-12-15"
+  "origine": "valore-aggiunto-2026-12-15",
+  "verifica_tipo": "manuale"
  },
  {
   "id": "fondo-chiuso-caccia-recinzione",
@@ -17551,12 +17559,12 @@
   "data_verifica": "2026-12-15",
   "tipo_fonte": "legge",
   "riverifica_entro": "2027-12-15",
-  "stato": "bozza",
+  "stato": "pubblicata",
   "livello": "pubblico",
   "termine_legale": false,
   "verifica_metodo": {
-   "it": "Fonte ufficiale collegata, controllata in automatico il 2026-12-15. Non ancora riletta da un professionista.",
-   "en": "Official source linked, automatically checked on 2026-12-15. Not yet reviewed by a professional."
+   "it": "Verificata sulla fonte ufficiale il 2026-12-15. Non ancora riletta da un professionista.",
+   "en": "Verified against the official source on 2026-12-15. Not yet reviewed by a professional."
   },
   "traduzioni": {
    "en": {
@@ -17576,6 +17584,7 @@
   "nota_trigger": {
    "it": "Momento indicativo (stima Nostos): non è una scadenza di legge.",
    "en": "Indicative timing (Nostos estimate): not a legal deadline."
-  }
+  },
+  "verifica_tipo": "manuale"
  }
 ]
