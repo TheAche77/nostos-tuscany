@@ -1552,8 +1552,8 @@
    "en": "Foreign-registered cars of people who have taken registry residence in Italy may circulate only if, within three months of acquiring residence, they are registered in Italy under arts. 93 and 94 of the Highway Code (art. 93-bis(1))."
   },
   "perche_non_lo_sai": {
-   "it": "Il termine parte dalla residenza, non dall'arrivo, e le pratiche di immatricolazione richiedono tempo: verifichi i passaggi con un'agenzia di pratiche auto.",
-   "en": "The deadline runs from residence, not arrival, and registration takes time: check the steps with a vehicle-paperwork agency."
+   "it": "Il termine parte dalla residenza, non dall'arrivo, e le pratiche di immatricolazione richiedono tempo: verifichi i passaggi con un'agenzia di pratiche auto. Chi circola oltre i tre mesi rischia una sanzione da 400 a 1.600 € e il ritiro del documento di circolazione (art. 93-bis, c. 7).",
+   "en": "The deadline runs from residence, not arrival, and registration takes time: check the steps with a vehicle-paperwork agency. Driving beyond the three months risks a fine of €400 to €1,600 and withdrawal of the registration document (art. 93-bis(7))."
   },
   "profili": [
    "auto"
@@ -1572,21 +1572,25 @@
   "professionista_obbligatorio": false,
   "fonti": [
    {
-    "titolo": "Normattiva – Codice della strada, art. 93-bis (veicoli esteri condotti da residenti)",
+    "titolo": "Normattiva – Codice della strada, art. 93-bis",
     "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:1992-04-30;285~art93bis"
+   },
+   {
+    "titolo": "GOV.UK – Living in Italy (visti, permesso, patente, auto)",
+    "url": "https://www.gov.uk/guidance/living-in-italy"
    }
   ],
   "verificato": true,
-  "data_verifica": "2026-12-14",
+  "data_verifica": "2026-12-15",
   "tipo_fonte": "legge",
-  "riverifica_entro": "2027-12-14",
+  "riverifica_entro": "2027-12-15",
   "stato": "pubblicata",
   "livello": "pubblico",
   "kb_ref": "KB-AUT-01",
   "termine_legale": true,
   "verifica_metodo": {
-   "it": "Fonte ufficiale collegata, controllata in automatico il 2026-12-14. Non ancora riletta da un professionista.",
-   "en": "Official source linked, automatically checked on 2026-12-14. Not yet reviewed by a professional."
+   "it": "Fonte ufficiale collegata, controllata in automatico il 2026-12-15. Non ancora riletta da un professionista.",
+   "en": "Official source linked, automatically checked on 2026-12-15. Not yet reviewed by a professional."
   }
  },
  {
@@ -4184,16 +4188,16 @@
   "fase_nome": "Fisco e patrimonio",
   "categoria": "Pensione",
   "titolo": {
-   "it": "Pensione estera: il certificato di esistenza in vita",
-   "en": "Foreign pension: the proof-of-life certificate"
+   "it": "Pensione tedesca, olandese o britannica: il certificato di esistenza in vita",
+   "en": "German, Dutch or UK pension: the proof-of-life certificate"
   },
   "sintesi": {
-   "it": "Molti enti pensionistici esteri chiedono ogni anno un certificato di esistenza in vita, da far firmare in Comune, al consolato o da un'autorità indicata dall'ente.",
-   "en": "Many foreign pension bodies ask every year for a proof-of-life certificate, signed at the town hall, consulate or another authority they specify."
+   "it": "Dipende dall'ente. La Deutsche Rentenversicherung chiede il Lebensnachweis una volta l'anno a chi vive all'estero, ma per l'Italia lo ottiene in automatico con lo scambio di dati tra enti. La SVB olandese (AOW) scambia dati con l'Italia: di solito non manda il levensbewijs, ma se arriva va sempre rispedito. Il DWP britannico invia il Life Certificate solo a chi deve compilarlo: va restituito il prima possibile.",
+   "en": "It depends on the body. Deutsche Rentenversicherung asks people living abroad for a Lebensnachweis once a year, but for Italy it gets it automatically through data exchange between authorities. The Dutch SVB (AOW) exchanges data with Italy: it usually sends no levensbewijs, but if one arrives it must always be returned. The UK DWP sends a Life Certificate only to people who must fill it in: return it as soon as possible."
   },
   "perche_non_lo_sai": {
-   "it": "Se il modulo non torna in tempo, la pensione viene sospesa.",
-   "en": "If the form isn't returned in time, the pension is suspended."
+   "it": "Molti pensano di dover mandare il certificato ogni anno, altri lo ignorano quando arriva: l'ente lo usa per controllare che la pensione sia ancora dovuta, quindi se lo chiede va rispedito subito.",
+   "en": "Many think they must send it every year, others ignore it when it arrives: the body uses it to check the pension is still due, so if it asks, send it back straight away."
   },
   "profili": [
    "pensionato"
@@ -4210,15 +4214,24 @@
   "servizio_nostos": "essenziale",
   "partner_categoria": null,
   "professionista_obbligatorio": false,
-  "fonti": [],
-  "verificato": false,
-  "data_verifica": "2026-12-14",
-  "nota_verifica": {
-   "it": "Non verificato: da confermare sulla fonte ufficiale.",
-   "en": "Not verified: to be confirmed on the official source."
-  },
-  "tipo_fonte": "altro",
-  "riverifica_entro": "2027-03-14",
+  "fonti": [
+   {
+    "titolo": "Deutsche Rentenversicherung – Faktencheck: Lebensnachweis (31/07/2025)",
+    "url": "https://www.deutsche-rentenversicherung.de/DRV/DE/Ueber-uns-und-Presse/Presse/Meldungen/2025/250731-lebensnachweis-rentner"
+   },
+   {
+    "titolo": "SVB – Veelgestelde vragen over het levensbewijs",
+    "url": "https://www.svb.nl/nl/veelgestelde-vragen-levensbewijs"
+   },
+   {
+    "titolo": "GOV.UK (DWP) – Life Certificate form",
+    "url": "https://www.gov.uk/government/publications/life-certificate-form"
+   }
+  ],
+  "verificato": true,
+  "data_verifica": "2026-12-15",
+  "tipo_fonte": "ente-pubblico",
+  "riverifica_entro": "2027-06-15",
   "stato": "bozza",
   "livello": "pubblico",
   "termine_legale": false,
@@ -4227,8 +4240,22 @@
    "en": "Indicative timing (Nostos estimate): not a legal deadline."
   },
   "verifica_metodo": {
-   "it": "Non verificato: nessuna fonte ufficiale confermata in automatico. Non riletta da un professionista.",
-   "en": "Not verified: no official source automatically confirmed. Not reviewed by a professional."
+   "it": "Fonte ufficiale collegata, controllata in automatico il 2026-12-15. Non ancora riletta da un professionista.",
+   "en": "Official source linked, automatically checked on 2026-12-15. Not yet reviewed by a professional."
+  },
+  "traduzioni": {
+   "en": {
+    "stato": "da_rivedere"
+   },
+   "de": {
+    "stato": "da_rivedere"
+   },
+   "fr": {
+    "stato": "da_rivedere"
+   },
+   "nl": {
+    "stato": "da_rivedere"
+   }
   }
  },
  {
@@ -4947,16 +4974,16 @@
   "fase_nome": "Casa",
   "categoria": "Casa",
   "titolo": {
-   "it": "Affitto in nero: perché non conviene all'inquilino",
-   "en": "Undeclared rent: why it hurts the tenant"
+   "it": "Affitto non registrato o in nero: che cosa rischia l'inquilino e che tutele ha",
+   "en": "Unregistered or undeclared rent: what the tenant risks and what protection they have"
   },
   "sintesi": {
-   "it": "I patti per un canone superiore a quello del contratto registrato sono nulli (L. 431/1998, art. 13) e senza contratto registrato residenza e permesso si complicano.",
-   "en": "Agreements for rent above the registered contract are void (L. 431/1998, art. 13), and without a registered lease residence and permit get harder."
+   "it": "È nullo ogni accordo per un canone più alto di quello del contratto scritto e registrato, e il proprietario deve registrare il contratto entro 30 giorni. Entro sei mesi dalla riconsegna della casa l'inquilino può chiedere la restituzione di quanto pagato in più; se il contratto non è stato registrato, può chiedere al giudice di ricondurre l'affitto alle condizioni di legge (L. 431/1998, art. 13).",
+   "en": "Any agreement for rent higher than the written, registered contract is void, and the landlord must register the contract within 30 days. Within six months of handing back the home the tenant can claim back what was overpaid; if the contract was not registered, they can ask the court to bring the lease into line with the law (Law 431/1998, art. 13)."
   },
   "perche_non_lo_sai": {
-   "it": "Lo «sconto» sull'affitto in nero si paga con niente residenza, niente detrazioni e nessuna tutela.",
-   "en": "The «discount» of undeclared rent costs you residence, deductions and protection."
+   "it": "Lo «sconto» dell'affitto in nero si paga con meno tutele. Per uscire prima dal contratto servono gravi motivi e sei mesi di preavviso: per il Suo caso si rivolga a un avvocato.",
+   "en": "The «discount» of undeclared rent is paid for with less protection. Leaving a lease early needs serious reasons and six months' notice: for your case, talk to a lawyer."
   },
   "profili": [
    "casa-affitto"
@@ -4979,14 +5006,10 @@
     "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:1998-12-09;431~art13"
    }
   ],
-  "verificato": false,
-  "data_verifica": "2026-12-14",
-  "nota_verifica": {
-   "it": "Non verificato: da confermare sulla fonte ufficiale.",
-   "en": "Not verified: to be confirmed on the official source."
-  },
+  "verificato": true,
+  "data_verifica": "2026-12-15",
   "tipo_fonte": "legge",
-  "riverifica_entro": "2027-12-14",
+  "riverifica_entro": "2027-12-15",
   "stato": "bozza",
   "livello": "pubblico",
   "termine_legale": false,
@@ -4995,8 +5018,22 @@
    "en": "Indicative timing (Nostos estimate): not a legal deadline."
   },
   "verifica_metodo": {
-   "it": "Non verificato: nessuna fonte ufficiale confermata in automatico. Non riletta da un professionista.",
-   "en": "Not verified: no official source automatically confirmed. Not reviewed by a professional."
+   "it": "Fonte ufficiale collegata, controllata in automatico il 2026-12-15. Non ancora riletta da un professionista.",
+   "en": "Official source linked, automatically checked on 2026-12-15. Not yet reviewed by a professional."
+  },
+  "traduzioni": {
+   "en": {
+    "stato": "da_rivedere"
+   },
+   "de": {
+    "stato": "da_rivedere"
+   },
+   "fr": {
+    "stato": "da_rivedere"
+   },
+   "nl": {
+    "stato": "da_rivedere"
+   }
   }
  },
  {
@@ -17105,6 +17142,440 @@
   "verifica_metodo": {
    "it": "Non verificato: nessuna fonte ufficiale confermata in automatico. Non riletta da un professionista.",
    "en": "Not verified: no official source automatically confirmed. Not reviewed by a professional."
+  }
+ },
+ {
+  "id": "permesso-soggiorno-stato-pratica-tempi",
+  "fase": 2,
+  "fase_nome": "Entrare in regola",
+  "categoria": "Permesso di soggiorno",
+  "titolo": {
+   "it": "Il permesso di soggiorno non arriva: come controllo la pratica e dopo quanto posso sollecitare?",
+   "en": "My residence permit hasn't arrived: how do I check the file and when can I chase it?"
+  },
+  "sintesi": {
+   "it": "Lo stato del documento si controlla online sul sito della Polizia di Stato: se è pronto, il sistema indica anche l'ufficio dove ritirarlo. Per legge il permesso è rilasciato, rinnovato o convertito entro 90 giorni dalla data della domanda (D.Lgs. 286/1998, art. 5, c. 9, testo vigente).",
+   "en": "You can check the status of the document online on the State Police website: if it is ready, the system also shows the office where to collect it. By law the permit is issued, renewed or converted within 90 days of the application date (Legislative Decree 286/1998, art. 5(9), current text)."
+  },
+  "perche_non_lo_sai": {
+   "it": "Molti aspettano mesi senza sapere che esiste un termine di legge. Superati i 90 giorni, un avvocato può valutare se e come sollecitare: informazione orientativa, verifichi il Suo caso con un professionista abilitato.",
+   "en": "Many people wait for months without knowing there is a legal time limit. After 90 days, a lawyer can assess whether and how to chase it: general information only, check your case with a licensed professional."
+  },
+  "profili": [
+   "extra-ue"
+  ],
+  "comune_specifico": false,
+  "trigger": {
+   "tipo": "evento",
+   "evento": "rinnovo-permesso",
+   "giorni_dopo_evento": 90,
+   "anticipo_giorni": 7
+  },
+  "priorita": 4,
+  "dolore": 5,
+  "frequenza": 4,
+  "servizio_nostos": "essenziale",
+  "partner_categoria": "avvocato",
+  "professionista_obbligatorio": false,
+  "fonti": [
+   {
+    "titolo": "Polizia di Stato – Controlla online il permesso di soggiorno",
+    "url": "https://www.poliziadistato.it/articolo/controlla-online-il-permesso-di-soggiorno"
+   },
+   {
+    "titolo": "Normattiva – D.Lgs. 286/1998 (Testo unico immigrazione), art. 5, testo vigente",
+    "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:1998-07-25;286~art5"
+   }
+  ],
+  "verificato": true,
+  "data_verifica": "2026-12-15",
+  "tipo_fonte": "legge",
+  "riverifica_entro": "2027-12-15",
+  "stato": "bozza",
+  "livello": "pubblico",
+  "termine_legale": true,
+  "verifica_metodo": {
+   "it": "Fonte ufficiale collegata, controllata in automatico il 2026-12-15. Non ancora riletta da un professionista.",
+   "en": "Official source linked, automatically checked on 2026-12-15. Not yet reviewed by a professional."
+  },
+  "traduzioni": {
+   "en": {
+    "stato": "da_rivedere"
+   },
+   "de": {
+    "stato": "da_rivedere"
+   },
+   "fr": {
+    "stato": "da_rivedere"
+   },
+   "nl": {
+    "stato": "da_rivedere"
+   }
+  },
+  "origine": "valore-aggiunto-2026-12-15"
+ },
+ {
+  "id": "patente-uk-ue-dopo-residenza",
+  "fase": 2,
+  "fase_nome": "Entrare in regola",
+  "categoria": "Auto",
+  "titolo": {
+   "it": "Patente britannica, tedesca o olandese: fino a quando posso guidare dopo la residenza?",
+   "en": "UK, German or Dutch driving licence: how long can I drive after becoming resident?"
+  },
+  "sintesi": {
+   "it": "Con la patente del Regno Unito, chi è diventato residente in Italia dal 1° gennaio 2023 può guidare fino a 12 mesi; poi la converte alla Motorizzazione senza esame, di norma entro 6 anni dalla residenza (in qualsiasi momento chi ha i diritti dell'Accordo di recesso). Le patenti tedesche e olandesi sono patenti UE: valgono fino alla scadenza; se non hanno scadenza o la superano rispetto al limite UE, vanno convertite dopo due anni dalla residenza.",
+   "en": "With a UK licence, people who became resident in Italy on or after 1 January 2023 can drive for up to 12 months; after that they exchange it at the Motorizzazione without a test, normally within 6 years of residence (at any time for people with Withdrawal Agreement rights). German and Dutch licences are EU licences: they are valid until they expire; if they have no expiry date, or one beyond the EU limit, they must be exchanged after two years of residence."
+  },
+  "perche_non_lo_sai": {
+   "it": "Chi vive in Italia non può rinnovare né sostituire la patente britannica nel Regno Unito: se il termine dei 12 mesi passa, o la patente si perde senza denuncia, la pratica si complica molto.",
+   "en": "If you live in Italy you cannot renew or replace a UK licence in the UK: if the 12 months pass, or the licence is lost without a police report, things get much harder."
+  },
+  "profili": [
+   "auto"
+  ],
+  "comune_specifico": false,
+  "trigger": {
+   "tipo": "dopo_arrivo",
+   "giorni_dopo_arrivo": 365,
+   "anticipo_giorni": 60
+  },
+  "priorita": 4,
+  "dolore": 4,
+  "frequenza": 4,
+  "servizio_nostos": "essenziale",
+  "partner_categoria": "agenzia-pratiche-auto",
+  "professionista_obbligatorio": false,
+  "fonti": [
+   {
+    "titolo": "GOV.UK – Living in Italy (visti, permesso, patente, auto)",
+    "url": "https://www.gov.uk/guidance/living-in-italy"
+   },
+   {
+    "titolo": "Ministero delle Infrastrutture e dei Trasporti – Conversione patente estera",
+    "url": "http://www.mit.gov.it/index.php/conversione-patente-estera"
+   }
+  ],
+  "verificato": true,
+  "data_verifica": "2026-12-15",
+  "tipo_fonte": "ente-pubblico",
+  "riverifica_entro": "2027-06-15",
+  "stato": "bozza",
+  "livello": "pubblico",
+  "termine_legale": false,
+  "verifica_metodo": {
+   "it": "Fonte ufficiale collegata, controllata in automatico il 2026-12-15. Non ancora riletta da un professionista.",
+   "en": "Official source linked, automatically checked on 2026-12-15. Not yet reviewed by a professional."
+  },
+  "traduzioni": {
+   "en": {
+    "stato": "da_rivedere"
+   },
+   "de": {
+    "stato": "da_rivedere"
+   },
+   "fr": {
+    "stato": "da_rivedere"
+   },
+   "nl": {
+    "stato": "da_rivedere"
+   }
+  },
+  "origine": "valore-aggiunto-2026-12-15",
+  "nota_trigger": {
+   "it": "Momento indicativo (stima Nostos): non è una scadenza di legge.",
+   "en": "Indicative timing (Nostos estimate): not a legal deadline."
+  }
+ },
+ {
+  "id": "ssn-iscrizione-volontaria-anno-solare",
+  "fase": 5,
+  "fase_nome": "Salute",
+  "categoria": "Salute",
+  "titolo": {
+   "it": "Iscrizione volontaria al servizio sanitario: perché vale solo fino al 31 dicembre",
+   "en": "Voluntary enrolment in the health service: why it only lasts until 31 December"
+  },
+  "sintesi": {
+   "it": "L'iscrizione volontaria al servizio sanitario dura un anno solare, dal 1° gennaio al 31 dicembre: non è frazionabile e non è retroattiva. Il contributo si calcola sul reddito e non può essere inferiore a 2.000 € (per alcune categorie, come studenti e collocati alla pari, le USL toscane indicano importi diversi). Si rinnova per ogni anno.",
+   "en": "Voluntary enrolment in the national health service lasts one calendar year, from 1 January to 31 December: it cannot be split and is not retroactive. The contribution is based on income and cannot be lower than €2,000 (for some groups, such as students and au pairs, the Tuscan health authorities list different amounts). It is renewed each year."
+  },
+  "perche_non_lo_sai": {
+   "it": "Chi si iscrive in autunno paga l'intero contributo annuale e resta coperto solo fino al 31 dicembre: a gennaio va pagato di nuovo. Conviene decidere la data con il calendario in mano.",
+   "en": "If you enrol in autumn you pay the full annual contribution and are covered only until 31 December: in January you pay again. It is worth planning the date with a calendar in hand."
+  },
+  "profili": [
+   "extra-ue",
+   "ue"
+  ],
+  "comune_specifico": false,
+  "trigger": {
+   "tipo": "data_annuale",
+   "data": "12-31",
+   "anticipo_giorni": 45
+  },
+  "priorita": 4,
+  "dolore": 4,
+  "frequenza": 3,
+  "servizio_nostos": "essenziale",
+  "partner_categoria": null,
+  "professionista_obbligatorio": false,
+  "fonti": [
+   {
+    "titolo": "USL Toscana sud est – Iscrizione volontaria al servizio sanitario",
+    "url": "https://www.uslsudest.toscana.it/come-fare-per/assistenza-sanitaria-a-cittadini-stranieri/iscrizione-volontaria"
+   },
+   {
+    "titolo": "USL Toscana centro – Iscrizione volontaria al S.S.R. per cittadini non UE",
+    "url": "https://www.uslcentro.toscana.it/italiani-all-estero-e-stranieri/iscrizione-volontaria-al-s-s-r-assistenza-sanitaria-ai-cittadini-non-appartenenti-all-u-e"
+   }
+  ],
+  "verificato": true,
+  "data_verifica": "2026-12-15",
+  "tipo_fonte": "ente-pubblico",
+  "riverifica_entro": "2027-06-15",
+  "stato": "bozza",
+  "livello": "pubblico",
+  "termine_legale": false,
+  "verifica_metodo": {
+   "it": "Fonte ufficiale collegata, controllata in automatico il 2026-12-15. Non ancora riletta da un professionista.",
+   "en": "Official source linked, automatically checked on 2026-12-15. Not yet reviewed by a professional."
+  },
+  "traduzioni": {
+   "en": {
+    "stato": "da_rivedere"
+   },
+   "de": {
+    "stato": "da_rivedere"
+   },
+   "fr": {
+    "stato": "da_rivedere"
+   },
+   "nl": {
+    "stato": "da_rivedere"
+   }
+  },
+  "origine": "valore-aggiunto-2026-12-15"
+ },
+ {
+  "id": "beni-esteri-primo-anno-rw-ivafe-ivie",
+  "fase": 3,
+  "fase_nome": "Fisco e patrimonio",
+  "categoria": "Fisco",
+  "titolo": {
+   "it": "Primo anno da residente fiscale: conti e case all'estero si dichiarano l'anno dopo",
+   "en": "First year as a tax resident: foreign accounts and homes are declared the following year"
+  },
+  "sintesi": {
+   "it": "Chi diventa residente fiscale in Italia indica conti, investimenti e immobili all'estero nel quadro RW della dichiarazione presentata l'anno successivo (modello Redditi online entro il 31 ottobre). Sugli stessi beni possono essere dovute l'IVAFE (attività finanziarie) e l'IVIE (immobili, di norma all'1,06% del valore dal 2024), versate con le scadenze del saldo IRPEF.",
+   "en": "If you become tax resident in Italy, you report foreign accounts, investments and property in the RW section of the tax return filed the following year (Redditi form online by 31 October). The same assets may be subject to IVAFE (financial assets) and IVIE (property, normally 1.06% of the value since 2024), paid on the IRPEF balance deadlines."
+  },
+  "perche_non_lo_sai": {
+   "it": "La residenza si prende in un anno, ma le scadenze arrivano l'anno dopo, quando l'attenzione è altrove. Informazione orientativa: calcolo e compilazione spettano a un commercialista abilitato.",
+   "en": "You become resident in one year, but the deadlines arrive the following year, when your attention is elsewhere. General information only: calculation and filing are for a licensed accountant (commercialista)."
+  },
+  "profili": [
+   "patrimonio"
+  ],
+  "comune_specifico": false,
+  "trigger": {
+   "tipo": "data_annuale",
+   "data": "06-30",
+   "anticipo_giorni": 60
+  },
+  "priorita": 5,
+  "dolore": 5,
+  "frequenza": 3,
+  "servizio_nostos": "essenziale-plus",
+  "partner_categoria": "commercialista",
+  "professionista_obbligatorio": true,
+  "fonti": [
+   {
+    "titolo": "Agenzia delle Entrate – Quadro RW",
+    "url": "https://infoprecompilata.agenziaentrate.gov.it/portale/quadro-rw"
+   },
+   {
+    "titolo": "Agenzia delle Entrate – IVAFE, che cos'è",
+    "url": "https://www.agenziaentrate.gov.it/portale/schede/pagamenti/imposta-valore-att-estero-ivafe/cosa-ivafe"
+   },
+   {
+    "titolo": "Agenzia delle Entrate – IVIE, base imponibile e aliquota",
+    "url": "https://www.agenziaentrate.gov.it/portale/schede/pagamenti/imposta-sul-valore-degli-immobili-estero-ivie/base-imponibile-e-aliquota-scheda-ivie"
+   },
+   {
+    "titolo": "Agenzia delle Entrate – Scadenze della dichiarazione precompilata",
+    "url": "https://infoprecompilata.agenziaentrate.gov.it/portale/scadenze"
+   }
+  ],
+  "verificato": true,
+  "data_verifica": "2026-12-15",
+  "tipo_fonte": "ente-pubblico",
+  "riverifica_entro": "2027-06-15",
+  "stato": "bozza",
+  "livello": "pubblico",
+  "termine_legale": true,
+  "verifica_metodo": {
+   "it": "Fonte ufficiale collegata, controllata in automatico il 2026-12-15. Non ancora riletta da un professionista.",
+   "en": "Official source linked, automatically checked on 2026-12-15. Not yet reviewed by a professional."
+  },
+  "traduzioni": {
+   "en": {
+    "stato": "da_rivedere"
+   },
+   "de": {
+    "stato": "da_rivedere"
+   },
+   "fr": {
+    "stato": "da_rivedere"
+   },
+   "nl": {
+    "stato": "da_rivedere"
+   }
+  },
+  "origine": "valore-aggiunto-2026-12-15"
+ },
+ {
+  "id": "britannici-arrivati-dopo-2021",
+  "fase": 2,
+  "fase_nome": "Entrare in regola",
+  "categoria": "Permesso di soggiorno",
+  "titolo": {
+   "it": "Sono britannico e mi trasferisco in Italia dopo il 2021: quali regole valgono per me?",
+   "en": "I'm British and moving to Italy after 2021: which rules apply to me?"
+  },
+  "sintesi": {
+   "it": "Chi arriva dal Regno Unito dopo il 1° gennaio 2021 senza i diritti dell'Accordo di recesso segue le regole dei cittadini non UE: serve un visto adatto per vivere in Italia, il permesso di soggiorno va chiesto entro 8 giorni dall'arrivo e, se si resta oltre 3 mesi, ci si iscrive all'anagrafe del Comune. La carta di soggiorno dell'Accordo di recesso riguarda solo chi viveva già in Italia prima del 2021.",
+   "en": "People arriving from the UK after 1 January 2021 without Withdrawal Agreement rights follow the rules for non-EU nationals: you need a suitable visa to live in Italy, you must apply for a residence permit within 8 days of arrival and, if you stay more than 3 months, register with the municipal registry office. The Withdrawal Agreement residence card only concerns people already living in Italy before 2021."
+  },
+  "perche_non_lo_sai": {
+   "it": "Molti britannici pensano di avere ancora i diritti dei cittadini UE. Chi arriva oggi firma anche l'accordo di integrazione se il permesso dura almeno un anno, e con la patente britannica guida solo 12 mesi dalla residenza.",
+   "en": "Many Britons assume they still have EU citizens' rights. People arriving today also sign the integration agreement if the permit lasts at least one year, and can drive on a UK licence for only 12 months after becoming resident."
+  },
+  "profili": [
+   "extra-ue"
+  ],
+  "comune_specifico": false,
+  "trigger": {
+   "tipo": "sempre"
+  },
+  "priorita": 5,
+  "dolore": 4,
+  "frequenza": 4,
+  "servizio_nostos": "essenziale",
+  "partner_categoria": "avvocato",
+  "professionista_obbligatorio": false,
+  "fonti": [
+   {
+    "titolo": "GOV.UK – Living in Italy (visti, permesso, patente, auto)",
+    "url": "https://www.gov.uk/guidance/living-in-italy"
+   },
+   {
+    "titolo": "Polizia di Stato – Accordo di recesso UK-UE: linee guida per la carta di soggiorno",
+    "url": "https://www.poliziadistato.it/articolo/accordo-di-recesso-uk-ue--linee-guida-per-carta-di-soggiorno-in-italia"
+   }
+  ],
+  "verificato": true,
+  "data_verifica": "2026-12-15",
+  "tipo_fonte": "ente-pubblico",
+  "riverifica_entro": "2027-06-15",
+  "stato": "bozza",
+  "livello": "pubblico",
+  "termine_legale": false,
+  "verifica_metodo": {
+   "it": "Fonte ufficiale collegata, controllata in automatico il 2026-12-15. Non ancora riletta da un professionista.",
+   "en": "Official source linked, automatically checked on 2026-12-15. Not yet reviewed by a professional."
+  },
+  "traduzioni": {
+   "en": {
+    "stato": "da_rivedere"
+   },
+   "de": {
+    "stato": "da_rivedere"
+   },
+   "fr": {
+    "stato": "da_rivedere"
+   },
+   "nl": {
+    "stato": "da_rivedere"
+   }
+  },
+  "origine": "valore-aggiunto-2026-12-15"
+ },
+ {
+  "id": "fondo-chiuso-caccia-recinzione",
+  "fase": 4,
+  "fase_nome": "Casa",
+  "categoria": "Campagna",
+  "titolo": {
+   "it": "Posso vietare la caccia nel mio terreno? Fondo chiuso e richiesta alla Regione",
+   "en": "Can I ban hunting on my land? Enclosed land and the request to the Region"
+  },
+  "sintesi": {
+   "it": "La caccia è vietata nei fondi chiusi da muro, rete o altra chiusura effettiva alta almeno 1,20 m, o da corsi o specchi d'acqua perenni profondi almeno 1,50 m e larghi almeno 3 m. In Toscana il fondo chiuso va notificato al Comune e all'ATC (anche alla Regione oltre i 3 ettari) e segnalato con tabelle «Fondo chiuso». Senza chiusura, il proprietario può presentare alla Regione una richiesta motivata di divieto entro 30 giorni dalla pubblicazione del piano faunistico venatorio.",
+   "en": "Hunting is banned on land enclosed by a wall, fence or other effective enclosure at least 1.20 m high, or by permanent watercourses or water at least 1.50 m deep and 3 m wide. In Tuscany enclosed land must be notified to the municipality and to the hunting district (ATC), and also to the Region above 3 hectares, and marked with «Fondo chiuso» signs. Without an enclosure, the owner can file a reasoned request to the Region within 30 days of publication of the wildlife and hunting plan."
+  },
+  "perche_non_lo_sai": {
+   "it": "Per legge i cacciatori possono entrare nei fondi non chiusi (art. 842 del Codice civile): chi compra un casale lo scopre a settembre. Notifica e tabelle vanno preparate prima della stagione.",
+   "en": "By law hunters may enter land that is not enclosed (art. 842 of the Civil Code): farmhouse buyers find out in September. Notification and signs should be ready before the season."
+  },
+  "profili": [
+   "casale-campagna"
+  ],
+  "comune_specifico": false,
+  "trigger": {
+   "tipo": "data_annuale",
+   "data": "08-01",
+   "anticipo_giorni": 30
+  },
+  "priorita": 3,
+  "dolore": 4,
+  "frequenza": 3,
+  "servizio_nostos": "casa-custodita",
+  "partner_categoria": "geometra",
+  "professionista_obbligatorio": false,
+  "fonti": [
+   {
+    "titolo": "Regione Toscana – L.R. 3/1994, art. 25 (fondi chiusi)",
+    "url": "https://raccoltanormativa.consiglio.regione.toscana.it/articolo?urndoc=urn:nir:regione.toscana:legge:1994-01-12;3&pr=idx,0;artic,0;articparziale,1&anc=art25"
+   },
+   {
+    "titolo": "Normattiva – L. 157/1992, art. 15",
+    "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:1992-02-11;157~art15"
+   },
+   {
+    "titolo": "Normattiva – Codice civile, art. 842",
+    "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262:2~art842"
+   }
+  ],
+  "verificato": true,
+  "data_verifica": "2026-12-15",
+  "tipo_fonte": "legge",
+  "riverifica_entro": "2027-12-15",
+  "stato": "bozza",
+  "livello": "pubblico",
+  "termine_legale": false,
+  "verifica_metodo": {
+   "it": "Fonte ufficiale collegata, controllata in automatico il 2026-12-15. Non ancora riletta da un professionista.",
+   "en": "Official source linked, automatically checked on 2026-12-15. Not yet reviewed by a professional."
+  },
+  "traduzioni": {
+   "en": {
+    "stato": "da_rivedere"
+   },
+   "de": {
+    "stato": "da_rivedere"
+   },
+   "fr": {
+    "stato": "da_rivedere"
+   },
+   "nl": {
+    "stato": "da_rivedere"
+   }
+  },
+  "origine": "valore-aggiunto-2026-12-15",
+  "nota_trigger": {
+   "it": "Momento indicativo (stima Nostos): non è una scadenza di legge.",
+   "en": "Indicative timing (Nostos estimate): not a legal deadline."
   }
  }
 ]
