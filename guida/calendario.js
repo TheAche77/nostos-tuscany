@@ -4,7 +4,7 @@
 var H=document.documentElement, L=(H.getAttribute("lang")||"it").slice(0,2)==="en"?"en":"it";
 var ROOT=document.body.getAttribute("data-guida")||"";          // path to guida/ from this page
 var SITE=document.body.getAttribute("data-site")||"../";        // path to site root
-var LS_P="nostos_cal_profile", LS_D="nostos_cal_done", LS_R="nostos_cal_remember"; // LS_R: consenso esplicito «Ricordami» (v1.2)
+var LS_P="nostos_cal_profile", LS_D="nostos_cal_done", LS_R="nostos_cal_remember", LS_S="nostos_cal_seen"; // LS_S (15/12/2026): impronte delle schede, solo con «Ricordami», per l'avviso «cambiata dal Suo ultimo accesso» // LS_R: consenso esplicito «Ricordami» (v1.2)
 var LG=(function(){var m=/(?:^|\/)(en|de|fr|nl)\/[^\/]*$/.exec(location.pathname);if(m)return m[1];var h=(H.getAttribute("data-lang")||H.getAttribute("lang")||"it").slice(0,2).toLowerCase();return ["en","de","fr","nl"].indexOf(h)>=0?h:L;})(); // lingua dei testi privacy: dalla cartella (assets/app.js riporta lang a it per de/fr/nl)
 var DAY=864e5;
 
@@ -19,7 +19,7 @@ it:{fasi:["Prima di decidere","Entrare in regola","Fisco e patrimonio","Casa","S
  inDays:function(n){return n===0?"oggi":n===1?"domani":"tra "+n+" giorni";}, ago:function(n){return n===1?"scaduto da 1 giorno":"scaduto da "+n+" giorni";},legal:"Termine di legge",est:"Stima indicativa, non è una scadenza di legge",by:"Consigliato entro",byLegal:"Entro il",passed:"Data indicativa già trascorsa: verifichi con l'ente o con un professionista se serve ancora.",
  ready:"pronto per la Toscana",comune:"Il Suo comune",comuneData:function(c){return "Regola specifica del Comune di "+c+".";},comuneSee:function(c){return "Vedi la regola del Comune di "+c+" nel calendario";},comStar:"★ = regole del comune già raccolte", of:"di", items:"cose da sapere e da fare", empty:"Nessuna voce per questi filtri.",
  comuneNote:function(c){return "Le regole cambiano da comune a comune: verifichi con il Comune di "+c+".";}, comuneNoneSel:"Le regole cambiano da comune a comune: scelga il Suo comune.",
- icsWarn:"Il file contiene i titoli e le date delle voci scelte. Se lo importa in un calendario online (Google, Apple, Microsoft…), quei dati passano al fornitore del calendario. Vuole scaricarlo?",icsEst:"Data indicativa, non è una scadenza di legge.",shareWarn:"Il link contiene la data di arrivo e le scelte del profilo (cittadinanza, età dei figli, auto, casa, lavoro, patrimonio, comune), ma non gli eventi di vita. Lo condivida solo con chi vuole: chi lo apre lo vede nell'indirizzo e nella cronologia del proprio browser.",shareMake:"Crea link da condividere",shareCopy:"Copia",wiped:"Dati cancellati da questo dispositivo.",exNote:"Sta vedendo un profilo di esempio: non viene salvato.",remOn:"Il profilo e le spunte sono salvati solo su questo dispositivo.",remWait:"Attivo. Il salvataggio parte quando inserisce i Suoi dati (gli esempi non vengono salvati).",ics:"Calendario .ics", icsOne:"Aggiungi al calendario", print:"Stampa / PDF", share:"Crea link da condividere", copied:"Link copiato", reset:"Azzera spunte",
+ icsWarn:"Il file contiene i titoli e le date delle voci scelte. Se lo importa in un calendario online (Google, Apple, Microsoft…), quei dati passano al fornitore del calendario. Vuole scaricarlo?",icsEst:"Data indicativa, non è una scadenza di legge.",shareWarn:"Il link contiene la data di arrivo e le scelte del profilo (cittadinanza, età dei figli, auto, casa, lavoro, patrimonio, comune), ma non gli eventi di vita. Lo condivida solo con chi vuole: chi lo apre lo vede nell'indirizzo e nella cronologia del proprio browser.",shareMake:"Crea link da condividere",shareCopy:"Copia",wiped:"Dati cancellati da questo dispositivo.",exNote:"Sta vedendo un profilo di esempio: non viene salvato.",remOn:"Il profilo, le spunte e l'impronta delle schede (per segnalarLe quelle cambiate) sono salvati solo su questo dispositivo.",remWait:"Attivo. Il salvataggio parte quando inserisce i Suoi dati (gli esempi non vengono salvati).",ics:"Calendario .ics", icsOne:"Aggiungi al calendario", print:"Stampa / PDF", share:"Crea link da condividere", copied:"Link copiato", reset:"Azzera spunte",
  demo:"Anteprima con dati di esempio: l'archivio completo delle schede è in preparazione. Le voci qui sotto sono dimostrative e non verificate.",
  dataInfo:function(n,v){return n+" schede caricate; per "+v+" la fonte ufficiale è stata controllata in automatico, non ancora riletta da un professionista.";},
  evDate:"Data prevista (facoltativa)", evNoDate:"Indichi una data per collocarlo nel calendario.",
@@ -38,7 +38,7 @@ en:{fasi:["Before deciding","Getting legal","Tax and assets","Home","Health","Fa
  inDays:function(n){return n===0?"today":n===1?"tomorrow":"in "+n+" days";}, ago:function(n){return n===1?"overdue by 1 day":"overdue by "+n+" days";},legal:"Legal deadline",est:"Indicative estimate, not a legal deadline",by:"Suggested by",byLegal:"By",passed:"Indicative date already passed: check with the authority or a professional whether it still applies.",
  ready:"ready for Tuscany",comune:"Your municipality",comuneData:function(c){return "Rule specific to the Comune di "+c+".";},comuneSee:function(c){return "See the Comune di "+c+" rule in your calendar";},comStar:"★ = municipal rules already collected", of:"of", items:"things to know and do", empty:"Nothing matches these filters.",
  comuneNote:function(c){return "Rules differ from one municipality to the next: check with the Comune di "+c+".";}, comuneNoneSel:"Rules differ by municipality: choose yours.",
- icsWarn:"The file contains the titles and dates of the chosen items. If you import it into an online calendar (Google, Apple, Microsoft…), that data goes to the calendar provider. Download it?",icsEst:"Indicative date, not a legal deadline.",shareWarn:"The link contains your arrival date and profile choices (citizenship, children's ages, car, home, work, assets, municipality) but not life events. Share it only with people you choose: whoever opens it will see it in their browser's address bar and history.",shareMake:"Create a link to share",shareCopy:"Copy",wiped:"Data deleted from this device.",exNote:"You are viewing an example profile: it is not saved.",remOn:"Your profile and ticks are saved on this device only.",remWait:"On. Saving starts once you enter your own details (examples are never saved).",ics:"Calendar .ics", icsOne:"Add to calendar", print:"Print / PDF", share:"Create a link to share", copied:"Link copied", reset:"Clear ticks",
+ icsWarn:"The file contains the titles and dates of the chosen items. If you import it into an online calendar (Google, Apple, Microsoft…), that data goes to the calendar provider. Download it?",icsEst:"Indicative date, not a legal deadline.",shareWarn:"The link contains your arrival date and profile choices (citizenship, children's ages, car, home, work, assets, municipality) but not life events. Share it only with people you choose: whoever opens it will see it in their browser's address bar and history.",shareMake:"Create a link to share",shareCopy:"Copy",wiped:"Data deleted from this device.",exNote:"You are viewing an example profile: it is not saved.",remOn:"Your profile, ticks and a fingerprint of each guide (to flag the ones that changed) are saved on this device only.",remWait:"On. Saving starts once you enter your own details (examples are never saved).",ics:"Calendar .ics", icsOne:"Add to calendar", print:"Print / PDF", share:"Create a link to share", copied:"Link copied", reset:"Clear ticks",
  demo:"Preview with sample data: the full library of guides is being prepared. The items below are illustrative and not verified.",
  dataInfo:function(n,v){return n+" guides loaded; for "+v+" the official source was checked automatically, not yet reviewed by a professional.";},
  evDate:"Expected date (optional)", evNoDate:"Add a date to place it in the calendar.",
@@ -98,7 +98,11 @@ function matches(item,t){var pr=Array.isArray(item.profili)?item.profili:["tutti
  return ks.every(function(d){return need[d].some(function(x){return t.indexOf(x)>=0;});});}
 
 /* ---------------- dati ---------------- */
-var DATA=[],COMUNI=null,DEMO=false,P=null,DONE={},EX=false,REM=false,SCHEDA=false;
+var DATA=[],COMUNI=null,DEMO=false,P=null,DONE={},EX=false,REM=false,SCHEDA=false,CHG={};
+/* «la regola è cambiata»: impronta del contenuto di ogni scheda (titolo, sintesi, perché, fonti, scadenza), confrontata con quella vista all'ultimo accesso. Solo lato client. */
+function FP(x){var t=function(v){return v&&typeof v==="object"?(v.it||""):(v||"");};var s=JSON.stringify([t(x.titolo),t(x.sintesi),t(x.perche_non_lo_sai),(Array.isArray(x.fonti)?x.fonti:[]).map(function(f){return f&&f.url;}),x.trigger||null]);var h=5381;for(var i=0;i<s.length;i++){h=((h<<5)+h+s.charCodeAt(i))|0;}return (h>>>0).toString(36);}
+function saveSeen(){if(!REM||EX||DEMO)return;var m={};DATA.forEach(function(it){m[it.id]=it.fp;});ls(LS_S,m);}
+function initSeen(){CHG={};if(!REM||EX||DEMO)return;var old=ls(LS_S);if(old&&typeof old==="object"){DATA.forEach(function(it){if(old[it.id]&&old[it.id]!==it.fp)CHG[it.id]=1;});}saveSeen();}
 var SENS=/(nascit|gravid|lutto|decess|mort|unione|crisi|separaz|divorz|malatt|salute|disabil|invalid|adozion)/;
 function sensEv(k){return SENS.test(String(k||""));}
 var SKIP_IDS={"emergenza-112":1};
@@ -108,7 +112,7 @@ function norm(x,i){if(!x||typeof x!=="object")return null;var tr=x.trigger&&type
  return {id:x.id||("voce-"+i),fase:fase,cat:x.categoria||"",titolo:x.titolo,sintesi:x.sintesi,why:x.perche_non_lo_sai,profili:x.profili,cs:!!x.comune_specifico,
   tr:{tipo:tr.tipo||"sempre",g:+tr.giorni_dopo_arrivo||0,data:tr.data||"",ev:tr.evento||"",ant:tr.anticipo_giorni!=null&&!isNaN(+tr.anticipo_giorni)?+tr.anticipo_giorni:14,ge:tr.giorni_dopo_evento!=null?+tr.giorni_dopo_evento:null},
   prio:+x.priorita||3,dolore:+x.dolore||0,svc:x.servizio_nostos&&x.servizio_nostos!=="null"?x.servizio_nostos:null,partner:x.partner_categoria&&x.partner_categoria!=="null"?x.partner_categoria:null,
-  pro:x.professionista_obbligatorio===true,tl:x.termine_legale===true,extra:Array.isArray(x.trigger_extra)?x.trigger_extra.filter(function(t){return t&&t.tipo==="data_annuale"&&t.data;}):[],hidden:x.livello==="interno"||x.livello==="membri"||x.stato==="ritirata",com:x._com||null,fonti:Array.isArray(x.fonti)?x.fonti.filter(function(f){return f&&f.url;}):[],ver:x.verificato===true,dv:x.data_verifica||""};}
+  pro:x.professionista_obbligatorio===true,tl:x.termine_legale===true,extra:Array.isArray(x.trigger_extra)?x.trigger_extra.filter(function(t){return t&&t.tipo==="data_annuale"&&t.data;}):[],hidden:x.livello==="interno"||x.livello==="membri"||x.stato==="ritirata",com:x._com||null,fonti:Array.isArray(x.fonti)?x.fonti.filter(function(f){return f&&f.url;}):[],ver:x.verificato===true,dv:x.data_verifica||"",fp:FP(x)};}
 function nextAnnual(mmdd,from){var m=/^(\d{2})-(\d{2})$/.exec(mmdd||"");if(!m)return null;var y=from.getFullYear();var d=new Date(y,+m[1]-1,+m[2]);if(d0(d)<from)d=new Date(y+1,+m[1]-1,+m[2]);return d0(d);}
 function arrD(){return parseD(P.a)||TODAY;}
 function compute(){var t=tags(P),arr=parseD(P.a)||TODAY,base=arr>TODAY?arr:TODAY,out=[];
@@ -170,7 +174,7 @@ function card(e,i){var it=e.it,col=faseCol(it.fase),when="";
  var fonti=it.fonti.length?'<ul class="cl-src">'+it.fonti.map(function(f){return '<li><a href="'+esc(f.url)+'" target="_blank" rel="noopener noreferrer">'+esc(tx(f.titolo)||f.url)+'</a></li>';}).join("")+'</ul>':'<p class="cl-src0">'+T.nosrc+'</p>';
  return '<article class="cl-card'+(e.done?" is-done":"")+'" style="--pc:'+col+';--i:'+(i%12)+'" data-key="'+esc(e.key)+'" data-id="'+esc(it.id)+'" id="v-'+esc(slug(e.key))+'">'+
  '<div class="cl-dot" aria-hidden="true"></div>'+
- '<header><span class="cl-ph">'+(it.fase?it.fase+" · ":"")+esc(faseName(it.fase))+'</span>'+(it.ver?'<span class="cl-ver" title="'+(L==="en"?"Official source linked and checked automatically; not yet reviewed by a professional":"Fonte ufficiale collegata e controllata in automatico; non ancora riletta da un professionista")+'">✓ '+T.ver+'</span>':'<span class="cl-unv">'+T.unv+'</span>')+(it.pro?'<span class="cl-pro">⚖ '+T.pro+'</span>':'')+'</header>'+
+ '<header><span class="cl-ph">'+(it.fase?it.fase+" · ":"")+esc(faseName(it.fase))+'</span>'+(it.ver?'<span class="cl-ver" title="'+(L==="en"?"Official source linked and checked automatically; not yet reviewed by a professional":"Fonte ufficiale collegata e controllata in automatico; non ancora riletta da un professionista")+'">✓ '+T.ver+'</span>':'<span class="cl-unv">'+T.unv+'</span>')+(it.pro?'<span class="cl-pro">⚖ '+T.pro+'</span>':'')+(CHG[it.id]?'<span class="cl-chg">↻ '+(L==="en"?"Changed since your last visit":"Cambiata dal Suo ultimo accesso")+'</span>':'')+(parseD(it.dv)?'<span class="cl-upd">'+(L==="en"?"Updated ":"Aggiornata il ")+fmt(parseD(it.dv))+'</span>':'')+'</header>'+
  '<h3>'+esc(tx(it.titolo)||it.id)+'</h3><div class="cl-when">'+when+(e.rem&&e.n>=0&&e.rem>=TODAY?'<span class="cl-rem">🔔 '+T.remind+': '+fmt(e.rem)+'</span>':'')+'</div>'+
  (tx(it.sintesi)?'<p class="cl-sint">'+esc(tx(it.sintesi))+'</p>':'')+
  (tx(it.why)?'<div class="cl-why"><b>'+T.why+'</b><p>'+esc(tx(it.why))+'</p></div>':'')+
@@ -235,10 +239,10 @@ function renderPhaseChips(list){var el=$("#cl-fasi");if(!el)return;var cnt={};li
  el.innerHTML='<button type="button" data-fase="all" class="'+(F.fase==="all"?"on":"")+'">'+T.all+' <b>'+list.length+'</b></button>'+T.fasi.map(function(n,i){var f=i+1;if(!cnt[f])return "";return '<button type="button" data-fase="'+f+'" style="--pc:'+PH_COL[i]+'" class="'+(F.fase===String(f)?"on":"")+'"><i></i>'+esc(n)+' <b>'+cnt[f]+'</b></button>';}).join("");}
 
 function render(){ALL=compute();renderRing(ALL);renderRiver(ALL);renderPhaseChips(ALL);renderList(ALL);renderTier();
- var di=$("#cl-datainfo");if(di){di.textContent=DEMO?T.demo:T.dataInfo(DATA.length,DATA.filter(function(x){return x.ver;}).length);di.classList.toggle("demo",DEMO);}
+ var di=$("#cl-datainfo");if(di){var nch=Object.keys(CHG).length;di.textContent=(DEMO?T.demo:T.dataInfo(DATA.length,DATA.filter(function(x){return x.ver;}).length))+(nch?(L==="en"?" "+nch+" changed since your last visit (marked ↻).":" "+nch+" cambiate dal Suo ultimo accesso (segnate ↻)."):"");di.classList.toggle("demo",DEMO);}
  var xn=$("#cl-exnote");if(xn){xn.hidden=!EX;xn.textContent=T.exNote;}}
 function savable(){var o=JSON.parse(JSON.stringify(P)),ev={};Object.keys(o.ev||{}).forEach(function(k){if(!sensEv(k))ev[k]=o.ev[k];});o.ev=ev;return o;}
-function persist(){var st=$("#cl-status");if(!REM)return;if(EX){if(st)st.textContent=T.remWait;return;}try{localStorage.setItem(LS_R,"1");}catch(x){}ls(LS_P,savable());ls(LS_D,DONE);LEGACY=false;legacyBox();if(st)st.textContent=T.remOn;}
+function persist(){var st=$("#cl-status");if(!REM)return;if(EX){if(st)st.textContent=T.remWait;return;}try{localStorage.setItem(LS_R,"1");}catch(x){}ls(LS_P,savable());ls(LS_D,DONE);saveSeen();LEGACY=false;legacyBox();if(st)st.textContent=T.remOn;}
 function wipe(){PENDING=null;LEGACY=false;try{Object.keys(localStorage).filter(function(k){return k.indexOf("nostos_")===0;}).forEach(function(k){localStorage.removeItem(k);});}catch(e){}
  try{if(String(window.name).indexOf("nostoscal:")===0)window.name="";}catch(e){}
  DONE={};REM=false;var rc=$("#cl-rem");if(rc)rc.checked=false;legacyBox();var st=$("#cl-status");if(st)st.textContent=T.wiped;
@@ -295,7 +299,7 @@ function bind(){var f=$("#cl-form");
  });
  document.addEventListener("change",function(e){var c=e.target.closest("[data-done]");if(c){var k=c.getAttribute("data-done");if(c.checked)DONE[k]=1;else{delete DONE[k];delete DONE[k.split("@")[0]];}persist();
   var cardEl=c.closest(".cl-card");if(cardEl)cardEl.classList.toggle("is-done",c.checked);ALL.forEach(function(x){if(x.key===k)x.done=c.checked;});renderRing(ALL);renderRiver(ALL);if(F.hideDone)renderList(ALL);return;}
-  if(e.target.id==="cl-rem"){REM=e.target.checked;if(REM)persist();else{try{localStorage.removeItem(LS_P);localStorage.removeItem(LS_D);localStorage.removeItem(LS_R);}catch(x){}LEGACY=false;legacyBox();var st=$("#cl-status");if(st)st.textContent=T.wiped;}return;}
+  if(e.target.id==="cl-rem"){REM=e.target.checked;if(REM)persist();else{try{localStorage.removeItem(LS_P);localStorage.removeItem(LS_D);localStorage.removeItem(LS_R);localStorage.removeItem(LS_S);}catch(x){}CHG={};LEGACY=false;legacyBox();var st=$("#cl-status");if(st)st.textContent=T.wiped;}return;}
    if(e.target.id==="cl-pro"){F.pro=e.target.checked;renderList(ALL);}if(e.target.id==="cl-unvf"){F.unv=e.target.checked;renderList(ALL);}if(e.target.id==="cl-hide"){F.hideDone=e.target.checked;renderList(ALL);}});
   var q=$("#cl-q");if(q)q.addEventListener("input",function(){F.q=q.value.trim();renderList(ALL);});}
 
@@ -377,7 +381,7 @@ function start(){buildPresets();
    else if(linkP){P=linkP;EX=false;if(OKC&&stored){REM=true;DONE=ls(LS_D)||{};}}
    else if(OKC&&stored){P=stored;DONE=ls(LS_D)||{};REM=true;EX=false;}
    else{P=JSON.parse(JSON.stringify(PRESETS[0].p));EX=true;} // punto 1: dati senza consenso esplicito = «Ricordami» spento, non caricati
-   var rc=$("#cl-rem");if(rc)rc.checked=REM;
+   var rc=$("#cl-rem");if(rc)rc.checked=REM;initSeen();
    $$("[data-preset]").forEach(function(x,ix){x.setAttribute("aria-pressed",EX&&ix===0);});
   P=Object.assign(defProfile(),P);P.ev=P.ev||{};Object.keys(P.ev).forEach(function(k){if(sensEv(k))delete P.ev[k];});P.k=Array.isArray(P.k)?P.k:[];
   fillForm();bind();render();legacyBox();document.body.classList.add("cl-ready");

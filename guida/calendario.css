@@ -190,3 +190,8 @@ body:not(.cl-ready) .cl-list{min-height:60vh}
 @media print{.cl-mem,.cl-sharebox{display:none!important}.cl-disc{border:1px solid #999}}
 
 .cl-ev label[hidden]{display:none}
+/* 15/12/2026 · avvisi «la regola è cambiata» e data dell'ultimo aggiornamento */
+.cl-chg{background:#F3D9C9;color:#8F4029;font-size:12px;font-weight:700;border-radius:999px;padding:2px 10px;animation:clchg 1.6s ease-in-out 2}
+.cl-upd{color:#4F5A4F;font-size:12px;border:1px solid #DCD0BC;border-radius:999px;padding:1px 9px}
+@keyframes clchg{50%{box-shadow:0 0 0 4px rgba(181,87,58,.18)}}
+@media (prefers-reduced-motion:reduce){.cl-chg{animation:none}}
