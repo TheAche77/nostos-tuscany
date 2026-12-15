@@ -7,8 +7,11 @@
   "aprire-partita-iva",
   "assegno-unico-figli",
   "auto-targa-estera-residente",
+  "beni-esteri-primo-anno-rw-ivafe-ivie",
+  "britannici-arrivati-dopo-2021",
   "budget-trasloco-internazionale",
   "cancellazione-anagrafica-trasferimento-estero",
+  "canone-affitto-nero-tutele",
   "casa-imu-pagamento",
   "centri-estivi-comunali",
   "codice-fiscale-appena-arrivato",
@@ -22,6 +25,7 @@
   "emergenza-112",
   "fibra-copertura-indirizzo",
   "flat-tax-neo-residenti",
+  "fondo-chiuso-caccia-recinzione",
   "genitori-anziani-ricongiungimento",
   "imposte-acquisto-casa",
   "inps-gestione-separata",
@@ -34,7 +38,9 @@
   "multe-pagamento-ridotto-5-giorni",
   "nascita-figlio-dichiarazione-10-giorni",
   "partner-al-seguito-lavoro",
+  "patente-uk-ue-dopo-residenza",
   "pensione-estera-tassazione",
+  "permesso-soggiorno-stato-pratica-tempi",
   "perso-lavoro-permesso",
   "primo-permesso-di-soggiorno-kit-postale",
   "quadro-rw-beni-esteri",
@@ -49,10 +55,12 @@
   "residenza-fiscale-183-giorni",
   "ricongiungimento-familiare",
   "rinnovo-permesso-90-giorni-prima",
+  "ritiro-pensione-esistenza-in-vita-estera",
   "scegliere-medico-di-base",
   "scegliere-pediatra",
   "scuole-internazionali-scelta",
   "soggiorno-breve-regola-90-180",
+  "ssn-iscrizione-volontaria-anno-solare",
   "successione-dichiarazione-12-mesi",
   "ue-o-extra-ue-cosa-cambia",
   "visto-nomadi-digitali",
@@ -152,22 +160,58 @@
    }
   },
   "auto-targa-estera-residente": {
-   "h": "45b37c316588",
+   "h": "340954cafac6",
    "de": {
     "titolo": "Ich habe ein Auto mit ausländischem Kennzeichen und werde ansässig: Was muss ich tun?",
     "sintesi": "Im Ausland zugelassene Fahrzeuge von Personen, die ihren melderechtlichen Wohnsitz (residenza anagrafica) in Italien genommen haben, dürfen weiter fahren, sofern sie innerhalb von drei Monaten nach Erwerb des Wohnsitzes gemäß Art. 93 und 94 der Straßenverkehrsordnung (Codice della strada) in Italien zugelassen werden (Art. 93-bis Abs. 1).",
-    "perche": "Die Frist beginnt mit dem Wohnsitz, nicht mit der Ankunft, und die Zulassung braucht Zeit: Klären Sie die Schritte mit einer Agentur für Kfz-Formalitäten (agenzia di pratiche auto)."
+    "perche": "Die Frist beginnt mit dem Wohnsitz, nicht mit der Ankunft, und die Zulassung braucht Zeit: Klären Sie die Schritte mit einer Agentur für Kfz-Formalitäten (agenzia di pratiche auto). Wer nach drei Monaten weiterfährt, riskiert eine Strafe von 400 bis 1.600 € und den Entzug des Fahrzeugscheins (Art. 93-bis Abs. 7)."
    },
    "fr": {
     "titolo": "J'ai une voiture immatriculée à l'étranger et je deviens résident : que dois-je faire ?",
     "sintesi": "Les voitures immatriculées à l'étranger appartenant à une personne qui a pris sa résidence (residenza anagrafica) en Italie peuvent circuler à condition d'être immatriculées en Italie, dans les trois mois suivant l'acquisition de la résidence, conformément aux art. 93 et 94 du Code de la route (Codice della strada) (art. 93-bis, al. 1).",
-    "perche": "Le délai court à partir de la résidence, non de l'arrivée, et les démarches d'immatriculation prennent du temps : vérifiez les étapes avec une agence de démarches automobiles (agenzia di pratiche auto)."
+    "perche": "Le délai court à partir de la résidence, pas de l'arrivée, et l'immatriculation prend du temps : vérifiez les étapes avec une agence de formalités automobiles (agenzia di pratiche auto). Circuler au-delà des trois mois expose à une amende de 400 à 1 600 € et au retrait du certificat d'immatriculation (art. 93-bis, al. 7)."
    },
    "nl": {
     "titolo": "Ik heb een auto met buitenlands kenteken en word inwoner: wat moet ik doen?",
     "sintesi": "Auto's met een buitenlands kenteken van wie zijn woonplaats in Italië heeft ingeschreven (residenza anagrafica) mogen blijven rijden, op voorwaarde dat ze binnen drie maanden na het verkrijgen van de inschrijving in Italië worden geregistreerd volgens art. 93 en 94 van de Italiaanse wegenverkeerswet (Codice della strada) (art. 93-bis, lid 1).",
-    "perche": "De termijn gaat in met de inschrijving, niet met de aankomst, en de registratie kost tijd: controleer de stappen met een kantoor voor autoformaliteiten (agenzia di pratiche auto)."
+    "perche": "De termijn loopt vanaf de inschrijving, niet vanaf de aankomst, en registratie kost tijd: controleer de stappen met een bureau voor autopapieren (agenzia di pratiche auto). Wie na drie maanden blijft rijden, riskeert een boete van € 400 tot € 1.600 en inname van het kentekenbewijs (art. 93-bis lid 7)."
    }
+  },
+  "beni-esteri-primo-anno-rw-ivafe-ivie": {
+   "de": {
+    "titolo": "Erstes Jahr als steuerlich Ansässiger: Konten und Häuser im Ausland werden im Folgejahr erklärt",
+    "sintesi": "Wer in Italien steuerlich ansässig wird, gibt Konten, Anlagen und Immobilien im Ausland in der Anlage RW (quadro RW) der Steuererklärung an, die im Folgejahr eingereicht wird (Modell Redditi online bis 31. Oktober). Auf dieselben Vermögenswerte können IVAFE (Finanzanlagen) und IVIE (Immobilien, in der Regel 1,06 % des Werts seit 2024) anfallen, zahlbar zu den Terminen der IRPEF-Abschlusszahlung.",
+    "perche": "Den Wohnsitz nimmt man in einem Jahr, die Fristen kommen im nächsten, wenn die Aufmerksamkeit woanders ist. Nur allgemeine Information: Berechnung und Erklärung gehören zu einem zugelassenen Steuerberater (commercialista)."
+   },
+   "fr": {
+    "titolo": "Première année de résidence fiscale : comptes et maisons à l'étranger se déclarent l'année suivante",
+    "sintesi": "La personne qui devient résidente fiscale en Italie déclare comptes, placements et biens immobiliers à l'étranger dans le cadre RW (quadro RW) de la déclaration déposée l'année suivante (modèle Redditi en ligne avant le 31 octobre). Sur ces mêmes biens peuvent être dues l'IVAFE (actifs financiers) et l'IVIE (immeubles, en principe 1,06 % de la valeur depuis 2024), versées aux échéances du solde IRPEF.",
+    "perche": "La résidence se prend une année, mais les échéances arrivent l'année suivante, quand l'attention est ailleurs. Information générale : le calcul et la déclaration relèvent d'un expert-comptable habilité (commercialista)."
+   },
+   "nl": {
+    "titolo": "Eerste jaar als fiscaal inwoner: rekeningen en huizen in het buitenland geeft u het jaar erna aan",
+    "sintesi": "Wie fiscaal inwoner van Italië wordt, vermeldt buitenlandse rekeningen, beleggingen en onroerend goed in het onderdeel RW (quadro RW) van de aangifte die het jaar erna wordt ingediend (model Redditi online uiterlijk 31 oktober). Over dezelfde bezittingen kunnen IVAFE (financiële bezittingen) en IVIE (onroerend goed, normaal 1,06% van de waarde sinds 2024) verschuldigd zijn, te betalen op de termijnen van het IRPEF-saldo.",
+    "perche": "Inwoner word je in het ene jaar, maar de termijnen komen het jaar erna, als de aandacht elders is. Algemene informatie: berekening en aangifte zijn voor een bevoegde belastingadviseur (commercialista)."
+   },
+   "h": "7208086cb968"
+  },
+  "britannici-arrivati-dopo-2021": {
+   "de": {
+    "titolo": "Ich bin Brite und ziehe nach 2021 nach Italien: Welche Regeln gelten für mich?",
+    "sintesi": "Wer nach dem 1. Januar 2021 ohne Rechte aus dem Austrittsabkommen aus dem Vereinigten Königreich kommt, folgt den Regeln für Nicht-EU-Bürger: Für das Leben in Italien braucht man ein passendes Visum, die Aufenthaltserlaubnis ist innerhalb von 8 Tagen nach Ankunft zu beantragen, und wer länger als 3 Monate bleibt, meldet sich beim Melderegister der Gemeinde an. Die Aufenthaltskarte nach dem Austrittsabkommen betrifft nur, wer schon vor 2021 in Italien lebte.",
+    "perche": "Viele Briten glauben, noch die Rechte von EU-Bürgern zu haben. Wer heute kommt, unterzeichnet auch die Integrationsvereinbarung, wenn die Erlaubnis mindestens ein Jahr gilt, und fährt mit britischem Führerschein nur 12 Monate ab Wohnsitznahme."
+   },
+   "fr": {
+    "titolo": "Je suis britannique et je m'installe en Italie après 2021 : quelles règles s'appliquent à moi ?",
+    "sintesi": "Les personnes arrivant du Royaume-Uni après le 1er janvier 2021 sans droits issus de l'Accord de retrait suivent les règles des ressortissants non UE : il faut un visa adapté pour vivre en Italie, le titre de séjour se demande dans les 8 jours suivant l'arrivée et, au-delà de 3 mois, on s'inscrit au registre de la population de la commune. La carte de séjour de l'Accord de retrait ne concerne que les personnes qui vivaient déjà en Italie avant 2021.",
+    "perche": "Beaucoup de Britanniques pensent avoir encore les droits des citoyens de l'UE. Qui arrive aujourd'hui signe aussi l'accord d'intégration si le titre dure au moins un an, et ne conduit avec le permis britannique que 12 mois après la résidence."
+   },
+   "nl": {
+    "titolo": "Ik ben Brits en verhuis na 2021 naar Italië: welke regels gelden voor mij?",
+    "sintesi": "Wie na 1 januari 2021 zonder rechten uit het Terugtrekkingsakkoord uit het Verenigd Koninkrijk komt, volgt de regels voor niet-EU-burgers: u hebt een passend visum nodig om in Italië te wonen, de verblijfsvergunning vraagt u aan binnen 8 dagen na aankomst en wie langer dan 3 maanden blijft, schrijft zich in bij de gemeentelijke basisadministratie. De verblijfskaart van het Terugtrekkingsakkoord geldt alleen voor wie al vóór 2021 in Italië woonde.",
+    "perche": "Veel Britten denken dat ze nog de rechten van EU-burgers hebben. Wie nu komt, tekent ook de integratieovereenkomst als de vergunning minstens een jaar geldt, en rijdt met een Brits rijbewijs maar 12 maanden na de inschrijving."
+   },
+   "h": "d894d48418c5"
   },
   "budget-trasloco-internazionale": {
    "h": "9b995b86b453",
@@ -204,6 +248,24 @@
     "sintesi": "Wie zijn gewone verblijfplaats in Florence niet meer heeft omdat hij naar het buitenland verhuist (EU-burgers of niet-EU-buitenlanders), moet dat melden aan het bevolkingsbureau (Ufficio Anagrafe) met het ingevulde en ondertekende formulier van de gemeente (Comune), met een kopie van het identiteitsbewijs. Verzending gaat per PEC (gecertificeerde e-mail, ook vanaf een niet-PEC-adres), per aangetekende brief of, als laatste mogelijkheid, per fax; dit leidt tot uitschrijving uit het nationale register (ANPR).",
     "perche": "Wie vertrekt en niets meldt, blijft ingeschreven in het register van de gemeente."
    }
+  },
+  "canone-affitto-nero-tutele": {
+   "de": {
+    "titolo": "Nicht registrierte oder schwarze Miete: Was der Mieter riskiert und welchen Schutz er hat",
+    "sintesi": "Jede Vereinbarung über eine höhere Miete als im schriftlichen, registrierten Vertrag ist nichtig, und der Vermieter muss den Vertrag innerhalb von 30 Tagen registrieren. Innerhalb von sechs Monaten nach Rückgabe der Wohnung kann der Mieter zu viel Gezahltes zurückfordern; wurde der Vertrag nicht registriert, kann er das Gericht bitten, die Miete den gesetzlichen Bedingungen anzupassen (Gesetz 431/1998, Art. 13).",
+    "perche": "Der «Rabatt» der Schwarzmiete kostet Schutz. Für einen vorzeitigen Auszug braucht es schwerwiegende Gründe und sechs Monate Kündigungsfrist: Wenden Sie sich für Ihren Fall an einen Anwalt."
+   },
+   "fr": {
+    "titolo": "Loyer non enregistré ou au noir : ce que risque le locataire et ses protections",
+    "sintesi": "Tout accord prévoyant un loyer supérieur à celui du contrat écrit et enregistré est nul, et le bailleur doit enregistrer le contrat dans les 30 jours. Dans les six mois suivant la remise du logement, le locataire peut réclamer le trop-payé ; si le contrat n'a pas été enregistré, il peut demander au juge de ramener le bail aux conditions légales (loi 431/1998, art. 13).",
+    "perche": "La « remise » du loyer au noir se paie par moins de protections. Pour quitter le bail plus tôt, il faut des motifs graves et six mois de préavis : pour votre cas, adressez-vous à un avocat."
+   },
+   "nl": {
+    "titolo": "Niet-geregistreerde of zwarte huur: wat de huurder riskeert en welke bescherming hij heeft",
+    "sintesi": "Elke afspraak over een hogere huur dan in het schriftelijke, geregistreerde contract is nietig, en de verhuurder moet het contract binnen 30 dagen registreren. Binnen zes maanden na het teruggeven van de woning kan de huurder het teveel betaalde terugvragen; is het contract niet geregistreerd, dan kan hij de rechter vragen de huur in lijn te brengen met de wet (wet 431/1998, art. 13).",
+    "perche": "De «korting» van zwarte huur betaalt u met minder bescherming. Eerder vertrekken kan alleen bij ernstige redenen en met zes maanden opzegtermijn: neem voor uw situatie contact op met een advocaat."
+   },
+   "h": "e791a9638c36"
   },
   "casa-imu-pagamento": {
    "h": "dc8b929c6026",
@@ -439,6 +501,24 @@
     "perche": "De keuze wordt gemaakt in de eerste mogelijke aangifte: wie een jaar wacht, kan haar voor die periode verliezen."
    }
   },
+  "fondo-chiuso-caccia-recinzione": {
+   "de": {
+    "titolo": "Kann ich die Jagd auf meinem Grundstück verbieten? Eingefriedetes Grundstück und Antrag an die Region",
+    "sintesi": "Die Jagd ist verboten auf Grundstücken, die durch Mauer, Zaun oder eine andere wirksame Einfriedung von mindestens 1,20 m Höhe oder durch ständige Wasserläufe oder Gewässer mit mindestens 1,50 m Tiefe und 3 m Breite abgeschlossen sind. In der Toskana muss das eingefriedete Grundstück (fondo chiuso) der Gemeinde und dem Jagdbezirk (ATC) gemeldet werden, über 3 Hektar auch der Region, und mit Schildern «Fondo chiuso» gekennzeichnet werden. Ohne Einfriedung kann der Eigentümer innerhalb von 30 Tagen nach Veröffentlichung des Wild- und Jagdplans bei der Region einen begründeten Verbotsantrag stellen.",
+    "perche": "Gesetzlich dürfen Jäger nicht eingefriedete Grundstücke betreten (Art. 842 Zivilgesetzbuch): Wer ein Landhaus kauft, merkt es im September. Meldung und Schilder sollten vor der Saison bereitstehen."
+   },
+   "fr": {
+    "titolo": "Puis-je interdire la chasse sur mon terrain ? Fonds clos et demande à la Région",
+    "sintesi": "La chasse est interdite sur les terrains clos par un mur, un grillage ou une autre clôture effective d'au moins 1,20 m de haut, ou par des cours ou plans d'eau permanents d'au moins 1,50 m de profondeur et 3 m de largeur. En Toscane, le fonds clos (fondo chiuso) doit être notifié à la commune et à l'ATC (district de chasse), et aussi à la Région au-delà de 3 hectares, et signalé par des panneaux « Fondo chiuso ». Sans clôture, le propriétaire peut présenter à la Région une demande motivée d'interdiction dans les 30 jours suivant la publication du plan faunistique et cynégétique.",
+    "perche": "Selon la loi, les chasseurs peuvent entrer sur les terrains non clos (art. 842 du Code civil) : l'acheteur d'un mas le découvre en septembre. Notification et panneaux sont à préparer avant la saison."
+   },
+   "nl": {
+    "titolo": "Kan ik de jacht op mijn grond verbieden? Omheinde grond en verzoek aan de Regio",
+    "sintesi": "Jagen is verboden op grond die is afgesloten door een muur, hek of andere echte afsluiting van minstens 1,20 m hoog, of door permanente waterlopen of plassen van minstens 1,50 m diep en 3 m breed. In Toscane moet de omheinde grond (fondo chiuso) worden gemeld bij de gemeente en het jachtdistrict (ATC), boven 3 hectare ook bij de Regio, en worden aangegeven met bordjes «Fondo chiuso». Zonder afsluiting kan de eigenaar binnen 30 dagen na publicatie van het faunabeheer- en jachtplan een gemotiveerd verbodsverzoek bij de Regio indienen.",
+    "perche": "Volgens de wet mogen jagers niet-afgesloten grond betreden (art. 842 Burgerlijk Wetboek): wie een boerderij koopt, merkt het in september. Melding en bordjes moeten vóór het seizoen klaar zijn."
+   },
+   "h": "3fb8127ca594"
+  },
   "genitori-anziani-ricongiungimento": {
    "h": "96401324bf01",
    "de": {
@@ -655,6 +735,24 @@
     "perche": "De partner die meeverhuist kan werk, netwerk en rol verliezen: werk, taal en relaties op tijd plannen helpt het hele gezin."
    }
   },
+  "patente-uk-ue-dopo-residenza": {
+   "de": {
+    "titolo": "Britischer, deutscher oder niederländischer Führerschein: Wie lange darf ich nach der Wohnsitznahme fahren?",
+    "sintesi": "Mit einem britischen Führerschein darf, wer seit dem 1. Januar 2023 in Italien ansässig ist, bis zu 12 Monate fahren; danach wird er bei der Motorizzazione ohne Prüfung umgetauscht, in der Regel innerhalb von 6 Jahren ab Wohnsitznahme (mit Rechten aus dem Austrittsabkommen jederzeit). Deutsche und niederländische Führerscheine sind EU-Führerscheine: Sie gelten bis zum Ablauf; haben sie kein Ablaufdatum oder liegt es über der EU-Grenze, müssen sie nach zwei Jahren Wohnsitz umgetauscht werden.",
+    "perche": "Wer in Italien lebt, kann einen britischen Führerschein im Vereinigten Königreich weder verlängern noch ersetzen: Verstreichen die 12 Monate oder geht der Führerschein ohne Anzeige verloren, wird es sehr kompliziert."
+   },
+   "fr": {
+    "titolo": "Permis britannique, allemand ou néerlandais : jusqu'à quand puis-je conduire après la résidence ?",
+    "sintesi": "Avec un permis du Royaume-Uni, la personne devenue résidente en Italie depuis le 1er janvier 2023 peut conduire jusqu'à 12 mois ; ensuite elle l'échange à la Motorizzazione sans examen, en principe dans les 6 ans suivant la résidence (à tout moment avec les droits de l'Accord de retrait). Les permis allemands et néerlandais sont des permis UE : ils valent jusqu'à leur échéance ; s'ils n'ont pas d'échéance ou la dépassent par rapport à la limite UE, ils doivent être échangés après deux ans de résidence.",
+    "perche": "Qui vit en Italie ne peut ni renouveler ni remplacer un permis britannique au Royaume-Uni : si les 12 mois passent, ou si le permis est perdu sans déclaration, la démarche se complique beaucoup."
+   },
+   "nl": {
+    "titolo": "Brits, Duits of Nederlands rijbewijs: hoe lang mag ik rijden nadat ik inwoner ben geworden?",
+    "sintesi": "Met een Brits rijbewijs mag wie sinds 1 januari 2023 inwoner van Italië is tot 12 maanden rijden; daarna wisselt u het zonder examen om bij de Motorizzazione, meestal binnen 6 jaar na de inschrijving (met rechten uit het Terugtrekkingsakkoord op elk moment). Duitse en Nederlandse rijbewijzen zijn EU-rijbewijzen: ze gelden tot de vervaldatum; zonder vervaldatum of met een vervaldatum boven de EU-grens moeten ze na twee jaar inwonerschap worden omgewisseld.",
+    "perche": "Wie in Italië woont, kan een Brits rijbewijs in het Verenigd Koninkrijk niet verlengen of vervangen: verstrijken de 12 maanden, of raakt het rijbewijs kwijt zonder aangifte, dan wordt het veel lastiger."
+   },
+   "h": "a9fc8c6a3a50"
+  },
   "pensione-estera-tassazione": {
    "h": "a12ec7183851",
    "de": {
@@ -672,6 +770,24 @@
     "sintesi": "Buitenlandse pensioenen die een inwoner ontvangt, worden in Italië of in het uitbetalende land belast volgens het toepasselijke belastingverdrag (convenzione); publieke pensioenen volgen vaak andere regels dan private.",
     "perche": "Publiek en privaat pensioen uit hetzelfde land kunnen tegengesteld worden behandeld."
    }
+  },
+  "permesso-soggiorno-stato-pratica-tempi": {
+   "de": {
+    "titolo": "Meine Aufenthaltserlaubnis (permesso di soggiorno) kommt nicht: Wie prüfe ich den Antrag und wann kann ich nachhaken?",
+    "sintesi": "Den Stand des Dokuments prüft man online auf der Website der Staatspolizei (Polizia di Stato): Ist es fertig, nennt das System auch die Ausgabestelle. Gesetzlich wird die Erlaubnis innerhalb von 90 Tagen ab Antragstellung erteilt, verlängert oder umgewandelt (D.Lgs. 286/1998, Art. 5 Abs. 9, geltende Fassung).",
+    "perche": "Viele warten monatelang, ohne zu wissen, dass es eine gesetzliche Frist gibt. Nach 90 Tagen kann ein Anwalt prüfen, ob und wie nachgehakt wird: nur allgemeine Information, lassen Sie Ihren Fall von einer zugelassenen Fachperson prüfen."
+   },
+   "fr": {
+    "titolo": "Mon titre de séjour (permesso di soggiorno) n'arrive pas : comment suivre le dossier et quand relancer ?",
+    "sintesi": "L'état du document se vérifie en ligne sur le site de la Police d'État (Polizia di Stato) : s'il est prêt, le système indique aussi le bureau où le retirer. Selon la loi, le titre est délivré, renouvelé ou converti dans les 90 jours suivant la demande (D.Lgs. 286/1998, art. 5, al. 9, texte en vigueur).",
+    "perche": "Beaucoup attendent des mois sans savoir qu'il existe un délai légal. Au-delà de 90 jours, un avocat peut évaluer s'il faut relancer et comment : information générale, faites vérifier votre cas par un professionnel habilité."
+   },
+   "nl": {
+    "titolo": "Mijn verblijfsvergunning (permesso di soggiorno) komt niet: hoe controleer ik de aanvraag en wanneer kan ik aandringen?",
+    "sintesi": "De status van het document controleert u online op de website van de Staatspolitie (Polizia di Stato): als het klaar is, toont het systeem ook het kantoor waar u het ophaalt. Volgens de wet wordt de vergunning binnen 90 dagen na de aanvraag afgegeven, verlengd of omgezet (D.Lgs. 286/1998, art. 5 lid 9, geldende tekst).",
+    "perche": "Veel mensen wachten maanden zonder te weten dat er een wettelijke termijn is. Na 90 dagen kan een advocaat beoordelen of en hoe u aandringt: algemene informatie, laat uw situatie controleren door een bevoegde professional."
+   },
+   "h": "e204e2360a62"
   },
   "perso-lavoro-permesso": {
    "h": "444af56cc428",
@@ -925,6 +1041,24 @@
     "perche": "De termijn is in 2026 van 60 naar 90 dagen vóór het verstrijken gegaan, en sommige officiële pagina's vermelden nog 60."
    }
   },
+  "ritiro-pensione-esistenza-in-vita-estera": {
+   "de": {
+    "titolo": "Deutsche, niederländische oder britische Rente: der Lebensnachweis",
+    "sintesi": "Das hängt vom Träger ab. Die Deutsche Rentenversicherung verlangt von Personen im Ausland einmal jährlich einen Lebensnachweis, für Italien erhält sie ihn aber automatisch über den Datenabgleich zwischen den Behörden. Die niederländische SVB (AOW) tauscht Daten mit Italien aus: Meist kommt kein levensbewijs, wenn doch, muss er immer zurückgeschickt werden. Das britische DWP schickt das Life Certificate nur an Personen, die es ausfüllen müssen: so schnell wie möglich zurücksenden.",
+    "perche": "Viele glauben, den Nachweis jedes Jahr schicken zu müssen, andere ignorieren ihn, wenn er kommt: Der Träger prüft damit, ob die Rente noch zusteht. Wird er verlangt, sofort zurückschicken."
+   },
+   "fr": {
+    "titolo": "Retraite allemande, néerlandaise ou britannique : le certificat de vie",
+    "sintesi": "Cela dépend de l'organisme. La Deutsche Rentenversicherung demande une fois par an un Lebensnachweis aux personnes vivant à l'étranger, mais pour l'Italie elle l'obtient automatiquement par échange de données entre administrations. La SVB néerlandaise (AOW) échange des données avec l'Italie : en général elle n'envoie pas de levensbewijs, mais s'il arrive il faut toujours le renvoyer. Le DWP britannique n'envoie le Life Certificate qu'aux personnes qui doivent le remplir : à renvoyer au plus vite.",
+    "perche": "Beaucoup pensent devoir l'envoyer chaque année, d'autres l'ignorent quand il arrive : l'organisme s'en sert pour vérifier que la pension est toujours due, donc s'il le demande, renvoyez-le tout de suite."
+   },
+   "nl": {
+    "titolo": "Duits, Nederlands of Brits pensioen: het levensbewijs",
+    "sintesi": "Het hangt af van de instantie. De Deutsche Rentenversicherung vraagt wie in het buitenland woont eenmaal per jaar een Lebensnachweis, maar voor Italië krijgt zij die automatisch via gegevensuitwisseling tussen instanties. De Nederlandse SVB (AOW) wisselt gegevens uit met Italië: meestal komt er geen levensbewijs, maar als het komt, stuur het altijd terug. Het Britse DWP stuurt het Life Certificate alleen naar wie het moet invullen: zo snel mogelijk terugsturen.",
+    "perche": "Velen denken dat ze het elk jaar moeten sturen, anderen negeren het als het komt: de instantie controleert ermee of het pensioen nog verschuldigd is. Vraagt zij erom, stuur het dan meteen terug."
+   },
+   "h": "e0376e517d69"
+  },
   "scegliere-medico-di-base": {
    "h": "bcfc83ddc1de",
    "de": {
@@ -996,6 +1130,24 @@
     "sintesi": "Wie voor een kort verblijf in het Schengengebied naar Italië komt, mag in de regel maximaal 90 dagen verblijven in een willekeurige periode van 180 dagen: vanaf elke verblijfsdag wordt 180 dagen teruggeteld en het totaal mag niet boven 90 uitkomen. Voor een langer verblijf zijn een verblijfstitel (titolo di soggiorno) of een geschikt visum nodig.",
     "perche": "De telling is meelopend en omvat alle Schengenlanden: wie wisselt tussen verblijf in Toscane en elders, overschrijdt de grens zonder het te merken."
    }
+  },
+  "ssn-iscrizione-volontaria-anno-solare": {
+   "de": {
+    "titolo": "Freiwillige Anmeldung beim Gesundheitsdienst: warum sie nur bis zum 31. Dezember gilt",
+    "sintesi": "Die freiwillige Anmeldung beim nationalen Gesundheitsdienst (SSN) gilt ein Kalenderjahr, vom 1. Januar bis 31. Dezember: Sie ist nicht teilbar und nicht rückwirkend. Der Beitrag richtet sich nach dem Einkommen und beträgt mindestens 2.000 € (für einige Gruppen, etwa Studierende und Au-pairs, nennen die toskanischen Gesundheitsbehörden andere Beträge). Sie wird jedes Jahr erneuert.",
+    "perche": "Wer sich im Herbst anmeldet, zahlt den vollen Jahresbeitrag und ist nur bis zum 31. Dezember versichert: Im Januar wird erneut gezahlt. Das Datum lohnt sich mit dem Kalender zu planen."
+   },
+   "fr": {
+    "titolo": "Inscription volontaire au service de santé : pourquoi elle ne vaut que jusqu'au 31 décembre",
+    "sintesi": "L'inscription volontaire au service national de santé (SSN) dure une année civile, du 1er janvier au 31 décembre : elle n'est pas fractionnable ni rétroactive. La contribution se calcule sur le revenu et ne peut pas être inférieure à 2 000 € (pour certaines catégories, comme les étudiants et les personnes au pair, les agences sanitaires toscanes indiquent d'autres montants). Elle se renouvelle chaque année.",
+    "perche": "Qui s'inscrit à l'automne paie la contribution annuelle entière et n'est couvert que jusqu'au 31 décembre : en janvier, il faut payer à nouveau. Mieux vaut choisir la date calendrier en main."
+   },
+   "nl": {
+    "titolo": "Vrijwillige inschrijving bij de gezondheidszorg: waarom die maar tot 31 december geldt",
+    "sintesi": "De vrijwillige inschrijving bij de nationale gezondheidsdienst (SSN) geldt een kalenderjaar, van 1 januari tot 31 december: ze is niet deelbaar en niet met terugwerkende kracht. De bijdrage hangt af van het inkomen en is minimaal € 2.000 (voor sommige groepen, zoals studenten en au pairs, noemen de Toscaanse zorgdiensten andere bedragen). Ze wordt elk jaar verlengd.",
+    "perche": "Wie zich in de herfst inschrijft, betaalt de volle jaarbijdrage en is alleen tot 31 december verzekerd: in januari betaalt u opnieuw. Plan de datum dus met de kalender erbij."
+   },
+   "h": "6a775621684a"
   },
   "successione-dichiarazione-12-mesi": {
    "h": "09c9a49d4ea4",

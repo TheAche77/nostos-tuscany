@@ -1,0 +1,422 @@
+{
+ "_meta": {
+  "it": "Indicatori comunali ISPRA dalla piattaforma IdroGEO (API pubblica /api/pir/comuni/<codice ISTAT>), letti il 15/12/2026. fr = % di residenti in aree a pericolosità da frana elevata o molto elevata (P3+P4, campo popfrp3p4p); al = % di residenti in aree a pericolosità idraulica media (P2, campo popidp2_p). Dati per comune, non per indirizzo.",
+  "fonte": "https://idrogeo.isprambiente.it/",
+  "letto_il": "2026-12-15"
+ },
+ "comuni": {
+  "cortona": {
+   "n": "Cortona",
+   "istat": "051017",
+   "prov": "Arezzo",
+   "fr": 1.6,
+   "al": 9.6
+  },
+  "firenze": {
+   "n": "Firenze",
+   "istat": "048017",
+   "prov": "Firenze",
+   "fr": 0.8,
+   "al": 51.1
+  },
+  "bagni-di-lucca": {
+   "n": "Bagni di Lucca",
+   "istat": "046002",
+   "prov": "Lucca",
+   "fr": 31.3,
+   "al": 28
+  },
+  "greve-in-chianti": {
+   "n": "Greve in Chianti",
+   "istat": "048021",
+   "prov": "Firenze",
+   "fr": 11.4,
+   "al": 11.8
+  },
+  "siena": {
+   "n": "Siena",
+   "istat": "052032",
+   "prov": "Siena",
+   "fr": 1.7,
+   "al": 2
+  },
+  "arezzo": {
+   "n": "Arezzo",
+   "istat": "051002",
+   "prov": "Arezzo",
+   "fr": 1.6,
+   "al": 16.3
+  },
+  "pisa": {
+   "n": "Pisa",
+   "istat": "050026",
+   "prov": "Pisa",
+   "fr": 0,
+   "al": 47
+  },
+  "lucca": {
+   "n": "Lucca",
+   "istat": "046017",
+   "prov": "Lucca",
+   "fr": 5.1,
+   "al": 34.1
+  },
+  "camaiore": {
+   "n": "Camaiore",
+   "istat": "046005",
+   "prov": "Lucca",
+   "fr": 18.1,
+   "al": 29.7
+  },
+  "bagno-a-ripoli": {
+   "n": "Bagno a Ripoli",
+   "istat": "048001",
+   "prov": "Firenze",
+   "fr": 4.4,
+   "al": 21.7
+  },
+  "viareggio": {
+   "n": "Viareggio",
+   "istat": "046033",
+   "prov": "Lucca",
+   "fr": 0,
+   "al": 14.6
+  },
+  "barga": {
+   "n": "Barga",
+   "istat": "046003",
+   "prov": "Lucca",
+   "fr": 20.5,
+   "al": 11.4
+  },
+  "capannori": {
+   "n": "Capannori",
+   "istat": "046007",
+   "prov": "Lucca",
+   "fr": 7.6,
+   "al": 27.5
+  },
+  "fiesole": {
+   "n": "Fiesole",
+   "istat": "048015",
+   "prov": "Firenze",
+   "fr": 15.3,
+   "al": 12.5
+  },
+  "grosseto": {
+   "n": "Grosseto",
+   "istat": "053011",
+   "prov": "Grosseto",
+   "fr": 0.5,
+   "al": 4.6
+  },
+  "san-casciano-in-val-di-pesa": {
+   "n": "San Casciano in Val di Pesa",
+   "istat": "048038",
+   "prov": "Firenze",
+   "fr": 12,
+   "al": 2.8
+  },
+  "impruneta": {
+   "n": "Impruneta",
+   "istat": "048022",
+   "prov": "Firenze",
+   "fr": 19.5,
+   "al": 8.2
+  },
+  "barberino-tavarnelle": {
+   "n": "Barberino Tavarnelle",
+   "istat": "048054",
+   "prov": "Firenze",
+   "fr": 10.3,
+   "al": 3.3
+  },
+  "scandicci": {
+   "n": "Scandicci",
+   "istat": "048041",
+   "prov": "Firenze",
+   "fr": 0.7,
+   "al": 65.4
+  },
+  "anghiari": {
+   "n": "Anghiari",
+   "istat": "051001",
+   "prov": "Arezzo",
+   "fr": 1.8,
+   "al": 2
+  },
+  "montalcino": {
+   "n": "Montalcino",
+   "istat": "052037",
+   "prov": "Siena",
+   "fr": 36.4,
+   "al": 4.4
+  },
+  "roccastrada": {
+   "n": "Roccastrada",
+   "istat": "053021",
+   "prov": "Grosseto",
+   "fr": 17.9,
+   "al": 4.9
+  },
+  "gavorrano": {
+   "n": "Gavorrano",
+   "istat": "053010",
+   "prov": "Grosseto",
+   "fr": 4.6,
+   "al": 5.8
+  },
+  "pietrasanta": {
+   "n": "Pietrasanta",
+   "istat": "046024",
+   "prov": "Lucca",
+   "fr": 5.2,
+   "al": 14.7
+  },
+  "pontassieve": {
+   "n": "Pontassieve",
+   "istat": "048033",
+   "prov": "Firenze",
+   "fr": 12.5,
+   "al": 28.3
+  },
+  "montespertoli": {
+   "n": "Montespertoli",
+   "istat": "048030",
+   "prov": "Firenze",
+   "fr": 26.1,
+   "al": 4.3
+  },
+  "scansano": {
+   "n": "Scansano",
+   "istat": "053023",
+   "prov": "Grosseto",
+   "fr": 8.8,
+   "al": 1.6
+  },
+  "massa-marittima": {
+   "n": "Massa Marittima",
+   "istat": "053015",
+   "prov": "Grosseto",
+   "fr": 5,
+   "al": 1.6
+  },
+  "pistoia": {
+   "n": "Pistoia",
+   "istat": "047014",
+   "prov": "Pistoia",
+   "fr": 2.5,
+   "al": 32.9
+  },
+  "castiglione-della-pescaia": {
+   "n": "Castiglione della Pescaia",
+   "istat": "053006",
+   "prov": "Grosseto",
+   "fr": 10.3,
+   "al": 43.2
+  },
+  "prato": {
+   "n": "Prato",
+   "istat": "100005",
+   "prov": "Prato",
+   "fr": 0.2,
+   "al": 16.4
+  },
+  "sesto-fiorentino": {
+   "n": "Sesto Fiorentino",
+   "istat": "048043",
+   "prov": "Firenze",
+   "fr": 1.3,
+   "al": 20.9
+  },
+  "pescia": {
+   "n": "Pescia",
+   "istat": "047012",
+   "prov": "Pistoia",
+   "fr": 3.2,
+   "al": 10.8
+  },
+  "portoferraio": {
+   "n": "Portoferraio",
+   "istat": "049014",
+   "prov": "Livorno",
+   "fr": 0,
+   "al": 11.7
+  },
+  "rosignano-marittimo": {
+   "n": "Rosignano Marittimo",
+   "istat": "049017",
+   "prov": "Livorno",
+   "fr": 3.2,
+   "al": 10.1
+  },
+  "capoliveri": {
+   "n": "Capoliveri",
+   "istat": "049004",
+   "prov": "Livorno",
+   "fr": 0.2,
+   "al": 9.3
+  },
+  "fivizzano": {
+   "n": "Fivizzano",
+   "istat": "045007",
+   "prov": "Massa-Carrara",
+   "fr": 13.2,
+   "al": 5.8
+  },
+  "livorno": {
+   "n": "Livorno",
+   "istat": "049009",
+   "prov": "Livorno",
+   "fr": 1.4,
+   "al": 5.8
+  },
+  "massa": {
+   "n": "Massa",
+   "istat": "045010",
+   "prov": "Massa-Carrara",
+   "fr": 8.8,
+   "al": 37.5
+  },
+  "massarosa": {
+   "n": "Massarosa",
+   "istat": "046018",
+   "prov": "Lucca",
+   "fr": 16.2,
+   "al": 71.8
+  },
+  "montieri": {
+   "n": "Montieri",
+   "istat": "053017",
+   "prov": "Grosseto",
+   "fr": 35.5,
+   "al": 3.5
+  },
+  "castagneto-carducci": {
+   "n": "Castagneto Carducci",
+   "istat": "049006",
+   "prov": "Livorno",
+   "fr": 0.8,
+   "al": 6.9
+  },
+  "reggello": {
+   "n": "Reggello",
+   "istat": "048035",
+   "prov": "Firenze",
+   "fr": 15.8,
+   "al": 12.3
+  },
+  "figline-e-incisa-valdarno": {
+   "n": "Figline e Incisa Valdarno",
+   "istat": "048052",
+   "prov": "Firenze",
+   "fr": 10.9,
+   "al": 44.3
+  },
+  "volterra": {
+   "n": "Volterra",
+   "istat": "050039",
+   "prov": "Pisa",
+   "fr": 14.6,
+   "al": 4.8
+  },
+  "licciana-nardi": {
+   "n": "Licciana Nardi",
+   "istat": "045009",
+   "prov": "Massa-Carrara",
+   "fr": 9.7,
+   "al": 7.9
+  },
+  "casciana-terme-lari": {
+   "n": "Casciana Terme Lari",
+   "istat": "050040",
+   "prov": "Pisa",
+   "fr": 9.8,
+   "al": 9.3
+  },
+  "bagnone": {
+   "n": "Bagnone",
+   "istat": "045002",
+   "prov": "Massa-Carrara",
+   "fr": 22,
+   "al": 0.6
+  },
+  "certaldo": {
+   "n": "Certaldo",
+   "istat": "048012",
+   "prov": "Firenze",
+   "fr": 5.8,
+   "al": 7.8
+  },
+  "chiusi-della-verna": {
+   "n": "Chiusi della Verna",
+   "istat": "051015",
+   "prov": "Arezzo",
+   "fr": 33.1,
+   "al": 3.5
+  },
+  "campi-bisenzio": {
+   "n": "Campi Bisenzio",
+   "istat": "048006",
+   "prov": "Firenze",
+   "fr": 0,
+   "al": 55.4
+  },
+  "empoli": {
+   "n": "Empoli",
+   "istat": "048014",
+   "prov": "Firenze",
+   "fr": 0.9,
+   "al": 14
+  },
+  "coreglia-antelminelli": {
+   "n": "Coreglia Antelminelli",
+   "istat": "046011",
+   "prov": "Lucca",
+   "fr": 18.6,
+   "al": 25.6
+  },
+  "borgo-a-mozzano": {
+   "n": "Borgo a Mozzano",
+   "istat": "046004",
+   "prov": "Lucca",
+   "fr": 20.9,
+   "al": 31.9
+  },
+  "san-giuliano-terme": {
+   "n": "San Giuliano Terme",
+   "istat": "050031",
+   "prov": "Pisa",
+   "fr": 0.3,
+   "al": 63.4
+  },
+  "castel-del-piano": {
+   "n": "Castel del Piano",
+   "istat": "053004",
+   "prov": "Grosseto",
+   "fr": 12.9,
+   "al": 0.4
+  },
+  "talla": {
+   "n": "Talla",
+   "istat": "051038",
+   "prov": "Arezzo",
+   "fr": 29,
+   "al": 11.9
+  },
+  "arcidosso": {
+   "n": "Arcidosso",
+   "istat": "053001",
+   "prov": "Grosseto",
+   "fr": 30.9,
+   "al": 2.5
+  },
+  "fosciandora": {
+   "n": "Fosciandora",
+   "istat": "046014",
+   "prov": "Lucca",
+   "fr": 47.2,
+   "al": 0.5
+  }
+ }
+}
