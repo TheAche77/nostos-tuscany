@@ -14228,16 +14228,16 @@
   "fase_nome": "Integrazione e solitudine",
   "categoria": "Benessere",
   "titolo": {
-   "it": "La «crisi del sesto mese»: lo shock culturale",
-   "en": "The «six-month crisis»: culture shock"
+   "it": "Shock culturale: un modello utile, non una scadenza",
+   "en": "Culture shock: a useful model, not a deadline"
   },
   "sintesi": {
-   "it": "Dopo l'entusiasmo iniziale molti expat attraversano una fase di frustrazione e nostalgia; riconoscerla e avere una rete aiuta a superarla.",
-   "en": "After initial enthusiasm many expats go through frustration and homesickness; recognising it and having a network helps."
+   "it": "Si parla spesso di una «crisi del sesto mese», ma né il modello sociologico della curva a U né gli studi che seguono le stesse persone nel tempo fissano un mese. Qui trova la differenza tra modello e dati, e quando chiedere aiuto.",
+   "en": "People often talk about a «six-month crisis», but neither the sociological U-curve model nor the studies that follow the same people over time set a fixed month. Here is the difference between the model and the data, and when to ask for help."
   },
   "perche_non_lo_sai": {
-   "it": "Arriva quando burocrazia, lingua e solitudine si sommano, proprio quando si pensava di aver superato il peggio.",
-   "en": "It hits when bureaucracy, language and loneliness add up, just when you thought the worst was over."
+   "it": "Il nome fa pensare a un momento preciso, uguale per tutti. Il modello non indica alcun mese e, nei dati, la curva a U riguarda solo una minoranza.",
+   "en": "The name suggests a precise moment, the same for everyone. The model names no month and, in the data, the U-curve applies to only a minority."
   },
   "profili": [
    "tutti"
@@ -14254,25 +14254,42 @@
   "servizio_nostos": "essenziale",
   "partner_categoria": "psicologo",
   "professionista_obbligatorio": false,
-  "fonti": [],
-  "verificato": false,
-  "data_verifica": "2026-12-14",
-  "nota_verifica": {
-   "it": "Non verificato: da confermare sulla fonte ufficiale.",
-   "en": "Not verified: to be confirmed on the official source."
-  },
-  "tipo_fonte": "altro",
-  "riverifica_entro": "2027-03-14",
-  "stato": "bozza",
+  "fonti": [
+   {
+    "titolo": "Lysgaard S. (1955), Adjustment in a foreign society: Norwegian Fulbright grantees visiting the United States, International Social Science Bulletin VII(1) · UNESCO",
+    "url": "https://unesdoc.unesco.org/ark:/48223/pf0000033411"
+   },
+   {
+    "titolo": "Oberg K. (1960), Cultural shock: adjustment to new cultural environments, Practical Anthropology 7(4) · DOI 10.1177/009182966000700405 · copia PDF, Smith College",
+    "url": "https://sites.smith.edu/becoming-foreign/wp-content/uploads/sites/113/2018/03/Kalervo-Oberg-22Cultural-Shock22.pdf"
+   },
+   {
+    "titolo": "Demes K.A., Geeraert N. (2015), The highs and lows of a cultural transition: a longitudinal analysis of sojourner stress and adaptation across 50 countries, J. Pers. Soc. Psychol. 109(2) · testo integrale PMC",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4507515/"
+   },
+   {
+    "titolo": "Ward C., Okura Y., Kennedy A., Kojima T. (1998), The U-curve on trial, International Journal of Intercultural Relations 22(3) · DOI",
+    "url": "https://doi.org/10.1016/S0147-1767(98)00008-X"
+   },
+   {
+    "titolo": "InterNations, Expat Insider 2025 · scheda Italia",
+    "url": "https://www.internations.org/expat-insider/2025/italy-2025"
+   }
+  ],
+  "verificato": true,
+  "data_verifica": "2026-12-17",
+  "tipo_fonte": "studio",
+  "riverifica_entro": "2027-03-17",
+  "stato": "pubblicata",
   "livello": "pubblico",
   "termine_legale": false,
   "nota_trigger": {
-   "it": "Momento indicativo (stima Nostos): non è una scadenza di legge.",
-   "en": "Indicative timing (Nostos estimate): not a legal deadline."
+   "it": "Il calendario «Le Ricordanze» può proporre un promemoria indicativo: è una scelta organizzativa di Nostos, non una data prevista dagli studi.",
+   "en": "The «Le Ricordanze» calendar may suggest an indicative reminder: this is an organisational choice by Nostos, not a date predicted by the studies."
   },
   "verifica_metodo": {
-   "it": "Non verificato: nessuna fonte ufficiale confermata in automatico. Non riletta da un professionista.",
-   "en": "Not verified: no official source automatically confirmed. Not reviewed by a professional."
+   "it": "Fonti collegate, controllate in automatico il 2026-12-17. Non ancora riletta da un professionista.",
+   "en": "Sources linked, automatically checked on 2026-12-17. Not yet reviewed by a professional."
   }
  },
  {
