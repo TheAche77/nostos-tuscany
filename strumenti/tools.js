@@ -64,7 +64,7 @@ window.ST_confronta=function(m,P,u,lang){var L=t(lang);var box=h('div','st-res',
 
 window.ST_hub=function(m,P,u,lang){var D=ST.D,esc=ST.esc,h=ST.h;var C={pre:'#B5573A',arr:'#8F4029',casa:'#6b7d4f',buro:'#4F5A4F',sal:'#3c7a8a',fam:'#C9A66B',lav:'#5a6b8a',ling:'#8a5a7a',com:'#a0763c',ben:'#5f8a6b',sic:'#c0392b',soldi:'#2F3B2F',usc:'#6d6d6d',dig:'#3d4d7a',dati:'#7a6a3d'};
  var bar=h('div','st-noprint');bar.style.cssText='display:flex;gap:12px;flex-wrap:wrap;align-items:center;margin-bottom:14px';
- var q=h('input','st-search');q.type='search';q.placeholder='🔍';bar.appendChild(q);var cnt=h('b');bar.appendChild(cnt);m.appendChild(bar);
+ var q=h('input','st-search');q.type='search';var PH={it:'Cerchi uno strumento: casa, medico, scuola…',en:'Search a tool: house, doctor, school…',de:'Werkzeug suchen: Haus, Arzt, Schule…',fr:'Chercher un outil : maison, médecin, école…',nl:'Zoek een hulpmiddel: huis, arts, school…'};q.placeholder=PH[lang]||PH.it;q.setAttribute('aria-label',q.placeholder);bar.appendChild(q);var cnt=h('b');bar.appendChild(cnt);m.appendChild(bar);
  var fams=[];D.tiles.forEach(function(t){if(fams.indexOf(t.fam)<0)fams.push(t.fam)});
  var chips=h('div','st-filters');chips.style.marginBottom='18px';var cur=null;var all=h('button','st-chip',u.tutti);all.setAttribute('aria-pressed','true');chips.appendChild(all);var bs=[all];
  fams.forEach(function(f){var b=h('button','st-chip',esc(D.fam[f]||f));b.setAttribute('aria-pressed','false');b.onclick=function(){cur=f;bs.forEach(function(x){x.setAttribute('aria-pressed','false')});b.setAttribute('aria-pressed','true');draw()};bs.push(b);chips.appendChild(b)});

@@ -274,3 +274,6 @@ body{padding-bottom:84px}
 .cf-off .btn[disabled]{opacity:.55;cursor:not-allowed;pointer-events:none}
 
 .nx-warn{background:var(--avorio2);border-left:4px solid var(--cotto);padding:10px 14px;border-radius:8px;font-size:16px;margin:0 0 12px;color:var(--ink)}
+
+/* GB-109 · 17/12/2026: leggibilità dell'occhiello sulla foto del cielo, schermi piccoli */
+@media(max-width:640px){.hero:after{background:linear-gradient(180deg,rgba(36,48,36,.6) 0%,rgba(36,48,36,.55) 28%,rgba(36,48,36,.72) 55%,rgba(36,48,36,.92) 100%)}.hero .eyebrow{color:#EBD7B0}}
