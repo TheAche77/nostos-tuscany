@@ -76,7 +76,7 @@ details.st-fonti ol{margin:12px 0 0;padding-left:22px}details.st-fonti li{margin
 .st-form{display:grid;gap:14px}
 .st-opt{display:flex;flex-wrap:wrap;gap:8px}
 .st-opt label{border:1px solid var(--line);background:#fff;border-radius:12px;padding:9px 14px;cursor:pointer;font-size:15px}
-.st-opt input{display:none}.st-opt input:checked+span{font-weight:700;color:var(--terra)}
+.st-opt input{display:none}.st-opt input:checked+span{font-weight:700;color:var(--cotto)}
 .st-opt label:has(input:checked){border-color:var(--terra);background:#fdf3ee}
 .st-res{background:#fff;border:1px solid var(--line);border-radius:18px;padding:20px}
 .st-bar{height:30px;border-radius:8px;background:var(--line);overflow:hidden;margin:6px 0 2px}
@@ -132,3 +132,6 @@ section.st-block{padding:0}
 @media(prefers-reduced-motion:reduce){.st-curve .cv{stroke-dashoffset:0;transition:none}.st-num .tr i{width:var(--w);transition:none}.st-fbar,.st-fnode i{transition:none}.st-fdet.fx{animation:none}}
 @media print{.st-curve .cv{stroke-dashoffset:0}.st-num .tr i{width:var(--w)}}
 @media(max-width:640px){.st-curve .pt text{font-size:23px}.st-curve .axl{font-size:19px}.st-curve .pt circle:not(.halo){r:10}}
+
+.st-micro-disc{max-width:860px;margin:24px auto 0;padding:12px 16px;background:var(--avorio2);border-left:3px solid var(--cotto);border-radius:0 10px 10px 0;font-size:13.5px;line-height:1.55;color:var(--mute)}
+.st-micro-disc strong{color:var(--cipresso)}
