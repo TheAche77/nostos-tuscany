@@ -53,14 +53,26 @@ function esc(s){return String(s).replace(/[&<>"]/g,function(c){return{"&":"&amp;
 function norm(s){return String(s).normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().replace(/[^a-z0-9]+/g,' ').trim()}
 function el(tag,attrs,html){var e=D.createElementNS(tag==='svg'||attrs&&attrs._svg?'http://www.w3.org/2000/svg':'http://www.w3.org/1999/xhtml',tag);if(attrs)for(var k in attrs)if(k!=='_svg')e.setAttribute(k,attrs[k]);if(html!=null)e.innerHTML=html;return e}
 function sv(tag,attrs){attrs=attrs||{};attrs._svg=1;return el(tag,attrs)}
-/* --- dati dalla pagina --- */
+/* --- dati dalla pagina o da JSON lazy --- */
+var ph=D.getElementById('g-comuni-panels');
+var jsonSrc=ph&&ph.getAttribute('data-src');
+if(jsonSrc){
+ fetch(jsonSrc).then(function(r){if(!r.ok)throw 0;return r.json()}).then(function(jd){startMap(jd)}).catch(function(){startMap(null)});
+}else{startMap(null)}
+function startMap(JD){
 var COM={},ORDER=[];
-tabs.forEach(function(tb){var k=tb.getAttribute('data-k');var p=D.getElementById('p-'+k);if(!p)return;
+tabs.forEach(function(tb){var k=tb.getAttribute('data-k');
  var nm=(tb.firstChild&&tb.firstChild.nodeType===3?tb.firstChild.nodeValue:tb.textContent).trim();
- var cards=[].slice.call(p.querySelectorAll('article.g-term')).map(function(a){
-  var ls=[].slice.call(a.querySelectorAll('a')).filter(function(x){return !x.closest('.src')});var h=ls.length?ls[ls.length-1].getAttribute('href')||'':'';
-  var m=h.match(/[?&]id=([a-z0-9-]+)/)||h.match(/([a-z0-9-]+)\.html(?:$|[?#])/);var id=m?m[1]:'';
-  return {a:a,id:id,th:TOF[id]||'altro',v:!!a.querySelector('.g-badge.ok'),t:(a.querySelector('h3')||{}).textContent||''}});
+ var cards=[];
+ if(JD&&JD[k]&&Array.isArray(JD[k].cards)){
+  cards=JD[k].cards.map(function(c){return {html:c.html,id:c.id||'',th:TOF[c.id]||'altro',v:!!c.v,t:c.t||''}});
+ }else{
+  var p=D.getElementById('p-'+k);if(!p)return;
+  cards=[].slice.call(p.querySelectorAll('article.g-term')).map(function(a){
+   var ls=[].slice.call(a.querySelectorAll('a')).filter(function(x){return !x.closest('.src')});var h=ls.length?ls[ls.length-1].getAttribute('href')||'':'';
+   var mm=h.match(/[?&]id=([a-z0-9-]+)/)||h.match(/([a-z0-9-]+)\.html(?:$|[?#])/);var id=mm?mm[1]:'';
+   return {a:a,id:id,th:TOF[id]||'altro',v:!!a.querySelector('.g-badge.ok'),t:(a.querySelector('h3')||{}).textContent||''}});
+ }
  var v=cards.filter(function(c){return c.v}).length;
  var th={};cards.forEach(function(c){var o=th[c.th]||(th[c.th]={n:0,v:0});o.n++;if(c.v)o.v++});
  COM[k]={k:k,name:nm,cards:cards,n:cards.length,v:v,pct:cards.length?Math.round(100*v/cards.length):0,th:th,tab:tb};ORDER.push(k)});
@@ -219,7 +231,7 @@ function openPanel(k,first){var C=COM[k];if(!C)return;var pr=C.geo&&PROV[C.geo.p
   C.cards.forEach(function(c,ci){if(c.th!==t)return;h+='<details class="cm-card" style="--i:'+(n++)+'" data-ci="'+ci+'"'+(S.theme===t?' open':'')+'><summary></summary><div class="cm-cb"></div></details>'});h+='</section>'});
  h+='<p class="cm-pnote">'+esc(T.note)+'</p>';
  var pb=$('cm-pb');pb.innerHTML=h;pb.scrollTop=0;
- [].forEach.call(pb.querySelectorAll('.cm-card'),function(dt){var c=C.cards[+dt.getAttribute('data-ci')];var a=c.a.cloneNode(true);a.removeAttribute('id');
+ [].forEach.call(pb.querySelectorAll('.cm-card'),function(dt){var c=C.cards[+dt.getAttribute('data-ci')];var a;if(c.a){a=c.a.cloneNode(true)}else{var tmp=D.createElement('div');tmp.innerHTML=c.html||'';a=tmp.firstElementChild||D.createElement('article')}a.removeAttribute('id');
   var h3=a.querySelector('h3'),sm=dt.querySelector('summary'),cb=dt.querySelector('.cm-cb');sm.appendChild(D.createTextNode(c.t));
   var vb=a.querySelector('.g-badge.ok,.g-badge.nv');if(vb)sm.appendChild(vb.cloneNode(true));
   if(h3)h3.remove();while(a.firstChild)cb.appendChild(a.firstChild)});
@@ -260,6 +272,7 @@ function setView(v){S.view=v;$('cm-vm').setAttribute('aria-pressed',v==='map'?'t
 $('cm-vm').addEventListener('click',function(){setView('map')});$('cm-vl').addEventListener('click',function(){setView('list')});
 /* contatori */
 countUp(pctB,PCT,1400);
+}
 }
 if(D.readyState==='loading')D.addEventListener('DOMContentLoaded',boot);else boot();
 })();

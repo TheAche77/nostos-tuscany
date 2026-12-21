@@ -121,10 +121,32 @@ function glossario(){var q=D.getElementById("g-gq");if(!q)return;var terms=[].sl
  terms.forEach(function(t){t._h=norm(t.textContent)});
  function run(){var w=norm(q.value).split(/\s+/).filter(Boolean),n=0;terms.forEach(function(t){var ok=(!cat||t.getAttribute("data-cat")===cat)&&w.every(function(x){return t._h.indexOf(x)>=0});t.hidden=!ok;if(ok)n++});if(cnt)cnt.textContent=n}
  q.addEventListener("input",run);D.querySelectorAll(".g-cats .chip").forEach(function(c){c.addEventListener("click",function(){cat=c.getAttribute("data-c")||"";D.querySelectorAll(".g-cats .chip").forEach(function(o){o.setAttribute("aria-selected",o===c?"true":"false")});run()})});run()}
-/* ---------- COMUNI (schede a tab) ---------- */
+/* ---------- COMUNI (schede a tab + caricamento progressivo JSON) ---------- */
 function comuniTabs(){var tl=D.getElementById("g-ctabs");if(!tl)return;var tabs=[].slice.call(tl.querySelectorAll("[role=tab]"));
- function sel(t,focus){tabs.forEach(function(o){var on=o===t;o.setAttribute("aria-selected",on?"true":"false");o.tabIndex=on?0:-1;var p=D.getElementById(o.getAttribute("aria-controls"));if(p)p.hidden=!on});if(focus)t.focus();history.replaceState(null,"","#"+t.getAttribute("data-k"))}
+ var host=D.getElementById("g-comuni-panels"),src=host&&host.getAttribute("data-src");
+ var filtWrap=D.getElementById("g-cfilt-wrap"),filt=D.getElementById("g-cfilt");
+ var DATA=null,activeK=tabs[0]?tabs[0].getAttribute("data-k"):"";
+ function renderComune(k){
+  if(!host||!DATA)return;
+  var rec=DATA[k];if(!rec){host.innerHTML="";return}
+  var q=filt?norm(filt.value):"",words=q?q.split(/\s+/).filter(Boolean):[];
+  var cards=rec.cards||[];
+  var matched=words.length?cards.filter(function(c){var hay=norm(c.t+" "+String(c.html||"").replace(/<[^>]+>/g," "));return words.every(function(w){return hay.indexOf(w)>=0})}):cards;
+  var h='<div class="g-gl" role="tabpanel" id="p-'+esc(k)+'" aria-labelledby="t-'+esc(k)+'">';
+  if(!matched.length){h+='<p class="g-note">'+(LANG==="en"?"No matching cards in this town.":"Nessuna scheda trovata per questa ricerca in questo comune.")+'</p>'}
+  else{matched.forEach(function(c,idx){
+   var open=(words.length>0||idx<2)?" open":"";
+   var badge=c.v?'<span class="g-badge ok">'+(LANG==="en"?"verified":"verificata")+'</span>':'<span class="g-badge nv">'+(LANG==="en"?"unverified":"non verificata")+'</span>';
+   h+='<details class="g-c-det"'+open+'><summary><span>'+esc(c.t)+'</span>'+badge+'</summary><div class="g-c-body">'+c.html+'</div></details>';
+  })}
+  h+='</div>';host.innerHTML=h;
+ }
+ function sel(t,focus){activeK=t.getAttribute("data-k");tabs.forEach(function(o){var on=o===t;o.setAttribute("aria-selected",on?"true":"false");o.tabIndex=on?0:-1;if(!src){var p=D.getElementById(o.getAttribute("aria-controls"));if(p)p.hidden=!on}});if(src)renderComune(activeK);if(focus)t.focus();history.replaceState(null,"","#"+activeK)}
  tabs.forEach(function(t,i){t.addEventListener("click",function(){sel(t)});t.addEventListener("keydown",function(e){var k=e.key==="ArrowRight"?1:e.key==="ArrowLeft"?-1:0;if(k){e.preventDefault();sel(tabs[(i+k+tabs.length)%tabs.length],true)}})});
- var h=location.hash.slice(1);var t0=tabs.filter(function(t){return t.getAttribute("data-k")===h})[0];if(t0)sel(t0)}
+ if(filt)filt.addEventListener("input",function(){renderComune(activeK)});
+ var h=location.hash.slice(1);var t0=tabs.filter(function(t){return t.getAttribute("data-k")===h})[0]||tabs[0];
+ if(src){
+  fetch(src).then(function(r){if(!r.ok)throw new Error(r.status);return r.json()}).then(function(d){DATA=d;if(filtWrap)filtWrap.hidden=false;if(t0)sel(t0)}).catch(function(){if(host)host.innerHTML='<p class="g-note">'+(LANG==="en"?"Could not load municipal data.":"Impossibile caricare le schede comunali.")+'</p>'});
+ }else if(t0){sel(t0)}}
 hub();schedaDyn();schedaStatic();glossario();comuniTabs();
 })();

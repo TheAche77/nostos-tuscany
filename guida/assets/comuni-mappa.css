@@ -50,7 +50,7 @@
 .cm-tip span{color:#DCD3C3}
 .cm-reset{all:unset;cursor:pointer;position:absolute;left:14px;top:14px;z-index:4;background:rgba(251,247,240,.94);border:1px solid var(--line);border-radius:999px;min-height:40px;padding:0 14px;font-size:14px;font-weight:600;display:inline-flex;align-items:center;gap:8px;box-shadow:0 10px 24px -18px rgba(0,0,0,.5);opacity:0;transform:translateY(-6px);pointer-events:none;transition:opacity .3s,transform .3s}
 .cm-zoomed .cm-reset{opacity:1;transform:none;pointer-events:auto}
-.cm-credit{position:absolute;right:12px;bottom:8px;font-size:11px;color:var(--mute);opacity:.85}
+.cm-credit{position:absolute;right:12px;bottom:8px;font-size:13px;color:var(--mute);opacity:.85}
 .cm-credit a{color:inherit}
 .cm-rail{display:flex;flex-direction:column;gap:22px}
 .cm-rail h3{font-size:13px;letter-spacing:.16em;text-transform:uppercase;color:var(--cotto);font-weight:700;margin:0 0 10px;font-family:Inter,system-ui,sans-serif}
@@ -93,7 +93,7 @@
 .cm-ring .seg{fill:none;stroke-width:15;transition:stroke-dashoffset .9s var(--ease),opacity .3s;cursor:pointer}
 .cm-ring .seg:hover{opacity:.8}
 .cm-ring .ctr{font-family:"Cormorant Garamond",Georgia,serif;font-size:34px;font-weight:600;fill:var(--cotto);text-anchor:middle;dominant-baseline:central}
-.cm-ring .sub{font-size:10px;fill:var(--mute);text-anchor:middle;letter-spacing:.12em;text-transform:uppercase}
+.cm-ring .sub{font-size:13px;fill:var(--mute);text-anchor:middle;letter-spacing:.12em;text-transform:uppercase}
 .cm-sum p{margin:0;font-size:15px;line-height:1.5}
 .cm-sum p b{color:var(--cotto)}
 .cm-key{display:flex;gap:14px;flex-wrap:wrap;margin:8px 0 0;font-size:13px;color:var(--mute)}
