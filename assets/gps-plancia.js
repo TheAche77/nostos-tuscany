@@ -87,7 +87,7 @@
     var base = R + (LANG === "en" ? "en/journal/" : "journal/");
     return '<div class="gps-journal"><h4 style="margin-top:20px">' + esc(k ? "From the Nostos Journal, for you" : "Dal Journal di Nostos, per lei") + '</h4><ul>' +
       ids.map(function (n) { var a = JART[n][k]; return '<li><a href="' + esc(base + a[0]) + '">' + esc(a[1]) + '</a></li>'; }).join("") +
-      '</ul></div>';
+      '</ul>' + (function () { var r = { pensionato: "pensione", imprenditore: "lavoro", famiglia: "famiglia", studente: "valuto" }[p]; return r ? '<p><a href="' + esc(R + (LANG === "en" ? "guida/en/index.html" : "guida/index.html") + "#percorso=" + r) + '">' + (k ? "All guide cards for your path →" : "Tutte le schede del Suo percorso →") + '</a></p>' : ""; })() + '</div>';
   }
 
   function getDeadlines(p, o, w) {

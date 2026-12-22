@@ -185,3 +185,21 @@
 .g-journal a{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:6px 16px;min-height:44px;padding:12px 16px;border:1px solid var(--line);border-left:3px solid var(--oro);border-radius:var(--r);background:#FBF7F0;color:var(--cipresso);text-decoration:none}
 .g-journal a b{font-size:14px;color:var(--cotto)}
 .g-journal a:hover{border-color:var(--oro);color:var(--cipresso)}
+
+/* v1.8 · percorsi per profilo e passaggio 2027 */
+.g-paths{padding:28px 0 18px}
+.g-paths h2{font-size:clamp(22px,3vw,30px);margin:0 0 14px}
+.g-pathgrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+@media (min-width:900px){.g-pathgrid{grid-template-columns:repeat(6,minmax(0,1fr))}}
+.g-path{display:flex;flex-direction:column;justify-content:space-between;gap:6px;min-height:76px;padding:12px 14px;text-align:left;font:inherit;cursor:pointer;background:#FBF7F0;color:var(--cipresso);border:1px solid var(--line);border-top:3px solid var(--oro);border-radius:var(--r)}
+.g-path span{font-weight:600;font-size:15px;line-height:1.25;overflow-wrap:anywhere}
+.g-path small{font-size:13px;color:var(--mute)}
+.g-path:hover{border-color:var(--oro)}
+.g-path:focus-visible{outline:2px solid var(--cotto);outline-offset:2px}
+.g-path[aria-pressed="true"]{background:var(--cipresso);color:#F6EFE4;border-color:var(--cipresso)}
+.g-path[aria-pressed="true"] small{color:#F6EFE4}
+.g-2027{margin:16px 0 0;padding:14px 16px;border:1px solid var(--line);border-left:3px solid var(--cotto);border-radius:var(--r);background:#FBF7F0}
+.g-2027 b{display:block;color:var(--cotto);font-size:14px;margin-bottom:4px}
+.g-2027 p{margin:0;font-size:15px}
+.g-src a{min-width:0;overflow-wrap:anywhere}
+.g-src a span{min-width:0}
