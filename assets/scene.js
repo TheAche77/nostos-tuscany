@@ -95,3 +95,6 @@ function famiglia(){var panels=$$('.pf-panel'),tabsWrap=D.getElementById('percor
 function boot(){if(!famiglia())home()}
 if(D.readyState==='loading')D.addEventListener('DOMContentLoaded',boot);else boot();
 })();
+
+/* v2.0: menu mobile nelle pagine che caricano solo scene.js (Journal) */
+(function(){if(document.querySelector('script[src*="app.js"],script[src*="guida.js"],script[src*="strumenti.js"],script[src*="tools-v2.js"]'))return;var b=document.querySelector(".menu-t"),n=document.querySelector(".nav"),h=document.querySelector(".hdr");if(b&&n)b.addEventListener("click",function(){var o=n.classList.toggle("open");b.setAttribute("aria-expanded",o);if(o&&h)h.classList.add("solid")});})();
