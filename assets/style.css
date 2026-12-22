@@ -306,3 +306,8 @@ body{padding-bottom:84px}
 .gps-disc{margin:20px 0 0;padding-top:14px;border-top:1px solid var(--line);font-size:13.5px;color:var(--mute)}
 @media (max-width:960px){.gps-steps{grid-template-columns:1fr}.gps-grid-out{grid-template-columns:1fr}}
 @media (max-width:600px){.gps{padding:38px 0}.gps-out{padding:18px 16px}}
+
+/* v1.7 · Journal nella plancia */
+.gps-journal ul{list-style:none;margin:0;padding:0;display:grid;gap:8px}
+.gps-journal a{display:flex;align-items:center;min-height:44px;padding:8px 14px;border:1px solid var(--line);border-left:3px solid var(--oro);border-radius:10px;background:var(--avorio);font-size:14.5px;line-height:1.4;font-weight:600;color:var(--cipresso);text-decoration:none}
+.gps-journal a:hover{color:var(--cotto)}

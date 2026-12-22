@@ -73,6 +73,23 @@
     }
   };
 
+  /* v1.7 · articoli del Journal per profilo */
+  var JART = {"01": [["flat-tax-300k-2027.html", "Flat Tax 300.000 € nel 2027: requisiti, familiari e cosa è cambiato con la L. 199/2025"], ["flat-tax-300k-2027.html", "Italy's €300,000 Flat Tax in 2027: Eligibility, Family Members & What Changed Under Law 199/2025"]], "08": [["fibra-ftth-bagni-di-lucca-barga-garfagnana.html", "Fibra FTTH nelle frazioni di Bagni di Lucca, Barga e Garfagnana: perché controllare il civico prima di firmare"], ["fibra-ftth-bagni-di-lucca-barga-garfagnana.html", "Fibre Broadband in Bagni di Lucca, Barga & Garfagnana: Why Address-Level Checks Matter Before Signing"]], "09": [["affittare-firenze-visiting-faculty-ricercatori.html", "Affittare a Firenze per 6–24 mesi (visiting faculty e ricercatori): costi reali, zone e come evitare truffe"], ["affittare-firenze-visiting-faculty-ricercatori.html", "Renting in Florence for 6–24 Months (Visiting Faculty & Researchers): Real Costs, Areas & Scam Traps"]], "10": [["sanita-ssn-extra-ue-obbligatoria-volontaria.html", "Sanità pubblica (SSN) per cittadini extra-UE: iscrizione obbligatoria vs volontaria (e contributo minimo 2.000 €)"], ["sanita-ssn-extra-ue-obbligatoria-volontaria.html", "Italian Public Healthcare (SSN) for Non-EU Citizens: Mandatory vs Voluntary Enrolment (€2,000 Floor)"]], "12": [["residenza-fiscale-183-giorni.html", "Residenza fiscale in Italia: i 183 giorni, la nuova definizione di domicilio e il rischio doppia tassazione"], ["residenza-fiscale-183-giorni.html", "Tax Residency in Italy: The 183-Day Rule, Redefined Domicile & Avoiding Double Taxation"]], "17": [["codice-fiscale-firenze-arrivo.html", "Codice Fiscale a Firenze appena arrivati: consolato vs Agenzia delle Entrate senza perdere settimane"], ["codice-fiscale-firenze-arrivo.html", "Getting Your Codice Fiscale in Florence on Arrival: Consulate vs Agenzia delle Entrate Without Delays"]], "18": [["permesso-soggiorno-studio-ricerca-firenze.html", "Permesso di soggiorno per studio e ricerca a Firenze: kit postale, 8 giorni lavorativi e ricevuta"], ["permesso-soggiorno-studio-ricerca-firenze.html", "Student & Researcher Residence Permit in Florence: Postal Kit, 8-Day Rule & Travelling on the Receipt"]], "21": [["flat-tax-pensionati-7-toscana.html", "Flat Tax pensionati al 7%: perché NON vale in Toscana e quali alternative legali esistono"], ["flat-tax-pensionati-7-toscana.html", "Italy's 7% Retiree Flat Tax: Why Tuscany Is Excluded & What Legal Alternatives Exist"]], "31": [["tassazione-pensioni-estere-toscana.html", "Tassazione delle pensioni estere in Toscana: pensioni private, pubbliche e convenzioni OCSE"], ["foreign-pension-taxation-tuscany.html", "Taxation of Foreign Pensions in Tuscany: Private vs Public Pensions & OECD Treaties"]], "42": [["imposte-acquisto-casa-toscana.html", "Imposte per comprare casa in Toscana: registro 2% vs 9%, prezzo-valore, IVA e costi accessori reali"], ["property-purchase-taxes-tuscany.html", "Property Purchase Taxes in Tuscany: 2% vs 9% Registration Tax, Cadastral Value & Real Closing Costs"]], "51": [["iscrizione-ssn-toscana-cittadino-ue-modello-s1.html", "Iscrizione al SSN in Toscana per cittadini UE: modello S1, lavoratori, familiari e residenti inattivi"], ["ssn-healthcare-registration-tuscany-eu-citizens.html", "Registering for Italy's Public Healthcare (SSN) in Tuscany as an EU Citizen: S1 Form & Rules"]], "52": [["ssn-iscrizione-volontaria-anno-solare-toscana.html", "Iscrizione volontaria al SSN in Toscana: contributo minimo, regola dell'anno solare e quando conviene davvero"], ["voluntary-ssn-healthcare-italy-calendar-year.html", "Voluntary Italian Healthcare (SSN) Registration in Tuscany: Annual Fee, Calendar-Year Rule & Costs"]], "56": [["scegliere-pediatra-toscana-asl.html", "Pediatra di libera scelta (0–14 anni) in Toscana: come sceglierlo all'ASL, vaccini obbligatori e cambio medico"], ["choosing-pediatrician-tuscany-asl.html", "Choosing a Public Pediatrician (Ages 0–14) in Tuscany: ASL Registration, Vaccines & Switching"]]};
+  function journalPicks(p, o) {
+    var eu = o === "ue";
+    var ids = {
+      pensionato: ["21", "31", eu ? "51" : "52"],
+      imprenditore: ["01", "12", "42"],
+      famiglia: ["56", "08", eu ? "51" : "10"],
+      studente: ["09", "17", eu ? "52" : "18"]
+    }[p] || [];
+    var k = LANG === "en" ? 1 : 0;
+    var base = R + (LANG === "en" ? "en/journal/" : "journal/");
+    return '<div class="gps-journal"><h4 style="margin-top:20px">' + esc(k ? "From the Nostos Journal, for you" : "Dal Journal di Nostos, per lei") + '</h4><ul>' +
+      ids.map(function (n) { var a = JART[n][k]; return '<li><a href="' + esc(base + a[0]) + '">' + esc(a[1]) + '</a></li>'; }).join("") +
+      '</ul></div>';
+  }
+
   function getDeadlines(p, o, w) {
     var isEU = o === "ue";
     var urgent = w === "3m";
@@ -264,7 +281,7 @@
           }).join("") +
           '</div></div>';
       }).join("") +
-      '</div></div></div>' +
+      '</div>' + journalPicks(state.profile, state.origin) + '</div></div>' +
       '<p class="gps-disc" role="note">' + esc(L.disc) + '</p>';
 
     outEl.innerHTML = html;
