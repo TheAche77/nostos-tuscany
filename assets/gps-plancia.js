@@ -153,7 +153,7 @@
       }
       return [
         { tag: isEU ? "ANAGRAFE" : "IMMIGRAZIONE", title: isEU ? "Soggiorno oltre 90 giorni e tessera sanitaria" : "Scadenza rigida degli 8 giorni lavorativi", desc: isEU ? "Oltre i 3 mesi di permanenza serve l'iscrizione anagrafica temporanea o ordinaria in Comune; la TEAM copre solo le cure necessarie." : "Il kit per il permesso di soggiorno va spedito entro 8 giorni lavorativi dall'ingresso in Italia per evitare sanzioni o ritardi." },
-        { tag: "ALLOGGIO", title: "Truffe sugli affitti a Firenze e registrazione contratto", desc: "Mai inviare caparre prima di verificare identità del proprietario e visura catastale; solo un contratto registrato consente l'iscrizione anagrafica." }
+        { tag: "ALLOGGIO", title: "Truffe sugli affitti a Firenze e registrazione contratto", desc: "Mai inviare caparre prima di verificare identità e titolarità del proprietario (la visura catastale da sola non prova la proprietà); solo un contratto registrato consente l'iscrizione anagrafica." }
       ];
     } else {
       if (p === "imprenditore") {
