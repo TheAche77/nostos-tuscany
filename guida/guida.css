@@ -217,3 +217,4 @@
 .g-det details>p,.g-det details>ul{margin:0 16px 12px;font-size:16px}
 .g-det details>ul{padding-left:20px}.g-det li{margin:0 0 6px}
 @media(max-width:560px){.g-dl div{grid-template-columns:1fr;gap:2px}}
+.g-det .g-avs{display:block;margin:6px 0 0;padding:6px 10px;border-left:3px solid var(--oro);background:#FBF7F0;font-weight:400;font-size:15px}
