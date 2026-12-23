@@ -1,4 +1,4 @@
-/* Nostos v2.0 - Confronto comuni. Dati: schede comunali del sito e ISPRA IdroGEO. */
+/* Nostos v2.0.1 - Confronto comuni. Dati: schede comunali del sito e ISPRA IdroGEO. */
 (function(){
 "use strict";
 var T=window.T2,EN=T.EN,esc=T.esc,out=document.getElementById("t2-out"),pick=document.getElementById("t2-pick"),prov=document.getElementById("t2-prov"),only=document.getElementById("t2-only");
@@ -11,7 +11,8 @@ function parse(c){var d=new DOMParser().parseFromString(c.html,"text/html"),p=d.
  return {text:p?p.textContent:"",src:src}}
 function selects(){var f=prov.value,n=pick.getAttribute("data-n")|0;
  [].forEach.call(pick.querySelectorAll("select"),function(s,i){var cur=sel[i]||"";s.innerHTML=(i===2?'<option value="">'+esc(L("— nessun terzo comune —","— no third town —"))+'</option>':'')+keys.filter(function(k){return !f||R[k].prov===f||k===cur}).map(function(k){return '<option value="'+k+'"'+(k===cur?" selected":"")+'>'+esc(R[k].n)+" ("+esc(R[k].prov)+")</option>"}).join("")})}
-function render(){var ks=sel.filter(function(k,i){return k&&sel.indexOf(k)===i});T.write({c:ks.join(",")});
+function getState(){var ks=sel.filter(function(k,i){return k&&sel.indexOf(k)===i});return {c:ks.join(",")}}
+function render(){var ks=sel.filter(function(k,i){return k&&sel.indexOf(k)===i});
  var cols=function(fn){return '<div class="t2-cols" style="--n:'+ks.length+'">'+ks.map(function(k){return '<div class="t2-cell"><h4>'+esc(R[k].n)+'</h4>'+fn(k)+'</div>'}).join("")+'</div>'};
  var h=card(L("Carta d'identità","At a glance"),cols(function(k){var c=R[k],cards=S[k].cards,v=cards.filter(function(x){return x.v}).length;
    return '<p>'+esc(L("Provincia di ","Province of "))+esc(c.prov)+'<br>'+v+" "+esc(L("schede verificate su","verified cards out of"))+" "+cards.length+'</p>'+
@@ -33,7 +34,7 @@ Promise.all([fetch(B+"data/comuni-rischio.json").then(function(r){return r.json(
  R=a[0].comuni;S=a[1];keys=Object.keys(S).filter(function(k){return R[k]}).sort(function(x,y){return R[x].n.localeCompare(R[y].n,"it")});
  var q=(T.read().get("c")||"").split(",").filter(function(k){return keys.indexOf(k)>-1});sel=q.length>=2?q.slice(0,3):["firenze","lucca",""];
  var ps=keys.map(function(k){return R[k].prov}).filter(function(p,i,a){return a.indexOf(p)===i}).sort();prov.innerHTML='<option value="">'+esc(L("Tutte le province","All provinces"))+'</option>'+ps.map(function(p){return '<option>'+esc(p)+'</option>'}).join("");
- selects();render();
+ T.mountShare(document.getElementById("t2-share"),getState);selects();render();
  prov.addEventListener("change",selects);only.addEventListener("change",render);
  pick.addEventListener("change",function(e){var i=[].indexOf.call(pick.querySelectorAll("select"),e.target);if(i<0)return;sel[i]=e.target.value;render()});
 }).catch(function(){out.innerHTML='<p class="t2-card">'+esc(L("Non è stato possibile caricare i dati. Riprovi o apra la pagina dei comuni nella Guida.","The data could not be loaded. Try again or open the towns page in the Guide."))+'</p>'});

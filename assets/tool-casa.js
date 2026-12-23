@@ -1,4 +1,4 @@
-/* Nostos v2.0 - Imposte di acquisto casa. Formule: Agenzia delle Entrate. */
+/* Nostos v2.0.1 - Stima orientativa imposte di acquisto casa. Formule: Agenzia delle Entrate. */
 (function(root){
 "use strict";
 function calc(s){var lusso=s.cat==="lux",prima=s.uso==="prima"&&!lusso,r={lusso:lusso,prima:prima};
@@ -16,16 +16,15 @@ function card(title,body,cls){return '<section class="t2-card '+(cls||"")+'"><h2
 function row(a,b){return '<div><dt>'+esc(a)+'</dt><dd>'+esc(b)+'</dd></div>'}
 function alert(title,text,ids,extra){return card(title,'<p>'+esc(text)+'</p>'+T.links(ids,extra),"t2-alert")}
 var AE="https://www.agenziaentrate.gov.it/portale/acquisto-di-una-casa-le-imposte",AE1="https://www.agenziaentrate.gov.it/portale/l-acquisto-con-i-benefici-prima-casa";
+function getState(){var s={uso:val("uso"),vend:val("vend"),cat:val("cat"),rendita:num(form.elements.rendita.value),prezzo:num(form.elements.prezzo.value)};["vinc","terr","fi","lang","extra"].forEach(function(k){s[k]=ck(k)});return s}
 function render(){
- var s={uso:val("uso"),vend:val("vend"),cat:val("cat"),rendita:num(form.elements.rendita.value),prezzo:num(form.elements.prezzo.value)};
- ["vinc","terr","fi","lang","extra"].forEach(function(k){s[k]=ck(k)});
- T.write({uso:s.uso,vend:s.vend,cat:s.cat,rendita:s.rendita||"",prezzo:s.prezzo||"",vinc:s.vinc,terr:s.terr,fi:s.fi,lang:s.lang,extra:s.extra});
+ var s=getState();
  document.getElementById("f-rendita").hidden=s.vend==="iva";document.getElementById("f-prezzo").hidden=s.vend!=="iva";
  var r=calc(s),h="",b="";
  if(s.uso==="prima"&&r.lusso)b+='<p class="t2-badge no">'+esc(L("Categorie A/1, A/8 e A/9: le agevolazioni prima casa non sono ammesse. Il calcolo usa le aliquote ordinarie.","Cadastral categories A/1, A/8 and A/9: first-home relief is not available. Ordinary rates are used."))+'</p>';
  if(!r.ok)b+='<p>'+esc(s.vend==="iva"?L("Inserisca il prezzo di acquisto per vedere il calcolo.","Enter the purchase price to see the estimate."):L("Inserisca la rendita catastale per vedere il calcolo.","Enter the cadastral income (rendita) to see the estimate."))+'</p>';
  else{
-  b+='<p class="t2-hint">'+esc(L("Imposte stimate al rogito","Estimated taxes at completion"))+'</p><p class="t2-big" id="t2-tot">'+esc(eur(r.tot))+'</p><dl class="t2-rows">';
+  b+='<p class="t2-hint">'+esc(L("Stima orientativa delle imposte al rogito","Indicative estimate of purchase taxes at completion"))+'</p><p class="t2-big" id="t2-tot">'+esc(eur(r.tot))+'</p><dl class="t2-rows">';
   if(s.vend==="iva")b+=row(L("Prezzo (base IVA)","Price (VAT base)"),eur(r.base))+row("IVA "+r.aliq+"%",eur(r.iva));
   else b+=row(L("Valore catastale: rendita × 1,05 × "+r.molt,"Cadastral value: rendita × 1.05 × "+r.molt),eur(r.base))+row(L("Imposta di registro "+r.aliq+"%","Registration tax "+r.aliq+"%")+(r.minimo?L(" (minimo di legge)"," (statutory minimum)"):""),eur(r.reg));
   if(s.vend==="iva")b+=row(L("Imposta di registro (fissa)","Registration tax (fixed)"),eur(r.reg));
@@ -35,7 +34,7 @@ function render(){
  b+='<p><strong>'+esc(L("Non inclusi:","Not included:"))+'</strong> '+esc(L("onorario del notaio, provvigione dell'agenzia, perizie tecniche, costi del mutuo, traduzioni, imposte su eventuali terreni, IMU e altri costi successivi.","notary fees, agency commission, technical surveys, mortgage costs, translations, taxes on any land, IMU and other later costs."))+'</p>';
  b+='<p class="t2-hint">'+esc(L("Dal 1° gennaio 2027 il riferimento per il registro è il testo unico D.Lgs. 123/2025.","From 1 January 2027 registration tax is governed by the consolidated act, Legislative Decree 123/2025."))+'</p>';
  b+=T.links(["imposte-acquisto-casa","agevolazione-prima-casa-residenza-18-mesi","conformita-catastale-compravendita","conformita-urbanistica-sanatorie","deposito-prezzo-notaio"],[[AE,L("Agenzia delle Entrate: le imposte","Revenue Agency: purchase taxes")],[AE1,L("Agenzia delle Entrate: prima casa","Revenue Agency: first-home relief")]]);
- h+=card(L("La Sua stima","Your estimate"),b);
+ h+=card(L("La Sua stima orientativa","Your indicative estimate"),b);
  if(s.uso==="prima"&&!r.lusso)h+=alert(L("Prima casa: i requisiti vanno rispettati","First home: the conditions must be met"),L("Tra le condizioni: residenza nel Comune dell'immobile entro 18 mesi (con eccezioni, per esempio per chi si è trasferito all'estero per lavoro) e regole sugli altri immobili posseduti. Le confermi il notaio.","Conditions include moving residence to the property's town within 18 months (with exceptions, for example for people who moved abroad for work) and rules on other property you own. Have the notary confirm them."),["agevolazione-prima-casa-residenza-18-mesi","prima-casa-trasferiti-estero"]);
  if(s.vinc)h+=alert(L("Immobile vincolato","Listed (protected) property"),L("La vendita va denunciata al soprintendente entro 30 giorni; Stato ed enti hanno 60 giorni dalla denuncia per la prelazione, e intanto il bene non si consegna. Per l'IMU la base imponibile è ridotta del 50% quando il vincolo è riconosciuto (L. 160/2019, art. 1, c. 747).","The sale must be reported to the Superintendent within 30 days; the State and local bodies then have 60 days to pre-empt, and the property cannot be handed over meanwhile. For IMU the tax base is halved when the listing is formal (Law 160/2019, art. 1(747))."),["immobile-vincolato-prelazione-stato","imu-immobile-storico-riduzione-50","immobile-vincolato-lavori-soprintendenza"]);
  if(s.terr)h+=alert(L("Terreno agricolo: c'è la prelazione","Farmland: pre-emption rights"),L("L'affittuario coltivatore e, a certe condizioni, il coltivatore diretto o imprenditore agricolo professionale confinante hanno la prelazione: 30 giorni dalla notifica del preliminare; senza notifica il riscatto è possibile entro un anno dalla trascrizione (L. 590/1965, L. 817/1971). Il terreno ha imposte proprie, non calcolate qui; per l'IMU esistono esenzioni da verificare.","A farming tenant and, on conditions, a neighbouring direct farmer or professional agricultural entrepreneur have pre-emption rights: 30 days from notice of the preliminary contract; without notice they can redeem within one year of registration (Laws 590/1965 and 817/1971). Land has its own taxes, not calculated here; IMU exemptions exist and must be checked."),["prelazione-agraria-terreni","imu-terreni-agricoli-montani"]);
@@ -45,5 +44,6 @@ function render(){
  out.innerHTML=h}
 var q=T.read();["uso","vend","cat"].forEach(function(n){var v=q.get(n);[].forEach.call(form.querySelectorAll('input[name="'+n+'"]'),function(i){if(i.value===v)i.checked=true})});
 ["rendita","prezzo"].forEach(function(n){if(q.get(n))form.elements[n].value=q.get(n)});["vinc","terr","fi","lang","extra"].forEach(function(n){if(q.get(n)==="1")form.elements[n].checked=true});
+T.mountShare(document.getElementById("t2-share"),function(){var s=getState();return {uso:s.uso,vend:s.vend,cat:s.cat,rendita:s.rendita||"",prezzo:s.prezzo||"",vinc:s.vinc,terr:s.terr,fi:s.fi,lang:s.lang,extra:s.extra}});
 form.addEventListener("input",render);form.addEventListener("change",render);form.addEventListener("submit",function(e){e.preventDefault()});render();
 })(this);
