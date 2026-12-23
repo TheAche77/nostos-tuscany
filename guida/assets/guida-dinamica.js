@@ -2,7 +2,7 @@
    Caricato da guida.js solo su hub (index), schede statiche e scheda.html, in tutte le lingue.
    HUB: percorso in 12 fasi zoomabile con lente sulla fase, risultati che entrano animati, conteggio dal vivo.
    SCHEDA: linea del tempo animata della scadenza (dai campi trigger di micro-bisogni.json) e checklist «cosa fare adesso»
-   costruita solo con testi già presenti (Quando, Fonti, professionista). Le spunte non vengono salvate. Nessuna risorsa esterna. */
+   costruita solo con le azioni della scheda (breve.cosa); senza azioni non compare. Le spunte non vengono salvate. Nessuna risorsa esterna. */
 (function(){"use strict";
 var D=document,W=window,H=D.documentElement;
 var RM=W.matchMedia&&W.matchMedia('(prefers-reduced-motion: reduce)').matches;
@@ -95,13 +95,15 @@ function buildScheda(x,root){var facts=root.querySelector('.g-facts');if(!facts|
   var cd='';if(tl.cd!=null&&u('prossima')){var parts=u('prossima').split('{n}');cd='<p class="gd-cd gd-pop" style="--d:1.3s">'+esc(parts[0])+'<b>'+tl.cd+'</b>'+esc(parts[1]||'')+'</p>'}
   box.innerHTML='<h2>'+esc(T.tl)+'</h2>'+(quando?'<p class="gd-sub">'+esc(quando)+'</p>':'')+'<svg viewBox="0 0 '+tl.w+' '+tl.h+'" role="img" aria-label="'+esc(quando||T.tl)+'">'+tl.svg+'</svg>'+cd;
   anchor.parentNode.insertBefore(box,anchor.nextSibling);anchor=box;reveal(box)}
- var items=[];if(quando&&(x.trigger||{}).tipo!=='sempre')items.push('<span>'+esc(quando)+'</span>');
- (x.fonti||[]).filter(function(f){return f&&f.url}).slice(0,3).forEach(function(f){items.push('<span><small>'+esc(u('fonti'))+'</small><a href="'+esc(f.url)+'" target="_blank" rel="noopener">'+esc(f.titolo||f.url)+' ↗</a></span>')});
- if(x.professionista_obbligatorio&&u('pro_breve'))items.push('<span>'+esc(u('pro_breve'))+'</span>');
- if(items.length<2)return;
+ /* i passi da spuntare sono solo le azioni della scheda (breve.cosa); senza azioni il riquadro non c'è */
+ var acts=((x.breve||{}).cosa||[]).map(tx).filter(Boolean);if(!acts.length)return;
+ var en=LANG!=='it'&&LANG!=='en';var items=acts.map(function(t){return '<span'+(en?' lang="en"':'')+'>'+esc(t)+'</span>'});
  var C=2*Math.PI*15;var ck=D.createElement('section');ck.className='gd-chk';ck.setAttribute('aria-label',T.now);
- ck.innerHTML='<div class="gd-chk-h"><h2>'+esc(T.now)+'</h2><span class="gd-chk-n"><svg viewBox="0 0 38 38" aria-hidden="true"><circle cx="19" cy="19" r="15" fill="none" stroke="#E7E0D3" stroke-width="4"/><circle class="fg" cx="19" cy="19" r="15" fill="none" stroke="var(--cipresso)" stroke-width="4" stroke-linecap="round" stroke-dasharray="'+C.toFixed(1)+'" stroke-dashoffset="'+C.toFixed(1)+'" transform="rotate(-90 19 19)"/></svg><span aria-live="polite"><b class="gd-d">0</b>/'+items.length+' '+esc(T.done)+'</span></span></div><ul>'+items.map(function(h,i){return '<li style="--i:'+i+'"><label><input type="checkbox"><span class="bx" aria-hidden="true"></span><span class="tx">'+h+'</span></label></li>'}).join('')+'</ul><p class="gd-n">'+esc(T.saved)+'</p>';
- anchor.parentNode.insertBefore(ck,anchor.nextSibling);reveal(ck);
+ ck.innerHTML='<div class="gd-chk-h"><h2>'+esc(T.now+(en?({de:' (auf Englisch)',fr:' (en anglais)',nl:' (in het Engels)'}[LANG]||''):''))+'</h2><span class="gd-chk-n"><svg viewBox="0 0 38 38" aria-hidden="true"><circle cx="19" cy="19" r="15" fill="none" stroke="#E7E0D3" stroke-width="4"/><circle class="fg" cx="19" cy="19" r="15" fill="none" stroke="var(--cipresso)" stroke-width="4" stroke-linecap="round" stroke-dasharray="'+C.toFixed(1)+'" stroke-dashoffset="'+C.toFixed(1)+'" transform="rotate(-90 19 19)"/></svg><span aria-live="polite"><b class="gd-d">0</b>/'+items.length+' '+esc(T.done)+'</span></span></div><ul>'+items.map(function(h,i){return '<li style="--i:'+i+'"><label><input type="checkbox"><span class="bx" aria-hidden="true"></span><span class="tx">'+h+'</span></label></li>'}).join('')+'</ul><p class="gd-n">'+esc(T.saved)+'</p>';
+ /* il riquadro prende il posto dell'elenco «Cosa fare»: ogni azione compare una volta sola */
+ var ol=root.querySelector('.g-breve .g-do');
+ if(ol){var h=ol.previousElementSibling;if(h&&h.classList.contains('g-h3'))h.parentNode.removeChild(h);ol.parentNode.replaceChild(ck,ol)}else anchor.parentNode.insertBefore(ck,anchor.nextSibling);
+ reveal(ck);
  var bs=[].slice.call(ck.querySelectorAll('input')),fg=ck.querySelector('circle.fg'),dn=ck.querySelector('.gd-d');
  bs.forEach(function(b){b.addEventListener('change',function(){var d=bs.filter(function(z){return z.checked}).length;dn.textContent=d;fg.setAttribute('stroke-dashoffset',(C*(1-d/bs.length)).toFixed(1))})})}
 function loadItem(id){return fetch(ROOT+'data/micro-bisogni.json').then(function(r){if(!r.ok)throw 0;return r.json()}).then(function(d){var a=Array.isArray(d)?d:(d.items||d.micro_bisogni||[]);return a.filter(function(i){return i.id===id})[0]})}
