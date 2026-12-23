@@ -20,6 +20,7 @@
   "conversione-patente-extra-ue-entro-un-anno",
   "conversione-patente-paesi-accordo",
   "costo-vita-firenze-casa",
+  "crisi-sesto-mese-shock-culturale",
   "dichiarazione-730-scadenza",
   "emergenza-112",
   "fibra-copertura-indirizzo",
@@ -69,20 +70,20 @@
  ],
  "items": {
   "agevolazione-prima-casa-residenza-18-mesi": {
-   "h": "d7b66618be14",
+   "h": "616042cd40ca",
    "de": {
     "titolo": "Steuervergünstigung für die «Erstwohnung» (agevolazione «prima casa»): Wohnsitz binnen 18 Monaten",
-    "sintesi": "Für die Steuervergünstigung «prima casa» muss der Käufer unter anderem innerhalb von 18 Monaten nach dem Kauf seinen Wohnsitz in der Gemeinde (comune) der Immobilie haben oder dorthin verlegen.",
+    "sintesi": "Zu den Voraussetzungen der Erstwohnungsvergünstigung gehört: Die Immobilie muss in der Gemeinde liegen, in der der Käufer wohnt oder binnen 18 Monaten nach dem Kauf seinen Wohnsitz nimmt; alternativ in der Gemeinde, in der er seine Tätigkeit ausübt. Für Personen, die aus beruflichen Gründen ins Ausland gezogen sind, gelten besondere Regeln.",
     "perche": "Wer kauft, bevor er umzieht, riskiert die Vergünstigung zu verlieren, wenn der Wohnsitz nicht rechtzeitig eingetragen wird."
    },
    "fr": {
     "titolo": "Avantages fiscaux « première maison » (agevolazione «prima casa») : résidence sous 18 mois",
-    "sintesi": "Pour bénéficier des avantages « prima casa », l'acquéreur doit notamment avoir ou transférer sa résidence dans la commune (comune) du bien dans les 18 mois suivant l'achat.",
+    "sintesi": "Parmi les conditions de l'avantage « première maison » : le bien doit se trouver dans la commune où l'acheteur réside ou transfère sa résidence dans les 18 mois suivant l'achat ; à défaut, dans la commune où il exerce son activité. Des règles spécifiques s'appliquent à ceux qui ont déménagé à l'étranger pour leur travail.",
     "perche": "Celui qui achète avant de s'installer risque de perdre l'avantage si la résidence n'est pas établie à temps."
    },
    "nl": {
     "titolo": "Belastingvoordeel voor de «eerste woning» (agevolazione «prima casa»): woonplaats binnen 18 maanden",
-    "sintesi": "Voor het voordeel «prima casa» moet de koper onder meer binnen 18 maanden na de aankoop zijn woonplaats in de gemeente (comune) van het pand hebben of daarheen verplaatsen.",
+    "sintesi": "Een van de voorwaarden voor het voordeel ‘eerste woning’: de woning moet liggen in de gemeente waar de koper woont of zich binnen 18 maanden na de aankoop inschrijft; of anders in de gemeente waar hij zijn werk uitoefent. Voor wie voor het werk naar het buitenland is verhuisd, gelden aparte regels.",
     "perche": "Wie koopt voordat hij verhuist, riskeert het voordeel te verliezen als de inschrijving niet op tijd rond is."
    }
   },
@@ -123,38 +124,38 @@
    }
   },
   "aprire-partita-iva": {
-   "h": "11af84272af6",
+   "h": "f2a9f0febd44",
    "de": {
     "titolo": "Wie eröffne ich in Florenz eine Mehrwertsteuernummer (partita IVA)?",
     "sintesi": "Die Mehrwertsteuernummer wird in der Regel online beantragt. Nur natürliche Personen, die sich nicht in das Unternehmensregister (Registro delle imprese) oder das REA eintragen müssen, können sie innerhalb von 30 Tagen nach Tätigkeitsbeginn auch per zertifizierter E-Mail (PEC) beantragen («Dichiarazione di inizio attività», Erklärung über den Tätigkeitsbeginn), persönlich nach Terminvereinbarung in einem Büro der Steuerbehörde (Agenzia delle Entrate) oder per Einschreiben.",
-    "perche": "Die Mehrwertsteuernummer wird innerhalb von 30 Tagen nach Tätigkeitsbeginn eröffnet und zieht Sozialversicherung (INPS), Handelskammer und elektronische Rechnungen nach sich."
+    "perche": "Die Umsatzsteuernummer bringt weitere Pflichten mit sich: Unternehmen melden sich über die Comunicazione Unica beim Handelsregister an, Freiberufler ohne eigene Versorgungskasse bei der separaten Rentenkasse des INPS, und Rechnungen sind elektronisch."
    },
    "fr": {
     "titolo": "Comment ouvrir un numéro de TVA (partita IVA) à Florence ?",
     "sintesi": "Le numéro de TVA se demande en principe par voie électronique. Seules les personnes physiques qui n'ont pas à s'inscrire au registre des entreprises (Registro delle imprese) ou au REA peuvent le demander, dans les 30 jours suivant le début de l'activité, aussi par courriel certifié (PEC) (« Dichiarazione di inizio attività », déclaration de début d'activité), en personne sur rendez-vous dans un bureau de l'administration fiscale (Agenzia delle Entrate) ou par lettre recommandée.",
-    "perche": "Le numéro de TVA s'ouvre dans les 30 jours suivant le début de l'activité et entraîne avec lui l'INPS, la chambre de commerce et la facturation électronique."
+    "perche": "Le numéro de TVA entraîne d'autres obligations : les entreprises passent par la Comunicazione Unica auprès du Registre des entreprises, les indépendants sans caisse propre s'inscrivent à la Gestion séparée de l'INPS, et les factures sont électroniques."
    },
    "nl": {
     "titolo": "Hoe open ik in Florence een btw-nummer (partita IVA)?",
     "sintesi": "Het btw-nummer wordt in de regel online aangevraagd. Alleen natuurlijke personen die zich niet in het handelsregister (Registro delle imprese) of het REA hoeven in te schrijven, kunnen het binnen 30 dagen na de start van de activiteit ook per gecertificeerde e-mail (PEC) aanvragen («Dichiarazione di inizio attività», aangifte van start van de activiteit), persoonlijk op afspraak bij een kantoor van de belastingdienst (Agenzia delle Entrate) of per aangetekende brief.",
-    "perche": "Het btw-nummer wordt binnen 30 dagen na de start van de activiteit geopend en brengt de sociale verzekering (INPS), de kamer van koophandel en elektronische facturen met zich mee."
+    "perche": "Een btw-nummer brengt meer verplichtingen mee: ondernemingen melden zich via de Comunicazione Unica bij het handelsregister, zelfstandige beroepsbeoefenaars zonder eigen pensioenfonds bij de aparte INPS-regeling, en facturen zijn elektronisch."
    }
   },
   "assegno-unico-figli": {
-   "h": "18cfbbb09eb7",
+   "h": "9f9e7fdd66a1",
    "de": {
     "titolo": "Habe ich als Ausländer in der Toskana Anspruch auf das einheitliche Kindergeld (assegno unico) für meine Kinder?",
-    "sintesi": "Möglich ist es, wenn Sie italienischer oder EU-Staatsbürger (oder Familienangehöriger) mit Aufenthaltsrecht sind oder Nicht-EU-Bürger mit bestimmten Aufenthaltstiteln (permessi di soggiorno: Daueraufenthalt, abhängige Beschäftigung von mindestens sechs Monaten, Blaue Karte, familiäre Gründe, selbstständige Arbeit nach Art. 26 u. a.), mit gültigem ISEE (Indikator der wirtschaftlichen Lage) und mindestens zwei Jahren Aufenthalt in Italien oder einem Arbeitsvertrag von mindestens sechs Monaten.",
+    "sintesi": "Anspruch haben italienische und EU-Bürger (sowie Familienangehörige mit Aufenthaltsrecht) und Nicht-EU-Bürger mit: langfristiger Aufenthaltserlaubnis; Arbeitserlaubnis, auch saisonal, von mindestens sechs Monaten; Forschungserlaubnis über sechs Monate; Blauer Karte EU; Erlaubnis für selbstständige Arbeit (Art. 26); Familienzusammenführung; internationalem oder besonderem Schutz, Staatenlosigkeit, Sonderfällen, Betreuung Minderjähriger. Ausgeschlossen sind Erlaubnisse für Studium, Praktikum, Arbeitssuche, Wohnsitz aus eigenen Mitteln und Tourismus. Nötig sind Steuerpflicht und Wohnsitz in Italien oder Arbeit in Italien mit Beiträgen. Seit dem 21. April 2026 ist der zweijährige Wohnsitz nicht mehr erforderlich. Ohne ISEE wird der Mindestbetrag gezahlt.",
     "perche": "Das einheitliche Kindergeld steht auch vielen ansässigen Ausländern zu, muss aber bei der INPS beantragt werden."
    },
    "fr": {
     "titolo": "Ai-je droit à l'allocation unique (assegno unico) pour mes enfants si je vis en Toscane en tant qu'étranger ?",
-    "sintesi": "Vous pouvez en bénéficier si vous êtes citoyen italien ou de l'UE (ou membre de la famille) avec un droit de séjour, ou citoyen non européen titulaire de certains titres de séjour (permessi di soggiorno : longue durée, travail salarié d'au moins six mois, Carte bleue, motifs familiaux, travail indépendant au titre de l'art. 26 et autres), avec un ISEE (indicateur de la situation économique) valide et une présence en Italie d'au moins deux ans ou un contrat de travail d'au moins six mois.",
+    "sintesi": "Y ont droit les citoyens italiens et de l'UE (et les membres de leur famille ayant un droit de séjour) et les citoyens hors UE titulaires : d'un titre de long séjour ; d'un titre de travail, saisonnier compris, d'au moins six mois ; d'un titre recherche de plus de six mois ; d'une carte bleue européenne ; d'un titre de travail indépendant (art. 26) ; d'un regroupement familial ; d'une protection internationale ou spéciale, de l'apatridie, de cas spéciaux ou de l'assistance à des mineurs. Les titres pour études, stage, attente d'emploi, résidence élective et tourisme sont exclus. Il faut payer l'impôt et résider en Italie, ou y travailler en cotisant. Depuis le 21 avril 2026, les deux ans de résidence ne sont plus exigés. Sans ISEE, le montant minimum est versé.",
     "perche": "L'allocation unique est aussi due à de nombreux étrangers résidents, mais elle doit être demandée à l'INPS."
    },
    "nl": {
     "titolo": "Heb ik als buitenlander in Toscane recht op de «assegno unico» (uniek kindergeld) voor mijn kinderen?",
-    "sintesi": "Dat kan als u Italiaans of EU-burger (of familielid) met verblijfsrecht bent, of niet-EU-burger met bepaalde verblijfsvergunningen (permessi di soggiorno: langdurig verblijf, loondienst van minstens zes maanden, Blauwe Kaart, gezinsredenen, zelfstandig werk volgens art. 26 en andere), met een geldige ISEE (indicator van de economische situatie) en minstens twee jaar verblijf in Italië of een arbeidsovereenkomst van minstens zes maanden.",
+    "sintesi": "Recht hebben Italiaanse en EU-burgers (en gezinsleden met verblijfsrecht) en niet-EU-burgers met: een vergunning voor langdurig ingezetenen; een werkvergunning, ook seizoenwerk, van minstens zes maanden; een onderzoeksvergunning van meer dan zes maanden; een Europese blauwe kaart; een vergunning voor zelfstandig werk (art. 26); gezinshereniging; internationale of bijzondere bescherming, staatloosheid, bijzondere gevallen of zorg voor minderjarigen. Vergunningen voor studie, stage, werkzoekenden, verblijf op eigen middelen en toerisme tellen niet. U moet in Italië belasting betalen en er wonen, of er werken en premies betalen. Sinds 21 april 2026 is twee jaar verblijf niet meer nodig. Zonder ISEE krijgt u het minimumbedrag.",
     "perche": "De assegno unico komt ook veel ingezeten buitenlanders toe, maar moet bij het INPS worden aangevraagd."
    }
   },
@@ -303,21 +304,21 @@
    }
   },
   "codice-fiscale-appena-arrivato": {
-   "h": "ac003d816e90",
+   "h": "93f969895a7a",
    "de": {
     "titolo": "Wie bekomme ich die Steuernummer (codice fiscale), wenn ich in Italien ankomme?",
     "sintesi": "Wenn Sie einen Aufenthaltstitel (permesso di soggiorno) beantragen, wird Ihnen die Steuernummer vom Polizeipräsidium (Questura) zugeteilt (bzw. vom Einheitlichen Einwanderungsschalter, Sportello Unico, bei abhängiger Beschäftigung und Familiennachzug). Als EU-Bürger beantragen Sie sie in einem Büro der Steuerbehörde (Agenzia delle Entrate) mit dem Formular AA4/8 und einem gültigen Ausweis.",
-    "perche": "Ohne Steuernummer unterschreibt man keinen Mietvertrag, aktiviert keine SIM-Karte und eröffnet kein Konto: Sie wird ab dem ersten Tag gebraucht."
+    "perche": "Die Steuernummer braucht man für jeden Kontakt mit der öffentlichen Verwaltung (Wohnsitz, Schule, Leistungen) und zum Arbeiten: am besten vom ersten Tag an besorgen."
    },
    "fr": {
     "titolo": "Comment obtenir le code fiscal (codice fiscale) à mon arrivée en Italie ?",
     "sintesi": "Si vous demandez un titre de séjour (permesso di soggiorno), le code fiscal vous est attribué par la préfecture de police (Questura) (ou par le guichet unique, Sportello Unico, pour le travail salarié et le regroupement familial). Si vous êtes citoyen de l'UE, vous le demandez à un bureau de l'administration fiscale (Agenzia delle Entrate) avec le formulaire AA4/8, muni d'une pièce d'identité valide.",
-    "perche": "Sans code fiscal, on ne signe pas de bail, on n'active pas de carte SIM et on n'ouvre pas de compte : il est nécessaire dès le premier jour."
+    "perche": "Le code fiscal est nécessaire pour toute démarche avec l'administration (résidence, école, aides) et pour travailler : mieux vaut l'avoir dès le premier jour."
    },
    "nl": {
     "titolo": "Hoe krijg ik het fiscaal nummer (codice fiscale) als ik in Italië aankom?",
     "sintesi": "Als u een verblijfsvergunning (permesso di soggiorno) aanvraagt, wordt het fiscaal nummer u toegekend door het politiebureau voor vreemdelingenzaken (Questura) (of door het enig loket voor immigratie, Sportello Unico, bij loondienst en gezinshereniging). Bent u EU-burger, dan vraagt u het aan bij een kantoor van de belastingdienst (Agenzia delle Entrate) met het formulier AA4/8 en een geldig identiteitsbewijs.",
-    "perche": "Zonder fiscaal nummer tekent u geen huurcontract, activeert u geen simkaart en opent u geen rekening: het is vanaf dag één nodig."
+    "perche": "De belastingcode is nodig voor elk contact met de overheid (inschrijving, school, uitkeringen) en om te werken: regel hem vanaf dag één."
    }
   },
   "conformita-catastale-compravendita": {
@@ -357,38 +358,38 @@
    }
   },
   "conversione-patente-extra-ue-entro-un-anno": {
-   "h": "fc5a5078b312",
+   "h": "e9b86688d1f6",
    "de": {
     "titolo": "Kann ich meinen US-Führerschein oder den eines anderen Nicht-EU-Landes umschreiben?",
-    "sintesi": "Das hängt vom Land ab: Mit Wohnsitz in Italien darf man ein Jahr lang mit dem gültigen ausländischen Führerschein fahren (zusammen mit internationalem Führerschein oder amtlicher Übersetzung), danach muss er umgeschrieben werden (conversione); die Umschreibung ist nur möglich, wenn der Staat ein Gegenseitigkeitsabkommen mit Italien hat, andernfalls muss der italienische Führerschein (patente) per Prüfung erworben werden.",
+    "sintesi": "Das hängt vom Land ab: Mit Wohnsitz in Italien darf man ein Jahr lang mit dem gültigen ausländischen Führerschein fahren (plus internationalem Führerschein oder amtlicher Übersetzung). Danach ist ein Umtausch nur mit Staaten mit Gegenseitigkeitsabkommen möglich, sonst ist die Prüfung nötig. US- und kanadische Führerscheine werden nur für Diplomaten und gleichgestellte Personen umgetauscht; manche Abkommen schließen den Umtausch nach 4 oder 6 Jahren Wohnsitz aus.",
     "perche": "Der Nicht-EU-Führerschein gilt nur ein Jahr ab Wohnsitznahme: Danach fährt man ohne gültigen Führerschein, und die Umschreibung ist nur mit einigen Ländern möglich."
    },
    "fr": {
     "titolo": "Puis-je convertir mon permis américain ou celui d'un autre pays hors UE ?",
-    "sintesi": "Cela dépend du pays : avec la résidence en Italie, on peut conduire avec le permis étranger valide (accompagné du permis international ou d'une traduction officielle) pendant un an, puis il faut le convertir (conversione) ; la conversion n'est possible que si l'État a un accord de réciprocité avec l'Italie, sinon il faut obtenir le permis italien (patente) par examen.",
+    "sintesi": "Cela dépend du pays : une fois résident en Italie, vous pouvez conduire pendant un an avec votre permis étranger valide (avec permis international ou traduction officielle). Ensuite, la conversion n'est possible qu'avec les États liés par un accord de réciprocité, sinon il faut passer l'examen. Les permis américains et canadiens ne se convertissent que pour le personnel diplomatique et assimilé ; certains accords l'excluent après 4 ou 6 ans de résidence.",
     "perche": "Le permis hors UE ne vaut qu'un an à partir de la résidence : ensuite on conduit sans permis valide, et la conversion n'est possible qu'avec certains pays."
    },
    "nl": {
     "titolo": "Kan ik mijn Amerikaanse rijbewijs of dat van een ander niet-EU-land omzetten?",
-    "sintesi": "Dat hangt van het land af: met woonplaats in Italië mag men een jaar lang rijden met het geldige buitenlandse rijbewijs (samen met een internationaal rijbewijs of een officiële vertaling), daarna moet het worden omgezet (conversione); omzetting is alleen mogelijk als het land een wederkerigheidsakkoord met Italië heeft, anders moet het Italiaanse rijbewijs (patente) via een examen worden behaald.",
+    "sintesi": "Dat hangt van het land af: als inwoner van Italië mag u een jaar rijden met uw geldige buitenlandse rijbewijs (met internationaal rijbewijs of officiële vertaling). Daarna kan omwisselen alleen met landen met een wederkerigheidsakkoord, anders moet u examen doen. Amerikaanse en Canadese rijbewijzen worden alleen omgewisseld voor diplomatiek personeel en gelijkgestelden; sommige akkoorden sluiten omwisseling uit na 4 of 6 jaar verblijf.",
     "perche": "Het niet-EU-rijbewijs geldt maar één jaar na de inschrijving: daarna rijdt men zonder geldig rijbewijs, en omzetting is alleen met sommige landen mogelijk."
    }
   },
   "conversione-patente-paesi-accordo": {
-   "h": "6ac723036025",
+   "h": "0f0ae3f19acb",
    "de": {
     "titolo": "Nicht-EU-Führerschein: mit welchen Ländern die Umschreibung möglich ist",
-    "sintesi": "Das Verkehrsministerium (Ministero dei trasporti) veröffentlicht die Liste der Länder, mit denen Gegenseitigkeitsabkommen bestehen, um den Führerschein ohne Prüfung umzuschreiben.",
+    "sintesi": "Das Verkehrsministerium veröffentlicht die Liste der Länder mit Gegenseitigkeitsabkommen zum Führerscheinumtausch. Ohne Prüfung geht es nur innerhalb der Wohnsitzgrenzen: Bei einigen Staaten wird der Antrag nach 4 oder 6 Jahren abgelehnt, bei anderen ist nach 6 Jahren eine Nachprüfung nötig.",
     "perche": "Steht das eigene Land nicht auf der Liste, müssen Theorie und Praxis in Italien neu abgelegt werden: Das sollte man vor dem Umzug wissen."
    },
    "fr": {
     "titolo": "Permis hors UE : avec quels pays la conversion est possible",
-    "sintesi": "Le ministère des Transports (Ministero dei trasporti) publie la liste des pays avec lesquels existent des accords de réciprocité permettant de convertir le permis sans examen.",
+    "sintesi": "Le ministère des Transports publie la liste des pays ayant un accord de réciprocité pour la conversion du permis. Elle n'est sans examen que dans certaines limites de résidence : pour certains États, la demande est refusée après 4 ou 6 ans ; pour d'autres, un examen de contrôle s'impose après 6 ans.",
     "perche": "Si son pays ne figure pas sur la liste, il faut repasser le code et la conduite en Italie : mieux vaut le savoir avant de déménager."
    },
    "nl": {
     "titolo": "Niet-EU-rijbewijs: met welke landen omzetting mogelijk is",
-    "sintesi": "Het ministerie van Vervoer (Ministero dei trasporti) publiceert de lijst van landen waarmee wederkerigheidsakkoorden bestaan om het rijbewijs zonder examen om te zetten.",
+    "sintesi": "Het ministerie van Vervoer publiceert de lijst van landen met een wederkerigheidsakkoord voor het omwisselen van rijbewijzen. Zonder examen kan het alleen binnen de verblijfsgrenzen: voor sommige landen wordt de aanvraag na 4 of 6 jaar geweigerd, voor andere volgt na 6 jaar een herkeuringsexamen.",
     "perche": "Staat het eigen land niet op de lijst, dan moeten theorie en praktijk in Italië opnieuw worden gedaan: dat moet men weten vóór de verhuizing."
    }
   },
@@ -447,39 +448,39 @@
    }
   },
   "fibra-copertura-indirizzo": {
-   "h": "c63ba0918be5",
+   "h": "83fb191e6a4d",
    "de": {
     "titolo": "Glasfaser: die Versorgung der Adresse prüfen, bevor man unterschreibt",
-    "sintesi": "Die öffentliche Breitbandkarte (Banda ultralarga) zeigt die Versorgung je Adresse; sie sollte vor dem Mieten oder Kaufen geprüft werden, besonders auf dem Land.",
-    "perche": "Für Menschen, die aus der Ferne arbeiten, ist die Verbindung lebenswichtig, und viele Landhäuser (casali) haben nur langsame Leitungen oder Funk."
+    "sintesi": "Die öffentliche Breitband-Adresssuche zeigt die Versorgung je Adresse; vor dem Mieten oder Kaufen prüfen, besonders auf dem Land.",
+    "perche": "Wer im Homeoffice arbeitet, ist auf die Verbindung angewiesen, und sie ist von Adresse zu Adresse verschieden."
    },
    "fr": {
     "titolo": "Fibre : vérifier la couverture de l'adresse avant de signer",
-    "sintesi": "La carte publique du très haut débit (Banda ultralarga) montre la couverture par adresse ; il faut la consulter avant de louer ou d'acheter, surtout à la campagne.",
-    "perche": "Pour qui travaille à distance, la connexion est vitale, et beaucoup de casali (maisons de campagne) n'ont que des lignes lentes ou une liaison radio."
+    "sintesi": "Le service public de recherche du très haut débit montre la couverture par adresse ; vérifiez-la avant de louer ou d'acheter, surtout à la campagne.",
+    "perche": "Pour le télétravail, la connexion est vitale et elle change d'une adresse à l'autre."
    },
    "nl": {
     "titolo": "Glasvezel: controleer de dekking van het adres voordat u tekent",
-    "sintesi": "De openbare kaart van breedband (Banda ultralarga) toont de dekking per adres; die moet worden gecontroleerd vóór het huren of kopen, vooral op het platteland.",
-    "perche": "Voor wie op afstand werkt is de verbinding van vitaal belang, en veel landhuizen (casali) hebben alleen trage lijnen of radioverbinding."
+    "sintesi": "De openbare breedbandzoekdienst toont de dekking per adres; controleer die vóór u huurt of koopt, vooral op het platteland.",
+    "perche": "Voor wie op afstand werkt, is de verbinding essentieel en ze verschilt per adres."
    }
   },
   "flat-tax-neo-residenti": {
-   "h": "e270612c20fe",
+   "h": "8acd46ed7a26",
    "de": {
     "titolo": "Wie funktioniert die Ersatzsteuer für neue Gebietsansässige (Pauschalsteuer von 300.000 €, «flat tax»)?",
-    "sintesi": "Wer seinen steuerlichen Wohnsitz ab dem 1. Januar 2026 nach Italien verlegt, kann für eine pauschale Ersatzsteuer (imposta sostitutiva) von 300.000 € pro Jahr auf im Ausland erzielte Einkünfte optieren; für jeden Familienangehörigen, der sich anschließt, sind es 50.000 €. Für früher Zugezogene hängt der Betrag vom Datum ab: 200.000 € (+25.000 € je Familienangehörigem) bei Umzügen nach dem 10. August 2024 bis zum 31. Dezember 2025; 100.000 € (+25.000 €) bei Umzügen bis zum 10. August 2024.",
-    "perche": "Die Option wird in der ersten möglichen Steuererklärung ausgeübt: Wer ein Jahr wartet, kann sie für diesen Zeitraum verlieren."
+    "sintesi": "Wer seinen Wohnsitz nach Italien verlegt und in mindestens 9 der 10 vorangegangenen Steuerjahre nicht in Italien steuerlich ansässig war, kann für ausländische Einkünfte eine Ersatzsteuer wählen: 300.000 € pro Jahr (plus 50.000 € je Familienmitglied) bei Zuzug ab dem 1. Januar 2026; 200.000 € (+25.000 €) bei Zuzug nach dem 10. August 2024 bis zum 31. Dezember 2025; 100.000 € (+25.000 €) bei früherem Zuzug.",
+    "perche": "Die 9-von-10-Jahre-Voraussetzung und die Fristen für die Option sind streng: vor dem Umzug prüfen, auch durch eine verbindliche Anfrage beim Finanzamt."
    },
    "fr": {
     "titolo": "Comment fonctionne l'impôt de substitution pour les nouveaux résidents (flat tax de 300 000 €) ?",
-    "sintesi": "Celui qui transfère sa résidence fiscale en Italie à partir du 1er janvier 2026 peut opter pour un impôt de substitution forfaitaire (imposta sostitutiva) de 300 000 € par an sur les revenus de source étrangère ; pour chaque membre de la famille qui y adhère, c'est 50 000 €. Pour ceux qui se sont installés plus tôt, le montant dépend de la date : 200 000 € (+25 000 € par membre de la famille) pour les transferts postérieurs au 10 août 2024 et jusqu'au 31 décembre 2025 ; 100 000 € (+25 000 €) pour ceux jusqu'au 10 août 2024.",
-    "perche": "L'option s'exerce dans la première déclaration utile : celui qui attend un an peut la perdre pour cette période."
+    "sintesi": "Les personnes qui transfèrent leur résidence en Italie et n'y ont pas été résidentes fiscales pendant au moins 9 des 10 années d'imposition précédentes peuvent opter pour un impôt forfaitaire sur leurs revenus étrangers : 300 000 € par an (plus 50 000 € par membre de la famille) pour les installations à partir du 1er janvier 2026 ; 200 000 € (+25 000 €) pour celles postérieures au 10 août 2024 et jusqu'au 31 décembre 2025 ; 100 000 € (+25 000 €) pour les plus anciennes.",
+    "perche": "La condition des 9 années sur 10 et les délais d'option sont stricts : vérifiez-les avant de déménager, au besoin par une demande de rescrit à l'administration fiscale."
    },
    "nl": {
     "titolo": "Hoe werkt de vervangende belasting voor nieuwe inwoners (flat tax van 300.000 €)?",
-    "sintesi": "Wie zijn fiscale woonplaats vanaf 1 januari 2026 naar Italië verplaatst, kan kiezen voor een forfaitaire vervangende belasting (imposta sostitutiva) van 300.000 € per jaar op in het buitenland behaalde inkomsten; voor elk gezinslid dat zich aansluit is dat 50.000 €. Voor wie eerder is verhuisd, hangt het bedrag van de datum af: 200.000 € (+25.000 € per gezinslid) voor verhuizingen na 10 augustus 2024 tot en met 31 december 2025; 100.000 € (+25.000 €) voor verhuizingen tot en met 10 augustus 2024.",
-    "perche": "De keuze wordt gemaakt in de eerste mogelijke aangifte: wie een jaar wacht, kan haar voor die periode verliezen."
+    "sintesi": "Wie naar Italië verhuist en in minstens 9 van de 10 voorgaande belastingjaren niet fiscaal inwoner van Italië was, kan voor buitenlandse inkomsten kiezen voor een vaste vervangende belasting: €300.000 per jaar (plus €50.000 per gezinslid) bij verhuizing vanaf 1 januari 2026; €200.000 (+€25.000) bij verhuizing na 10 augustus 2024 tot en met 31 december 2025; €100.000 (+€25.000) bij eerdere verhuizing.",
+    "perche": "De voorwaarde van 9 van de 10 jaar en de termijnen voor de keuze zijn strikt: controleer ze vóór de verhuizing, eventueel via een voorafgaande uitspraak van de belastingdienst."
    }
   },
   "fondo-chiuso-caccia-recinzione": {
@@ -501,20 +502,20 @@
    "h": "3fb8127ca594"
   },
   "genitori-anziani-ricongiungimento": {
-   "h": "96401324bf01",
+   "h": "0ba1be9111bf",
    "de": {
     "titolo": "Betagte Eltern nach Italien holen",
-    "sintesi": "Der Familiennachzug (ricongiungimento familiare) der unterhaltsberechtigten Eltern ist nur unter genau bestimmten Voraussetzungen möglich (zum Beispiel wenn sie im Herkunftsland keine anderen Kinder haben oder aus schwerwiegenden gesundheitlichen Gründen) (Gesetzesvertretendes Dekret 286/1998, Art. 29).",
+    "sintesi": "Eltern können nur nachziehen, wenn sie unterhaltsberechtigt sind und keine anderen Kinder im Herkunftsland haben, oder wenn sie über 65 sind und die anderen Kinder sie aus schwerwiegenden, belegten Gesundheitsgründen nicht unterhalten können (Gv.D. 286/1998, Art. 29).",
     "perche": "Man glaubt, sie «später» nachholen zu können, aber die Voraussetzungen sind streng und die Gesundheitsversorgung ist nicht automatisch gegeben."
    },
    "fr": {
     "titolo": "Faire venir en Italie ses parents âgés",
-    "sintesi": "Le regroupement familial (ricongiungimento familiare) avec les parents à charge n'est possible qu'à des conditions précises (par exemple s'ils n'ont pas d'autres enfants dans le pays d'origine ou pour de graves raisons de santé) (décret législatif 286/1998, art. 29).",
+    "sintesi": "Les parents ne peuvent vous rejoindre que s'ils sont à charge et n'ont pas d'autres enfants dans leur pays d'origine, ou s'ils ont plus de 65 ans et que les autres enfants ne peuvent subvenir à leurs besoins pour des raisons de santé graves et documentées (décret législatif 286/1998, art. 29).",
     "perche": "On pense pouvoir les faire venir « plus tard », mais les conditions sont strictes et la prise en charge médicale n'est pas automatique."
    },
    "nl": {
     "titolo": "Oudere ouders naar Italië halen",
-    "sintesi": "Gezinshereniging (ricongiungimento familiare) met ouders ten laste is alleen mogelijk onder duidelijke voorwaarden (bijvoorbeeld als zij geen andere kinderen in het land van herkomst hebben of om ernstige gezondheidsredenen) (wetsbesluit 286/1998, art. 29).",
+    "sintesi": "Ouders kunnen alleen overkomen als zij van u afhankelijk zijn en geen andere kinderen in het land van herkomst hebben, of als zij ouder dan 65 zijn en de andere kinderen hen om ernstige, aangetoonde gezondheidsredenen niet kunnen onderhouden (wetsdecreet 286/1998, art. 29).",
     "perche": "Men denkt ze «later» te kunnen laten komen, maar de voorwaarden zijn streng en gezondheidszorg is niet automatisch geregeld."
    }
   },
@@ -573,57 +574,57 @@
    }
   },
   "iscrizione-scuola-figli": {
-   "h": "2f864bb66c59",
+   "h": "41f7d8371375",
    "de": {
     "titolo": "Wie melde ich mein Kind in Italien in der Schule an?",
-    "sintesi": "Ausländische Minderjährige haben unabhängig von der Rechtmäßigkeit ihres Aufenthalts ein Recht auf Bildung. Die Anmeldungen für die ersten Klassen der ersten und zweiten Stufe erfolgen online auf der Plattform «Unica» des Bildungsministeriums (MIM) mit SPID, CIE, CNS oder eIDAS (digitale Identität); für das Schuljahr 2026/27 waren sie vom 13. Januar bis zum 14. Februar 2026 geöffnet.",
+    "sintesi": "Ausländische Minderjährige haben unabhängig vom Aufenthaltsstatus Recht auf Bildung. Die Anmeldung für die ersten Klassen der Primar- und Sekundarstufe erfolgt online auf der Plattform Unica des Bildungsministeriums mit SPID, CIE, CNS oder eIDAS; für das Schuljahr 2027/28 ist sie vom 12. Januar bis 16. Februar 2027 offen.",
     "perche": "Die Anmeldung zur ersten Klasse erfolgt online in einem Zeitfenster von wenigen Wochen im Winter, Monate vor dem September."
    },
    "fr": {
     "titolo": "Comment inscrire mon enfant à l'école en Italie ?",
-    "sintesi": "Les mineurs étrangers ont droit à l'instruction quelle que soit la régularité de leur séjour. Les inscriptions aux premières classes du premier et du second cycle se font en ligne sur la plateforme « Unica » du ministère de l'Éducation (MIM) avec SPID, CIE, CNS ou eIDAS (identité numérique) ; pour l'année scolaire 2026/27, elles étaient ouvertes du 13 janvier au 14 février 2026.",
+    "sintesi": "Les mineurs étrangers ont droit à l'instruction quelle que soit la régularité de leur séjour. L'inscription en première année des cycles primaire et secondaire se fait en ligne sur la plateforme Unica du ministère avec SPID, CIE, CNS ou eIDAS ; pour 2027/28, elle est ouverte du 12 janvier au 16 février 2027.",
     "perche": "Les inscriptions en première classe se font en ligne sur une fenêtre de quelques semaines en hiver, des mois avant septembre."
    },
    "nl": {
     "titolo": "Hoe schrijf ik mijn kind in Italië in op school?",
-    "sintesi": "Buitenlandse minderjarigen hebben recht op onderwijs, ongeacht of hun verblijf in orde is. Inschrijvingen voor de eerste klassen van de eerste en tweede cyclus verlopen online via het platform «Unica» van het ministerie van Onderwijs (MIM) met SPID, CIE, CNS of eIDAS (digitale identiteit); voor schooljaar 2026/27 stonden ze open van 13 januari tot 14 februari 2026.",
+    "sintesi": "Buitenlandse minderjarigen hebben recht op onderwijs, ongeacht hun verblijfsstatus. Inschrijven voor de eerste klassen van het basis- en voortgezet onderwijs gaat online via het platform Unica van het ministerie met SPID, CIE, CNS of eIDAS; voor 2027/28 kan dat van 12 januari tot 16 februari 2027.",
     "perche": "Inschrijving voor de eerste klas gebeurt online in een venster van enkele weken in de winter, maanden vóór september."
    }
   },
   "iscrizione-ssn-cittadino-ue": {
-   "h": "9f40b09ccef3",
+   "h": "6df2ba49a94b",
    "de": {
     "titolo": "Ich bin EU-Bürger und lebe in Florenz: Wie melde ich mich beim Gesundheitsdienst an?",
     "sintesi": "Die Anmeldung beim nationalen Gesundheitsdienst (Servizio sanitario nazionale, SSN) ist nur für bestimmte Gruppen verpflichtend und kostenlos (zum Beispiel abhängig oder selbstständig Beschäftigte, Familienangehörige zu Lasten, Inhaber des Formulars S1, seit mehr als 5 Jahren Ansässige mit Bescheinigung des Daueraufenthalts); wer nicht darunterfällt, kann sich freiwillig gegen Bezahlung anmelden.",
-    "perche": "Die Karte TEAM (europäische Krankenversicherungskarte) deckt dringende Behandlungen auf Reisen, nicht das Leben als Ansässiger: Man braucht die Anmeldung beim Gesundheitsdienst."
+    "perche": "Die Europäische Krankenversicherungskarte deckt medizinisch notwendige Behandlungen während eines vorübergehenden Aufenthalts, nicht das Leben als Einwohner: Dafür braucht man die Anmeldung beim Gesundheitsdienst."
    },
    "fr": {
     "titolo": "Je suis citoyen de l'UE et je vis à Florence : comment m'inscrire au service de santé ?",
     "sintesi": "L'inscription au service sanitaire national (Servizio sanitario nazionale, SSN) n'est obligatoire et gratuite que pour certaines catégories (par exemple travailleur salarié ou indépendant, membre de la famille à charge, titulaire du formulaire S1, résident depuis plus de 5 ans avec attestation de séjour permanent) ; qui n'y entre pas peut s'inscrire volontairement, moyennant paiement.",
-    "perche": "La carte TEAM (carte européenne d'assurance maladie) couvre les soins urgents en voyage, pas la vie de résident : l'inscription au service de santé est nécessaire."
+    "perche": "La carte européenne d'assurance maladie couvre les soins médicalement nécessaires pendant un séjour temporaire, pas la vie de résident : pour cela, il faut s'inscrire au service de santé."
    },
    "nl": {
     "titolo": "Ik ben EU-burger en woon in Florence: hoe schrijf ik me in bij de gezondheidszorg?",
     "sintesi": "Inschrijving bij de nationale gezondheidsdienst (Servizio sanitario nazionale, SSN) is alleen voor bepaalde categorieën verplicht en gratis (bijvoorbeeld werknemers of zelfstandigen, gezinsleden ten laste, houders van het formulier S1, personen die al meer dan 5 jaar wonen met een attest van duurzaam verblijf); wie daar niet onder valt, kan zich vrijwillig tegen betaling inschrijven.",
-    "perche": "De TEAM-kaart (Europese ziekteverzekeringskaart) dekt dringende zorg op reis, niet het leven als inwoner: inschrijving bij de gezondheidsdienst is nodig."
+    "perche": "De Europese zorgpas dekt medisch noodzakelijke zorg tijdens een tijdelijk verblijf, niet het leven als inwoner: daarvoor moet u zich bij de gezondheidsdienst inschrijven."
    }
   },
   "iscrizione-ssn-extra-ue-obbligatoria-o-volontaria": {
-   "h": "eb1840312672",
+   "h": "c159515fc32d",
    "de": {
     "titolo": "Ich bin Nicht-EU-Bürger: Ist die Anmeldung beim Gesundheitsdienst verpflichtend oder freiwillig?",
-    "sintesi": "Sie ist verpflichtend und kostenlos, wenn Ihr Aufenthaltstitel (permesso di soggiorno) auf abhängiger oder selbstständiger Arbeit, familiären Gründen, Asyl, Schutz, Adoptionserwartung, Pflegschaft oder dem Erwerb der Staatsangehörigkeit beruht; in den übrigen Fällen müssen Sie eine Police abschließen oder sich freiwillig gegen einen Beitrag von mindestens 2.000 € pro Jahr anmelden.",
-    "perche": "Wer einen Aufenthaltstitel für gewählten Wohnsitz (residenza elettiva) oder zum Studium hat, muss oft eine freiwillige Jahresgebühr zahlen und weiß es nicht."
+    "sintesi": "Die Anmeldung ist Pflicht, wenn die Aufenthaltserlaubnis u. a. für abhängige oder selbstständige Arbeit (oder bei Meldung als arbeitsuchend), Familiengründe, Asyl, Schutz, bevorstehende Adoption, Pflege oder Einbürgerung erteilt ist. Sonst braucht man eine Versicherung oder die freiwillige Anmeldung mit mindestens 2.000 € pro Jahr; für Studierende mindestens 700 €, für Au-pairs 1.200 € (ohne Deckung für Angehörige).",
+    "perche": "Wer eine Erlaubnis für Wohnsitz aus eigenen Mitteln oder zum Studium hat, muss meist eine jährliche freiwillige Anmeldung bezahlen (oder eine Versicherung haben), mit sehr unterschiedlichen Beträgen: mindestens 700 € für Studierende und 2.000 € im Allgemeinen."
    },
    "fr": {
     "titolo": "Je suis hors UE : l'inscription au service de santé est-elle obligatoire ou volontaire ?",
-    "sintesi": "Elle est obligatoire et gratuite si votre titre de séjour (permesso di soggiorno) est délivré pour travail salarié ou indépendant, motifs familiaux, asile, protection, attente d'adoption, placement ou acquisition de la nationalité ; dans les autres cas, il faut souscrire une assurance ou s'inscrire volontairement moyennant une contribution d'au moins 2 000 € par an.",
-    "perche": "Celui qui a un titre de séjour pour résidence élective (residenza elettiva) ou pour études doit souvent payer une inscription volontaire annuelle, sans le savoir."
+    "sintesi": "L'inscription est obligatoire si le titre de séjour est, entre autres, pour un travail salarié ou indépendant (ou en cas d'inscription comme demandeur d'emploi), des raisons familiales, l'asile, une protection, une adoption en attente, un placement ou l'acquisition de la nationalité. Sinon, il faut une assurance ou l'inscription volontaire, avec une contribution d'au moins 2 000 € par an ; pour les étudiants, au moins 700 € et pour les personnes au pair 1 200 € (personnes à charge non couvertes).",
+    "perche": "Avec un titre de résidence élective ou d'études, il faut généralement payer une inscription volontaire annuelle (ou avoir une assurance), pour des montants très différents : au moins 700 € pour les étudiants et 2 000 € en général."
    },
    "nl": {
     "titolo": "Ik ben niet-EU-burger: is inschrijving bij de gezondheidszorg verplicht of vrijwillig?",
-    "sintesi": "Ze is verplicht en gratis als uw verblijfsvergunning (permesso di soggiorno) is verleend voor loondienst of zelfstandig werk, gezinsredenen, asiel, bescherming, afwachting van adoptie, pleegzorg of het verkrijgen van de nationaliteit; in andere gevallen moet u een polis afsluiten of zich vrijwillig inschrijven met een bijdrage van minstens 2.000 € per jaar.",
-    "perche": "Wie een vergunning heeft voor gekozen verblijf (residenza elettiva) of studie, moet vaak een vrijwillige jaarlijkse inschrijving betalen, zonder dat te weten."
+    "sintesi": "Inschrijving is verplicht als de verblijfsvergunning onder meer is afgegeven voor loondienst of zelfstandig werk (of bij inschrijving als werkzoekende), gezinsredenen, asiel, bescherming, adoptie in afwachting, pleegzorg of verkrijging van het staatsburgerschap. Anders is een verzekering nodig of vrijwillige inschrijving met minstens €2.000 per jaar; voor studenten minstens €700 en voor au pairs €1.200 (gezinsleden niet gedekt).",
+    "perche": "Met een vergunning voor verblijf op eigen middelen of voor studie moet u meestal een jaarlijkse vrijwillige inschrijving betalen (of verzekerd zijn), met heel verschillende bedragen: minstens €700 voor studenten en €2.000 in het algemeen."
    }
   },
   "lavoro-remoto-per-datore-estero-residenza-fiscale": {
@@ -681,20 +682,20 @@
    }
   },
   "nascita-figlio-dichiarazione-10-giorni": {
-   "h": "5adb2d634eed",
+   "h": "c04c9ced202a",
    "de": {
     "titolo": "Mein Kind wurde in der Toskana geboren: Bis wann muss die Geburt angezeigt werden?",
-    "sintesi": "Die Geburtsanzeige kann innerhalb von drei Tagen bei der Krankenhausverwaltung (direzione sanitaria) oder innerhalb von zehn Tagen bei der Gemeinde (Comune) des Geburtsortes erfolgen (Art. 30 DPR 396/2000). Für ausländische Staatsangehörige ist der Reisepass vorgeschrieben.",
+    "sintesi": "Die Geburt kann binnen drei Tagen bei der ärztlichen Direktion des Krankenhauses oder binnen zehn Tagen bei der Geburtsgemeinde oder der Wohnsitzgemeinde der Eltern (bei verschiedenen Wohnsitzen der der Mutter, sofern nichts anderes vereinbart) gemeldet werden. Ausländer müssen den Reisepass vorlegen.",
     "perche": "In den Tagen nach der Geburt vergisst man die Frist leicht: Es hilft, sie vorher zu kennen und die Unterlagen bereitzuhalten."
    },
    "fr": {
     "titolo": "Mon enfant est né en Toscane : dans quel délai déclarer la naissance ?",
-    "sintesi": "La déclaration de naissance peut se faire dans les trois jours auprès de la direction sanitaire de l'hôpital (direzione sanitaria), ou dans les dix jours auprès de la commune (Comune) où a eu lieu l'accouchement (art. 30 DPR 396/2000). Pour les ressortissants étrangers, le passeport est obligatoire.",
+    "sintesi": "La naissance peut être déclarée dans les trois jours auprès de la direction médicale de l'hôpital, ou dans les dix jours à la commune de naissance ou à la commune de résidence des parents (si elles diffèrent, celle de la mère, sauf accord contraire). Les étrangers doivent présenter leur passeport.",
     "perche": "Dans les jours qui suivent l'accouchement, le délai s'oublie facilement : mieux vaut le connaître d'avance et avoir les documents prêts."
    },
    "nl": {
     "titolo": "Mijn kind is in Toscane geboren: binnen welke termijn moet de geboorte worden aangegeven?",
-    "sintesi": "De geboorteaangifte kan binnen drie dagen bij de ziekenhuisdirectie (direzione sanitaria) of binnen tien dagen bij de gemeente (Comune) waar de bevalling plaatsvond (art. 30 DPR 396/2000). Voor buitenlandse staatsburgers is het paspoort verplicht.",
+    "sintesi": "De geboorte kan binnen drie dagen bij de medische directie van het ziekenhuis worden aangegeven, of binnen tien dagen bij de geboortegemeente of de woongemeente van de ouders (bij verschillende gemeenten die van de moeder, tenzij anders afgesproken). Buitenlanders moeten hun paspoort tonen.",
     "perche": "In de dagen na de bevalling vergeet men de termijn gemakkelijk: het helpt om hem vooraf te kennen en de documenten klaar te hebben."
    }
   },
@@ -807,21 +808,21 @@
    }
   },
   "quadro-rw-beni-esteri": {
-   "h": "39a1615ca57c",
+   "h": "9c4466687e0b",
    "de": {
     "titolo": "Quadro RW: Konten, Anlagen und Immobilien im Ausland angeben",
     "sintesi": "Wer in Italien steuerlich ansässig ist, muss im Abschnitt RW (quadro RW) der Steuererklärung die im Ausland gehaltenen Finanzanlagen und Immobilien angeben.",
-    "perche": "Das im Herkunftsland verbliebene Girokonto wirkt «normal», muss aber für die italienische Steuerbehörde jedes Jahr gemeldet werden."
+    "perche": "Das Konto im Herkunftsland wirkt «normal», muss in Italien aber oft gemeldet werden: Konten und Einlagen sind nur dann von der Überwachung befreit, wenn ihr gemeinsamer Höchststand im Jahr 15.000 € nicht übersteigt, und der Abschnitt ist trotzdem auszufüllen, wenn IVAFE fällig ist."
    },
    "fr": {
     "titolo": "Quadro RW : déclarer comptes, placements et biens immobiliers à l'étranger",
     "sintesi": "Le résident fiscal en Italie doit indiquer dans le cadre RW (quadro RW) de la déclaration les actifs financiers et les biens immobiliers détenus à l'étranger.",
-    "perche": "Le compte courant resté dans le pays d'origine semble « normal », mais pour le fisc italien il doit être déclaré chaque année."
+    "perche": "Le compte resté dans votre pays semble « normal », mais il doit souvent être déclaré en Italie : les comptes et dépôts ne sont dispensés de la surveillance que si leur solde maximal cumulé dans l'année ne dépasse pas 15 000 €, et le cadre reste à remplir si l'IVAFE est due."
    },
    "nl": {
     "titolo": "Quadro RW: buitenlandse rekeningen, beleggingen en woningen aangeven",
     "sintesi": "Wie in Italië fiscaal inwoner is, moet in onderdeel RW (quadro RW) van de aangifte de in het buitenland gehouden financiële activa en onroerende goederen vermelden.",
-    "perche": "De rekening die in het land van herkomst is gebleven lijkt «normaal», maar moet voor de Italiaanse fiscus elk jaar worden aangegeven."
+    "perche": "De rekening in uw land van herkomst lijkt ‘gewoon’, maar moet in Italië vaak worden aangegeven: rekeningen en tegoeden zijn alleen vrijgesteld van de melding als hun gezamenlijke hoogste stand in het jaar niet boven €15.000 komt, en het onderdeel moet toch worden ingevuld als IVAFE verschuldigd is."
    }
   },
   "questura-appuntamento-impronte": {
@@ -897,57 +898,57 @@
    }
   },
   "regime-pensionati-esteri-7": {
-   "h": "cdc6ed721e9d",
+   "h": "05f5f85d0a03",
    "de": {
     "titolo": "Gibt es eine Steuerregelung mit 7 % für Rentner, die nach Italien ziehen? Gilt sie in der Toskana?",
-    "sintesi": "Es gibt sie, aber in der Toskana gilt sie nicht: Die Ersatzsteuer (imposta sostitutiva) von 7 % auf Auslandseinkünfte für neun Jahre gilt nur für Personen, die ihren Wohnsitz in Gemeinden (comuni) mit bis zu 30.000 Einwohnern in Sizilien, Kalabrien, Sardinien, Kampanien, Basilikata, Abruzzen, Molise und Apulien oder in den Erdbebengebieten von 2009 und 2016 verlegen.",
+    "sintesi": "Es gibt sie, aber nicht in der Toskana: Die 7-%-Ersatzsteuer auf ausländische Einkünfte für neun Jahre gilt nur für Zuzüge in Gemeinden mit bis zu 30.000 Einwohnern in Sizilien, Kalabrien, Sardinien, Kampanien, Basilikata, den Abruzzen, Molise und Apulien oder in den Erdbebengebieten von 2009 und 2016. Außerdem darf man in den fünf vorangegangenen Steuerjahren nicht in Italien steuerlich ansässig gewesen sein und muss aus einem Staat kommen, der mit Italien ein Abkommen über Verwaltungszusammenarbeit hat.",
     "perche": "Viele lesen davon in ausländischen Zeitungen als «Italien zu 7 %», aber sie gilt nur in Gemeinden mit bis zu 30.000 Einwohnern einiger süditalienischer Regionen und der Erdbebengebiete: in der Toskana nicht."
    },
    "fr": {
     "titolo": "Existe-t-il un régime fiscal à 7 % pour les retraités qui s'installent en Italie ? Vaut-il en Toscane ?",
-    "sintesi": "Il existe, mais il ne vaut pas en Toscane : l'impôt de substitution (imposta sostitutiva) de 7 % sur les revenus étrangers pendant neuf ans ne s'applique qu'à ceux qui transfèrent leur résidence dans des communes (comuni) de 30 000 habitants au plus de Sicile, Calabre, Sardaigne, Campanie, Basilicate, Abruzzes, Molise et Pouilles, ou des zones sismiques de 2009 et 2016.",
+    "sintesi": "Il existe, mais pas en Toscane : l'impôt forfaitaire de 7 % sur les revenus étrangers pendant neuf ans ne vaut que pour ceux qui s'installent dans des communes jusqu'à 30 000 habitants de Sicile, Calabre, Sardaigne, Campanie, Basilicate, Abruzzes, Molise et Pouilles, ou dans les zones des séismes de 2009 et 2016. Il faut aussi ne pas avoir été résident fiscal en Italie pendant les cinq années d'imposition précédentes et venir d'un pays lié à l'Italie par un accord de coopération administrative.",
     "perche": "Beaucoup le lisent dans la presse étrangère sous la forme « l'Italie à 7 % », mais il ne vaut que dans les communes de 30 000 habitants au plus de certaines régions du Sud et des zones sismiques : pas en Toscane."
    },
    "nl": {
     "titolo": "Bestaat er een belastingregeling van 7 % voor gepensioneerden die naar Italië verhuizen? Geldt die in Toscane?",
-    "sintesi": "Ze bestaat, maar geldt niet in Toscane: de vervangende belasting (imposta sostitutiva) van 7 % op buitenlandse inkomsten gedurende negen jaar geldt alleen voor wie zijn woonplaats verplaatst naar gemeenten (comuni) met maximaal 30.000 inwoners in Sicilië, Calabrië, Sardinië, Campanië, Basilicata, Abruzzen, Molise en Apulië, of in de aardbevingsgebieden van 2009 en 2016.",
+    "sintesi": "De regeling bestaat, maar niet in Toscane: de vervangende belasting van 7% op buitenlandse inkomsten gedurende negen jaar geldt alleen bij verhuizing naar gemeenten tot 30.000 inwoners in Sicilië, Calabrië, Sardinië, Campanië, Basilicata, Abruzzen, Molise en Apulië, of in de aardbevingsgebieden van 2009 en 2016. U mag bovendien de vijf voorgaande belastingjaren niet fiscaal inwoner van Italië zijn geweest en moet komen uit een land dat met Italië een akkoord over administratieve samenwerking heeft.",
     "perche": "Velen lezen er in buitenlandse kranten over als «Italië tegen 7 %», maar de regeling geldt alleen in gemeenten met maximaal 30.000 inwoners in enkele zuidelijke regio's en de aardbevingsgebieden: in Toscane niet."
    }
   },
   "registrazione-contratto-affitto-30-giorni": {
-   "h": "4512e1c5d9a5",
+   "h": "b25d5fd28dc6",
    "de": {
     "titolo": "Wer meldet den Mietvertrag zur Registrierung an, und bis wann?",
-    "sintesi": "Ein Wohnungsmietvertrag mit einer Dauer von mehr als 30 Tagen im Jahr muss innerhalb von 30 Tagen nach Abschluss (oder nach Beginn, falls dieser früher liegt) registriert werden (registrazione). Das kann sowohl der Eigentümer als auch der Mieter tun: Beide haften gesamtschuldnerisch für die geschuldeten Steuern.",
+    "sintesi": "Ein Wohnungsmietvertrag über mehr als 30 Tage im Jahr muss binnen 30 Tagen nach Unterzeichnung (oder ab dem früheren Beginn) registriert werden. Das Gesetz überträgt dies dem Vermieter, der Mieter und Hausverwalter binnen weiterer 60 Tage nachweislich informiert; auch der Mieter kann registrieren, und beide haften gemeinsam für die Steuer.",
     "perche": "Die Registrierung obliegt dem Eigentümer, aber ein nicht registrierter Vertrag erschwert dem Mieter Wohnsitz und Aufenthaltstitel."
    },
    "fr": {
     "titolo": "Qui enregistre le bail et dans quel délai ?",
-    "sintesi": "Le bail d'habitation d'une durée supérieure à 30 jours dans l'année doit être enregistré (registrazione) dans les 30 jours suivant la signature (ou la prise d'effet, si elle est antérieure). Il peut être enregistré aussi bien par le propriétaire que par le locataire : tous deux répondent solidairement des impôts dus.",
+    "sintesi": "Un bail d'habitation de plus de 30 jours dans l'année doit être enregistré dans les 30 jours suivant la signature (ou la prise d'effet, si elle est antérieure). La loi en charge le propriétaire, qui en informe par écrit le locataire et le syndic dans les 60 jours suivants ; le locataire peut aussi enregistrer, et les deux sont solidairement redevables de l'impôt.",
     "perche": "L'enregistrement incombe au propriétaire, mais un bail non enregistré complique la résidence et le titre de séjour du locataire."
    },
    "nl": {
     "titolo": "Wie registreert het huurcontract en binnen welke termijn?",
-    "sintesi": "Een huurcontract voor een woning met een duur van meer dan 30 dagen per jaar moet binnen 30 dagen na het sluiten (of na de ingangsdatum, als die eerder is) worden geregistreerd (registrazione). Zowel de verhuurder als de huurder kan dat doen: beiden zijn hoofdelijk aansprakelijk voor de verschuldigde belastingen.",
+    "sintesi": "Een huurcontract voor woonruimte van meer dan 30 dagen per jaar moet binnen 30 dagen na ondertekening (of na een eerdere ingangsdatum) worden geregistreerd. De wet legt dit bij de verhuurder, die de huurder en de beheerder binnen de volgende 60 dagen aantoonbaar informeert; ook de huurder mag registreren, en beiden zijn hoofdelijk aansprakelijk voor de belasting.",
     "perche": "De registratie is de taak van de verhuurder, maar een niet-geregistreerd contract bemoeilijkt inschrijving en verblijfsvergunning van de huurder."
    }
   },
   "residenza-anagrafica-cittadino-extra-ue": {
-   "h": "c4a578ae4992",
+   "h": "1c8bd27aa3fd",
    "de": {
     "titolo": "Wie erhalte ich als Nicht-EU-Bürger den Wohnsitz (residenza anagrafica) in Florenz?",
     "sintesi": "Mit einem gültigen Aufenthaltstitel (permesso di soggiorno) (oder mit dem Postbeleg des Verlängerungsantrags) reichen Sie die Erklärung über die Wohnsitzänderung bei der Gemeinde (Comune) Florenz ein: online auf dem Portal ANPR mit SPID, CIE oder CNS oder per PEC/E-Mail. Der Dienst ist kostenlos.",
-    "perche": "Der Aufenthaltstitel reicht nicht: Ohne Wohnsitzeintragung bleiben Hausarzt, Personalausweis und viele Dienstleistungen gesperrt."
+    "perche": "Die Aufenthaltserlaubnis allein macht noch nicht zum gemeldeten Einwohner: Die Eintragung ins Melderegister ist gesondert zu beantragen und wird für Bescheinigungen und verschiedene kommunale Dienste gebraucht. Einen Hausarzt kann man schon vorher dort bekommen, wo man sich tatsächlich aufhält."
    },
    "fr": {
     "titolo": "Comment obtenir la résidence (residenza anagrafica) à Florence si je suis citoyen hors UE ?",
     "sintesi": "Avec un titre de séjour (permesso di soggiorno) valide (ou avec le récépissé postal de la demande de renouvellement), vous déposez la déclaration de changement de résidence auprès de la commune (Comune) de Florence : en ligne sur le portail ANPR avec SPID, CIE ou CNS, ou par PEC/e-mail. Le service est gratuit.",
-    "perche": "Le titre de séjour ne suffit pas : sans inscription à la résidence, médecin traitant, carte d'identité et de nombreux services restent bloqués."
+    "perche": "Le titre de séjour ne suffit pas à être résident : l'inscription au registre de la population se demande à part et sert pour les certificats et plusieurs services municipaux. On peut avoir un médecin généraliste avant, là où l'on vit effectivement."
    },
    "nl": {
     "titolo": "Hoe krijg ik als niet-EU-burger de inschrijving (residenza anagrafica) in Florence?",
     "sintesi": "Met een geldige verblijfsvergunning (permesso di soggiorno) (of met het postbewijs van de aanvraag tot verlenging) dient u de verhuisaangifte in bij de gemeente (Comune) Florence: online via het portaal ANPR met SPID, CIE of CNS, of per PEC/e-mail. De dienst is gratis.",
-    "perche": "De vergunning is niet genoeg: zonder inschrijving blijven huisarts, identiteitskaart en veel diensten geblokkeerd."
+    "perche": "Met alleen de verblijfsvergunning bent u nog geen ingeschreven inwoner: de inschrijving in het bevolkingsregister vraagt u apart aan en is nodig voor uittreksels en diverse gemeentelijke diensten. Een huisarts kunt u al eerder krijgen waar u feitelijk verblijft."
    }
   },
   "residenza-anagrafica-cittadino-ue": {
@@ -969,39 +970,39 @@
    }
   },
   "residenza-fiscale-183-giorni": {
-   "h": "15d1418f10bc",
+   "h": "0f1a1391f64b",
    "de": {
     "titolo": "Wann werde ich in Italien steuerlich ansässig?",
-    "sintesi": "Man ist in Italien steuerlich ansässig, wenn man den größten Teil des Jahres (183 Tage, 184 in Schaltjahren, auch für Teile von Tagen) den zivilrechtlichen Wohnsitz (residenza), den Lebensmittelpunkt (domicilio) oder schlicht die körperliche Anwesenheit auf italienischem Staatsgebiet hat.",
+    "sintesi": "Steuerlich ansässig in Italien ist, wer den größten Teil des Jahres (183 Tage, 184 in Schaltjahren, Tagesteile zählen mit) seinen zivilrechtlichen Wohnsitz oder sein Domizil in Italien hat oder sich dort aufhält. Auch die Eintragung im Melderegister für den größten Teil des Jahres zählt, sofern nicht das Gegenteil bewiesen wird.",
     "perche": "Seit 2024 zählt auch allein die körperliche Anwesenheit: Man kann steuerlich ansässig werden, ohne je einen Wohnsitz beantragt zu haben."
    },
    "fr": {
     "titolo": "Quand deviens-je résident fiscal en Italie ?",
-    "sintesi": "On est résident fiscal en Italie si, pendant la majeure partie de l'année (183 jours, 184 les années bissextiles, même par fractions de jour), on a la résidence au sens civil (residenza), le domicile (domicilio) ou simplement la présence physique sur le territoire italien.",
+    "sintesi": "On est résident fiscal en Italie si, pendant la majeure partie de l'année (183 jours, 184 les années bissextiles, fractions de jour comprises), on y a sa résidence civile ou son domicile, ou on y est physiquement présent. L'inscription au registre de la population pendant la majeure partie de l'année compte aussi, sauf preuve contraire.",
     "perche": "Depuis 2024, la seule présence physique compte aussi : on peut devenir résident fiscal sans avoir jamais demandé la résidence."
    },
    "nl": {
     "titolo": "Wanneer word ik fiscaal inwoner van Italië?",
-    "sintesi": "Men is fiscaal inwoner van Italië als men gedurende het grootste deel van het jaar (183 dagen, 184 in schrikkeljaren, ook voor delen van dagen) de burgerrechtelijke woonplaats (residenza), de plaats van het hoofdverblijf (domicilio) of eenvoudigweg fysieke aanwezigheid op Italiaans grondgebied heeft.",
+    "sintesi": "U bent fiscaal inwoner van Italië als u het grootste deel van het jaar (183 dagen, 184 in schrikkeljaren, delen van dagen tellen mee) er uw burgerrechtelijke woonplaats of domicilie heeft, of er fysiek verblijft. Ook inschrijving in het bevolkingsregister gedurende het grootste deel van het jaar telt, behoudens tegenbewijs.",
     "perche": "Sinds 2024 telt ook alleen de fysieke aanwezigheid: men kan fiscaal inwoner worden zonder ooit een inschrijving te hebben aangevraagd."
    }
   },
   "ricongiungimento-familiare": {
-   "h": "38b45fc882d8",
+   "h": "bec40f28abce",
    "de": {
     "titolo": "Kann ich meine Familie nach Italien nachholen (Familiennachzug, ricongiungimento familiare)?",
-    "sintesi": "Ja, wenn Sie als Ausländer rechtmäßig in Italien leben, können Sie den Nachzug beantragen für den Ehepartner (nicht rechtlich getrennt, volljährig), minderjährige Kinder, volljährige unterhaltsberechtigte Kinder mit vollständiger Invalidität und unterhaltsberechtigte Eltern, unter der Voraussetzung einer geeigneten Wohnung und eines Mindesteinkommens.",
-    "perche": "Vor dem Antrag braucht man ein Mindesteinkommen und eine geeignete Wohnung: Die Wohnung sollte auch mit Blick darauf gewählt werden."
+    "sintesi": "Das hängt von der Aufenthaltserlaubnis ab. Nötig ist eine langfristige Aufenthaltskarte oder eine Erlaubnis von mindestens einem Jahr aus den vorgesehenen Gründen; für Ehepartner, volljährige Kinder mit vollständiger Behinderung und Eltern sind in der Regel außerdem 2 Jahre ununterbrochener rechtmäßiger Aufenthalt erforderlich (mit Ausnahmen, etwa internationaler Schutz und bestimmte Erlaubnisse für hochqualifizierte Arbeit). Nachziehen können der volljährige, nicht getrennte Ehepartner, minderjährige Kinder, unterhaltsberechtigte volljährige Kinder mit vollständiger Behinderung und unterhaltsberechtigte Eltern nur, wenn sie keine anderen Kinder im Herkunftsland haben oder über 65 sind und die anderen Kinder sie aus schweren Gesundheitsgründen nicht unterhalten können. Nötig sind geeigneter Wohnraum, Mindesteinkommen und Krankenversicherung.",
+    "perche": "Die Zweijahresfrist, das Mindesteinkommen und der geeignete Wohnraum sind vor dem Antrag zu prüfen: Auch die Wohnung sollte man mit Blick darauf wählen."
    },
    "fr": {
     "titolo": "Puis-je faire venir ma famille en Italie (regroupement familial, ricongiungimento familiare) ?",
-    "sintesi": "Oui, si vous êtes un étranger en séjour régulier, vous pouvez demander le regroupement pour le conjoint (non légalement séparé, majeur), les enfants mineurs, les enfants majeurs à charge atteints d'invalidité totale et les parents à charge, sous réserve d'un logement adapté et d'un revenu minimum.",
-    "perche": "Il faut un revenu minimum et un logement adapté avant de déposer la demande : le logement doit être choisi en y pensant aussi."
+    "sintesi": "Cela dépend de votre titre. Il faut une carte de long séjour ou un titre d'au moins un an pour les motifs prévus ; pour le conjoint, les enfants majeurs totalement invalides et les parents, il faut en principe aussi 2 ans de séjour légal ininterrompu (avec des exceptions, dont la protection internationale et certains titres d'emploi hautement qualifié). Peuvent vous rejoindre : le conjoint majeur non séparé, les enfants mineurs, les enfants majeurs à charge totalement invalides et les parents à charge seulement s'ils n'ont pas d'autres enfants dans leur pays, ou s'ils ont plus de 65 ans et que les autres enfants ne peuvent les entretenir pour de graves raisons de santé. Logement adapté, revenu minimum et couverture santé sont exigés.",
+    "perche": "La condition des deux ans, le revenu minimum et le logement adapté doivent être vérifiés avant la demande : choisissez aussi le logement en conséquence."
    },
    "nl": {
     "titolo": "Kan ik mijn gezin naar Italië laten overkomen (gezinshereniging, ricongiungimento familiare)?",
-    "sintesi": "Ja, als u als buitenlander rechtmatig in Italië verblijft, kunt u hereniging aanvragen voor de echtgeno(o)t(e) (niet wettelijk gescheiden, meerderjarig), minderjarige kinderen, meerderjarige kinderen ten laste met volledige invaliditeit en ouders ten laste, onder voorwaarde van geschikte huisvesting en een minimuminkomen.",
-    "perche": "Vóór de aanvraag zijn een minimuminkomen en geschikte huisvesting nodig: de woning moet ook met het oog daarop worden gekozen."
+    "sintesi": "Dat hangt van uw vergunning af. U heeft een kaart voor langdurig ingezetenen of een vergunning van minstens een jaar om de voorziene redenen nodig; voor de echtgenoot, volledig gehandicapte meerderjarige kinderen en ouders is meestal ook 2 jaar ononderbroken rechtmatig verblijf vereist (met uitzonderingen, zoals internationale bescherming en sommige vergunningen voor hooggekwalificeerd werk). Kunnen overkomen: de meerderjarige, niet gescheiden levende echtgenoot, minderjarige kinderen, afhankelijke meerderjarige kinderen met volledige invaliditeit, en afhankelijke ouders alleen als zij geen andere kinderen in het land van herkomst hebben, of ouder dan 65 zijn en de andere kinderen hen om ernstige gezondheidsredenen niet kunnen onderhouden. Passende woonruimte, een minimuminkomen en zorgdekking zijn vereist.",
+    "perche": "Controleer de tweejaarstermijn, het minimuminkomen en de passende woonruimte vóór u de aanvraag doet: houd er ook bij de woningkeuze rekening mee."
    }
   },
   "rinnovo-permesso-90-giorni-prima": {
@@ -1041,21 +1042,21 @@
    "h": "e0376e517d69"
   },
   "scegliere-medico-di-base": {
-   "h": "bcfc83ddc1de",
+   "h": "a89647954af4",
    "de": {
     "titolo": "Wie wähle ich in Florenz einen Hausarzt (medico di base)?",
-    "sintesi": "Die Wahl des Hausarztes (medico di famiglia) erfolgt zusammen mit der Anmeldung beim Gesundheitsdienst und setzt den Wohnsitz voraus. Man wählt auf dem Portal OpenToscana («Cambio medico»), mit der App Toscana Salute, an den PuntoSi-Terminals oder in den Meldestellen des Gesundheitsregisters der örtlichen Gesundheitsbehörde (ASL).",
-    "perche": "Der Arzt wird aus einer Liste gewählt, und manche haben schon die Höchstzahl an Patienten: Es empfiehlt sich, das gleich nach der Anmeldung zu tun."
+    "sintesi": "Den Hausarzt wählt man zusammen mit der Anmeldung beim Gesundheitsdienst, normalerweise bei der ASL des Wohnsitzes; Ausländer ohne Wohnsitz melden sich dort an, wo sie sich tatsächlich aufhalten (Italiener können ein «Gesundheitsdomizil» beantragen). Die Wahl erfolgt auf dem Portal OpenToscana («Cambio medico»), mit der App Toscana Salute, an den PuntoSi-Terminals oder bei den Meldestellen der ASL.",
+    "perche": "Der Arzt wird aus einer Liste der im eigenen Gebiet tätigen Ärzte gewählt: am besten gleich nach der Anmeldung."
    },
    "fr": {
     "titolo": "Comment choisir mon médecin traitant (medico di base) à Florence ?",
-    "sintesi": "Le choix du médecin de famille (medico di famiglia) se fait avec l'inscription au service de santé et exige la résidence. On le choisit sur le portail OpenToscana (« Cambio medico »), avec l'appli Toscana Salute, aux bornes PuntoSi ou dans les bureaux d'inscription sanitaire (anagrafe sanitaria) de l'ASL (agence sanitaire locale).",
-    "perche": "Le médecin se choisit dans une liste et certains ont déjà atteint le maximum de patients : mieux vaut le faire tout de suite après l'inscription."
+    "sintesi": "Le médecin de famille se choisit lors de l'inscription au service de santé, en principe auprès de l'ASL de résidence ; l'étranger qui n'a pas encore la résidence s'inscrit là où il vit effectivement (les Italiens peuvent demander un « domicile sanitaire »). Le choix se fait sur le portail OpenToscana (« Cambio medico »), avec l'application Toscana Salute, aux bornes PuntoSi ou aux guichets de l'ASL.",
+    "perche": "On choisit sur une liste limitée aux médecins de sa zone : mieux vaut le faire juste après l'inscription."
    },
    "nl": {
     "titolo": "Hoe kies ik een huisarts (medico di base) in Florence?",
-    "sintesi": "De keuze van de huisarts (medico di famiglia) gebeurt samen met de inschrijving bij de gezondheidsdienst en vereist inschrijving in de gemeente. Men kiest op het portaal OpenToscana («Cambio medico»), met de app Toscana Salute, bij de PuntoSi-zuilen of bij de loketten voor de gezondheidsregistratie (anagrafe sanitaria) van de lokale gezondheidsdienst (ASL).",
-    "perche": "De arts wordt uit een lijst gekozen en sommigen hebben al het maximum aantal patiënten: het is verstandig dit direct na de inschrijving te doen."
+    "sintesi": "U kiest uw huisarts bij de inschrijving bij de gezondheidsdienst, meestal bij de ASL van uw woonplaats; buitenlanders zonder inschrijving als inwoner melden zich waar zij feitelijk verblijven (Italianen kunnen een ‘zorgdomicilie’ aanvragen). Kiezen kan via het portaal OpenToscana (‘Cambio medico’), de app Toscana Salute, de PuntoSi-zuilen of de ASL-loketten.",
+    "perche": "U kiest uit een lijst van artsen die in uw gebied werken: doe het meteen na de inschrijving."
    }
   },
   "scegliere-pediatra": {
@@ -1095,20 +1096,20 @@
    }
   },
   "soggiorno-breve-regola-90-180": {
-   "h": "f673b78051ca",
+   "h": "2f2e25671829",
    "de": {
     "titolo": "Wie lange darf ich ohne Aufenthaltstitel in Italien bleiben: die 90-in-180-Tage-Regel",
-    "sintesi": "Wer für einen Kurzaufenthalt im Schengen-Raum nach Italien kommt, darf in der Regel höchstens 90 Tage in einem beliebigen Zeitraum von 180 Tagen bleiben: Von jedem Aufenthaltstag aus werden 180 Tage rückwärts gezählt, und die Summe darf 90 nicht überschreiten. Für einen längeren Aufenthalt braucht man einen Aufenthaltstitel (titolo di soggiorno) oder ein geeignetes Visum.",
+    "sintesi": "Gilt für Nicht-EU-Bürger (nicht für EU-Bürger). Bei einem Kurzaufenthalt im Schengen-Raum darf man sich in der Regel höchstens 90 Tage innerhalb von 180 Tagen aufhalten: Von jedem Aufenthaltstag zurückgerechnet darf die Summe 90 nicht übersteigen. Für längere Aufenthalte braucht man einen passenden Aufenthaltstitel oder ein Visum.",
     "perche": "Die Zählung ist gleitend und schließt alle Schengen-Staaten ein: Wer zwischen der Toskana und anderen Orten wechselt, überschreitet die Grenze, ohne es zu merken."
    },
    "fr": {
     "titolo": "Combien de temps puis-je rester en Italie sans titre de séjour : la règle des 90 jours sur 180",
-    "sintesi": "Celui qui vient en Italie pour un court séjour dans l'espace Schengen peut en principe rester au maximum 90 jours sur toute période de 180 jours : on compte à rebours 180 jours à partir de chaque jour de présence et le total ne doit pas dépasser 90. Pour rester plus longtemps, il faut un titre de séjour (titolo di soggiorno) ou un visa adapté.",
+    "sintesi": "Cela concerne les ressortissants hors UE (pas les citoyens de l'UE). Pour un court séjour dans l'espace Schengen, on peut en principe rester au maximum 90 jours sur toute période de 180 : en remontant depuis chaque jour de présence, le total ne doit pas dépasser 90. Au-delà, il faut un titre de séjour ou un visa adapté.",
     "perche": "Le calcul est glissant et inclut tous les pays Schengen : celui qui alterne séjours en Toscane et ailleurs dépasse la limite sans s'en apercevoir."
    },
    "nl": {
     "titolo": "Hoe lang mag ik zonder verblijfsvergunning in Italië blijven: de 90-in-180-dagenregel",
-    "sintesi": "Wie voor een kort verblijf in het Schengengebied naar Italië komt, mag in de regel maximaal 90 dagen verblijven in een willekeurige periode van 180 dagen: vanaf elke verblijfsdag wordt 180 dagen teruggeteld en het totaal mag niet boven 90 uitkomen. Voor een langer verblijf zijn een verblijfstitel (titolo di soggiorno) of een geschikt visum nodig.",
+    "sintesi": "Dit geldt voor niet-EU-burgers (niet voor EU-burgers). Voor een kort verblijf in het Schengengebied mag u in beginsel hoogstens 90 dagen binnen elke periode van 180 dagen blijven: terugtellend vanaf elke verblijfsdag mag het totaal niet boven 90 komen. Wie langer wil blijven, heeft een passende vergunning of visum nodig.",
     "perche": "De telling is meelopend en omvat alle Schengenlanden: wie wisselt tussen verblijf in Toscane en elders, overschrijdt de grens zonder het te merken."
    }
   },
@@ -1131,20 +1132,20 @@
    "h": "6a775621684a"
   },
   "successione-dichiarazione-12-mesi": {
-   "h": "09c9a49d4ea4",
+   "h": "9fd5094e8a8a",
    "de": {
     "titolo": "Erbfall: die Erbschaftserklärung innerhalb von 12 Monaten",
-    "sintesi": "Die Erben reichen die Erbschaftserklärung (dichiarazione di successione) bei der Steuerbehörde (Agenzia delle Entrate) innerhalb von 12 Monaten nach Eröffnung des Erbfalls ein (in der Regel das Todesdatum).",
+    "sintesi": "Die Erben reichen die Erbschaftserklärung binnen 12 Monaten nach Eröffnung der Erbfolge (in der Regel dem Todestag) beim Finanzamt ein. Keine Pflicht besteht, wenn nur Ehepartner und Verwandte in gerader Linie erben, der Aktivnachlass 100.000 € nicht übersteigt und keine Immobilien oder Immobilienrechte dazugehören.",
     "perche": "Auch im Trauerfall bleiben die steuerlichen Fristen bestehen: Ein Notar (notaio) oder Steuerberater (commercialista) kann helfen, vor allem bei Vermögen in mehreren Ländern."
    },
    "fr": {
     "titolo": "Succession : la déclaration dans les 12 mois",
-    "sintesi": "Les héritiers déposent la déclaration de succession (dichiarazione di successione) auprès de l'administration fiscale (Agenzia delle Entrate) dans les 12 mois suivant l'ouverture de la succession (en principe la date du décès).",
+    "sintesi": "Les héritiers déposent la déclaration de succession auprès de l'administration fiscale dans les 12 mois de l'ouverture de la succession (en général la date du décès). Il n'y a pas d'obligation si l'héritage revient uniquement au conjoint et aux parents en ligne directe, que l'actif ne dépasse pas 100 000 € et ne comprend ni immeubles ni droits immobiliers.",
     "perche": "En cas de deuil, les échéances fiscales demeurent : un notaire (notaio) ou un expert-comptable (commercialista) peut aider, surtout avec des biens situés dans plusieurs pays."
    },
    "nl": {
     "titolo": "Erfenis: de aangifte binnen 12 maanden",
-    "sintesi": "De erfgenamen dienen de aangifte van nalatenschap (dichiarazione di successione) in bij de belastingdienst (Agenzia delle Entrate) binnen 12 maanden na de opening van de nalatenschap (in de regel de datum van overlijden).",
+    "sintesi": "De erfgenamen dienen de aangifte van nalatenschap binnen 12 maanden na het openvallen ervan (meestal de overlijdensdatum) in bij de belastingdienst. Dat hoeft niet als alleen de echtgenoot en bloedverwanten in rechte lijn erven, het actief niet meer dan €100.000 is en er geen onroerend goed of rechten daarop bij zijn.",
     "perche": "Ook bij een sterfgeval blijven de fiscale termijnen bestaan: een notaris (notaio) of belastingadviseur (commercialista) kan helpen, vooral bij bezittingen in meerdere landen."
    }
   },
@@ -1185,39 +1186,39 @@
    }
   },
   "visto-residenza-elettiva": {
-   "h": "46103d160cbf",
+   "h": "f178ea63970c",
    "de": {
     "titolo": "Wie funktioniert die «gewählte Residenz» (residenza elettiva: Visum und Aufenthaltstitel für Menschen mit Kapitaleinkünften)?",
     "sintesi": "Es ist ein nationales Visum (Typ D) für Nicht-EU-Bürger, die in Italien nicht arbeiten wollen und über stabile eigene Mittel verfügen: Das Konsulat in Santiago nennt mindestens 31.000 € pro Jahr für den Antragsteller, zusätzlich zu einer Unterkunft in Italien und einem Hinflugticket.",
-    "perche": "Mit diesem Visum darf man in Italien nicht arbeiten, nach Auskunft vieler Konsulate nicht einmal aus der Ferne für ausländische Kunden: Das merkt man zu spät."
+    "perche": "Das Visum für den gewählten Wohnsitz erlaubt keine Erwerbstätigkeit: Wer auf Arbeitseinkommen setzt, auch aus selbstständiger Arbeit, merkt spät, dass es für die Voraussetzungen nicht zählt."
    },
    "fr": {
     "titolo": "Comment fonctionne la résidence élective (residenza elettiva : visa et titre de séjour pour qui vit de ses revenus) ?",
     "sintesi": "C'est un visa national (type D) pour des citoyens hors UE qui n'entendent pas travailler en Italie et justifient de ressources propres stables : le consulat de Santiago indique au moins 31 000 € par an pour le demandeur, en plus d'un logement en Italie et d'un billet aller.",
-    "perche": "Avec ce visa, on ne peut pas travailler en Italie, pas même à distance pour des clients étrangers selon de nombreux consulats : on le découvre tard."
+    "perche": "Le visa de résidence élective ne permet pas de travailler : ceux qui comptent sur des revenus d'activité, même indépendante, découvrent tard qu'ils ne comptent pas pour les conditions."
    },
    "nl": {
     "titolo": "Hoe werkt de «gekozen verblijfplaats» (residenza elettiva: visum en vergunning voor wie van inkomsten uit vermogen leeft)?",
     "sintesi": "Het is een nationaal visum (type D) voor niet-EU-burgers die niet in Italië willen werken en stabiele eigen middelen aantonen: het consulaat in Santiago noemt minstens 31.000 € per jaar voor de aanvrager, naast huisvesting in Italië en een ticket voor de heenreis.",
-    "perche": "Met dit visum mag men in Italië niet werken, volgens veel consulaten zelfs niet op afstand voor buitenlandse klanten: dat ontdekt men te laat."
+    "perche": "Met het visum voor verblijf op eigen middelen mag u niet werken: wie op inkomen uit werk rekent, ook als zelfstandige, merkt laat dat dat niet meetelt."
    }
   },
   "ztl-firenze-orari": {
-   "h": "6915084bc2e7",
+   "h": "7f36e9144b14",
    "de": {
     "titolo": "Wann ist die ZTL (Zone mit eingeschränktem Verkehr) im Zentrum von Florenz aktiv?",
     "sintesi": "In den Sektoren A, B und O des Zentrums ist die ZTL montags bis freitags von 7:30 bis 20:00 Uhr und samstags von 7:30 bis 16:00 Uhr aktiv. Vom ersten Donnerstag im April bis zum ersten Sonntag im Oktober gibt es zusätzlich die nächtliche Sommer-ZTL, die auf alle fünf Sektoren (A, B, O, F und G) ausgedehnt ist.",
-    "perche": "Die ZTL-Zeiten ändern sich zwischen Sommer und Winter und nachts: Wer zur falschen Zeit einfährt, zahlt für jede Zufahrt (varco) ein Bußgeld."
+    "perche": "Die ZTL-Zeiten ändern sich zwischen Sommer und Winter sowie nachts: Wer zur falschen Zeit einfährt, zahlt ein Bußgeld."
    },
    "fr": {
     "titolo": "Quand la ZTL (zone à trafic limité) du centre de Florence est-elle active ?",
     "sintesi": "Dans les secteurs A, B et O du centre, la ZTL est active du lundi au vendredi de 7 h 30 à 20 h 00 et le samedi de 7 h 30 à 16 h 00. Du premier jeudi d'avril au premier dimanche d'octobre, il y a aussi la ZTL nocturne d'été, étendue aux cinq secteurs (A, B, O, F et G).",
-    "perche": "Les horaires de la ZTL changent entre été et hiver et la nuit : entrer à la mauvaise heure coûte une amende par portique (varco)."
+    "perche": "Les horaires de la ZTL changent entre l'été et l'hiver et la nuit : entrer au mauvais moment coûte une amende."
    },
    "nl": {
     "titolo": "Wanneer is de ZTL (zone met beperkt verkeer) in het centrum van Florence actief?",
     "sintesi": "In de sectoren A, B en O van het centrum is de ZTL actief van maandag tot en met vrijdag van 7:30 tot 20:00 uur en op zaterdag van 7:30 tot 16:00 uur. Van de eerste donderdag van april tot de eerste zondag van oktober is er ook de nachtelijke zomer-ZTL, uitgebreid tot alle vijf de sectoren (A, B, O, F en G).",
-    "perche": "De ZTL-tijden verschillen tussen zomer en winter en 's nachts: wie op het verkeerde uur binnenrijdt, krijgt een boete per doorgang (varco)."
+    "perche": "De ZTL-tijden verschillen tussen zomer en winter en ’s nachts: op het verkeerde moment binnenrijden kost een boete."
    }
   },
   "ztl-permesso-residenti": {
@@ -1236,6 +1237,24 @@
     "titolo": "Ik woon in het historische centrum van Florence: hoe krijg ik de ZTL-vergunning als inwoner of als gedomicilieerde?",
     "sintesi": "Door een ZTL-vergunningsteken (contrassegno ZTL) aan te vragen bij Servizi alla Strada, online via het platform servizionline.serviziallastrada.it of aan het loket. Er zijn tekens voor inwoners (residenti) en voor gedomicilieerden (domiciliati) in de ZTL.",
     "perche": "De inwonersvergunning komt niet vanzelf met de inschrijving: ze moet worden aangevraagd, en men heeft een auto op eigen naam of met gedocumenteerd gebruik nodig."
+   }
+  },
+  "crisi-sesto-mese-shock-culturale": {
+   "h": "dd66ab689228",
+   "de": {
+    "titolo": "Kulturschock: ein nützliches Modell, keine Frist",
+    "sintesi": "Die «Krise des sechsten Monats» geht auf das Modell der U-Kurve zurück: Lysgaard (1955) stellte die größten Schwierigkeiten nach den ersten sechs Monaten und vor Ablauf von anderthalb Jahren fest. Studien, die dieselben Personen über längere Zeit begleiten, bestätigen jedoch keine Regel: Bei japanischen Studierenden waren die Probleme bei der Ankunft am größten; von rund 2.500 jugendlichen Austauschschülern zeigten nur 4,9 % diese Kurve. Wenn das Unwohlsein belastet oder anhält, suchen Sie Hilfe bei einem Arzt oder Psychologen.",
+    "perche": "Das Modell nennt eine Spanne von Monaten, gilt aber nicht für alle: Manche haben sofort Mühe, andere erst später."
+   },
+   "fr": {
+    "titolo": "Choc culturel : un modèle utile, pas une échéance",
+    "sintesi": "La « crise du sixième mois » renvoie au modèle de la courbe en U : Lysgaard (1955) a relevé les plus grandes difficultés après les six premiers mois et avant un an et demi. Les études qui suivent les mêmes personnes dans le temps ne confirment pourtant pas de règle : chez des étudiants japonais, les problèmes étaient maximaux à l'arrivée ; sur environ 2 500 adolescents en échange, seuls 4,9 % suivaient cette courbe. Si le mal-être pèse ou dure, demandez l'aide d'un médecin ou d'un psychologue.",
+    "perche": "Le modèle indique une plage de mois, mais elle ne vaut pas pour tous : certains peinent tout de suite, d'autres plus tard."
+   },
+   "nl": {
+    "titolo": "Cultuurschok: een nuttig model, geen deadline",
+    "sintesi": "De ‘crisis van de zesde maand’ verwijst naar het model van de U-curve: Lysgaard (1955) zag de grootste moeilijkheden na de eerste zes maanden en vóór anderhalf jaar. Studies die dezelfde mensen in de tijd volgen, bevestigen echter geen regel: bij Japanse studenten waren de problemen het grootst bij aankomst; van ongeveer 2.500 tieners op uitwisseling liet maar 4,9% die curve zien. Weegt het onbehagen zwaar of houdt het aan, vraag dan hulp aan een arts of psycholoog.",
+    "perche": "Het model wijst een periode van maanden aan, maar dat geldt niet voor iedereen: sommigen hebben het meteen moeilijk, anderen later."
    }
   }
  }
