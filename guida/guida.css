@@ -203,3 +203,17 @@
 .g-2027 p{margin:0;font-size:15px}
 .g-src a{min-width:0;overflow-wrap:anywhere}
 .g-src a span{min-width:0}
+
+/* v2.1.0: risposta, cosa fare, dettagli apribili */
+.g-h3{font-size:22px;margin:22px 0 8px;color:var(--cipresso)}
+.g-breve,.g-det{padding:0;margin:18px auto 0 0;max-width:760px}
+.g-do{margin:0;padding-left:22px}.g-do li{margin:0 0 6px}
+.g-dl{margin:16px 0 0;border-top:1px solid #e4dccd}
+.g-dl div{display:grid;grid-template-columns:130px 1fr;gap:10px;padding:10px 0;border-bottom:1px solid #e4dccd}
+.g-dl dt{font-weight:700}.g-dl dd{margin:0}
+.g-av{margin:14px 0 0;padding:12px 16px;border-left:3px solid var(--oro);background:#FBF7F0}
+.g-det details{border:1px solid #e4dccd;border-radius:var(--r);margin:0 0 8px;background:#fff}
+.g-det summary{cursor:pointer;padding:13px 16px;font-weight:600;min-height:44px}
+.g-det details>p,.g-det details>ul{margin:0 16px 12px;font-size:16px}
+.g-det details>ul{padding-left:20px}.g-det li{margin:0 0 6px}
+@media(max-width:560px){.g-dl div{grid-template-columns:1fr;gap:2px}}
