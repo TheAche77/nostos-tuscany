@@ -12,7 +12,7 @@
 .g-dark .eyebrow{color:var(--oro)}.g-dark a{color:var(--oro)}.g-dark .lede{color:#DCD3C3}
 .g-note{font-size:15px;color:var(--mute);margin:10px 0 0}
 .g-dark .g-note{color:#CFC6B5}
-.g-badge{display:inline-flex;align-items:center;gap:6px;font-size:13px;font-weight:600;letter-spacing:.02em;padding:4px 10px;border-radius:999px;background:var(--avorio2);color:var(--cipresso);white-space:nowrap}
+.g-badge{display:inline-flex;align-items:center;gap:6px;font-size:13px;font-weight:600;letter-spacing:.02em;padding:4px 10px;border-radius:999px;background:var(--avorio2);color:var(--cipresso);white-space:normal;max-width:100%}
 .g-badge.nv{background:#F3DCCF;color:#7A2E17}
 .g-badge.ok{background:#DDE7D6;color:#24401F}
 .g-badge.pro{background:#2F3B2F;color:#F6EFE4}
