@@ -135,7 +135,7 @@
     if (LANG === "it") {
       if (p === "imprenditore") {
         return [
-          { tag: "IN ITER · 2027", title: "Exit Tax 2027 e divieto di cumulo Flat Tax / Impatriati", desc: "Dal 1° gennaio 2027 è vietato il cumulo tra impatriati e flat tax neo-residenti; la nuova Exit Tax nel DDL Bilancio 2027 (clausola anti-triangolazione 4 anni) è in iter parlamentare e va verificata dopo la Gazzetta Ufficiale." },
+          { tag: "LEGGE · 2027", title: "Exit Tax 2027 e divieto di cumulo Flat Tax / Impatriati", desc: "Dal 1° gennaio 2027 è vietato il cumulo tra impatriati e flat tax neo-residenti; l'exit tax per le persone fisiche è legge (L. 30 dicembre 2026, n. 242, art. 1, comma 73, nuovo art. 307-bis TUIR): solo verso Paesi black list fuori SEE, almeno 8 anni su 10 e almeno 2 mln € di redditi latenti. Da verificare con un commercialista." },
           { tag: "PRIVACY · ART. 10", title: "Investor Visa (MIMIT) e documenti penali", desc: "Per il visto investitori i certificati del casellario giudiziale (art. 10 GDPR) vanno trasmessi direttamente allo studio legale abilitato, mai tramite moduli web o email generiche." }
         ];
       }
@@ -158,7 +158,7 @@
     } else {
       if (p === "imprenditore") {
         return [
-          { tag: "PENDING · 2027", title: "2027 Exit Tax (in progress) & No Flat-Tax / Impatriati Stacking", desc: "From Jan 1, 2027 stacking Impatriati and Flat-Tax regimes is barred; the proposed 2027 Budget Bill Exit Tax (4-year anti-triangulation rule) is pending parliamentary passage and must be verified once gazetted." },
+          { tag: "LAW · 2027", title: "2027 Exit Tax & No Flat-Tax / Impatriati Stacking", desc: "From Jan 1, 2027 stacking Impatriati and Flat-Tax regimes is barred; the individual exit tax is law (Law no. 242 of 30 December 2026, art. 1, paragraph 73, new art. 307-bis): only moves to black-list countries outside the EEA, at least 8 of 10 years and at least €2m of latent income. Check with an accountant." },
           { tag: "PRIVACY · ART. 10", title: "Investor Visa (MIMIT) & Criminal Record Checks", desc: "Criminal background certificates (GDPR Art. 10) for Investor Visa applications must go directly to your licensed Italian immigration lawyer — never through generic web forms." }
         ];
       }
