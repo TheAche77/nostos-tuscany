@@ -862,20 +862,20 @@
    }
   },
   "regime-forfettario": {
-   "h": "b32ed6b14fcf",
+   "h": "1a8931737134",
    "de": {
     "titolo": "Wie funktioniert die Pauschalbesteuerung (regime forfettario), wenn ich in Italien eine Mehrwertsteuernummer eröffne?",
-    "sintesi": "Es ist eine begünstigte Regelung für natürliche Personen mit Erlösen oder Honoraren von bis zu 85.000 € im Vorjahr: Es gilt eine Ersatzsteuer (imposta sostitutiva) von 15 % (5 % in den ersten fünf Jahren einer neuen Tätigkeit, unter bestimmten Voraussetzungen) auf das mit einem Rentabilitätskoeffizienten berechnete Einkommen.",
+    "sintesi": "Es ist eine begünstigte Regelung für natürliche Personen. Ab dem 1. Januar 2027 steigt die Grenze für Erlöse oder Honorare des Vorjahres für die Einkommensteuer und die regionalen und kommunalen Zuschläge von 85.000 € auf 100.000 € (Gesetz Nr. 242 vom 30. Dezember 2026, Art. 1, Absatz 30). Es gilt eine Ersatzsteuer (imposta sostitutiva) von 15 % (5 % in den ersten fünf Jahren einer neuen Tätigkeit, unter bestimmten Voraussetzungen) auf das mit einem Rentabilitätskoeffizienten berechnete Einkommen. Die Regelung endet noch im selben Jahr, wenn die Erlöse oder Honorare 115.000 € für die Einkommensteuer und 100.000 € für die Mehrwertsteuer übersteigen. Lassen Sie Ihren Fall von einem Steuerberater (commercialista) prüfen.",
     "perche": "Die Pauschalregelung hat Umsatzgrenzen und Ausschlussgründe, die Zuziehende mit einer Auslandstätigkeit oft nicht kennen."
    },
    "fr": {
     "titolo": "Comment fonctionne le régime forfaitaire (regime forfettario) si j'ouvre un numéro de TVA (partita IVA) en Italie ?",
-    "sintesi": "C'est un régime avantageux pour les personnes physiques dont les recettes ou honoraires de l'année précédente ne dépassent pas 85 000 € : on applique un impôt de substitution (imposta sostitutiva) de 15 % (5 % pendant les cinq premières années d'une nouvelle activité, sous certaines conditions) sur le revenu calculé avec un coefficient de rentabilité.",
+    "sintesi": "C'est un régime avantageux pour les personnes physiques. À partir du 1er janvier 2027, pour l'impôt sur le revenu et les taxes additionnelles régionales et communales, le plafond de recettes ou d'honoraires de l'année précédente passe de 85 000 € à 100 000 € (loi n° 242 du 30 décembre 2026, art. 1, alinéa 30). On applique un impôt de substitution (imposta sostitutiva) de 15 % (5 % pendant les cinq premières années d'une nouvelle activité, sous certaines conditions) sur le revenu calculé avec un coefficient de rentabilité. Le régime cesse dès l'année même si les recettes ou honoraires dépassent 115 000 € pour l'impôt sur le revenu et 100 000 € pour la TVA. Faites vérifier votre cas par un expert-comptable (commercialista).",
     "perche": "Le régime forfaitaire a des plafonds de recettes et des causes d'exclusion que celui qui arrive avec une activité étrangère ignore souvent."
    },
    "nl": {
     "titolo": "Hoe werkt de forfaitaire regeling (regime forfettario) als ik in Italië een btw-nummer (partita IVA) open?",
-    "sintesi": "Het is een gunstige regeling voor natuurlijke personen met omzet of honoraria tot 85.000 € in het voorgaande jaar: er geldt een vervangende belasting (imposta sostitutiva) van 15 % (5 % in de eerste vijf jaar van een nieuwe activiteit, onder bepaalde voorwaarden) op het inkomen dat met een winstgevendheidscoëfficiënt wordt berekend.",
+    "sintesi": "Het is een gunstige regeling voor natuurlijke personen. Vanaf 1 januari 2027 stijgt de grens voor omzet of honoraria van het voorgaande jaar voor de inkomstenbelasting en de regionale en gemeentelijke toeslagen van 85.000 € naar 100.000 € (wet nr. 242 van 30 december 2026, art. 1, lid 30). Er geldt een vervangende belasting (imposta sostitutiva) van 15 % (5 % in de eerste vijf jaar van een nieuwe activiteit, onder bepaalde voorwaarden) op het inkomen dat met een winstgevendheidscoëfficiënt wordt berekend. De regeling eindigt nog in hetzelfde jaar als de omzet of honoraria meer bedragen dan 115.000 € voor de inkomstenbelasting en 100.000 € voor de btw. Laat uw situatie controleren door een accountant (commercialista).",
     "perche": "De forfaitaire regeling kent omzetgrenzen en uitsluitingsgronden die wie met een buitenlandse activiteit aankomt vaak niet kent."
    }
   },
