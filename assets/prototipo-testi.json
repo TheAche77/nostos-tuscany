@@ -1,0 +1,561 @@
+{
+ "_nota": "Testi del prototipo v2.2 (offline). Ogni testo è una PROPOSTA PER ALIN. Per cambiare i testi basta modificare questo file: il codice legge da qui. Fonte delle proposte: /workspace/nostos-personas/studio-personas-funnel.md (20 personas). Il sito dà del Lei.",
+ "ui": {
+  "it": {
+   "eyebrow": "Il passo successivo",
+   "proto": "Prototipo offline · testi proposti, da approvare",
+   "primary": "Prenoti un colloquio",
+   "secondarySelf": "Veda gli abbonamenti",
+   "secondaryAppt": "Veda i livelli di abbonamento",
+   "profileLabel": "Il Suo profilo",
+   "profileAuto": "dedotto da questa pagina",
+   "profileChosen": "scelto da Lei",
+   "change": "Cambi profilo",
+   "choose": "Scelga il profilo più vicino al Suo",
+   "generic": "Non so ancora",
+   "how": "Videochiamata, chiamata o incontro di persona: sceglie Lei.",
+   "brief": "Prima dell'incontro il referente riceve un riepilogo del Suo caso, così non deve ripetere tutto.",
+   "source": "Da questa pagina",
+   "chatOpen": "Assistente",
+   "chatTitle": "Assistente Nostos",
+   "chatSoon": "Spazio riservato al futuro assistente del sito. Non è ancora attivo.",
+   "chatBody": "Quando sarà attivo, risponderà citando le schede verificate della guida e potrà proporLe un colloquio. Fino ad allora può prenotare direttamente un colloquio.",
+   "chatCta": "Prenoti un colloquio",
+   "chatClose": "Chiudi",
+   "header": "Prenoti un colloquio",
+   "emerg": "In caso di emergenza chiami il 112."
+  },
+  "en": {
+   "eyebrow": "Your next step",
+   "proto": "Offline prototype · proposed copy, pending approval",
+   "primary": "Book a call",
+   "secondarySelf": "See memberships",
+   "secondaryAppt": "See membership levels",
+   "profileLabel": "Your profile",
+   "profileAuto": "inferred from this page",
+   "profileChosen": "chosen by you",
+   "change": "Change profile",
+   "choose": "Choose the profile closest to yours",
+   "generic": "Not sure yet",
+   "how": "Video call, phone call or in-person meeting: you choose.",
+   "brief": "Before the meeting, your coordinator receives a brief of your case, so you don't have to repeat everything.",
+   "source": "From this page",
+   "chatOpen": "Assistant",
+   "chatTitle": "Nostos Assistant",
+   "chatSoon": "Space reserved for the future site assistant. Not active yet.",
+   "chatBody": "Once active, it will answer by citing the verified guide cards and can offer you a call. Until then, you can book a call directly.",
+   "chatCta": "Book a call",
+   "chatClose": "Close",
+   "header": "Book a call",
+   "emerg": "In an emergency, call 112."
+  }
+ },
+ "generico": {
+  "percorso": "colloquio",
+  "it": {
+   "titolo": "Vuole fare il punto con un referente in Toscana?",
+   "testo": "Ci racconti dove si trova nel Suo trasferimento. Le proponiamo un colloquio e arriviamo preparati sul Suo caso.",
+   "cta": "Prenoti un colloquio"
+  },
+  "en": {
+   "titolo": "Would you like to talk it through with a coordinator in Tuscany?",
+   "testo": "Tell us where you are in your move. We will suggest a call and arrive prepared for your case.",
+   "cta": "Book a call"
+  }
+ },
+ "personas": [
+  {
+   "id": "grande-patrimonio",
+   "percorso": "colloquio",
+   "livello": "patrimonio",
+   "it": {
+    "nome": "Grande patrimonio / flat tax neo-residenti",
+    "titolo": "Patrimonio, flat tax e casa: un unico regista in Toscana",
+    "testo": "Se desidera, un referente può fare il punto con Lei su tempi della residenza, professionisti da coordinare e casa, prima di prendere impegni.",
+    "cta": "Prenoti un colloquio riservato"
+   },
+   "en": {
+    "nome": "Large estate / new-resident flat tax",
+    "titolo": "Wealth, flat tax and home: one coordinator in Tuscany",
+    "testo": "If you wish, a coordinator can review with you the timing of residence, the professionals to coordinate and the property, before you commit.",
+    "cta": "Book a confidential call"
+   }
+  },
+  {
+   "id": "seconda-casa-casale",
+   "percorso": "colloquio",
+   "livello": "essenziale-plus",
+   "it": {
+    "nome": "Seconda casa / casale",
+    "titolo": "Prima di versare una caparra, faccia verificare il passaggio",
+    "testo": "Un referente può rivedere con Lei i punti da controllare su annuncio, compromesso e conformità, e coordinare le figure tecniche.",
+    "cta": "Prenoti una videochiamata di verifica"
+   },
+   "en": {
+    "nome": "Second home / farmhouse",
+    "titolo": "Before you pay a deposit, have the step checked",
+    "testo": "A coordinator can review with you what to check in the listing, the preliminary contract and compliance, and coordinate the technical professionals.",
+    "cta": "Book a verification video call"
+   }
+  },
+  {
+   "id": "pensionato-usa",
+   "percorso": "colloquio",
+   "livello": "essenziale-plus",
+   "it": {
+    "nome": "Pensionato USA",
+    "titolo": "Pensione USA e vita in Toscana: prepari l'arrivo con un referente",
+    "testo": "Visto per residenza elettiva, sanità del primo anno e scadenze: un colloquio per mettere in ordine i passaggi.",
+    "cta": "Prenoti il Suo colloquio di arrivo"
+   },
+   "en": {
+    "nome": "US retiree",
+    "titolo": "US pension and life in Tuscany: prepare your arrival with a coordinator",
+    "testo": "Elective residence visa, first-year healthcare and deadlines: one call to put the steps in order.",
+    "cta": "Book your arrival call"
+   }
+  },
+  {
+   "id": "pensionato-uk",
+   "percorso": "colloquio",
+   "livello": "essenziale-plus",
+   "it": {
+    "nome": "Pensionato UK",
+    "titolo": "Dopo la Brexit, un referente per permesso, sanità e giorni di presenza",
+    "testo": "Un colloquio per capire quali regole valgono per Lei e quali scadenze anticipare.",
+    "cta": "Prenoti un colloquio con un referente"
+   },
+   "en": {
+    "nome": "UK retiree",
+    "titolo": "After Brexit, a coordinator for permit, healthcare and days of stay",
+    "testo": "One call to understand which rules apply to you and which deadlines to plan ahead.",
+    "cta": "Book a call with a coordinator"
+   }
+  },
+  {
+   "id": "pensionato-ue",
+   "percorso": "self-serve",
+   "livello": "essenziale",
+   "it": {
+    "nome": "Pensionato UE",
+    "titolo": "Pensione UE, residenza e modulo S1: parta con il livello Essenziale",
+    "testo": "Può vedere gli abbonamenti e scegliere da solo. Se preferisce parlarne, prenoti un colloquio.",
+    "cta": "Prenoti un colloquio"
+   },
+   "en": {
+    "nome": "EU retiree",
+    "titolo": "EU pension, residence and S1 form: start with the Essential level",
+    "testo": "You can view the memberships and choose yourself. If you prefer to talk it through, book a call.",
+    "cta": "Book a call"
+   }
+  },
+  {
+   "id": "remoto-extra-ue",
+   "percorso": "colloquio",
+   "livello": "essenziale-plus",
+   "it": {
+    "nome": "Lavoro remoto extra UE / nomade digitale",
+    "titolo": "Visto, residenza fiscale e partita IVA: metta in fila i passaggi",
+    "testo": "Un colloquio per capire l'ordine giusto tra visto, codice fiscale, residenza e fisco.",
+    "cta": "Prenoti un colloquio sul Suo arrivo"
+   },
+   "en": {
+    "nome": "Non-EU remote worker / digital nomad",
+    "titolo": "Visa, tax residence and VAT number: put the steps in order",
+    "testo": "One call to understand the right order of visa, tax code, residence and taxes.",
+    "cta": "Book a call about your arrival"
+   }
+  },
+  {
+   "id": "remoto-ue",
+   "percorso": "self-serve",
+   "livello": "essenziale",
+   "it": {
+    "nome": "Lavoro remoto / freelance UE",
+    "titolo": "Lavora da remoto per l'estero? Parta con il livello Essenziale",
+    "testo": "Può vedere gli abbonamenti e scegliere da solo. Se preferisce parlarne, prenoti un colloquio.",
+    "cta": "Prenoti un colloquio"
+   },
+   "en": {
+    "nome": "EU remote worker / freelancer",
+    "titolo": "Working remotely for abroad? Start with the Essential level",
+    "testo": "You can view the memberships and choose yourself. If you prefer to talk it through, book a call.",
+    "cta": "Book a call"
+   }
+  },
+  {
+   "id": "imprenditore-ricettivo",
+   "percorso": "colloquio",
+   "livello": "patrimonio",
+   "it": {
+    "nome": "Imprenditore ricettivo / agriturismo / B&B",
+    "titolo": "Prima di acquistare, verifichi cosa può diventare l'immobile",
+    "testo": "Un colloquio per capire quali verifiche servono prima di un progetto di B&B, locazione turistica o agriturismo.",
+    "cta": "Prenoti un colloquio sul progetto"
+   },
+   "en": {
+    "nome": "Hospitality entrepreneur / agriturismo / B&B",
+    "titolo": "Before buying, check what the property can become",
+    "testo": "One call to understand which checks are needed before a B&B, short-let or agriturismo project.",
+    "cta": "Book a call about the project"
+   }
+  },
+  {
+   "id": "famiglia-scolare",
+   "percorso": "colloquio",
+   "livello": "famiglia",
+   "it": {
+    "nome": "Famiglia con figli in età scolare",
+    "titolo": "Scuola, pediatra e casa: un piano per tutta la famiglia",
+    "testo": "Un colloquio per costruire con Lei il calendario di scuola, iscrizioni e salute dei figli.",
+    "cta": "Prenoti una videochiamata per la famiglia"
+   },
+   "en": {
+    "nome": "Family with school-age children",
+    "titolo": "School, pediatrician and home: one plan for the whole family",
+    "testo": "One call to build with you the calendar of school, enrolments and your children's healthcare.",
+    "cta": "Book a family video call"
+   }
+  },
+  {
+   "id": "discendente-italiani",
+   "percorso": "colloquio",
+   "livello": "essenziale-plus",
+   "it": {
+    "nome": "Discendente di italiani",
+    "titolo": "Cittadinanza per discendenza: capisca quali regole valgono per la Sua linea",
+    "testo": "Un colloquio per fare il punto su documenti, tempi e passaggi successivi.",
+    "cta": "Prenoti un colloquio"
+   },
+   "en": {
+    "nome": "Descendant of Italians",
+    "titolo": "Citizenship by descent: understand which rules apply to your line",
+    "testo": "One call to review documents, timing and next steps.",
+    "cta": "Book a call"
+   }
+  },
+  {
+   "id": "coniuge-partner-italiano",
+   "percorso": "colloquio",
+   "livello": "essenziale",
+   "it": {
+    "nome": "Coniuge o partner di italiano/UE",
+    "titolo": "Trasferirsi con il proprio partner: il percorso giusto per voi",
+    "testo": "Un colloquio per capire quali passaggi riguardano Lei e in quale ordine.",
+    "cta": "Prenoti un colloquio"
+   },
+   "en": {
+    "nome": "Spouse or partner of an Italian/EU citizen",
+    "titolo": "Moving with your partner: the right route for you",
+    "testo": "One call to understand which steps apply to you and in which order.",
+    "cta": "Book a call"
+   }
+  },
+  {
+   "id": "coppia-lgbtq",
+   "percorso": "colloquio",
+   "livello": "essenziale",
+   "it": {
+    "nome": "Coppia LGBTQ+",
+    "titolo": "Un colloquio riservato per orientarsi",
+    "testo": "Se desidera, un referente può fare il punto con Lei su documenti, sanità e vita quotidiana, con discrezione.",
+    "cta": "Prenoti un colloquio riservato"
+   },
+   "en": {
+    "nome": "LGBTQ+ couple",
+    "titolo": "A confidential call to find your bearings",
+    "testo": "If you wish, a coordinator can review documents, healthcare and daily life with you, discreetly.",
+    "cta": "Book a confidential call"
+   }
+  },
+  {
+   "id": "studente-ricercatore",
+   "percorso": "self-serve",
+   "livello": "essenziale",
+   "it": {
+    "nome": "Studente / ricercatore",
+    "titolo": "I primi giorni in Toscana: permesso, codice fiscale e casa",
+    "testo": "Trova gli strumenti gratuiti qui sul sito. Se preferisce parlarne, prenoti un colloquio.",
+    "cta": "Prenoti un colloquio"
+   },
+   "en": {
+    "nome": "Student / researcher",
+    "titolo": "Your first days in Tuscany: permit, tax code and housing",
+    "testo": "You will find the free tools here on the site. If you prefer to talk it through, book a call.",
+    "cta": "Book a call"
+   }
+  },
+  {
+   "id": "lavoratore-ue",
+   "percorso": "self-serve",
+   "livello": "essenziale",
+   "it": {
+    "nome": "Lavoratore dipendente UE",
+    "titolo": "Residenza, sanità e lavoro: i primi passi del lavoratore UE",
+    "testo": "Può vedere gli abbonamenti e scegliere da solo. Se preferisce parlarne, prenoti un colloquio.",
+    "cta": "Prenoti un colloquio"
+   },
+   "en": {
+    "nome": "EU employee",
+    "titolo": "Residence, healthcare and work: first steps for an EU worker",
+    "testo": "You can view the memberships and choose yourself. If you prefer to talk it through, book a call.",
+    "cta": "Book a call"
+   }
+  },
+  {
+   "id": "impatriato-rientro",
+   "percorso": "colloquio",
+   "livello": "essenziale-plus",
+   "it": {
+    "nome": "Impatriato / rientro in Italia",
+    "titolo": "Rientrare in Italia: fisco, AIRE e residenza in ordine",
+    "testo": "Un colloquio per capire quali regimi e adempimenti riguardano il Suo rientro.",
+    "cta": "Prenoti un colloquio sul rientro"
+   },
+   "en": {
+    "nome": "Returnee to Italy",
+    "titolo": "Returning to Italy: taxes, AIRE and residence in order",
+    "testo": "One call to understand which regimes and obligations apply to your return.",
+    "cta": "Book a call about your return"
+   }
+  },
+  {
+   "id": "residente-con-problema",
+   "percorso": "colloquio",
+   "livello": "essenziale",
+   "it": {
+    "nome": "Già residente con un problema",
+    "titolo": "Un blocco con Questura, Comune, affitto o fisco?",
+    "testo": "Ci racconti il problema: un referente fa il punto con Lei e prepara i passaggi successivi.",
+    "cta": "Prenoti un colloquio"
+   },
+   "en": {
+    "nome": "Already resident with a problem",
+    "titolo": "Stuck with the Questura, town hall, lease or taxes?",
+    "testo": "Tell us the problem: a coordinator reviews it with you and prepares the next steps.",
+    "cta": "Book a call"
+   }
+  },
+  {
+   "id": "disabilita-malattia-cronica",
+   "percorso": "colloquio",
+   "livello": "essenziale-plus",
+   "it": {
+    "nome": "Disabilità o malattia cronica",
+    "titolo": "Continuità delle cure e servizi: un referente al Suo fianco",
+    "testo": "Un colloquio per capire quali servizi sanitari e quali passaggi organizzare vicino a dove vivrà.",
+    "cta": "Prenoti un colloquio"
+   },
+   "en": {
+    "nome": "Disability or chronic illness",
+    "titolo": "Continuity of care and services: a coordinator by your side",
+    "testo": "One call to understand which health services and steps to arrange near where you will live.",
+    "cta": "Book a call"
+   }
+  },
+  {
+   "id": "genitore-anziano",
+   "percorso": "colloquio",
+   "livello": "essenziale-plus",
+   "it": {
+    "nome": "Genitore anziano a carico",
+    "titolo": "Ricongiungimento di un genitore anziano: documenti e tempi",
+    "testo": "Un colloquio per fare il punto sui documenti richiesti e sull'ordine dei passaggi.",
+    "cta": "Prenoti un colloquio"
+   },
+   "en": {
+    "nome": "Dependent elderly parent",
+    "titolo": "Reunification of an elderly parent: documents and timing",
+    "testo": "One call to review the required documents and the order of the steps.",
+    "cta": "Book a call"
+   }
+  },
+  {
+   "id": "uscita-eredi-professionista",
+   "percorso": "colloquio",
+   "livello": "essenziale-plus",
+   "it": {
+    "nome": "Uscita, rientro, eredi e successione",
+    "titolo": "Lasciare l'Italia o gestire una successione dall'estero",
+    "testo": "Un colloquio per mettere in ordine adempimenti, documenti e professionisti da coinvolgere.",
+    "cta": "Prenoti un colloquio"
+   },
+   "en": {
+    "nome": "Leaving, heirs and succession",
+    "titolo": "Leaving Italy or handling an inheritance from abroad",
+    "testo": "One call to put obligations, documents and professionals in order.",
+    "cta": "Book a call"
+   }
+  },
+  {
+   "id": "corporate-relocation",
+   "percorso": "colloquio",
+   "livello": "aziende",
+   "it": {
+    "nome": "Azienda / HR (relocation)",
+    "titolo": "Trasferite collaboratori in Toscana?",
+    "testo": "Un incontro per capire le esigenze dei vostri collaboratori e come coordinare i passaggi.",
+    "cta": "Prenoti un incontro per la Sua azienda"
+   },
+   "en": {
+    "nome": "Company / HR (relocation)",
+    "titolo": "Relocating employees to Tuscany?",
+    "testo": "A meeting to understand your employees' needs and how to coordinate the steps.",
+    "cta": "Book a meeting for your company"
+   }
+  }
+ ],
+ "mappa": {
+  "_nota": "Da id scheda, slug articolo o slug strumento → persona. Se manca, si usano profili e servizio_nostos della scheda, poi parole chiave, poi 'generico'.",
+  "schede": {
+   "flat-tax-neo-residenti": "grande-patrimonio",
+   "visto-investitori": "grande-patrimonio",
+   "exit-tax-imprese": "grande-patrimonio",
+   "quadro-rw-beni-esteri": "grande-patrimonio",
+   "conformita-catastale-compravendita": "seconda-casa-casale",
+   "imposte-acquisto-casa": "seconda-casa-casale",
+   "seconda-casa-imu-non-residenti": "seconda-casa-casale",
+   "bonus-ristrutturazioni": "seconda-casa-casale",
+   "visto-residenza-elettiva": "pensionato-usa",
+   "pensione-estera-tassazione": "pensionato-usa",
+   "iscrizione-ssn-extra-ue-obbligatoria-o-volontaria": "pensionato-usa",
+   "ssn-iscrizione-volontaria-anno-solare": "pensionato-usa",
+   "conversione-patente-extra-ue-entro-un-anno": "pensionato-usa",
+   "soggiorno-breve-regola-90-180": "pensionato-uk",
+   "brexit-carta-soggiorno-britannici": "pensionato-uk",
+   "britannici-arrivati-dopo-2021": "pensionato-uk",
+   "regime-pensionati-esteri-7": "pensionato-ue",
+   "iscrizione-ssn-cittadino-ue": "pensionato-ue",
+   "visto-nomadi-digitali": "remoto-extra-ue",
+   "lavoro-remoto-per-datore-estero-residenza-fiscale": "remoto-extra-ue",
+   "permesso-nomade-digitale-questura-rinnovo": "remoto-extra-ue",
+   "certificato-a1-lavoro-remoto-ue": "remoto-ue",
+   "regime-forfettario": "remoto-ue",
+   "inps-gestione-separata": "remoto-ue",
+   "aprire-partita-iva": "remoto-ue",
+   "aprire-bb-bar-caffe-toscana-requisiti-costi": "imprenditore-ricettivo",
+   "agriturismo-toscana-requisiti": "imprenditore-ricettivo",
+   "scuole-internazionali-scelta": "famiglia-scolare",
+   "iscrizione-scuola-figli": "famiglia-scolare",
+   "figlio-non-parla-italiano-supporto-scuola": "famiglia-scolare",
+   "scegliere-pediatra": "famiglia-scolare",
+   "assegno-unico-figli": "famiglia-scolare",
+   "iscrizione-nido-infanzia-comunale": "famiglia-scolare",
+   "cittadinanza-per-discendenza-riforma-2025": "discendente-italiani",
+   "coniuge-straniero-di-cittadino-italiano": "coniuge-partner-italiano",
+   "ricongiungimento-familiare": "coniuge-partner-italiano",
+   "regime-patrimoniale-coniugi-stranieri": "coniuge-partner-italiano",
+   "permesso-per-studio": "studente-ricercatore",
+   "codice-fiscale-prima-di-partire": "studente-ricercatore",
+   "regime-impatriati": "impatriato-rientro",
+   "aire-iscrizione-90-giorni": "impatriato-rientro",
+   "rinnovo-permesso-90-giorni-prima": "residente-con-problema",
+   "errore-dati-o-blocco-pagamento-permesso-soggiorno": "residente-con-problema",
+   "perso-lavoro-permesso": "residente-con-problema",
+   "legge-104-assistenza-familiare": "disabilita-malattia-cronica",
+   "sanita-vicina-ospedali": "disabilita-malattia-cronica",
+   "diabete-sensori-microinfusori-toscana-centro": "disabilita-malattia-cronica",
+   "viaggiare-in-italia-sedia-a-rotelle": "disabilita-malattia-cronica",
+   "genitori-anziani-ricongiungimento": "genitore-anziano",
+   "visto-breve-visita-familiare-genitori-extra-ue": "genitore-anziano",
+   "successione-dichiarazione-12-mesi": "uscita-eredi-professionista",
+   "successione-straniero-legge-applicabile": "uscita-eredi-professionista",
+   "casa-ereditata-mutuo-sgombero-tenere-affittare-vendere": "uscita-eredi-professionista",
+   "lutto-dichiarazione-di-morte-24-ore": "uscita-eredi-professionista",
+   "chiusura-partita-iva-30-giorni": "uscita-eredi-professionista"
+  },
+  "profili": {
+   "famiglia-figli": "famiglia-scolare",
+   "pensionato": "pensionato-ue",
+   "studente": "studente-ricercatore",
+   "partita-iva": "remoto-ue",
+   "dipendente-remoto": "remoto-ue",
+   "imprenditore": "imprenditore-ricettivo",
+   "patrimonio": "grande-patrimonio"
+  },
+  "servizi": {
+   "patrimonio": "grande-patrimonio",
+   "famiglia": "famiglia-scolare",
+   "famiglia-patrimonio": "grande-patrimonio",
+   "casa-custodita": "seconda-casa-casale"
+  },
+  "strumenti": {
+   "acquisto-casa": "seconda-casa-casale",
+   "property-calculator": "seconda-casa-casale",
+   "annuncio-casa-anti-truffa": "seconda-casa-casale",
+   "deposito-prezzo-notaio": "seconda-casa-casale",
+   "interprete-al-rogito": "seconda-casa-casale",
+   "pensionati-s1": "pensionato-ue",
+   "budget-primo-anno": "pensionato-usa",
+   "kit-lavoro-remoto": "remoto-ue",
+   "calendario-scolastico-iscrizioni": "famiglia-scolare",
+   "coppie-miste": "coniuge-partner-italiano",
+   "verso-lungo-periodo-cittadinanza": "discendente-italiani",
+   "kit-uscita-rientro": "uscita-eredi-professionista",
+   "testamento-successione-internazionale": "uscita-eredi-professionista",
+   "disposizioni-anticipate-trattamento": "disabilita-malattia-cronica",
+   "visti-fisco": "remoto-extra-ue",
+   "visas-tax": "remoto-extra-ue",
+   "corsi-italiano-gratuiti": "studente-ricercatore"
+  },
+  "parole": [
+   [
+    "flat-tax-300k|neo-residenti|investor-visa|visto-investitori",
+    "grande-patrimonio"
+   ],
+   [
+    "acquist|comprare|rogito|preliminare|caparra|catastal|urbanistic|casale|vincolo|seconda-casa|imu|notaio",
+    "seconda-casa-casale"
+   ],
+   [
+    "britannic|brexit|-uk|uk-",
+    "pensionato-uk"
+   ],
+   [
+    "pension",
+    "pensionato-usa"
+   ],
+   [
+    "nomadi-digitali|nomade",
+    "remoto-extra-ue"
+   ],
+   [
+    "forfettario|partita-iva|lavoro-remoto|remoto",
+    "remoto-ue"
+   ],
+   [
+    "scuol|pediatr|figli|assegno-unico|nido|bambin",
+    "famiglia-scolare"
+   ],
+   [
+    "cittadinanza|jure-sanguinis|discendenza",
+    "discendente-italiani"
+   ],
+   [
+    "coniuge|partner|coppie|ricongiungimento-familiare",
+    "coniuge-partner-italiano"
+   ],
+   [
+    "stud|universit",
+    "studente-ricercatore"
+   ],
+   [
+    "impatriati",
+    "impatriato-rientro"
+   ],
+   [
+    "successione|eredit|eredi|testament|legittima|lasciare-italia|cancellazione-anagrafica|uscita",
+    "uscita-eredi-professionista"
+   ],
+   [
+    "genitori-anziani|genitore",
+    "genitore-anziano"
+   ],
+   [
+    "disabil|104",
+    "disabilita-malattia-cronica"
+   ]
+  ],
+  "profili_nota": "casa-proprieta e casale-campagna non sono usati: comprendono anche vita quotidiana in casa (TARI, caldaia), non solo l'acquisto."
+ }
+}
