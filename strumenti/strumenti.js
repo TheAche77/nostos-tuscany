@@ -30,7 +30,7 @@ function hero(p,u){
   s+='<div class="st-flags"><span class="st-flag">'+esc(u.bozza)+'</span>'+(lang!=='it'&&u.tr?'<span class="st-flag">'+esc(u.tr)+'</span>':'')+'</div>';
   s+='<div class="st-lang st-noprint">'+avail.map(function(l){return '<button data-l="'+l+'" aria-pressed="'+(l===lang)+'">'+l.toUpperCase()+'</button>'}).join('')+'</div></div>';
   hr.innerHTML=s;
-  hr.querySelectorAll('.st-lang button').forEach(function(b){b.onclick=function(){lang=b.dataset.l;localStorage.setItem('nostos-lang',lang);render()}});
+  hr.querySelectorAll('.st-lang button').forEach(function(b){b.onclick=function(){lang=b.dataset.l;try{localStorage.setItem('nostos-lang',lang)}catch(_){}var u=new URL(location.href);u.searchParams.set('lang',lang);history.replaceState(null,'',u.pathname+u.search+u.hash);render()}});
   var b=hr.querySelector('[data-count]');if(b){var m=String(b.dataset.count).match(/^(\d+)(.*)$/);if(m&&+m[1]>1&&+m[1]<5000){var n=+m[1],t0=performance.now();(function f(t){var k=Math.min(1,(t-t0)/900);b.textContent=Math.round(n*k*(2-k))+m[2];if(k<1)requestAnimationFrame(f)})(t0)}}
 }
 function blockSteps(b,u){var ol=h('ol','st-steps');b.items.forEach(function(it,i){var li=h('li','st-step','<h3>'+esc(it.t)+'</h3><p>'+esc(it.d)+'</p>'+meta(it,u));li.dataset.n=i+1;ol.appendChild(li)});return ol}
@@ -97,7 +97,22 @@ function render(){
   f.innerHTML='<summary>'+u.fonti+' ('+(D.fonti||[]).length+')</summary>'+(fl?'<ol>'+fl+'</ol>':'')+'<p class="st-note">'+(P.verificato?u.verif.replace(/15([./-])12([./-])2026/,function(m,a,c){var x=P.verificato.split('/');return x[0]+a+x[1]+c+x[2]}):u.verif)+'<br>'+u.revisione+'<br>'+u.noconsul+'</p>';m.appendChild(f);
   var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{threshold:.15});
   document.querySelectorAll('.st-step').forEach(function(x,i){x.style.transitionDelay=(i%6)*70+'ms';io.observe(x)});
+  syncToolLanguages();
+}
+function syncToolLanguages(){
+ var page=location.pathname.split('/').pop()||'index.html';
+ document.querySelectorAll('.lang a[hreflang]').forEach(function(a){
+   var l=a.getAttribute('hreflang');
+   if(avail.indexOf(l)<0)return;
+   var u=new URL(location.href);
+   u.pathname=location.pathname.substring(0,location.pathname.lastIndexOf('/')+1)+page;
+   u.searchParams.set('lang',l);
+   a.setAttribute('href',page+u.search+u.hash);
+   if(l===lang)a.setAttribute('aria-current','true');else a.removeAttribute('aria-current');
+ });
 }
 window.ST.render=render;
+
+document.addEventListener('click',function(e){var a=e.target.closest('.lang a[hreflang]');if(a){var l=a.getAttribute('hreflang');if(avail.indexOf(l)>=0){syncToolLanguages();try{localStorage.setItem('nostos-lang',l)}catch(_){}}}},true);
 document.addEventListener('DOMContentLoaded',function(){var z=$('#st-zoom');if(z)z.onclick=function(){z.className='st-zoom'};render()});
 })();
