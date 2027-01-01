@@ -246,7 +246,25 @@ function renderTier(){var el=$("#cl-tier");if(!el)return;var id=P.pat?"patrimoni
 function renderPhaseChips(list){var el=$("#cl-fasi");if(!el)return;var cnt={};list.forEach(function(e){cnt[e.it.fase]=(cnt[e.it.fase]||0)+1;});
  el.innerHTML='<button type="button" data-fase="all" class="'+(F.fase==="all"?"on":"")+'">'+T.all+' <b>'+list.length+'</b></button>'+T.fasi.map(function(n,i){var f=i+1;if(!cnt[f])return "";return '<button type="button" data-fase="'+f+'" style="--pc:'+PH_COL[i]+'" class="'+(F.fase===String(f)?"on":"")+'"><i></i>'+esc(n)+' <b>'+cnt[f]+'</b></button>';}).join("");}
 
-function render(){ALL=compute();renderRing(ALL);renderRiver(ALL);renderPhaseChips(ALL);renderList(ALL);renderTier();
+function syncCalendarMonths(){
+ $$("[data-cl-month-anchor]").forEach(function(x){x.remove();});
+ $$("#cl-list .cl-card").forEach(function(c){
+   var time=$("time[datetime]",c);
+   if(!time)return;
+   var parts=time.getAttribute("datetime").split("-");
+   var id="m-"+Number(parts[0])+"-"+Number(parts[1]);
+   if(!document.getElementById(id)){
+     var a=document.createElement("span");a.id=id;a.setAttribute("data-cl-month-anchor","1");
+     c.parentNode.insertBefore(a,c);
+   }
+ });
+ $$("#cl-river a.rv-m").forEach(function(a){
+   var orig=a.getAttribute("data-month");
+   if(!orig){orig=a.getAttribute("href");a.setAttribute("data-month",orig);}
+   a.setAttribute("href",document.getElementById(orig.slice(1))?orig:"#cl-list");
+ });
+}
+function render(){ALL=compute();renderRing(ALL);renderRiver(ALL);renderPhaseChips(ALL);renderList(ALL);renderTier();syncCalendarMonths();
  var di=$("#cl-datainfo");if(di){var nch=Object.keys(CHG).length;di.textContent=(DEMO?T.demo:T.dataInfo(DATA.length,DATA.filter(function(x){return x.ver;}).length))+(nch?(L==="en"?" "+nch+" changed since your last visit (marked ↻).":" "+nch+" cambiate dal Suo ultimo accesso (segnate ↻)."):"");di.classList.toggle("demo",DEMO);}
  var xn=$("#cl-exnote");if(xn){xn.hidden=!EX;xn.textContent=T.exNote;}}
 function savable(){var o=JSON.parse(JSON.stringify(P)),ev={};Object.keys(o.ev||{}).forEach(function(k){if(!sensEv(k))ev[k]=o.ev[k];});o.ev=ev;return o;}
@@ -306,7 +324,7 @@ function bind(){var f=$("#cl-form");
   
  });
  document.addEventListener("change",function(e){var c=e.target.closest("[data-done]");if(c){var k=c.getAttribute("data-done");if(c.checked)DONE[k]=1;else{delete DONE[k];delete DONE[k.split("@")[0]];}persist();
-  var cardEl=c.closest(".cl-card");if(cardEl)cardEl.classList.toggle("is-done",c.checked);ALL.forEach(function(x){if(x.key===k)x.done=c.checked;});renderRing(ALL);renderRiver(ALL);if(F.hideDone)renderList(ALL);return;}
+  var cardEl=c.closest(".cl-card");if(cardEl)cardEl.classList.toggle("is-done",c.checked);ALL.forEach(function(x){if(x.key===k)x.done=c.checked;});renderRing(ALL);renderRiver(ALL);if(F.hideDone)renderList(ALL);syncCalendarMonths();return;}
   if(e.target.id==="cl-rem"){REM=e.target.checked;if(REM)persist();else{try{localStorage.removeItem(LS_P);localStorage.removeItem(LS_D);localStorage.removeItem(LS_R);localStorage.removeItem(LS_S);}catch(x){}CHG={};LEGACY=false;legacyBox();var st=$("#cl-status");if(st)st.textContent=T.wiped;}return;}
    if(e.target.id==="cl-pro"){F.pro=e.target.checked;renderList(ALL);}if(e.target.id==="cl-unvf"){F.unv=e.target.checked;renderList(ALL);}if(e.target.id==="cl-hide"){F.hideDone=e.target.checked;renderList(ALL);}});
   var q=$("#cl-q");if(q)q.addEventListener("input",function(){F.q=q.value.trim();renderList(ALL);});}
@@ -394,7 +412,7 @@ function start(){buildPresets();
   P=Object.assign(defProfile(),P);P.ev=P.ev||{};Object.keys(P.ev).forEach(function(k){if(sensEv(k))delete P.ev[k];});P.k=Array.isArray(P.k)?P.k:[];
   fillForm();bind();render();legacyBox();document.body.classList.add("cl-ready");
   if(ask)askShare(ask.link,ask.saved,ask.done);
-  if(location.hash){var t=document.getElementById(location.hash.slice(1));if(t)setTimeout(function(){t.scrollIntoView();},300);}
+  if(location.hash){var t=document.getElementById(location.hash.slice(1));if(!t&&/^#m-\d{4}-\d{1,2}$/.test(location.hash))t=document.getElementById("cl-list");if(t)setTimeout(function(){t.scrollIntoView();},300);}
  });}
 if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",start);else start();
 })();
