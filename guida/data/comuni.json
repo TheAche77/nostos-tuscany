@@ -692,8 +692,20 @@
      "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:2009-03-03;20:1~art18!vig=2026-12-23"
     },
     {
-     "titolo": "TUIR, artt. 11 e 13 co. 3 (aliquote IRPEF 2026 e detrazione pensionati)",
+     "titolo": "TUIR, artt. 11 e 13 co. 3 (aliquote IRPEF 2026 e detrazione pensionati; fino al 31/12/2026)",
      "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1986-12-22;917~art11!vig=2026-12-23"
+    },
+    {
+     "titolo": "Normattiva – D.Lgs. 117/2026, Testo unico imposte sui redditi, art. 11 (determinazione dell'imposta, aliquote; corrisponde all'art. 11 DPR 917/1986; si applica dal 1° gennaio 2027)",
+     "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2026-06-19;117:1~art11!vig=2027-01-01"
+    },
+    {
+     "titolo": "Normattiva – D.Lgs. 117/2026, Testo unico imposte sui redditi, art. 13 (altre detrazioni, redditi di pensione; corrisponde all'art. 13 DPR 917/1986; si applica dal 1° gennaio 2027)",
+     "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2026-06-19;117:1~art13!vig=2027-01-01"
+    },
+    {
+     "titolo": "Gazzetta Ufficiale – Legge 30 dicembre 2026, n. 242 (legge di bilancio 2027), art. 1, comma 29 (GU Serie Generale n. 302 del 30/12/2026, Suppl. Ordinario n. 48)",
+     "url": "https://www.gazzettaufficiale.it/atto/vediMenuHTML?atto.dataPubblicazioneGazzetta=2026-12-30&atto.codiceRedazionale=26G00262&tipoSerie=serie_generale&tipoVigenza=originario"
     },
     {
      "titolo": "Ministero della Salute — Circolare L. 213/2023 art. 1 co. 240 (SSN volontario minimo 2.000 €)",
@@ -9181,8 +9193,8 @@
    ],
    "fonti": [
     {
-     "titolo": "Comune di Pistoia – Permessi di accesso e sosta per il 2027: come rinnovarli",
-     "url": "https://comune.pistoia.it/it/news/permessi-di-accesso-e-sosta-per-il-2027-come-rinnovarli-entro-il-31-dicembre"
+     "titolo": "Sostare a Pistoia (gestore del piano sosta per il Comune di Pistoia) – Rinnovi permessi ZTL",
+     "url": "https://sostareapistoia.com/rilascio-rinnovi-permessi-ztl-con-supporto-online/"
     },
     {
      "titolo": "Comune di Pistoia – Permesso temporaneo ZTL",
@@ -9211,8 +9223,8 @@
    ],
    "fonti": [
     {
-     "titolo": "Comune di Pistoia – Permessi di accesso e sosta per il 2027",
-     "url": "https://comune.pistoia.it/it/news/permessi-di-accesso-e-sosta-per-il-2027-come-rinnovarli-entro-il-31-dicembre"
+     "titolo": "Sostare a Pistoia (gestore del piano sosta per il Comune di Pistoia) – Rinnovi permessi ZTL",
+     "url": "https://sostareapistoia.com/rilascio-rinnovi-permessi-ztl-con-supporto-online/"
     }
    ],
    "verificato": true,
@@ -9239,8 +9251,8 @@
      "url": "https://www.comune.pistoia.it/s3/5285/allegati/tributi/faq-tari/faq_tari.pdf"
     },
     {
-     "titolo": "Comune di Pistoia – Consiglio comunale approva PEF 2026-2029 e tariffe TARI 2026",
-     "url": "https://www.comune.pistoia.it/it/news/rifiuti-il-consiglio-comunale-approva-il-pef-2026-2029-e-le-tariffe-tari-2026"
+     "titolo": "Comune di Pistoia – Tariffe TARI 2026 (PDF)",
+     "url": "https://comune.pistoia.it/s3/5285/allegati/tributi/tariffe-tari/tariffe-tari-2026.pdf"
     }
    ],
    "verificato": true,
@@ -15044,8 +15056,8 @@
      "url": "https://www.geofor.it/s-giuliano-terme/prenota-ritiri-s-giuliano-terme/"
     },
     {
-     "titolo": "Comune di San Giuliano Terme – Raccolta porta a porta Geofor 2026",
-     "url": "https://comune.sangiulianoterme.pi.it/raccolta-porta-porta-geofor-2026"
+     "titolo": "Geofor – Calendario raccolta porta a porta, Comune di San Giuliano Terme",
+     "url": "https://www.geofor.it/s-giuliano-terme/calendario-raccolta-porta-a-porta-s-giuliano-terme/"
     }
    ],
    "verificato": true,
@@ -15382,8 +15394,8 @@
    ],
    "fonti": [
     {
-     "titolo": "Comune di Chiusi della Verna – IMU 2026: calcolo online",
-     "url": "https://comune.chiusi-della-verna.ar.it/notizie/3546632/imu-2026-calcolo-online"
+     "titolo": "Comune di Chiusi della Verna – Pagare tributi IMU",
+     "url": "https://comune.chiusi-della-verna.ar.it/servizi/servizio-dettaglio/2682517"
     },
     {
      "titolo": "Legge 160/2019, art. 1 commi 739-783 (IMU) – Normattiva",
