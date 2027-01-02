@@ -27,7 +27,7 @@ function href(id){var sub=CL==="it"?"":"en/";if(STATIC.has(id)&&TRAD.has(id))ret
 function score(x){return (x.priorita||0)*100+(x.dolore||0)*10+(x.frequenza||0)}
 function phaseName(f){return (CFG.fasi||{})[f]||("#"+f)}
 function profName(p){return (CFG.profili||{})[p]||p}
-function dots(n){var s='<span class="g-dots" aria-label="'+esc(u("priorita"))+' '+(n||0)+'/5">';for(var i=1;i<=5;i++)s+='<i class="'+(i<=(n||0)?"on":"")+'"></i>';return s+"</span>"}
+function dots(n){var s='<span class="g-dots" role="img" aria-label="'+esc(u("priorita"))+' '+(n||0)+'/5">';for(var i=1;i<=5;i++)s+='<i class="'+(i<=(n||0)?"on":"")+'"></i>';return s+"</span>"}
 function verBadge(x){return x.verificato?'<span class="g-badge ok">✓ '+esc(u("verificato"))+'</span>':'<span class="g-badge nv">'+esc(u("nonverificato"))+'</span>'}
 var JL={it:["Dal Journal di Nostos","Leggi l’articolo"],en:["From the Nostos Journal","Read the article"],de:["Aus dem Nostos Journal (auf Englisch)","Artikel auf Englisch lesen"],fr:["Dans le Journal Nostos (en anglais)","Lire l’article en anglais"],nl:["Uit het Nostos Journal (in het Engels)","Lees het artikel in het Engels"]};
 function jrefs(x){var k=LANG==="it"?"it":"en";return(x.journal_ref||[]).filter(function(r){return r["url_"+k]}).map(function(r){return[ROOT+"../"+r["url_"+k],r["titolo_"+k]]})}
@@ -55,7 +55,7 @@ function hay(x){if(!x._h)x._h=norm([tx(x.titolo),tx(x.sintesi),tx(x.perche_non_l
  function render(){var base=ALL.filter(function(x){return match(x,true)});var qq=st.q?qw(st.q):[];function rel(x){if(!qq.length)return 0;var t=norm(tx(x.titolo)+" "+(x.titolo&&x.titolo.it||""));return hits(hay(x),qq)/qq.length*6000+hits(t,qq)*1200+hits(norm((x.alias||[]).join(" ")+" "+(x.breve?tx(x.breve.risposta):"")),qq)*500}var res=base.filter(function(x){return match(x,false)}).sort(function(a,b){return (rel(b)+score(b))-(rel(a)+score(a))});
   var cnt={};base.forEach(function(x){cnt[x.fase]=(cnt[x.fase]||0)+1});var mx=Math.max.apply(null,[1].concat(Object.keys(cnt).map(function(k){return cnt[k]})));
   D.querySelectorAll("[data-fase]").forEach(function(el){var f=+el.getAttribute("data-fase"),c=cnt[f]||0;var ce=el.querySelector(".ct,.c");if(ce)ce.textContent=c+" "+u(c===1?"bisogno":"bisogni");var b=el.querySelector(".bar");if(b)b.style.width=(c/mx*100)+"%";var on=st.f===f;if(el.classList.contains("g-tile"))el.setAttribute("aria-pressed",on?"true":"false");else el.classList.toggle("on",on);var halo=el.querySelector("circle.halo");if(halo){var r=+halo.getAttribute("data-r0");halo.setAttribute("r",r+(c/mx)*18)}});
-  D.querySelectorAll("#g-prof .chip").forEach(function(c){c.setAttribute("aria-selected",(c.getAttribute("data-p")||"")===st.p?"true":"false")});
+  D.querySelectorAll("#g-prof .chip").forEach(function(c){c.setAttribute("aria-pressed",(c.getAttribute("data-p")||"")===st.p?"true":"false")});
   if(clr)clr.hidden=!st.q;D.querySelectorAll(".g-path").forEach(function(c){c.setAttribute("aria-pressed",c.getAttribute("data-r")===st.r?"true":"false")});
   meta.innerHTML="<b>"+res.length+"</b> "+esc(u(res.length===1?"risultato":"risultati"))+(st.f?" · "+esc(u("fase"))+" "+st.f+" "+esc(phaseName(st.f)):"")+(st.p?" · "+esc(profName(st.p)):"")+(st.r?" · "+esc((CFG.percorsi_nomi||{})[st.r]||""):"")+((st.q||st.f||st.p||st.r)?' <button type="button" id="g-reset">'+esc(u("azzera"))+"</button>":"");
   var rs=D.getElementById("g-reset");if(rs)rs.onclick=function(){st={q:"",f:0,p:"",r:""};if(inp)inp.value="";shown=24;writeHash();render()};
@@ -99,7 +99,7 @@ function wheel(items){var sv=D.getElementById("g-wheel");if(!sv)return;var NS="h
  var c=D.getElementById("g-wheel-n");if(c)c.textContent=an.length}
 /* ---------- SCHEDA (dinamica) ---------- */
 function schedaDyn(){var box=D.getElementById("g-scheda");if(!box)return;var id=new URLSearchParams(location.search).get("id")||"";
- loadItems().then(function(items){var x=items.filter(function(i){return i.id===id})[0];if(!x){box.innerHTML='<div class="g-empty"><h1 style="font-size:36px">'+esc(u("non_trovata"))+'</h1><p><a href="'+ROOT+(CL==="it"?"":"en/")+'index.html">'+esc(u("torna_guida"))+"</a></p></div>";return}
+ (window.nostosCard?window.nostosCard.then(function(b){return b?withTrad(b.items.filter(isPublic)):loadItems()}):loadItems()).then(function(items){var x=items.filter(function(i){return i.id===id})[0];if(!x){box.innerHTML='<div class="g-empty"><h1 style="font-size:36px">'+esc(u("non_trovata"))+'</h1><p><a href="'+ROOT+(CL==="it"?"":"en/")+'index.html">'+esc(u("torna_guida"))+"</a></p></div>";return}
   D.title=tx(x.titolo)+" · "+u("titolo_guida")+" · Nostos";box.innerHTML=renderScheda(x,items);comuni(x)}).catch(function(){box.innerHTML='<div class="g-empty">'+esc(u("errore_dati"))+"</div>"})}
 function related(x,items){return items.filter(function(i){return i.id!==x.id}).map(function(i){var s=0;if(i.fase===x.fase)s+=3;if(i.categoria&&i.categoria===x.categoria)s+=2;(i.profili||[]).forEach(function(p){if(p!=="tutti"&&(x.profili||[]).indexOf(p)>=0)s+=1});if(i.partner_categoria&&i.partner_categoria===x.partner_categoria)s+=1;return[s,i]}).filter(function(a){return a[0]>0}).sort(function(a,b){return b[0]-a[0]||score(b[1])-score(a[1])}).slice(0,4).map(function(a){return a[1]})}
 function vlab(x){return(x.verifica_tipo==="manuale"&&UI.verificato_fonte)||u("verificato_il")}
@@ -124,7 +124,7 @@ function renderScheda(x,items){var sv=(CFG.servizi||{})[x.servizio_nostos];var f
 function fmtD(s){if(!s)return"";var p=String(s).split("-");if(p.length<3)return s;return new Date(+p[0],+p[1]-1,+p[2]).toLocaleDateString(LANG,{day:"numeric",month:"short",year:"numeric"})}
 /* comuni.json (opzionale): { "<slug-comune>": [ {micro_bisogno_id, titolo, testo, scadenze, fonti, verificato, data_verifica} ] } */
 function cname(s){var m=(CFG.comuni_nomi||{})[s];if(m)return m;return String(s).split("-").map(function(w,i){return(i>0&&/^(in|di|del|della|dei|e|a|al|sul|val)$/.test(w))?w:w.charAt(0).toUpperCase()+w.slice(1)}).join(" ")}
-function comuni(x){var box=D.getElementById("g-comuni");if(!box)return;getJSON(ROOT+"data/comuni.json").then(function(d){var notes=[];
+function comuni(x){var box=D.getElementById("g-comuni");if(!box)return;(window.nostosCard&&window.nostosCardId===x.id?window.nostosCard.then(function(b){return b?b.comuni:getJSON(ROOT+"data/comuni.json")}):getJSON(ROOT+"data/comuni.json")).then(function(d){var notes=[];
   function take(nome,n){if(n&&typeof n==="object"&&(n.micro_bisogno_id===x.id||n.id===x.id))notes.push({c:nome,n:n})}
   if(Array.isArray(d))d.forEach(function(c){var nome=tx(c.comune||c.nome||"");(c.note||c.schede||c.voci||[]).forEach(function(n){take(nome,n)});take(nome,c)});
   else Object.keys(d).forEach(function(k){var v=d[k];if(Array.isArray(v))v.forEach(function(n){take(cname(k),n)});else if(v&&typeof v==="object")(v.note||v.schede||v.voci||[]).forEach(function(n){take(tx(v.nome||"")||cname(k),n)})});
@@ -137,7 +137,7 @@ function schedaStatic(){var s=D.getElementById("g-static");if(s)comuni({id:s.get
 function glossario(){var q=D.getElementById("g-gq");if(!q)return;var terms=[].slice.call(D.querySelectorAll(".g-term")),cnt=D.getElementById("g-gcount"),cat="";
  terms.forEach(function(t){t._h=norm(t.textContent)});
  function run(){var w=norm(q.value).split(/\s+/).filter(Boolean),n=0;terms.forEach(function(t){var ok=(!cat||t.getAttribute("data-cat")===cat)&&w.every(function(x){return t._h.indexOf(x)>=0});t.hidden=!ok;if(ok)n++});if(cnt)cnt.textContent=n}
- q.addEventListener("input",run);D.querySelectorAll(".g-cats .chip").forEach(function(c){c.addEventListener("click",function(){cat=c.getAttribute("data-c")||"";D.querySelectorAll(".g-cats .chip").forEach(function(o){o.setAttribute("aria-selected",o===c?"true":"false")});run()})});run()}
+ q.addEventListener("input",run);D.querySelectorAll(".g-cats .chip").forEach(function(c){c.addEventListener("click",function(){cat=c.getAttribute("data-c")||"";D.querySelectorAll(".g-cats .chip").forEach(function(o){o.setAttribute("aria-pressed",o===c?"true":"false")});run()})});run()}
 /* ---------- COMUNI (schede a tab + caricamento progressivo JSON) ---------- */
 function comuniTabs(){var tl=D.getElementById("g-ctabs");if(!tl)return;var tabs=[].slice.call(tl.querySelectorAll("[role=tab]"));
  var host=D.getElementById("g-comuni-panels"),src=host&&host.getAttribute("data-src");
