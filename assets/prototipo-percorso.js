@@ -79,7 +79,7 @@ function contextualNextSteps(C){
     var a=el("a",{"class":"pp-btn primary","data-pp":"colloquio","href":href});a.textContent=label;
     actions.appendChild(a);b.appendChild(actions);
     var note=el("p",{"class":"pp-context-note"});
-    note.textContent=it?"Prototipo: nessun dato viene inviato.":"Prototype: no data is sent.";
+    note.textContent=it?"Versione dimostrativa: nessun dato viene inviato.":"Demo version: no data is sent.";
     b.appendChild(note);
     return b;
   }
@@ -240,12 +240,12 @@ function homeContact(ui){
   var box=el("div",{"class":"pr-card","data-prototipo":"contatti-home"});
   box.innerHTML='<span class="pp-proto" style="color:#8F4029;border-color:#8F4029">'+esc(ui.proto)+'</span>'+
     '<h3 style="font-size:28px;margin:10px 0 8px">'+(it?"Prenoti un colloquio con un referente":"Book a call with a coordinator")+'</h3>'+
-    '<p>'+(it?"Prototipo: la richiesta si prepara nella pagina di prenotazione. Nessun dato viene inviato.":"Prototype: the request is prepared on the booking page. No data is sent.")+'</p>'+
+    '<p>'+(it?"Versione dimostrativa: la richiesta si prepara nella pagina di prenotazione. Nessun dato viene inviato.":"Demo version: the request is prepared on the booking page. No data is sent.")+'</p>'+
     '<a class="pp-btn primary" href="'+reqUrl(load())+'">'+esc(ui.header)+"</a>";
   form.replaceWith(box);
   sec.querySelectorAll("h2").forEach(function(h){h.textContent=it?"Parliamo del Suo trasferimento.":"Let's talk about your move.";});
-  var lede=sec.querySelector(".lede"); if(lede) lede.textContent=it?"Prototipo offline: da qui si apre la pagina di prenotazione del colloquio. Nessun dato viene inviato.":"Offline prototype: from here you open the call booking page. No data is sent.";
-  sec.querySelectorAll(".chan span").forEach(function(sp){ if(/Modulo non ancora attivo|not live yet|not active yet/i.test(sp.textContent)) sp.textContent=it?"Prototipo: prenotazione del colloquio, senza invio.":"Prototype: call booking, no submission."; });
+  var lede=sec.querySelector(".lede"); if(lede) lede.textContent=it?"Versione dimostrativa: da qui si apre la pagina di prenotazione del colloquio. Nessun dato viene inviato.":"Demo version: from here you open the call booking page. No data is sent.";
+  sec.querySelectorAll(".chan span").forEach(function(sp){ if(/Modulo non ancora attivo|not live yet|not active yet/i.test(sp.textContent)) sp.textContent=it?"Versione dimostrativa: prenotazione del colloquio, senza invio.":"Demo version: call booking, no submission."; });
 }
 
 function chatSlot(ui){

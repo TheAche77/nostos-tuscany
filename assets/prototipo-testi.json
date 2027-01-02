@@ -3,7 +3,7 @@
  "ui": {
   "it": {
    "eyebrow": "Il passo successivo",
-   "proto": "Prototipo offline · testi proposti, da approvare",
+   "proto": "Versione dimostrativa",
    "primary": "Prenoti un colloquio",
    "secondarySelf": "Veda gli abbonamenti",
    "secondaryAppt": "Veda i livelli di abbonamento",
@@ -27,7 +27,7 @@
   },
   "en": {
    "eyebrow": "Your next step",
-   "proto": "Offline prototype · proposed copy, pending approval",
+   "proto": "Demo version",
    "primary": "Book a call",
    "secondarySelf": "See memberships",
    "secondaryAppt": "See membership levels",
