@@ -35,5 +35,6 @@
  }
  var pending=false;
  function go(data){ if(pending) return; pending=true; setTimeout(function(){pending=false; apply(data)},0) }
- fetch(dataUrl).then(function(r){return r.ok?r.json():null}).then(function(data){ if(!data) return; go(data); new MutationObserver(function(){go(data)}).observe(box,{childList:true,subtree:true}); }).catch(function(){});
+ var full=function(){return fetch(dataUrl).then(function(r){return r.ok?r.json():null})};
+ (window.nostosCard&&window.nostosCardId===id?window.nostosCard.then(function(b){return b?b.riassunti:full()}):full()).then(function(data){ if(!data) return; go(data); new MutationObserver(function(){go(data)}).observe(box,{childList:true,subtree:true}); }).catch(function(){});
 })();

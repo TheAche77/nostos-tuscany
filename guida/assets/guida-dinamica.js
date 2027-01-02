@@ -106,7 +106,8 @@ function buildScheda(x,root){var facts=root.querySelector('.g-facts');if(!facts|
  reveal(ck);
  var bs=[].slice.call(ck.querySelectorAll('input')),fg=ck.querySelector('circle.fg'),dn=ck.querySelector('.gd-d');
  bs.forEach(function(b){b.addEventListener('change',function(){var d=bs.filter(function(z){return z.checked}).length;dn.textContent=d;fg.setAttribute('stroke-dashoffset',(C*(1-d/bs.length)).toFixed(1))})})}
-function loadItem(id){return fetch(ROOT+'data/micro-bisogni.json').then(function(r){if(!r.ok)throw 0;return r.json()}).then(function(d){var a=Array.isArray(d)?d:(d.items||d.micro_bisogni||[]);return a.filter(function(i){return i.id===id})[0]})}
+function loadItem(id){return window.nostosCard&&window.nostosCardId===id?window.nostosCard.then(function(b){return b?b.items.filter(function(i){return i.id===id})[0]:loadFullItem(id)}):loadFullItem(id)}
+function loadFullItem(id){return fetch(ROOT+'data/micro-bisogni.json').then(function(r){if(!r.ok)throw 0;return r.json()}).then(function(d){var a=Array.isArray(d)?d:(d.items||d.micro_bisogni||[]);return a.filter(function(i){return i.id===id})[0]})}
 function scheda(){var st=D.getElementById('g-static');
  if(st){var id=st.getAttribute('data-id');loadItem(id).then(function(x){if(x)buildScheda(x,st)}).catch(function(){});return true}
  var dyn=D.getElementById('g-scheda');if(!dyn)return false;var id2=new URLSearchParams(location.search).get('id')||'';
