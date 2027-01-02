@@ -9,6 +9,7 @@ var LOCKED=/(^|\/)(abbonamenti\.html|membership\.html|privacy\.html)$/.test(loca
 if(LOCKED)return;
 var path=location.pathname.replace(ROOT.replace(/^https?:\/\/[^\/]+/,""),"");
 var file=path.split("/").pop()||"index.html";
+if(path===""||/\/$/.test(path))path+="index.html"; /* v2.1.14: la radice vale index.html come pagina di provenienza */
 var lang=(document.documentElement.lang||"it").slice(0,2);
 var L=(lang==="it")?"it":"en"; /* DE/FR/NL: testi EN finché non c'è la traduzione */
 var pageLangParam=new URLSearchParams(location.search).get("lang");
@@ -39,7 +40,8 @@ function esc(s){return String(s==null?"":s).replace(/[&<>"]/g,function(c){return
 
 fetch(ASSETS+"prototipo-testi.json",{cache:"no-cache"}).then(function(r){return r.json()}).then(function(C){
   var needItems=isCard;
-  var itemsP=needItems?fetch(ROOT+"guida/data/micro-bisogni.json",{cache:"no-cache"}).then(function(r){return r.json()}).catch(function(){return []}):Promise.resolve([]);
+  var fullItems=function(){return fetch(ROOT+"guida/data/micro-bisogni.json",{cache:"no-cache"}).then(function(r){return r.json()}).catch(function(){return []})};
+  var itemsP=needItems?(window.nostosCard&&window.nostosCardId===cardId?window.nostosCard.then(function(b){return b?b.items:fullItems()}):fullItems()):Promise.resolve([]);
   itemsP.then(function(items){init(C,Array.isArray(items)?items:(items.items||[]))});
 }).catch(function(){});
 

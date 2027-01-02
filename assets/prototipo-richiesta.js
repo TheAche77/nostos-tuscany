@@ -88,3 +88,49 @@ form.addEventListener("submit",function(e){
   var d=document.getElementById("pr-done"); d.hidden=false; d.focus();
 });
 })();
+
+/* v2.1.14 · cambio lingua: i dati inseriti restano solo in sessionStorage di questa scheda del browser.
+   Mai nell'URL, mai inviati, mai in localStorage o cookie. I parametri di contesto (profilo, provenienza, quiz)
+   restano nei link di lingua. */
+(function(){
+  var KEY="nostos-richiesta-demo";
+  var form=document.getElementById("pr-form"); if(!form)return;
+  var langLinks=[].slice.call(document.querySelectorAll(".lang a[hreflang]"));
+  function isReq(a){return /(^|\/)(richiesta|request)\.html$/.test((a.getAttribute("href")||"").split(/[?#]/)[0]);}
+  langLinks=langLinks.filter(isReq);
+  function carryQuery(){
+    if(!location.search)return;
+    langLinks.forEach(function(a){var h=a.getAttribute("href").split(/[?#]/)[0];a.setAttribute("href",h+location.search);});
+  }
+  carryQuery();
+  function idx(sel){return sel?sel.selectedIndex:-1;}
+  function save(){
+    try{
+      var modo=form.querySelector("input[name=modo]:checked");
+      var d={nome:document.getElementById("pr-nome").value,email:document.getElementById("pr-email").value,nota:document.getElementById("pr-nota").value,
+        modo:modo?modo.value:null,quando:idx(document.getElementById("pr-quando")),lingua:idx(document.getElementById("pr-lingua")),
+        profilo:document.getElementById("pr-profilo").value,consenso:document.getElementById("pr-consenso").checked,done:document.getElementById("pr-done")&&!document.getElementById("pr-done").hidden};
+      sessionStorage.setItem(KEY,JSON.stringify(d));
+    }catch(e){}
+  }
+  langLinks.forEach(function(a){a.addEventListener("click",save);});
+  var saved=null; try{saved=JSON.parse(sessionStorage.getItem(KEY)||"null");sessionStorage.removeItem(KEY);}catch(e){}
+  if(saved&&typeof saved==="object"){
+    var set=function(id,v){var e=document.getElementById(id);if(e&&typeof v==="string")e.value=v;};
+    set("pr-nome",saved.nome);set("pr-email",saved.email);set("pr-nota",saved.nota);
+    if(saved.modo){var r=form.querySelector('input[name=modo][value="'+String(saved.modo).replace(/[^a-z]/g,"")+'"]');if(r)r.checked=true;}
+    var q=document.getElementById("pr-quando"); if(q&&saved.quando>=0&&saved.quando<q.options.length)q.selectedIndex=saved.quando;
+    var l=document.getElementById("pr-lingua"); if(l&&saved.lingua>=0&&saved.lingua<l.options.length)l.selectedIndex=saved.lingua;
+    if(saved.consenso)document.getElementById("pr-consenso").checked=true;
+    var sel=document.getElementById("pr-profilo");
+    if(saved.profilo){
+      var tries=0;(function wait(){
+        if([].some.call(sel.options,function(o){return o.value===saved.profilo})){sel.value=saved.profilo;}
+        else if(tries++<40){setTimeout(wait,50);return;}
+        form.dispatchEvent(new Event("input",{bubbles:true}));
+      })();
+    }
+    form.dispatchEvent(new Event("input",{bubbles:true}));
+    form.dispatchEvent(new Event("change",{bubbles:true}));
+  }
+})();

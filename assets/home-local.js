@@ -41,7 +41,9 @@ function map(h){
  var key=root;
  if(!key||key.endsWith("/"))key+="index.html";
  var lang=cfg.pages[key];
- return {href:(root.indexOf("en/")===0?"../":"../")+root+p.query+p.hash,fallback:lang&&lang!==L?lang:null};
+ var q9=p.query; /* v2.1.14 */
+ if(root.indexOf("strumenti/")===0&&!/[?&]lang=/.test(q9))q9=(q9?q9+"&":"?")+"lang="+L;
+ return {href:(root.indexOf("en/")===0?"../":"../")+root+q9+p.hash,fallback:lang&&lang!==L?lang:null,strumentiLang:1};
 }
 function textNode(n){
  var el=n.parentElement;
@@ -63,6 +65,10 @@ function element(el){
      var old=el.querySelector(":scope > .llang-mark");if(old)old.remove();
      if(m.fallback){
        el.setAttribute("hreflang",m.fallback);
+       /* v2.1.14: se il testo del link indica gia' la lingua, non ripetere l'etichetta */
+       if(new RegExp("\\("+m.fallback.toUpperCase()+"\\)").test(el.textContent)){m=Object.assign({},m,{fallback:null});}
+     }
+     if(m.fallback){
        var b=document.createElement("span");
        b.className="llang-mark";
        b.setAttribute("lang",m.fallback);
